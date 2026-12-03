@@ -9,6 +9,8 @@ The student learns arithmetic operators and can explain the input, the steps, an
 ## Objectives
 
 - Add, subtract, multiply, and divide.
+- See that * and / run before + and -.
+- Use parentheses to change that order.
 - See that / can produce a float.
 - Print an average with two digits when the task asks for them.
 
@@ -31,6 +33,10 @@ print(f"{average:.2f}")
 ```
 
 The output is `5.00`. Use the `.2f` form only when the task asks for two digits.
+
+`*` and `/` run before `+` and `-`. `2 + 3 * 4` is 14. Parentheses run first. `(2 + 3) * 4` is 20.
+
+When a task has more than one step, write each step on its own line. Trace the numbers by hand before you run the program.
 
 ## Check
 

@@ -9,6 +9,8 @@ A teacher can use this subject for one classroom session, combine it with other 
 ## Learning objectives
 
 - Add, subtract, multiply, and divide.
+- See that * and / run before + and -.
+- Use parentheses to change that order.
 - See that / can produce a float.
 - Print an average with two digits when the task asks for them.
 
@@ -46,6 +48,10 @@ print(f"{average:.2f}")
 
 The output is `5.00`. Use the `.2f` form only when the task asks for two digits.
 
+`*` and `/` run before `+` and `-`. `2 + 3 * 4` is 14. Parentheses run first. `(2 + 3) * 4` is 20.
+
+When a task has more than one step, write each step on its own line. Trace the numbers by hand before you run the program.
+
 ## Working examples
 
 Run [examples.py](examples.py) from this folder.
@@ -64,6 +70,9 @@ The shared notebook is [notebook.ipynb](../notebook.ipynb). It uses different nu
 | `py.l01.d02` | debug | Easy | [Fix an Item Cost](exercises/20-debug-item-cost/README.md) |
 | `py.l01.c01` | complete-code | Easy | [Complete the Difference](exercises/22-complete-difference/README.md) |
 | `py.l01.c02` | complete-code | Easy | [Complete One Item Cost](exercises/23-complete-one-item/README.md) |
+| `py.m01.ar.p01` | predict-output | Easy | [Predict Precedence](exercises/11-predict-precedence/README.md) |
+| `py.m01.ar.e01` | write-code | Intermediate | [Add Then Multiply](exercises/12-add-then-multiply/README.md) |
+| `py.m01.ar.t01` | trace-table | Easy | [Trace a Two-Step Cost](exercises/13-trace-a-two-step-cost/README.md) |
 
 ## Materials
 
@@ -79,7 +88,7 @@ The shared notebook is [notebook.ipynb](../notebook.ipynb). It uses different nu
 1. Read the problem.
 2. Identify the input.
 3. Identify the expected output.
-4. Design the algorithm.
+4. Divide the problem into small steps. Design the algorithm.
 5. Trace the algorithm by hand.
 6. Write the code.
 7. Test the result.

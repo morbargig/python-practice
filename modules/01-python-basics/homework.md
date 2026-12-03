@@ -53,3 +53,27 @@ The price is 19. The payment is 50.
 How many coins of 10, of 5, and of 1 make the change?
 
 Use as many coins of 10 as possible. Then as many coins of 5 as possible.
+
+## Task 8 — Four types, on paper
+
+Write the type of each value: `17`, `3.5`, `Ada`, and `True`.
+
+Then write what `print(4)` and `print("4")` show. Say why the types are still different.
+
+## Task 9 — The same name, on paper
+
+`score` starts at 10. The next line stores `score + 5` in `score`.
+
+What is printed if the program prints `score` before the update and after the update?
+
+## Task 10 — Order of operations, on paper
+
+What is `2 + 3 * 4`? What is `(2 + 3) * 4`?
+
+Write which operation runs first in each line.
+
+## Task 11 — Tens and ones, on paper
+
+For 83, write `83 // 10` and `83 % 10`.
+
+For 7, write the tens and the ones.

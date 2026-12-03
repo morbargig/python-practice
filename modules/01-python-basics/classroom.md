@@ -15,7 +15,7 @@ For each exercise:
 1. Read the problem.
 2. Identify the input.
 3. Identify the expected output.
-4. Design the algorithm.
+4. Divide the problem into small steps. Design the algorithm.
 5. Trace the algorithm by hand.
 6. Write the code, or write the explanation when the task says so.
 7. Test the result.

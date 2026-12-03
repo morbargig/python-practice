@@ -18,7 +18,7 @@ None. These subjects are the start of both learning paths.
 ## Learning objectives
 
 1. Store a value in a variable.
-2. Recognize an integer, a float, and a string.
+2. Recognize an integer, a float, a string, and a bool.
 3. Print a line with `print()`.
 4. Read a line with `input()`.
 5. Convert a numeric string with `int()`.
@@ -31,7 +31,7 @@ None. These subjects are the start of both learning paths.
 
 ## Nine steps
 
-Every student page uses the same nine steps: read the problem, identify the input, identify the expected output, design the algorithm, trace it by hand, write the code, test the result, check the edge cases, and explain the solution.
+Every student page uses the same nine steps: read the problem, identify the input, identify the expected output, divide the problem into small steps, trace it by hand, write the code, test the result, check the edge cases, and explain the solution.
 
 ## Difficulty
 

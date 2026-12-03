@@ -38,14 +38,14 @@ Hello, Ada
 3
 """
 SUBJECT_EXAMPLE_OUTPUT = {
-    "variables/examples.py": "18\n",
-    "data-types/examples.py": "",
-    "input-and-output/examples.py": "Hello, Python\nHello, Ada\n",
-    "type-conversion/examples.py": "11\n",
-    "arithmetic/examples.py": "24\n120\n32\n5.00\n",
-    "integer-division/examples.py": "1 6 40\n4\n0\n3\n",
+    "variables/examples.py": "18\n10\n15\n",
+    "data-types/examples.py": "17\n3.5\nAda\nTrue\n",
+    "input-and-output/examples.py": "Hello, Python\nHello, Ada\nred blue\n",
+    "type-conversion/examples.py": "11\n2.5\n83\n",
+    "arithmetic/examples.py": "24\n120\n32\n5.00\n14\n20\n",
+    "integer-division/examples.py": "1 6 40\n4\n0\n3\n8\n3\n",
 }
-STUDY_ORDER = [
+ORIGINAL_STUDY_ORDER = [
     "py.l01.e01", "py.l01.p01", "py.l01.e02", "py.l01.e03", "py.l01.p02", "py.l01.w01",
     "py.l01.d01", "py.l01.e04", "py.l01.t01", "py.l01.m01", "py.l01.c01", "py.l01.e05",
     "py.l01.e06", "py.l01.c02", "py.l01.d02", "py.l01.e08", "py.l01.p03", "py.l01.c03",
@@ -206,14 +206,19 @@ def all_published_exercises(metadata):
 def check_published_exercises(metadata):
     errors = 0
     exercises = all_published_exercises(metadata)
-    if [item["id"] for item in exercises] != [] and len(exercises) != 28:
-        errors += fail(f"expected 28 published activities, found {len(exercises)}")
-    if metadata["studyOrders"]["py.m01"] != STUDY_ORDER:
-        errors += fail("Python Basics study order changed")
+    study_order = metadata["studyOrders"]["py.m01"]
+    if len(study_order) != len(set(study_order)):
+        errors += fail("Python Basics study order has a duplicate id")
+    position = 0
+    for exercise_id in study_order:
+        if position < len(ORIGINAL_STUDY_ORDER) and exercise_id == ORIGINAL_STUDY_ORDER[position]:
+            position += 1
+    if position != len(ORIGINAL_STUDY_ORDER):
+        errors += fail("the original 28 Python Basics activities changed their relative order")
     by_id = {item["id"]: item for item in exercises}
     if list(by_id) != [item["id"] for item in exercises]:
         errors += fail("duplicate published exercise id")
-    if set(by_id) != set(STUDY_ORDER):
+    if set(by_id) != set(study_order):
         errors += fail("published exercise ids do not match the study order")
     counts = {name: 0 for name in DIFFICULTIES}
     activity_counts = {name: 0 for name in ACTIVITIES}
@@ -228,8 +233,11 @@ def check_published_exercises(metadata):
             errors += fail(f"{exercise['id']} must not implement a PDF source id")
         if exercise["resultStyle"] != "print":
             errors += fail(f"{exercise['id']} must print")
-        if exercise["legacyLessonId"] != "py.l01":
-            errors += fail(f"{exercise['id']} lost its legacy lesson id")
+        if exercise["id"].startswith("py.l01"):
+            if exercise["legacyLessonId"] != "py.l01":
+                errors += fail(f"{exercise['id']} lost its legacy lesson id")
+        elif exercise["legacyLessonId"] is not None:
+            errors += fail(f"{exercise['id']} must not claim a legacy lesson id")
         counts[exercise["difficulty"]] = counts.get(exercise["difficulty"], 0) + 1
         activity_counts[exercise["activityType"]] += 1
         folder = ROOT / exercise["path"]
@@ -271,8 +279,12 @@ def check_published_exercises(metadata):
                 errors += fail(f"{exercise['id']} is missing buggy.py")
             else:
                 compile(ast.parse(buggy.read_text(encoding="utf-8")), str(buggy), "exec")
-    if activity_counts["write-code"] != 10:
-        errors += fail("Python Basics must keep 10 write-code exercises")
+    original_write_code = [
+        exercise for exercise in exercises
+        if exercise["id"].startswith("py.l01") and exercise["activityType"] == "write-code"
+    ]
+    if len(original_write_code) != 10:
+        errors += fail("Python Basics must keep the original 10 write-code exercises")
     for name in ACTIVITIES:
         if activity_counts[name] < 1:
             errors += fail(f"Python Basics has no {name} activity")
@@ -280,8 +292,12 @@ def check_published_exercises(metadata):
         if counts[name] < 1:
             errors += fail(f"Python Basics has no {name} exercise")
     data_types = next(item for item in metadata["subjects"] if item["id"] == "py.m01.data-types")
-    if data_types["exercises"]:
-        errors += fail("data types must not gain a filler exercise")
+    covered = " ".join(data_types["objectives"]).lower()
+    for word in ("integer", "float", "string", "bool"):
+        if word not in covered and word not in " ".join(data_types["objectives"]):
+            errors += fail(f"data types objectives must name {word}")
+    if len(data_types["exercises"]) < 4:
+        errors += fail("data types needs activities for the four types")
     return errors
 
 
@@ -361,11 +377,15 @@ def check_compat():
     stub_text = json.dumps(notebook)
     if "modules/01-python-basics/notebook.ipynb" not in stub_text:
         errors += fail("the compatibility notebook must link to the new notebook")
-    if "pending" not in stub_text.lower():
-        errors += fail("the compatibility notebook must mark the remote Colab link as pending")
+    if "pending" in stub_text.lower():
+        errors += fail("the compatibility notebook still says the published Colab link is pending")
+    if "pointer" not in stub_text.lower():
+        errors += fail("the compatibility notebook must say it is a pointer")
     labs = (ROOT / "labs/README.md").read_text(encoding="utf-8")
-    if "pending" not in labs.lower():
-        errors += fail("labs page must mark the remote Colab link as pending")
+    if "pending" in labs.lower():
+        errors += fail("labs page still says the published Colab link is pending")
+    if "modules/01-python-basics/notebook.ipynb" not in labs:
+        errors += fail("labs page must link to the Python Basics notebook")
     if (ROOT / "solutions").exists():
         errors += fail("a solutions directory is present")
     generator = ROOT / "scripts/build_lesson01_exercises.py"

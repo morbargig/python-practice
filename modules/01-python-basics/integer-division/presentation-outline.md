@@ -6,6 +6,8 @@ Paste this outline into Gamma. One heading is one slide. Speaker notes are the b
 
 - Use // for how many whole groups fit.
 - Use % for what is left.
+- Take the last digit with % 10.
+- Split tens and ones for a number below 100.
 - Take the largest coin first when making change.
 
 ## Slide 2 — The idea
@@ -20,3 +22,8 @@ Paste this outline into Gamma. One heading is one slide. Speaker notes are the b
 - Trace the algorithm by hand.
 - Run pytest on one exercise folder.
 - A lesson check is not an official exam.
+
+## Slide 4 — One more idea
+
+- The last digit of a non-negative whole number is `number % 10`. The other digits are `number // 10`.
+- For 83, `83 // 10` is 8 and `83 % 10` is 3. A number below 10 has 0 tens. This uses no loop.

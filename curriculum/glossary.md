@@ -1,6 +1,6 @@
 # English-Hebrew glossary
 
-Use these words in every lesson. A new term is added here before a lesson uses it.
+Use these words in every subject. A new term is added here before a subject uses it.
 
 | English | Hebrew | Meaning in this course |
 | --- | --- | --- |
@@ -13,6 +13,9 @@ Use these words in every lesson. A new term is added here before a lesson uses i
 | integer | מספר שלם | A whole number, including 0 and negative numbers. |
 | float | מספר עשרוני | A number that can have a fraction. |
 | string | מחרוזת | Text. |
+| bool | ערך בוליאני | True or False. It is not the text `True`. |
+| precedence | קדימות פעולות | The order of operations. `*` and `/` run before `+` and `-` unless parentheses say otherwise. |
+| parentheses | סוגריים | Marks which operation runs first. |
 | type conversion | המרת טיפוס | Turn a string into a number, or the reverse. |
 | add | חיבור | The `+` operation. |
 | subtract | חיסור | The `-` operation. |

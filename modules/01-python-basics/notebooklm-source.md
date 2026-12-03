@@ -6,7 +6,7 @@ This document is the spoken source for the lesson. It uses the same order as the
 
 The student learns to read a small problem and turn it into input, steps, and printed output. The goal is the habit, not a long list of Python features.
 
-The habit has nine steps. Read the problem. Identify the input. Identify the expected output. Design the algorithm. Trace the algorithm by hand. Write the code. Test the result. Check the edge cases. Explain the solution.
+The habit has nine steps. Read the problem. Identify the input. Identify the expected output. Divide the problem into small steps. Trace the algorithm by hand. Write the code. Test the result. Check the edge cases. Explain the solution.
 
 An algorithm is the steps that turn the input into the output. An edge case is an allowed input at a limit. Zero is the first edge case in this lesson.
 
@@ -19,6 +19,8 @@ An integer is a whole number. Zero and negative numbers are integers when the ta
 A float is a number that can have a fraction. Division with `/` produces a float. `7 / 2` is `3.5`.
 
 A string is text. Quotes mark a string. `input()` always gives a string, even when the person types digits.
+
+A bool is `True` or `False`. `True` is not the text `"True"`. `print(4)` and `print("4")` can look the same. `4` is an integer. `"4"` is text. `4.0` is a float.
 
 ## print and input
 
@@ -37,6 +39,10 @@ The string `"8"` joined to the string `"3"` is the string `"83"`. The integer 8 
 Addition, subtraction, and multiplication stay on integers when both values are integers.
 
 `/` divides and can leave a fraction.
+
+`*` and `/` run before `+` and `-`. `2 + 3 * 4` is 14. Parentheses run first, so `(2 + 3) * 4` is 20.
+
+The last digit of a non-negative whole number is `number % 10`. For 83, `83 // 10` is 8 and `83 % 10` is 3.
 
 `//` answers how many whole groups fit inside an amount. `%` answers what is left. Together they split one number into larger units.
 
@@ -60,7 +66,7 @@ Prediction tasks ask the student to print the output of a shown program. Trace t
 
 Each coding exercise adds one idea or joins two ideas that were already practiced. None of them asks for a list, a condition, or a loop.
 
-The PDF exercises about a purchase, change, and minutes stay in later lessons. Lesson 01 uses new numbers and new tasks so those source exercises are still unused.
+The PDF exercises `src.logic.01` through `src.logic.04` stay planned. Their original problem text is not stored in this repository, so they are not rewritten to fit this module.
 
 ## Visual tools
 

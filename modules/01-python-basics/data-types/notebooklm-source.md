@@ -8,8 +8,9 @@ The student learns data types and can explain the input, the steps, and the prin
 
 ## Objectives
 
-- Recognize an integer, a float, and a string.
+- Recognize an integer, a float, a string, and a bool.
 - See that quotes mark text.
+- Tell a value from its text.
 - See that zero and a negative number can be integers.
 
 ## Explanation
@@ -20,7 +21,11 @@ A float is a number that can have a fraction. `3.5` and `20.0` are floats.
 
 A string is text. `"Ada"` and `"Hello, Python"` are strings. The quotes mark the text. They are not part of the value.
 
-This page teaches the three types. The tasks that use them are in Input and Output, Type Conversion, and Arithmetic. No extra exercise is added here.
+A bool is `True` or `False`. `True` is not the string `"True"`.
+
+`print(4)` and `print("4")` can look the same. The types are different. `4` is an integer. `"4"` is text. `4.0` is a float, so the decimal point is printed.
+
+Do not use a condition or a loop to show a type.
 
 ## Check
 

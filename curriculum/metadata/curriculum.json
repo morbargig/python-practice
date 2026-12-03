@@ -134,8 +134,10 @@
       "prerequisites": [],
       "objectives": [
         "Store a value under a name.",
-        "Use the name in a later line.",
-        "Tell the original value from the new value."
+        "Choose a name that says what the value is.",
+        "Replace a stored value by assigning again.",
+        "Keep more than one value.",
+        "Trace a value before and after it changes."
       ],
       "note": "",
       "paths": {
@@ -168,6 +170,66 @@
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
           "subjectId": "py.m01.variables"
+        },
+        {
+          "id": "py.m01.var.p01",
+          "title": "Predict a New Value",
+          "activityType": "predict-output",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/variables/exercises/05-predict-a-new-value",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.variables"
+        },
+        {
+          "id": "py.m01.var.e01",
+          "title": "Update a Stored Number",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/variables/exercises/06-update-a-stored-number",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.variables"
+        },
+        {
+          "id": "py.m01.var.e02",
+          "title": "Keep Two Values",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/variables/exercises/07-keep-two-values",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.variables"
+        },
+        {
+          "id": "py.m01.var.t01",
+          "title": "Trace an Update",
+          "activityType": "trace-table",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/variables/exercises/08-trace-an-update",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.variables"
+        },
+        {
+          "id": "py.m01.var.w01",
+          "title": "Explain a Clear Name",
+          "activityType": "explain",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/variables/exercises/09-explain-a-clear-name",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.variables"
         }
       ]
     },
@@ -181,18 +243,68 @@
         "py.m01.variables"
       ],
       "objectives": [
-        "Recognize an integer, a float, and a string.",
+        "Recognize an integer, a float, a string, and a bool.",
         "See that quotes mark text.",
+        "Tell a value from its text.",
         "See that zero and a negative number can be integers."
       ],
-      "note": "The exercises that use a type live in the later Python Basics subjects. This subject does not add a filler exercise.",
+      "note": "This subject practices int, float, str, and bool. It also practices a value and its text. It does not use a condition or a loop.",
       "paths": {
         "algorithmic-exam": "required",
         "professional-python": "required",
         "expert-algorithms": "required"
       },
       "path": "modules/01-python-basics/data-types",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "py.m01.dt.e01",
+          "title": "Print Four Types",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/data-types/exercises/01-print-four-types",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.data-types"
+        },
+        {
+          "id": "py.m01.dt.p01",
+          "title": "Predict a Value and Its Text",
+          "activityType": "predict-output",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/data-types/exercises/02-predict-value-and-text",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.data-types"
+        },
+        {
+          "id": "py.m01.dt.t01",
+          "title": "Trace Four Names",
+          "activityType": "trace-table",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/data-types/exercises/03-trace-four-names",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.data-types"
+        },
+        {
+          "id": "py.m01.dt.d01",
+          "title": "Fix a Quoted Number",
+          "activityType": "debug",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/data-types/exercises/04-fix-a-quoted-number",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.data-types"
+        }
+      ]
     },
     {
       "id": "py.m01.input-output",
@@ -206,7 +318,9 @@
       ],
       "objectives": [
         "Print one line with print().",
+        "Print more than one value on one line.",
         "Read one line with input().",
+        "Read more than one line.",
         "Call input() with empty parentheses."
       ],
       "note": "",
@@ -252,6 +366,54 @@
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
           "subjectId": "py.m01.input-output"
+        },
+        {
+          "id": "py.m01.io.e01",
+          "title": "Print Two Values",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/input-and-output/exercises/03-print-two-values",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.input-output"
+        },
+        {
+          "id": "py.m01.io.p01",
+          "title": "Predict a Space",
+          "activityType": "predict-output",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/input-and-output/exercises/04-predict-a-space",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.input-output"
+        },
+        {
+          "id": "py.m01.io.e02",
+          "title": "Read Two Lines",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/input-and-output/exercises/05-read-two-lines",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.input-output"
+        },
+        {
+          "id": "py.m01.io.d01",
+          "title": "Fix an Input Prompt",
+          "activityType": "debug",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/input-and-output/exercises/06-fix-an-input-prompt",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.input-output"
         }
       ]
     },
@@ -268,6 +430,8 @@
       "objectives": [
         "See that input() returns a string.",
         "Turn a numeric string into an integer with int().",
+        "Turn a decimal string into a float with float().",
+        "Turn a number into text with str().",
         "Tell a joined string from a numeric sum."
       ],
       "note": "",
@@ -313,6 +477,54 @@
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
           "subjectId": "py.m01.type-conversion"
+        },
+        {
+          "id": "py.m01.tc.e01",
+          "title": "Read a Decimal",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/type-conversion/exercises/04-read-a-decimal",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.type-conversion"
+        },
+        {
+          "id": "py.m01.tc.p01",
+          "title": "Predict str and int",
+          "activityType": "predict-output",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/type-conversion/exercises/05-predict-str-and-int",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.type-conversion"
+        },
+        {
+          "id": "py.m01.tc.d01",
+          "title": "Fix a Decimal Conversion",
+          "activityType": "debug",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/type-conversion/exercises/06-fix-a-decimal",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.type-conversion"
+        },
+        {
+          "id": "py.m01.tc.c01",
+          "title": "Complete Text from a Number",
+          "activityType": "complete-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/type-conversion/exercises/07-complete-text-from-a-number",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.type-conversion"
         }
       ]
     },
@@ -327,6 +539,8 @@
       ],
       "objectives": [
         "Add, subtract, multiply, and divide.",
+        "See that * and / run before + and -.",
+        "Use parentheses to change that order.",
         "See that / can produce a float.",
         "Print an average with two digits when the task asks for them."
       ],
@@ -433,6 +647,42 @@
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
           "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.m01.ar.p01",
+          "title": "Predict Precedence",
+          "activityType": "predict-output",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/arithmetic/exercises/11-predict-precedence",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.m01.ar.e01",
+          "title": "Add Then Multiply",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/arithmetic/exercises/12-add-then-multiply",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.m01.ar.t01",
+          "title": "Trace a Two-Step Cost",
+          "activityType": "trace-table",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/arithmetic/exercises/13-trace-a-two-step-cost",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
         }
       ]
     },
@@ -448,6 +698,8 @@
       "objectives": [
         "Use // for how many whole groups fit.",
         "Use % for what is left.",
+        "Take the last digit with % 10.",
+        "Split tens and ones for a number below 100.",
         "Take the largest coin first when making change."
       ],
       "note": "This subject does not use a loop.",
@@ -575,6 +827,42 @@
           "path": "modules/01-python-basics/integer-division/exercises/26-explain-largest-coin",
           "sourceId": null,
           "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.m01.id.e01",
+          "title": "Print the Last Digit",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/integer-division/exercises/16-print-the-last-digit",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.m01.id.p01",
+          "title": "Predict Two Digits",
+          "activityType": "predict-output",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/integer-division/exercises/17-predict-two-digits",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.m01.id.e02",
+          "title": "Split Tens and Ones",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/integer-division/exercises/18-split-tens-and-ones",
+          "sourceId": null,
+          "legacyLessonId": null,
           "resultStyle": "print",
           "subjectId": "py.m01.integer-division"
         }
@@ -2229,23 +2517,46 @@
   "studyOrders": {
     "py.m01": [
       "py.l01.e01",
+      "py.m01.dt.e01",
+      "py.m01.dt.p01",
+      "py.m01.dt.d01",
       "py.l01.p01",
+      "py.m01.var.p01",
       "py.l01.e02",
+      "py.m01.io.e01",
+      "py.m01.io.p01",
+      "py.m01.io.e02",
+      "py.m01.io.d01",
       "py.l01.e03",
       "py.l01.p02",
+      "py.m01.tc.p01",
       "py.l01.w01",
       "py.l01.d01",
+      "py.m01.tc.e01",
+      "py.m01.tc.d01",
+      "py.m01.tc.c01",
       "py.l01.e04",
+      "py.m01.var.e01",
+      "py.m01.var.e02",
       "py.l01.t01",
+      "py.m01.var.t01",
+      "py.m01.dt.t01",
+      "py.m01.var.w01",
       "py.l01.m01",
       "py.l01.c01",
       "py.l01.e05",
       "py.l01.e06",
       "py.l01.c02",
       "py.l01.d02",
+      "py.m01.ar.p01",
+      "py.m01.ar.e01",
+      "py.m01.ar.t01",
       "py.l01.e08",
       "py.l01.p03",
       "py.l01.c03",
+      "py.m01.id.e01",
+      "py.m01.id.p01",
+      "py.m01.id.e02",
       "py.l01.t02",
       "py.l01.p04",
       "py.l01.e07",

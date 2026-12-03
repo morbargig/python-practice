@@ -222,7 +222,7 @@ The Classroom text for Python Basics is [classroom.md](../modules/01-python-basi
 
 ## 16. Use Google Colab
 
-Colab runs the notebook in the browser. It does not grade the exercises. The remote Colab link is pending until this repository is published.
+Colab runs the notebook in the browser. It does not grade the exercises. The old Colab URL opens a pointer notebook. The working notebook is `modules/01-python-basics/notebook.ipynb`.
 
 1. Open [labs/README.md](../labs/README.md).
 2. Click **Open in Colab**.

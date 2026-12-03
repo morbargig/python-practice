@@ -28,8 +28,14 @@ def show_average():
     print(f"{average:.2f}")
 
 
+def show_precedence():
+    print(2 + 3 * 4)
+    print((2 + 3) * 4)
+
+
 if __name__ == "__main__":
     show_rectangle()
     show_minutes()
     show_bill()
     show_average()
+    show_precedence()

@@ -1,7 +1,12 @@
-"""Three types. Running this file prints nothing, so the shared example output stays unchanged."""
+"""Four types. These numbers are not the exercise tests."""
 
-whole_number = 17
-zero = 0
-negative = -2
-price = 3.5
-name = "Ada"
+
+def show_types():
+    print(17)
+    print(3.5)
+    print("Ada")
+    print(True)
+
+
+if __name__ == "__main__":
+    show_types()

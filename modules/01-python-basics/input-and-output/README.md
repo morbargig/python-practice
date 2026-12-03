@@ -9,7 +9,9 @@ A teacher can use this subject for one classroom session, combine it with other 
 ## Learning objectives
 
 - Print one line with print().
+- Print more than one value on one line.
 - Read one line with input().
+- Read more than one line.
 - Call input() with empty parentheses.
 
 ## Prerequisites
@@ -46,6 +48,12 @@ Call `input()` with no text inside the parentheses. Text inside `input()` is als
 
 Each value is on its own line. These programs print the result. They do not return it.
 
+`print("red", "blue")` writes `red blue` on one line. The comma puts one space between the values.
+
+Two values need two calls to `input()`. Each call reads one line. A city such as `Tel Aviv` is one line when it contains a space.
+
+A message inside `input("Name: ")` is printed too. These exercises call `input()` with empty parentheses.
+
 ## Working examples
 
 Run [examples.py](examples.py) from this folder.
@@ -59,6 +67,10 @@ The shared notebook is [notebook.ipynb](../notebook.ipynb). It uses different nu
 | `py.l01.e01` | write-code | Beginner | [Print a Message](exercises/01-print-a-message/README.md) |
 | `py.l01.e02` | write-code | Beginner | [Read and Print a Name](exercises/02-read-and-print-a-name/README.md) |
 | `py.l01.p01` | predict-output | Beginner | [Predict Two Printed Lines](exercises/11-predict-two-lines/README.md) |
+| `py.m01.io.e01` | write-code | Beginner | [Print Two Values](exercises/03-print-two-values/README.md) |
+| `py.m01.io.p01` | predict-output | Easy | [Predict a Space](exercises/04-predict-a-space/README.md) |
+| `py.m01.io.e02` | write-code | Easy | [Read Two Lines](exercises/05-read-two-lines/README.md) |
+| `py.m01.io.d01` | debug | Easy | [Fix an Input Prompt](exercises/06-fix-an-input-prompt/README.md) |
 
 ## Materials
 
@@ -74,7 +86,7 @@ The shared notebook is [notebook.ipynb](../notebook.ipynb). It uses different nu
 1. Read the problem.
 2. Identify the input.
 3. Identify the expected output.
-4. Design the algorithm.
+4. Divide the problem into small steps. Design the algorithm.
 5. Trace the algorithm by hand.
 6. Write the code.
 7. Test the result.

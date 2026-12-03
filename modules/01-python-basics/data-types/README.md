@@ -8,8 +8,9 @@ A teacher can use this subject for one classroom session, combine it with other 
 
 ## Learning objectives
 
-- Recognize an integer, a float, and a string.
+- Recognize an integer, a float, a string, and a bool.
 - See that quotes mark text.
+- Tell a value from its text.
 - See that zero and a negative number can be integers.
 
 ## Prerequisites
@@ -22,10 +23,6 @@ A teacher can use this subject for one classroom session, combine it with other 
 - Professional Python development: required.
 - Expert algorithms track: required.
 
-## Note
-
-The exercises that use a type live in the later Python Basics subjects. This subject does not add a filler exercise.
-
 ## Explanation
 
 An integer is a whole number. `17`, `0`, and `-2` are integers.
@@ -34,7 +31,11 @@ A float is a number that can have a fraction. `3.5` and `20.0` are floats.
 
 A string is text. `"Ada"` and `"Hello, Python"` are strings. The quotes mark the text. They are not part of the value.
 
-This page teaches the three types. The tasks that use them are in Input and Output, Type Conversion, and Arithmetic. No extra exercise is added here.
+A bool is `True` or `False`. `True` is not the string `"True"`.
+
+`print(4)` and `print("4")` can look the same. The types are different. `4` is an integer. `"4"` is text. `4.0` is a float, so the decimal point is printed.
+
+Do not use a condition or a loop to show a type.
 
 ## Working examples
 
@@ -44,7 +45,12 @@ The shared notebook is [notebook.ipynb](../notebook.ipynb). It uses different nu
 
 ## Exercises
 
-No exercise is published for this subject. The ideas are practiced in the subjects that use them.
+| ID | Activity | Difficulty | Exercise |
+| --- | --- | --- | --- |
+| `py.m01.dt.e01` | write-code | Beginner | [Print Four Types](exercises/01-print-four-types/README.md) |
+| `py.m01.dt.p01` | predict-output | Beginner | [Predict a Value and Its Text](exercises/02-predict-value-and-text/README.md) |
+| `py.m01.dt.t01` | trace-table | Easy | [Trace Four Names](exercises/03-trace-four-names/README.md) |
+| `py.m01.dt.d01` | debug | Easy | [Fix a Quoted Number](exercises/04-fix-a-quoted-number/README.md) |
 
 ## Materials
 
@@ -60,7 +66,7 @@ No exercise is published for this subject. The ideas are practiced in the subjec
 1. Read the problem.
 2. Identify the input.
 3. Identify the expected output.
-4. Design the algorithm.
+4. Divide the problem into small steps. Design the algorithm.
 5. Trace the algorithm by hand.
 6. Write the code.
 7. Test the result.

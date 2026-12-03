@@ -72,7 +72,7 @@ A failing test means that exercise is not finished, or the printed lines do not 
 
 The old Lesson 01 pages still open, and they point here. An old exercise folder URL is not kept as a folder. The map is on the [old practice page](practices/lesson-01/README.md).
 
-A student fork does not update itself. A Google Classroom assignment that already quotes an old path does not update itself. The remote Colab link is pending until this repository is published.
+A student fork does not update itself. A Google Classroom assignment that already quotes an old path does not update itself. The old Colab URL opens a pointer notebook. The working notebook is `modules/01-python-basics/notebook.ipynb`.
 
 ## Repository structure
 

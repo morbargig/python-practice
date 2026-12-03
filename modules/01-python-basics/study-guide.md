@@ -18,12 +18,17 @@ Read this page before the exercises. The exercises use only the ideas on this pa
 You will learn to:
 
 - Keep a value in a variable.
-- Tell an integer, a float, and a string apart.
+- Tell an integer, a float, a string, and a bool apart.
+- Tell a value from its text.
 - Print a result with `print()`.
 - Read a line with `input()`.
 - Turn a string into an integer with `int()`.
+- Turn a decimal string into a float with `float()`.
+- Turn a number into text with `str()`.
 - Add, subtract, multiply, and divide.
+- See that `*` and `/` run before `+` and `-`.
 - Split one amount into groups with `//` and `%`.
+- Take the last digit with `% 10`.
 - Name the input and the output before you write code.
 - Trace an algorithm by hand.
 
@@ -32,7 +37,7 @@ You will learn to:
 1. Read the problem.
 2. Identify the input.
 3. Identify the expected output.
-4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+4. Divide the problem into small steps. An algorithm is those steps.
 5. Trace the algorithm by hand.
 6. Write the code.
 7. Test the result.
@@ -232,3 +237,44 @@ A row, a column, and an adjacent cell are defined in the glossary for later less
 The exercises are in [the lesson 01 practice list](README.md).
 
 The same worked examples, with output, are in [examples.py](examples.py). Those numbers are not the exercise tests.
+
+## A bool
+
+A bool is `True` or `False`.
+
+```python
+print(True)
+print("True")
+```
+
+Both lines look the same. The first value is a bool. The second value is text.
+
+## A value and its text
+
+```python
+print(4)
+print("4")
+print(4.0)
+```
+
+`4` is an integer. `"4"` is text. `4.0` is a float. The float keeps the decimal point.
+
+## Order of operations
+
+`*` and `/` run before `+` and `-`.
+
+```python
+print(2 + 3 * 4)
+print((2 + 3) * 4)
+```
+
+The first line prints `14`. The second line prints `20`. Parentheses run first.
+
+## The last digit
+
+```python
+print(83 // 10)
+print(83 % 10)
+```
+
+The lines are `8` and `3`. `% 10` keeps the last digit. This uses no loop.

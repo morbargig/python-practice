@@ -58,3 +58,32 @@ The price is 15 and the payment is 15. How many coins of 10, of 5, and of 1 are 
 ## 8. Explain
 
 In a few sentences, explain how you would split 90 seconds into hours, minutes, and seconds. Name each step. Do not only write the final three numbers.
+
+## 9. A value and its text
+
+What does `print(4)` print? What does `print("4")` print?
+
+Name the type of each value. Then name the type of `True`.
+
+## 10. One name, two values
+
+What does this program print?
+
+```python
+score = 4
+print(score)
+score = score + 1
+print(score)
+```
+
+## 11. Precedence
+
+Why is `2 + 3 * 4` equal to 14?
+
+Write the parentheses that make the addition happen first.
+
+## 12. Two digits
+
+What are `83 // 10` and `83 % 10`?
+
+Say which operator takes the last digit.

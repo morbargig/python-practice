@@ -10,6 +10,8 @@ A teacher can use this subject for one classroom session, combine it with other 
 
 - Use // for how many whole groups fit.
 - Use % for what is left.
+- Take the last digit with % 10.
+- Split tens and ones for a number below 100.
 - Take the largest coin first when making change.
 
 ## Prerequisites
@@ -54,6 +56,10 @@ Coins of 10, 5, and 1 use the same two signs. Take the largest coin first. For p
 
 You can step through the three division signs in [Python Tutor](https://pythontutor.com/render.html#code=print%287%20%2F%202%29%0Aprint%287%20%2F%2F%202%29%0Aprint%287%20%25%202%29%0A&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false).
 
+The last digit of a non-negative whole number is `number % 10`. The other digits are `number // 10`.
+
+For 83, `83 // 10` is 8 and `83 % 10` is 3. A number below 10 has 0 tens. This uses no loop.
+
 ## Working examples
 
 Run [examples.py](examples.py) from this folder.
@@ -74,6 +80,9 @@ The shared notebook is [notebook.ipynb](../notebook.ipynb). It uses different nu
 | `py.l01.d03` | debug | Advanced | [Fix the Time Split](exercises/21-debug-hours/README.md) |
 | `py.l01.c03` | complete-code | Intermediate | [Complete Groups and Leftover](exercises/24-complete-groups/README.md) |
 | `py.l01.w02` | explain | Advanced | [Explain the Largest Coin](exercises/26-explain-largest-coin/README.md) |
+| `py.m01.id.e01` | write-code | Easy | [Print the Last Digit](exercises/16-print-the-last-digit/README.md) |
+| `py.m01.id.p01` | predict-output | Easy | [Predict Two Digits](exercises/17-predict-two-digits/README.md) |
+| `py.m01.id.e02` | write-code | Intermediate | [Split Tens and Ones](exercises/18-split-tens-and-ones/README.md) |
 
 ## Materials
 
@@ -89,7 +98,7 @@ The shared notebook is [notebook.ipynb](../notebook.ipynb). It uses different nu
 1. Read the problem.
 2. Identify the input.
 3. Identify the expected output.
-4. Design the algorithm.
+4. Divide the problem into small steps. Design the algorithm.
 5. Trace the algorithm by hand.
 6. Write the code.
 7. Test the result.

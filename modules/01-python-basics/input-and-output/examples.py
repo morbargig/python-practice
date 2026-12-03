@@ -10,6 +10,11 @@ def show_name():
     print("Hello, " + name)
 
 
+def show_two_values():
+    print("red", "blue")
+
+
 if __name__ == "__main__":
     show_print()
     show_name()
+    show_two_values()

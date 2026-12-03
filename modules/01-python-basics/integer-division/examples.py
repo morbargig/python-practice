@@ -23,6 +23,12 @@ def show_coins():
     print(ones)
 
 
+def show_digits():
+    print(83 // 10)
+    print(83 % 10)
+
+
 if __name__ == "__main__":
     show_seconds()
     show_coins()
+    show_digits()

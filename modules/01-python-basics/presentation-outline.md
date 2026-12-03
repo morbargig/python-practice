@@ -10,10 +10,11 @@ Paste this outline into Gamma. One heading is one slide. Speaker notes are the b
 ## Slide 2 — What you will be able to do
 
 - Store a value in a variable.
-- Use an integer, a float, and a string.
+- Use an integer, a float, a string, and a bool.
 - Read with `input()` and print with `print()`.
-- Turn a string into an integer.
+- Turn a string into an integer or a float.
 - Add, subtract, multiply, and divide.
+- See that `*` and `/` run before `+` and `-`.
 - Split one amount into whole groups and a leftover.
 
 ## Slide 3 — Nine steps
@@ -21,7 +22,7 @@ Paste this outline into Gamma. One heading is one slide. Speaker notes are the b
 - Read the problem.
 - Identify the input.
 - Identify the expected output.
-- Design the algorithm.
+- Divide the problem into small steps. Design the algorithm.
 - Trace the algorithm by hand.
 - Write the code.
 - Test the result.
@@ -35,11 +36,13 @@ Paste this outline into Gamma. One heading is one slide. Speaker notes are the b
 - `print(age + 1)` prints `18`.
 - Python Tutor can show this one line at a time.
 
-## Slide 5 — Three types
+## Slide 5 — Four types
 
 - Integer: `17`, `0`, `-2`.
 - Float: `3.5`. A float can have a fraction.
 - String: `"Ada"`. The quotes mark text.
+- Bool: `True` or `False`. It is not the text `"True"`.
+- `4` and `"4"` can look the same. The types are different.
 
 ## Slide 6 — print
 
@@ -64,8 +67,10 @@ Paste this outline into Gamma. One heading is one slide. Speaker notes are the b
 
 - `+` add, `-` subtract, `*` multiply.
 - `/` divides and can give a float. `7 / 2` is `3.5`.
+- `2 + 3 * 4` is `14`. `(2 + 3) * 4` is `20`.
 - `//` is how many whole groups. `7 // 2` is `3`.
 - `%` is what is left. `7 % 2` is `1`.
+- `83 // 10` is `8`. `83 % 10` is `3`.
 
 ## Slide 10 — 4000 seconds
 
