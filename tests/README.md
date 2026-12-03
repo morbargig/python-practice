@@ -5,7 +5,7 @@ Exercise tests live next to each starter, in `test_exercise.py`. The shared help
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/arithmetic/exercises/03-add-two-numbers
+pytest practices/01-python-basics/05-arithmetic/exercises/01-add-two-numbers
 pytest practices/01-python-basics
 ```
 

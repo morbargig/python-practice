@@ -21,10 +21,10 @@ def fail(message):
 
 def main():
     errors = 0
-    print_exercise = ROOT / "practices/01-python-basics/input-and-output/exercises/01-print-a-message"
+    print_exercise = ROOT / "practices/01-python-basics/03-input-and-output/exercises/01-print-a-message"
     explanation = (
         ROOT
-        / "practices/01-python-basics/type-conversion/exercises/25-explain-text-and-number/answer.md"
+        / "practices/01-python-basics/04-type-conversion/exercises/03-explain-text-and-number/answer.md"
     )
     try:
         run_program(print_exercise, "")

@@ -28,7 +28,7 @@ Students who can open a folder and run a Python file. Python Basics uses variabl
 
 1. Open [Python Basics](practices/01-python-basics/README.md).
 2. Read the subject page.
-3. Open the next exercise, starting at [Print a Message](practices/01-python-basics/input-and-output/exercises/01-print-a-message/README.md).
+3. Open the next exercise, starting at [Print a Message](practices/01-python-basics/03-input-and-output/exercises/01-print-a-message/README.md).
 4. Write the program inside `main` in `exercise.py`.
 5. Print the result. Do not return it.
 6. Run the test for that exercise.
@@ -53,7 +53,7 @@ Windows commands, Git, and GitHub steps are in [Getting started](docs/getting-st
 One exercise:
 
 ```bash
-pytest practices/01-python-basics/input-and-output/exercises/01-print-a-message
+pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
 ```
 
 All published Python Basics tests:

@@ -137,7 +137,7 @@ If `python` is not found, use `python3`.
 The unfinished exercise stops on purpose.
 
 ```bash
-python practices/01-python-basics/input-and-output/exercises/01-print-a-message/exercise.py
+python practices/01-python-basics/03-input-and-output/exercises/01-print-a-message/exercise.py
 ```
 
 You should see `NotImplementedError`. That means the starter is still empty. Write your program inside `main`. Then run the file again.
@@ -145,7 +145,7 @@ You should see `NotImplementedError`. That means the starter is still empty. Wri
 ## 10. Run one test
 
 ```bash
-pytest practices/01-python-basics/input-and-output/exercises/01-print-a-message
+pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
 ```
 
 The pytest guide is [How to invoke pytest](https://docs.pytest.org/en/stable/how-to/usage.html).
@@ -180,7 +180,7 @@ Save your work in Git, then send it to your fork.
 
 ```bash
 git status
-git add practices/01-python-basics/input-and-output/exercises/01-print-a-message/exercise.py
+git add practices/01-python-basics/03-input-and-output/exercises/01-print-a-message/exercise.py
 git commit -m "Finish print a message"
 git push
 ```
@@ -234,4 +234,4 @@ The notebook explains the ideas. Write the graded programs in `exercise.py` on y
 
 ## Where to go next
 
-Read the [Python Basics study guide](../practices/01-python-basics/study-guide.md). Then open [Print a Message](../practices/01-python-basics/input-and-output/exercises/01-print-a-message/README.md).
+Read the [Python Basics study guide](../practices/01-python-basics/study-guide.md). Then open [Print a Message](../practices/01-python-basics/03-input-and-output/exercises/01-print-a-message/README.md).

@@ -38,12 +38,12 @@ Hello, Ada
 3
 """
 SUBJECT_EXAMPLE_OUTPUT = {
-    "variables/examples.py": "18\n10\n15\n",
-    "data-types/examples.py": "17\n3.5\nAda\nTrue\n",
-    "input-and-output/examples.py": "Hello, Python\nHello, Ada\nred blue\n",
-    "type-conversion/examples.py": "11\n2.5\n83\n",
-    "arithmetic/examples.py": "24\n120\n32\n5.00\n14\n20\n",
-    "integer-division/examples.py": "1 6 40\n4\n0\n3\n8\n3\n",
+    "01-variables/examples.py": "18\n10\n15\n",
+    "02-data-types/examples.py": "17\n3.5\nAda\nTrue\n",
+    "03-input-and-output/examples.py": "Hello, Python\nHello, Ada\nred blue\n",
+    "04-type-conversion/examples.py": "11\n2.5\n83\n",
+    "05-arithmetic/examples.py": "24\n120\n32\n5.00\n14\n20\n",
+    "06-integer-division/examples.py": "1 6 40\n4\n0\n3\n8\n3\n",
 }
 ORIGINAL_STUDY_ORDER = [
     "py.l01.e01", "py.l01.p01", "py.l01.e02", "py.l01.e03", "py.l01.p02", "py.l01.w01",

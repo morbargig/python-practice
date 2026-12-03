@@ -4,12 +4,12 @@ The exam subjects this track needs, plus dictionaries, recursion, stacks, queues
 
 Required subjects, in prerequisite order:
 
-1. [Variables](../../practices/01-python-basics/variables/README.md)
-2. [Data Types](../../practices/01-python-basics/data-types/README.md)
-3. [Input and Output](../../practices/01-python-basics/input-and-output/README.md)
-4. [Type Conversion](../../practices/01-python-basics/type-conversion/README.md)
-5. [Arithmetic Operators](../../practices/01-python-basics/arithmetic/README.md)
-6. [Integer Division and Remainder](../../practices/01-python-basics/integer-division/README.md)
+1. [Variables](../../practices/01-python-basics/01-variables/README.md)
+2. [Data Types](../../practices/01-python-basics/02-data-types/README.md)
+3. [Input and Output](../../practices/01-python-basics/03-input-and-output/README.md)
+4. [Type Conversion](../../practices/01-python-basics/04-type-conversion/README.md)
+5. [Arithmetic Operators](../../practices/01-python-basics/05-arithmetic/README.md)
+6. [Integer Division and Remainder](../../practices/01-python-basics/06-integer-division/README.md)
 7. [Comparisons](../../practices/02-control-flow/README.md)
 8. [Conditions](../../practices/02-control-flow/README.md)
 9. [For Loops](../../practices/02-control-flow/README.md)

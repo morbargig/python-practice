@@ -4,12 +4,12 @@ The subject pages are the teaching units. This page keeps the combined text from
 
 | Subject | Page |
 | --- | --- |
-| Variables | [variables](variables/README.md) |
-| Data types | [data types](data-types/README.md) |
-| Input and output | [input and output](input-and-output/README.md) |
-| Type conversion | [type conversion](type-conversion/README.md) |
-| Arithmetic operators | [arithmetic](arithmetic/README.md) |
-| Integer division and remainder | [integer division](integer-division/README.md) |
+| Variables | [variables](01-variables/README.md) |
+| Data types | [data types](02-data-types/README.md) |
+| Input and output | [input and output](03-input-and-output/README.md) |
+| Type conversion | [type conversion](04-type-conversion/README.md) |
+| Arithmetic operators | [arithmetic](05-arithmetic/README.md) |
+| Integer division and remainder | [integer division](06-integer-division/README.md) |
 
 Read this page before the exercises. The exercises use only the ideas on this page.
 
