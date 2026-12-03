@@ -1,35 +1,41 @@
-"""Run one Lesson 01 program and compare what it prints."""
+"""Run one practice program and compare what it prints."""
 
-import importlib.util
 import io
+import subprocess
 import sys
 from pathlib import Path
 
 EXPLANATION_PLACEHOLDER = "Write your explanation here."
 
 
-def run_program(exercise_dir, stdin_text):
-    """Call main() in exercise.py. Return the printed text."""
+def run_program(exercise_dir, stdin_text, timeout=2):
+    """Run exercise.py in a separate process. Return the printed text.
+
+    The time limit stops a loop that never ends.
+    """
     exercise_path = Path(exercise_dir) / "exercise.py"
-    module_name = "student_" + exercise_path.parent.name.replace("-", "_")
-    spec = importlib.util.spec_from_file_location(module_name, exercise_path)
-    module = importlib.util.module_from_spec(spec)
-    old_stdin = sys.stdin
-    old_stdout = sys.stdout
-    sys.stdin = io.StringIO(stdin_text)
-    sys.stdout = io.StringIO()
     try:
-        spec.loader.exec_module(module)
-        try:
-            module.main()
-        except NotImplementedError as error:
+        result = subprocess.run(
+            [sys.executable, str(exercise_path)],
+            input=stdin_text,
+            text=True,
+            capture_output=True,
+            timeout=timeout,
+            cwd=exercise_path.parent,
+            check=False,
+        )
+    except subprocess.TimeoutExpired as error:
+        raise AssertionError(
+            "The program did not finish. A loop may not be stopping."
+        ) from error
+    if result.returncode != 0:
+        if "NotImplementedError" in result.stderr:
             raise AssertionError(
                 "The exercise is not finished. Write your program inside main()."
-            ) from error
-        return sys.stdout.getvalue()
-    finally:
-        sys.stdin = old_stdin
-        sys.stdout = old_stdout
+            )
+        detail = result.stderr.strip() or "The program stopped with an error."
+        raise AssertionError(detail)
+    return result.stdout
 
 
 def expect_output(exercise_dir, stdin_text, expected):

@@ -2,15 +2,20 @@
 
 A passing student suite would mean a solution was left in the repository.
 This script does not grade a finished student folder.
+The answers branch is graded by the exercise-test workflow instead.
 """
 
+import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 
+from starter_policy import require_unfinished_starters  # noqa: E402
 from tests.support import expect_explanation_started, run_program  # noqa: E402
 
 
@@ -19,12 +24,22 @@ def fail(message):
     return 1
 
 
+def pytest_could_not_collect(output):
+    """True for pytest collection failures, not for a failed assertion."""
+    if "ERROR collecting" in output:
+        return True
+    return re.search(r"(?:^|\s)\d+ errors?\b", output) is not None
+
+
 def main():
+    if not require_unfinished_starters():
+        print("Answers branch: unfinished-starter check skipped")
+        return 0
     errors = 0
-    print_exercise = ROOT / "practices/01-python-basics/input-and-output/exercises/01-print-a-message"
+    print_exercise = ROOT / "practices/01-python-basics/03-input-and-output/exercises/01-print-a-message"
     explanation = (
         ROOT
-        / "practices/01-python-basics/type-conversion/exercises/25-explain-text-and-number/answer.md"
+        / "practices/01-python-basics/04-type-conversion/exercises/03-explain-text-and-number/answer.md"
     )
     try:
         run_program(print_exercise, "")
@@ -48,7 +63,8 @@ def main():
             "-m",
             "pytest",
             "practices/01-python-basics",
-            "challenges",
+            "challenges/27-combined-greeting-and-age",
+            "challenges/28-combined-cost-and-change",
             "-q",
             "--tb=line",
         ],
@@ -64,12 +80,71 @@ def main():
     elif result.returncode != 1:
         print(output)
         errors += fail("pytest could not collect the Python Basics tests")
-    elif "ERROR" in output:
+    elif pytest_could_not_collect(output):
         print(output)
         errors += fail("Python Basics tests have collection errors")
+
+    flow_starter = ROOT / "practices/02-control-flow/01-comparisons/exercises/02-check-zero"
+    try:
+        run_program(flow_starter, "0\n")
+    except AssertionError as error:
+        if "not finished" not in str(error):
+            errors += fail(f"Unexpected Control Flow starter failure: {error}")
+    else:
+        errors += fail("The Control Flow starter did not fail")
+
+    with tempfile.TemporaryDirectory() as temp_name:
+        temp = Path(temp_name)
+        (temp / "exercise.py").write_text(
+            "def main():\n"
+            "    while True:\n"
+            "        pass\n"
+            "\n"
+            "if __name__ == '__main__':\n"
+            "    main()\n",
+            encoding="utf-8",
+        )
+        try:
+            run_program(temp, "", timeout=1)
+        except AssertionError as error:
+            if "did not finish" not in str(error):
+                errors += fail(f"Unexpected timeout failure: {error}")
+        else:
+            errors += fail("An infinite loop was not stopped")
+
+    flow = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "pytest",
+            "practices/02-control-flow",
+            "challenges/29-number-statistics",
+            "challenges/30-positive-and-negative-numbers",
+            "challenges/31-divisibility-statistics",
+            "challenges/32-increasing-input",
+            "challenges/33-number-pattern",
+            "challenges/34-combined-loop-challenge",
+            "-q",
+            "--tb=line",
+        ],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    flow_output = flow.stdout + flow.stderr
+    if flow.returncode == 0:
+        print(flow_output)
+        errors += fail("Unfinished Control Flow exercises passed")
+    elif flow.returncode != 1:
+        print(flow_output)
+        errors += fail("pytest could not collect the Control Flow tests")
+    elif pytest_could_not_collect(flow_output):
+        print(flow_output)
+        errors += fail("Control Flow tests have collection errors")
     if errors:
         return 1
-    print("Unfinished Python Basics exercises fail as expected")
+    print("Unfinished starters fail as expected")
     return 0
 
 

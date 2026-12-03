@@ -1,13 +1,13 @@
 # Practices
 
-Each folder is one module. Python Basics contains its subjects and exercises. A planned module is one page. Its subjects are listed on that page and in the curriculum metadata.
+Each folder is one module. Python Basics and Control Flow contain their subjects and exercises. A planned module is one page. Its subjects are listed on that page and in the curriculum metadata.
 
 The recommended order follows prerequisites. It does not follow the module number alone. Lists are in module 04 and depend on basic counters in module 02, not on the counting algorithms in module 05.
 
 | Module | Status |
 | --- | --- |
 | [Python Basics](01-python-basics/README.md) | implemented |
-| [Control Flow](02-control-flow/README.md) | planned |
+| [Control Flow](02-control-flow/README.md) | implemented |
 | [Functions](03-functions/README.md) | planned |
 | [Data Structures](04-data-structures/README.md) | planned |
 | [Algorithmic Thinking](05-algorithmic-thinking/README.md) | planned |

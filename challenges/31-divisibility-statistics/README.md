@@ -1,0 +1,114 @@
+# Divisibility Statistics
+
+| | |
+| --- | --- |
+| Exercise ID | `py.m02.m03` |
+| Activity | Combined challenge |
+| Difficulty | Intermediate |
+| Exam readiness | Not an official exam. Use: Practice. |
+| Learning objective | Count and add the values in a range that share a divisor. |
+| Prerequisites | py.m02.m02 |
+
+## Task
+
+Read start, stop, and a divisor. The divisor is not zero. Look at every integer from start through stop. Print how many are divisible by the divisor, then print their sum. If start is greater than stop, print 0 and then 0. Include 0 when it is in the range and divisible.
+
+## Input
+
+Line 1 is start. Line 2 is stop. Line 3 is the divisor.
+
+Call `input()` with no message inside the parentheses.
+
+## Output
+
+Print the count, then the sum.
+
+Print only the result. Do not return it.
+
+## Examples
+
+### Example 1
+
+Input:
+
+```text
+1
+10
+3
+```
+
+Output:
+
+```text
+3
+18
+```
+
+### Example 2
+
+Input:
+
+```text
+5
+1
+1
+```
+
+Output:
+
+```text
+0
+0
+```
+
+## Restrictions
+
+- Do not use a list.
+- Do not add a library.
+- Do not use sum(), min(), or max().
+- Do not use math.
+
+## Edge cases
+
+- A reversed range is empty.
+- The sum of no values is 0.
+- Negative multiples are included.
+
+## Steps
+
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution in your own words.
+
+## Hints
+
+- Use one counter and one total.
+- Add the integer only when the remainder is 0.
+
+## Starter
+
+Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
+
+Run the program from this folder:
+
+```bash
+python exercise.py
+```
+
+## Test
+
+From the repository root:
+
+```bash
+pytest challenges/31-divisibility-statistics
+```
+
+A test failure shows the input, the expected output, and the output your program printed.
+
+The module page is [Control Flow](../../practices/02-control-flow/README.md).

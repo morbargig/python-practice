@@ -15,3 +15,9 @@ The working notebook is [practices/01-python-basics/notebook.ipynb](../practices
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/morbargig/python-practice/blob/main/practices/01-python-basics/notebook.ipynb)
 
 Topics: variables, integers, floats, strings, bools, `print`, `input`, `int()`, `float()`, `str()`, arithmetic, precedence, `//`, and `%`.
+
+## Control Flow
+
+Local notebook: [notebook.ipynb](../practices/02-control-flow/notebook.ipynb)
+
+Topics: comparisons, conditions, `for`, `while`, nested loops, counters, and accumulators.
