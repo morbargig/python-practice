@@ -4,6 +4,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .ipynb_checkpoints/
+reports/
 
 # Local scratch from before this course. It is not a lesson.
 /test.py

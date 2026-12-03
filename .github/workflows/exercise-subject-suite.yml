@@ -1,0 +1,81 @@
+name: Subject exercise suite
+
+on:
+  workflow_call:
+    inputs:
+      module_dir:
+        description: Module folder, such as practices/01-python-basics
+        required: true
+        type: string
+      module_job_title:
+        description: Title shown for this module
+        required: true
+        type: string
+
+run-name: ${{ inputs.module_job_title }}
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  discover_subjects:
+    name: Discover subjects
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set_matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Discover subjects in this module
+        id: set_matrix
+        env:
+          CI_DISCOVER_SCOPE: module
+          CI_MODULE_DIR: ${{ inputs.module_dir }}
+        run: python3 scripts/ci_discover_matrix.py
+
+  test_subjects:
+    name: ${{ matrix.job_title }}
+    needs: discover_subjects
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.discover_subjects.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run subject
+        id: subject
+        continue-on-error: true
+        env:
+          CI_SUBJECT_PATH: ${{ github.workspace }}/${{ matrix.subject_path }}
+          CI_RESULT_NDJSON: ${{ github.workspace }}/reports/subject.ndjson
+          CI_MODULE_NUMBER: ${{ matrix.module_number }}
+          CI_MODULE_TITLE: ${{ matrix.module_title }}
+          CI_SUBJECT_TITLE: ${{ matrix.subject_title }}
+        run: python3 scripts/ci_run_subject.py
+
+      - name: Stage result shard
+        if: always()
+        run: |
+          mkdir -p reports/ci-shards
+          cp reports/subject.ndjson "reports/ci-shards/${{ matrix.key }}.ndjson"
+
+      - name: Upload result shard
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: matrix-ndjson-${{ matrix.key }}
+          path: reports/ci-shards/${{ matrix.key }}.ndjson
+          if-no-files-found: ignore
+
+      - name: Propagate test failure
+        if: steps.subject.outcome == 'failure'
+        run: exit 1

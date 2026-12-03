@@ -1,0 +1,96 @@
+name: Exercise tests
+
+on:
+  push:
+    branches: ["**"]
+    paths:
+      - "practices/**"
+      - "challenges/**"
+      - "tests/**"
+      - "scripts/**"
+      - "requirements.txt"
+      - "pytest.ini"
+      - ".github/workflows/**"
+  pull_request:
+    paths:
+      - "practices/**"
+      - "challenges/**"
+      - "tests/**"
+      - "scripts/**"
+      - "requirements.txt"
+      - "pytest.ini"
+      - ".github/workflows/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  discover:
+    name: Discover modules
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.set_matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Discover modules
+        id: set_matrix
+        env:
+          CI_DISCOVER_SCOPE: root
+        run: python3 scripts/ci_discover_matrix.py
+
+  subject_suite:
+    name: ${{ matrix.job_title }}
+    needs: discover
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.discover.outputs.matrix) }}
+    uses: ./.github/workflows/exercise-subject-suite.yml
+    with:
+      module_dir: ${{ matrix.module_dir }}
+      module_job_title: ${{ matrix.job_title }}
+
+  aggregate_reports:
+    name: Progress report
+    needs: subject_suite
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        id: download_ndjson_shards
+        continue-on-error: true
+        with:
+          pattern: matrix-ndjson-*
+          merge-multiple: true
+          path: artifacts/
+
+      - name: Build the progress report
+        if: always()
+        run: python3 scripts/ci_progress_report.py artifacts reports
+
+      - name: Upload progress report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: progress-reports
+          path: |
+            reports/progress-report.md
+            reports/progress.json
+          if-no-files-found: ignore
+
+  enforce_success:
+    name: Workflow gate
+    needs: subject_suite
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail unless every practice passed
+        run: |
+          if [[ "${{ needs.subject_suite.result }}" != "success" ]]; then
+            echo "The run is incomplete. A subject fails when an exercise is still the starter or the printed lines do not match (result=${{ needs.subject_suite.result }})."
+            exit 1
+          fi

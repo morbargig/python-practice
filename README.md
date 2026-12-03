@@ -66,7 +66,19 @@ A failing test means that exercise is not finished, or the printed lines do not 
 
 ## GitHub Actions
 
-`.github/workflows/validate.yml` checks the repository structure, the subject metadata, the working examples, and the notebook demonstrations. It does not grade your exercises. A green check does not mean the exercises are solved. Run `pytest` on your computer for that.
+`.github/workflows/exercise-tests.yml` grades the practices. It runs when a practice, a challenge, a test, or the workflow changes. Each subject is one check. Inside that check, every exercise folder is tested.
+
+A starter that still raises `NotImplementedError` fails. A wrong printed line fails. The check is green only when every exercise passes. Open the **Progress report** artifact to see which exercises passed and which failed.
+
+Run the same check on your computer:
+
+```bash
+python scripts/run_practice_ci.py
+```
+
+The report is written to `reports/progress-report.md`.
+
+`.github/workflows/validate.yml` is separate. It checks the repository structure, the subject metadata, the working examples, and the notebook demonstrations. That check stays green while the starters are unfinished. It does not grade your answers.
 
 ## Old Lesson 01 paths
 
