@@ -52,11 +52,16 @@ The source map keeps the PDF label in `pdfLevel` and the older repository label 
 
 Exam readiness on a published task is Practice or Lesson check. Neither label is an official exam. No exam syllabus has been supplied.
 
+## Control Flow — published
+
+[Control Flow](practices/02-control-flow/README.md) covers comparisons, conditions, `for`, `while`, nested loops, and basic counters and accumulators. The programs print. They do not return a result. They do not use lists.
+
+The original PDF tasks for this module stay planned. Their original problem text is not stored in this repository.
+
 ## Modules still planned
 
 | ID | Module |
 | --- | --- |
-| py.m02 | [Control Flow](practices/02-control-flow/README.md) |
 | py.m03 | [Functions](practices/03-functions/README.md) |
 | py.m04 | [Data Structures](practices/04-data-structures/README.md) |
 | py.m05 | [Algorithmic Thinking](practices/05-algorithmic-thinking/README.md) |
@@ -70,6 +75,6 @@ Exam readiness on a published task is Practice or Lesson check. Neither label is
 | py.m13 | [Professional Python](practices/13-professional-python/README.md) |
 | py.m14 | [Expert Algorithms](practices/14-expert-algorithms/README.md) |
 
-Each planned subject has a page with objectives and prerequisites. It has no exercises yet. The 90 PDF exercises stay planned.
+Each planned subject has a page with objectives and prerequisites. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned.
 
 Do not treat this course as the official exam until the instructor provides that syllabus.

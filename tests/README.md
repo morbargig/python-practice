@@ -1,11 +1,11 @@
 # Tests
 
-Exercise tests live next to each starter, in `test_exercise.py`. The shared helper is [support.py](support.py). It runs `main()` and captures the printed text.
+Exercise tests live next to each starter, in `test_exercise.py`. The shared helper is [support.py](support.py). It runs `exercise.py` and captures the printed text. A program that does not finish is stopped after a short time.
 
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/arithmetic/exercises/03-add-two-numbers
+pytest practices/01-python-basics/05-arithmetic/exercises/01-add-two-numbers
 pytest practices/01-python-basics
 ```
 

@@ -48,3 +48,23 @@ Use these words in every subject. A new term is added here before a subject uses
 | payment | תשלום | The amount given. |
 | change | עודף | Payment minus price. |
 | area | שטח | Length times width for a rectangle. |
+| comparison | השוואה | A test with two values. The result is True or False. |
+| equal | שווה | Use `==`. One `=` stores a value. |
+| not equal | לא שווה | Use `!=`. |
+| less than | קטן מ- | Use `<`. Equal is not included. |
+| less than or equal to | קטן מ- או שווה ל- | Use `<=`. |
+| condition | תנאי | A Boolean test that chooses a branch. |
+| branch | ענף | The lines that run when a condition matches. |
+| and | וגם | True only when both tests are True. |
+| or | או | True when at least one test is True. |
+| not | לא | The opposite Boolean value. |
+| loop | לולאה | Repeat a step. |
+| loop variable | משתנה הלולאה | The value that changes on each pass. |
+| range | טווח | The integers `range()` visits. The stop value is not included. |
+| nested loop | לולאה מקוננת | A loop inside another loop. |
+| counter | מונה | A variable that counts events. It starts before the loop. |
+| accumulator | צובר | A variable that keeps a running total or product. |
+| sentinel | ערך סיום | A value that stops input, such as 0. It is not one of the processed values. |
+| infinite loop | לולאה אינסופית | A loop whose condition never becomes False. |
+| break | יציאה מהלולאה | Leave the loop now. |
+| continue | המשך לסיבוב הבא | Skip the rest of this pass. |

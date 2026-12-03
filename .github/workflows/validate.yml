@@ -27,5 +27,7 @@ jobs:
       - name: Run notebook demonstrations
         run: python scripts/run_notebook_demos.py
 
+      # student/answers is graded by exercise-tests.yml. starter_policy.py
+      # skips the unfinished-starter rules on that branch.
       - name: Confirm unfinished exercises fail
         run: python scripts/check_unfinished_starters.py

@@ -4,20 +4,24 @@ The subject order is the prerequisite order in [curriculum/metadata/curriculum.j
 
 | Status | What |
 | --- | --- |
-| Published | Python Basics: variables, data types, input and output, type conversion, arithmetic, integer division, and two combined challenges |
-| Planned pages only | Modules 02 through 14, the five mock exams |
+| Published | Python Basics, and Control Flow: comparisons, conditions, for loops, while loops, nested loops, basic counters, and combined challenges |
+| Planned pages only | Modules 03 through 14, the five mock exams |
 
 ## Published now
 
-Python Basics teaches variables, types, `input()`, `print()`, conversion, and the arithmetic needed to turn input into output. The exercises are the old Lesson 01 activities. They do not replace the PDF exercises. Those stay mapped in [source-map.json](curriculum/metadata/source-map.json). None of the published tasks is an official exam.
+Python Basics teaches variables, types, `input()`, `print()`, conversion, and the arithmetic needed to turn input into output. The exercises are the old Lesson 01 activities. They do not replace the PDF exercises. Those stay mapped in [source-map.json](curriculum/metadata/source-map.json).
+
+Control Flow teaches comparisons, conditions, counted loops, sentinel loops, nested loops, and basic counters. The programs print. They do not use lists. The mapped PDF rows for this module stay planned because their original problem text is not stored in this repository.
+
+None of the published tasks is an official exam.
 
 ## Next, after instructor approval
 
-Control flow: comparisons, conditions, for loops, while loops, nested loops, and basic counters. Do not start that batch until the instructor approves it.
+Functions. Do not start that batch until the instructor approves Control Flow.
 
 ## Later modules
 
-The planned modules are control flow, functions, data structures, algorithmic thinking, list algorithms, advanced algorithms, matrices, grid algorithms, object-oriented programming, advanced Python, practical Python, professional Python, and the expert track.
+The planned modules are functions, data structures, algorithmic thinking, list algorithms, advanced algorithms, matrices, grid algorithms, object-oriented programming, advanced Python, practical Python, professional Python, and the expert track.
 
 Lists use basic counters from control flow. The harder counting problems stay in algorithmic thinking. Tuples, dictionaries, and sets are professional subjects and optional on the exam path.
 
