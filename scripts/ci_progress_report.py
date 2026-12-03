@@ -8,6 +8,10 @@ import sys
 from collections import defaultdict
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from ci_subject_order import rank_for, teaching_rank  # noqa: E402
+
 
 def load_records(source: Path) -> list[dict]:
     files = [source] if source.is_file() else sorted(source.rglob("*.ndjson"))
@@ -39,6 +43,7 @@ def main() -> int:
     grouped: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for row in records:
         grouped[(row.get("module_number", ""), row.get("subject_title", ""))].append(row)
+    ranks = teaching_rank(Path(__file__).resolve().parents[1])
     lines = [
         "# Practice progress",
         "",
@@ -47,7 +52,14 @@ def main() -> int:
         "A failed exercise is still the starter, or the printed lines do not match.",
         "",
     ]
-    for (_number, subject), rows in sorted(grouped.items()):
+    ordered_groups = sorted(
+        grouped.items(),
+        key=lambda item: (
+            rank_for(ranks, item[1][0].get("path", "")),
+            item[1][0].get("path", ""),
+        ),
+    )
+    for (_number, subject), rows in ordered_groups:
         lines.append(f"## {subject}")
         lines.append("")
         lines.append("| Exercise | Result |")

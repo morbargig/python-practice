@@ -13,7 +13,12 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from ci_subject_order import rank_for, teaching_rank  # noqa: E402
 
 MODULE_RE = re.compile(r"^(\d{2})-")
 
@@ -101,10 +106,13 @@ def scope_module(root: Path, module_dir: str) -> list[dict[str, str]]:
     module_match = MODULE_RE.match(module.name)
     module_number = module_match.group(1) if module_match else "99"
     module_title = heading(module, "Challenges" if module.name == "challenges" else humanize(module.name))
+    ranks = teaching_rank(root)
+    subjects = [path for path in module.iterdir() if path.is_dir() and has_exercise_tests(path)]
+    subjects.sort(key=lambda path: (rank_for(ranks, f"{module_dir}/{path.name}"), path.name))
     include: list[dict[str, str]] = []
-    for subject in sorted(path for path in module.iterdir() if path.is_dir()):
-        if not has_exercise_tests(subject):
-            continue
+    for position, subject in enumerate(subjects, start=1):
+        title = heading(subject, humanize(subject.name))
+        job_title = title if title[:1].isdigit() else f"{position:02d} · {title}"
         include.append(
             {
                 "key": f"{module_number}__{subject.name}",
@@ -113,8 +121,8 @@ def scope_module(root: Path, module_dir: str) -> list[dict[str, str]]:
                 "module_title": module_title,
                 "subject_dir": subject.name,
                 "subject_path": f"{module_dir}/{subject.name}",
-                "subject_title": heading(subject, humanize(subject.name)),
-                "job_title": heading(subject, humanize(subject.name)),
+                "subject_title": title,
+                "job_title": job_title,
             }
         )
     if not include:
