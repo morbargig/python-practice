@@ -7,6 +7,7 @@ The answers branch is graded by the exercise-test workflow instead.
 
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,7 +55,8 @@ def main():
             "-m",
             "pytest",
             "practices/01-python-basics",
-            "challenges",
+            "challenges/27-combined-greeting-and-age",
+            "challenges/28-combined-cost-and-change",
             "-q",
             "--tb=line",
         ],
@@ -73,9 +75,68 @@ def main():
     elif "ERROR" in output:
         print(output)
         errors += fail("Python Basics tests have collection errors")
+
+    flow_starter = ROOT / "practices/02-control-flow/01-comparisons/exercises/02-check-zero"
+    try:
+        run_program(flow_starter, "0\n")
+    except AssertionError as error:
+        if "not finished" not in str(error):
+            errors += fail(f"Unexpected Control Flow starter failure: {error}")
+    else:
+        errors += fail("The Control Flow starter did not fail")
+
+    with tempfile.TemporaryDirectory() as temp_name:
+        temp = Path(temp_name)
+        (temp / "exercise.py").write_text(
+            "def main():\n"
+            "    while True:\n"
+            "        pass\n"
+            "\n"
+            "if __name__ == '__main__':\n"
+            "    main()\n",
+            encoding="utf-8",
+        )
+        try:
+            run_program(temp, "", timeout=1)
+        except AssertionError as error:
+            if "did not finish" not in str(error):
+                errors += fail(f"Unexpected timeout failure: {error}")
+        else:
+            errors += fail("An infinite loop was not stopped")
+
+    flow = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "pytest",
+            "practices/02-control-flow",
+            "challenges/29-number-statistics",
+            "challenges/30-positive-and-negative-numbers",
+            "challenges/31-divisibility-statistics",
+            "challenges/32-increasing-input",
+            "challenges/33-number-pattern",
+            "challenges/34-combined-loop-challenge",
+            "-q",
+            "--tb=line",
+        ],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    flow_output = flow.stdout + flow.stderr
+    if flow.returncode == 0:
+        print(flow_output)
+        errors += fail("Unfinished Control Flow exercises passed")
+    elif flow.returncode != 1:
+        print(flow_output)
+        errors += fail("pytest could not collect the Control Flow tests")
+    elif "ERROR" in flow_output:
+        print(flow_output)
+        errors += fail("Control Flow tests have collection errors")
     if errors:
         return 1
-    print("Unfinished Python Basics exercises fail as expected")
+    print("Unfinished starters fail as expected")
     return 0
 
 

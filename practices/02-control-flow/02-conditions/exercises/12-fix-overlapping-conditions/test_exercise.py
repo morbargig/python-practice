@@ -1,0 +1,20 @@
+from pathlib import Path
+
+from tests.support import expect_output
+
+EXERCISE = Path(__file__).resolve().parent
+
+def test_excellent():
+    expect_output(EXERCISE, '90\n', 'Excellent\n')
+
+def test_good():
+    expect_output(EXERCISE, '75\n', 'Good\n')
+
+def test_pass():
+    expect_output(EXERCISE, '60\n', 'Pass\n')
+
+def test_fail():
+    expect_output(EXERCISE, '59\n', 'Fail\n')
+
+def test_hundred():
+    expect_output(EXERCISE, '100\n', 'Excellent\n')

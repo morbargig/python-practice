@@ -1,0 +1,109 @@
+# Smallest of Two
+
+| | |
+| --- | --- |
+| Exercise ID | `py.m02.cond.e04` |
+| Activity | Write code |
+| Difficulty | Easy |
+| Exam readiness | Not an official exam. Use: Practice. |
+| Learning objective | Print the smaller of two integers. |
+| Prerequisites | py.m02.cond.e03 |
+
+## Task
+
+Read two integers. Print the smaller value. If they are equal, print that value once.
+
+## Input
+
+Line 1 is the first integer. Line 2 is the second integer.
+
+Call `input()` with no message inside the parentheses.
+
+## Output
+
+Print one integer.
+
+Print only the result. Do not return it.
+
+## Examples
+
+### Example 1
+
+Input:
+
+```text
+3
+9
+```
+
+Output:
+
+```text
+3
+```
+
+### Example 2
+
+Input:
+
+```text
+4
+4
+```
+
+Output:
+
+```text
+4
+```
+
+## Restrictions
+
+- Do not use a list.
+- Do not add a library.
+- Do not use min().
+- Do not use a loop.
+
+## Edge cases
+
+- Equal values print that number once.
+- The smaller negative is farther from zero.
+
+## Steps
+
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution in your own words.
+
+## Hints
+
+- Less than chooses the first value.
+- The other branch prints the second value.
+
+## Starter
+
+Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
+
+Run the program from this folder:
+
+```bash
+python exercise.py
+```
+
+## Test
+
+From the repository root:
+
+```bash
+pytest practices/02-control-flow/02-conditions/exercises/06-smallest-of-two
+```
+
+A test failure shows the input, the expected output, and the output your program printed.
+
+The subject page is [README.md](../../README.md).

@@ -82,11 +82,124 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 
 Study guide, notebook, homework, and assessment: [Python Basics](practices/01-python-basics/README.md).
 
+
+## Control Flow
+
+### Write code
+
+- [ ] py.m02.cmp.e04 Check Zero
+- [ ] py.m02.cmp.e01 Compare Two Numbers
+- [ ] py.m02.cmp.e02 Check Equal Values
+- [ ] py.m02.cmp.e03 Check a Positive Number
+- [ ] py.m02.cond.e01 Positive, Negative, or Zero
+- [ ] py.m02.cond.e02 Even or Odd
+- [ ] py.m02.cond.e03 Largest of Two
+- [ ] py.m02.cond.e04 Smallest of Two
+- [ ] py.m02.cond.e05 Number Inside a Range
+- [ ] py.m02.cond.e06 Largest of Three
+- [ ] py.m02.cond.e07 Grade Classification
+- [ ] py.m02.cond.e08 Divisible by Both
+- [ ] py.m02.cond.e09 Triangle Check
+- [ ] py.m02.cond.e10 Leap Year
+- [ ] py.m02.cond.e11 Shopping Discount
+- [ ] py.m02.for.e01 Print 1 to N
+- [ ] py.m02.for.e02 Print N to 1
+- [ ] py.m02.for.e03 Print Even Numbers
+- [ ] py.m02.for.e04 Print Odd Numbers
+- [ ] py.m02.for.e05 Print Multiples
+- [ ] py.m02.for.e06 Multiplication Table
+- [ ] py.m02.for.e07 Numbers Divisible by K
+- [ ] py.m02.for.e08 Loop and Condition
+- [ ] py.m02.while.e01 Count Up
+- [ ] py.m02.while.e02 Countdown
+- [ ] py.m02.while.e03 Multiples Until a Limit
+- [ ] py.m02.while.e04 Read Until Zero
+- [ ] py.m02.while.e05 Read Until Valid
+- [ ] py.m02.while.e06 Repeat Until the Target
+- [ ] py.m02.while.e07 Convert a Counted Loop
+- [ ] py.m02.nest.e01 Rectangle of Stars
+- [ ] py.m02.nest.e02 Square of Numbers
+- [ ] py.m02.nest.e03 Increasing Triangle
+- [ ] py.m02.nest.e04 Decreasing Triangle
+- [ ] py.m02.nest.e05 Multiplication Grid
+- [ ] py.m02.nest.e06 All Number Pairs
+- [ ] py.m02.nest.e07 Print Coordinates
+- [ ] py.m02.cnt.e01 Print with a Counter
+- [ ] py.m02.cnt.e02 Sum from 1 to N
+- [ ] py.m02.cnt.e03 Count Even Numbers
+- [ ] py.m02.cnt.e04 Count Divisible Values
+- [ ] py.m02.cnt.e05 Sum of Even Numbers
+- [ ] py.m02.cnt.e06 Factorial
+- [ ] py.m02.cnt.e07 Count Positive Inputs
+- [ ] py.m02.cnt.e08 Count Negative Inputs
+- [ ] py.m02.cnt.e09 Average of N Values
+- [ ] py.m02.cnt.e10 Largest of N Values
+- [ ] py.m02.cnt.e11 Smallest of N Values
+- [ ] py.m02.cnt.e12 Statistics Until Zero
+
+### Predict the output
+
+- [ ] py.m02.cmp.p01 Predict Comparison Results
+- [ ] py.m02.cond.p01 Predict One Branch
+- [ ] py.m02.for.p01 Predict a Range
+- [ ] py.m02.while.p01 Predict a While Loop
+- [ ] py.m02.nest.p01 Predict Nested Output
+- [ ] py.m02.cnt.p01 Predict a Running Total
+
+### Trace table
+
+- [ ] py.m02.cmp.t01 Trace a Comparison
+- [ ] py.m02.cond.t01 Trace a Boundary
+- [ ] py.m02.for.t01 Trace a Loop
+- [ ] py.m02.while.t01 Trace the Counter
+- [ ] py.m02.nest.t01 Trace Outer and Inner
+- [ ] py.m02.cnt.t01 Trace a Sum
+- [ ] py.m02.cnt.t02 Trace a Maximum
+
+### Find and fix a bug
+
+- [ ] py.m02.cmp.d01 Fix a Comparison
+- [ ] py.m02.cond.d01 Fix Overlapping Conditions
+- [ ] py.m02.for.d01 Fix the Stop Value
+- [ ] py.m02.while.d01 Fix an Infinite Loop
+- [ ] py.m02.cnt.d01 Fix the Maximum Start
+
+### Complete the code
+
+- [ ] py.m02.cmp.c01 Complete a Comparison
+- [ ] py.m02.cond.c01 Complete the Else
+- [ ] py.m02.for.c01 Complete a Range
+- [ ] py.m02.while.c01 Complete the Condition
+- [ ] py.m02.nest.c01 Complete the Inner Loop
+- [ ] py.m02.cnt.c01 Complete the Start Value
+
+### Explain the algorithm
+
+- [ ] py.m02.cmp.w01 Explain Greater Than
+- [ ] py.m02.cond.w01 Explain One Label
+- [ ] py.m02.for.w01 Explain Stop and Step
+- [ ] py.m02.while.w01 Compare For and While
+- [ ] py.m02.nest.w01 Explain Outer and Inner
+- [ ] py.m02.cnt.w01 Explain the Maximum Start
+
+### Combined challenge
+
+- [ ] py.m02.m01 Number Statistics
+- [ ] py.m02.m02 Positive and Negative Numbers
+- [ ] py.m02.m03 Divisibility Statistics
+- [ ] py.m02.m04 Increasing Input
+- [ ] py.m02.m05 Number Pattern
+- [ ] py.m02.m06 Combined Loop Challenge
+
+Study guide and notebook: [Control Flow](practices/02-control-flow/README.md).
+
 ## Not published yet
 
-Modules 02 through 14, the mock exams, and the expert track have subject pages only. Their exercises are not in this repository yet.
+Modules 03 through 14, the mock exams, and the expert track have subject pages only. Their exercises are not in this repository yet.
 
 Four original PDF tasks for Python Basics stay planned: `src.logic.01`, `src.logic.02`, `src.logic.03`, and `src.logic.04`. Their original problem text is not stored in this repository.
+
+Four original PDF tasks mapped to Control Flow stay planned: `src.logic.06`, `src.logic.07`, `src.logic.08`, and `src.logic.09`. Their original problem text is not stored in this repository. `src.logic.09` sums a range, so it also waits for an accumulator.
 
 ## Repository status
 

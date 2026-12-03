@@ -48,6 +48,14 @@ SUBJECT_EXAMPLE_OUTPUT = {
     "05-arithmetic/examples.py": "24\n120\n32\n5.00\n14\n20\n",
     "06-integer-division/examples.py": "1 6 40\n4\n0\n3\n8\n3\n",
 }
+CONTROL_FLOW_EXAMPLE_OUTPUT = {
+    "01-comparisons/examples.py": "True\nFalse\nTrue\nFalse\nTrue\nFalse\n",
+    "02-conditions/examples.py": "Negative\nPass\n",
+    "03-for-loops/examples.py": "1\n2\n3\n3\n2\n1\n",
+    "04-while-loops/examples.py": "1\n2\n3\n",
+    "05-nested-loops/examples.py": "***\n***\n",
+    "06-basic-counters/examples.py": "6\n-1\n",
+}
 ORIGINAL_STUDY_ORDER = [
     "py.l01.e01", "py.l01.p01", "py.l01.e02", "py.l01.e03", "py.l01.p02", "py.l01.w01",
     "py.l01.d01", "py.l01.e04", "py.l01.t01", "py.l01.m01", "py.l01.c01", "py.l01.e05",
@@ -223,8 +231,26 @@ def check_published_exercises(metadata):
     by_id = {item["id"]: item for item in exercises}
     if list(by_id) != [item["id"] for item in exercises]:
         errors += fail("duplicate published exercise id")
-    if set(by_id) != set(study_order):
-        errors += fail("published exercise ids do not match the study order")
+    by_module = {}
+    for subject in metadata["subjects"]:
+        for exercise in subject["exercises"]:
+            by_module.setdefault(subject["moduleId"], []).append(exercise)
+    for challenge in metadata["challenges"]:
+        by_module.setdefault(challenge["moduleId"], []).append(challenge)
+    for module_id, module_items in by_module.items():
+        if not module_items:
+            continue
+        order = metadata["studyOrders"].get(module_id)
+        if not order:
+            errors += fail(f"{module_id} has published exercises but no study order")
+            continue
+        if len(order) != len(set(order)):
+            errors += fail(f"{module_id} study order has a duplicate id")
+        module_ids = {item["id"] for item in module_items}
+        if set(order) != module_ids:
+            errors += fail(f"{module_id} exercise ids do not match its study order")
+    if set(study_order) != {item["id"] for item in by_module.get("py.m01", [])}:
+        errors += fail("Python Basics exercise ids do not match the study order")
     counts = {name: 0 for name in DIFFICULTIES}
     activity_counts = {name: 0 for name in ACTIVITIES}
     expect_starters = require_unfinished_starters()
@@ -235,8 +261,8 @@ def check_published_exercises(metadata):
             errors += fail(f"{exercise['id']} has unknown activity {exercise['activityType']}")
         if exercise["examReadiness"] not in EXAM_READINESS:
             errors += fail(f"{exercise['id']} has unknown exam readiness")
-        if exercise["sourceId"] is not None:
-            errors += fail(f"{exercise['id']} must not implement a PDF source id")
+        if exercise["sourceId"] is not None and not isinstance(exercise["sourceId"], str):
+            errors += fail(f"{exercise['id']} has an invalid source id")
         if exercise["resultStyle"] != "print":
             errors += fail(f"{exercise['id']} must print")
         if exercise["id"].startswith("py.l01"):
@@ -304,6 +330,20 @@ def check_published_exercises(metadata):
             errors += fail(f"data types objectives must name {word}")
     if len(data_types["exercises"]) < 4:
         errors += fail("data types needs activities for the four types")
+    control_flow = by_module.get("py.m02", [])
+    control_activities = {item["activityType"] for item in control_flow}
+    control_levels = {item["difficulty"] for item in control_flow}
+    for name in ACTIVITIES:
+        if name not in control_activities:
+            errors += fail(f"Control Flow has no {name} activity")
+    for name in DIFFICULTIES:
+        if name not in control_levels:
+            errors += fail(f"Control Flow has no {name} exercise")
+    for subject in metadata["subjects"]:
+        if subject["moduleId"] != "py.m02" or subject["status"] != "implemented":
+            continue
+        if not subject["exercises"]:
+            errors += fail(f"{subject['id']} is implemented without exercises")
     return errors
 
 
@@ -317,10 +357,26 @@ def check_source_map(metadata):
     if len(ids) != len(set(ids)):
         errors += fail("source-map.json has a duplicate id")
     subject_ids = {item["id"] for item in metadata["subjects"]}
+    linked = {}
+    for exercise in all_published_exercises(metadata):
+        source_id = exercise.get("sourceId")
+        if not source_id:
+            continue
+        if source_id in linked:
+            errors += fail(f"{source_id} is linked from more than one exercise")
+        linked[source_id] = exercise["id"]
+    known_ids = set(ids)
+    for source_id in linked:
+        if source_id not in known_ids:
+            errors += fail(f"{linked[source_id]} names unknown source {source_id}")
     exam_level = 0
     for item in exercises:
-        if item["status"] != "planned":
-            errors += fail(f"{item['id']} is marked {item['status']}. No PDF exercise is implemented")
+        if item["status"] not in ("planned", "implemented"):
+            errors += fail(f"{item['id']} has unknown status {item['status']}")
+        elif item["status"] == "implemented" and item["id"] not in linked:
+            errors += fail(f"{item['id']} is implemented without a published exercise")
+        elif item["status"] == "planned" and item["id"] in linked:
+            errors += fail(f"{item['id']} is still planned but {linked[item['id']]} uses it")
         if item["subjectId"] not in subject_ids:
             errors += fail(f"{item['id']} points at unknown subject {item['subjectId']}")
         if "legacyLessonId" not in item or "lessonId" not in item:
@@ -353,6 +409,16 @@ def check_examples():
         )
         if result.returncode != 0 or result.stdout != expected:
             errors += fail(f"{relative} output changed")
+    flow = ROOT / "practices/02-control-flow"
+    for relative, expected in CONTROL_FLOW_EXAMPLE_OUTPUT.items():
+        result = subprocess.run(
+            [sys.executable, str(flow / relative)],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0 or result.stdout != expected:
+            errors += fail(f"control flow {relative} output changed")
     return errors
 
 

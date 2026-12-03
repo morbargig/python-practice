@@ -2,7 +2,7 @@
 
 Practice for two paths: algorithmic exam preparation, and professional Python development. Each subject is a small unit. A teacher can teach one subject in a session, several subjects in one session, or one subject across sessions.
 
-Python Basics is the published module. It keeps the Lesson 01 activities. Later subjects are planned and are not written yet.
+Python Basics and Control Flow are the published modules. Python Basics keeps the Lesson 01 activities. Control Flow adds comparisons, conditions, and loops. Later subjects are planned and are not written yet.
 
 ## Contents
 
@@ -14,7 +14,8 @@ Python Basics is the published module. It keeps the Lesson 01 activities. Later 
 | [Paths](paths/README.md) | Exam, professional, and expert order |
 | [Progress](PROGRESS.md) | Checklist |
 | [Glossary](curriculum/glossary.md) | English and Hebrew terms |
-| [Python Basics](practices/01-python-basics/README.md) | The published subjects |
+| [Python Basics](practices/01-python-basics/README.md) | The first published subjects |
+| [Control Flow](practices/02-control-flow/README.md) | Comparisons, conditions, and loops |
 | [Practices](practices/README.md) | All 14 modules |
 | [Challenges](challenges/README.md) | Combined tasks |
 | [Templates](curriculum/templates/README.md) | The pattern for a later subject |
@@ -22,7 +23,7 @@ Python Basics is the published module. It keeps the Lesson 01 activities. Later 
 
 ## Who it is for
 
-Students who can open a folder and run a Python file. Python Basics uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists.
+Students who can open a folder and run a Python file. Python Basics uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists. Control Flow adds comparisons, conditions, and loops. It still does not use lists.
 
 ## How a practice works
 
@@ -59,7 +60,13 @@ pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-messa
 All published Python Basics tests:
 
 ```bash
-pytest practices/01-python-basics challenges
+pytest practices/01-python-basics challenges/27-combined-greeting-and-age challenges/28-combined-cost-and-change
+```
+
+Control Flow, after Python Basics:
+
+```bash
+pytest practices/02-control-flow
 ```
 
 A failing test means that exercise is not finished, or the printed lines do not match. The message shows the input, the expected lines, and the printed lines. The unfinished starter fails until you write the program. A passing test checks those printed lines. It does not prove speed, and it does not prove that every restriction was followed.
