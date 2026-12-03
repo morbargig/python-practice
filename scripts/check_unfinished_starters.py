@@ -2,6 +2,7 @@
 
 A passing student suite would mean a solution was left in the repository.
 This script does not grade a finished student folder.
+The answers branch is graded by the exercise-test workflow instead.
 """
 
 import subprocess
@@ -10,7 +11,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
 
+from starter_policy import require_unfinished_starters  # noqa: E402
 from tests.support import expect_explanation_started, run_program  # noqa: E402
 
 
@@ -20,6 +23,9 @@ def fail(message):
 
 
 def main():
+    if not require_unfinished_starters():
+        print("Answers branch: unfinished-starter check skipped")
+        return 0
     errors = 0
     print_exercise = ROOT / "practices/01-python-basics/03-input-and-output/exercises/01-print-a-message"
     explanation = (

@@ -78,7 +78,7 @@ python scripts/run_practice_ci.py
 
 The report is written to `reports/progress-report.md`.
 
-`.github/workflows/validate.yml` is separate. It checks the repository structure, the subject metadata, the working examples, and the notebook demonstrations. That check stays green while the starters are unfinished. It does not grade your answers.
+`.github/workflows/validate.yml` is separate. It checks the repository structure, the subject metadata, the working examples, and the notebook demonstrations. That check stays green while the starters are unfinished. It does not grade your answers. On `student/answers`, the unfinished-starter rule is skipped, and the exercise-test workflow is the grade.
 
 ## Old Lesson 01 paths
 

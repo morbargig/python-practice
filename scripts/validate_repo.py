@@ -1,7 +1,7 @@
 """Check structure, links, subject metadata, and the Python Basics examples.
 
-GitHub runs this while student exercises are still unfinished.
-It does not grade those exercises.
+GitHub runs this on the student branch while exercises are still unfinished.
+It does not grade those exercises. The answers branch skips the starter rule.
 """
 
 import ast
@@ -12,6 +12,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from starter_policy import require_unfinished_starters  # noqa: E402
 LINK = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
 DIFFICULTIES = ("Beginner", "Easy", "Intermediate", "Advanced", "Challenge")
 ACTIVITIES = (
@@ -224,6 +227,7 @@ def check_published_exercises(metadata):
         errors += fail("published exercise ids do not match the study order")
     counts = {name: 0 for name in DIFFICULTIES}
     activity_counts = {name: 0 for name in ACTIVITIES}
+    expect_starters = require_unfinished_starters()
     for exercise in exercises:
         if exercise["difficulty"] not in DIFFICULTIES:
             errors += fail(f"{exercise['id']} has unknown difficulty {exercise['difficulty']}")
@@ -264,7 +268,7 @@ def check_published_exercises(metadata):
             answer = folder / "answer.md"
             if not answer.is_file():
                 errors += fail(f"{exercise['id']} is missing answer.md")
-            elif "Write your explanation here." not in answer.read_text(encoding="utf-8"):
+            elif expect_starters and "Write your explanation here." not in answer.read_text(encoding="utf-8"):
                 errors += fail(f"{exercise['id']} answer.md is missing the placeholder")
         else:
             exercise_file = folder / "exercise.py"
@@ -272,7 +276,7 @@ def check_published_exercises(metadata):
                 errors += fail(f"{exercise['id']} is missing exercise.py")
             else:
                 source = exercise_file.read_text(encoding="utf-8")
-                if "NotImplementedError" not in source:
+                if expect_starters and "NotImplementedError" not in source:
                     errors += fail(f"{exercise['id']} starter does not raise NotImplementedError")
                 compile(ast.parse(source), str(exercise_file), "exec")
         if exercise["activityType"] == "debug":
