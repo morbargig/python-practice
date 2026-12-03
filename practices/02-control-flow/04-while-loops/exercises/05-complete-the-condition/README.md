@@ -21,7 +21,7 @@ while ________:
     number = number + 1
 ```
 
-Write the condition. Also write the print and the update. The starter stores `number` and then stops.
+Write the condition. The starter stores `number` and then stops.
 
 ## Input
 

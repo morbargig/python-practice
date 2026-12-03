@@ -5,6 +5,7 @@ This script does not grade a finished student folder.
 The answers branch is graded by the exercise-test workflow instead.
 """
 
+import re
 import subprocess
 import sys
 import tempfile
@@ -21,6 +22,13 @@ from tests.support import expect_explanation_started, run_program  # noqa: E402
 def fail(message):
     print(f"ERROR: {message}")
     return 1
+
+
+def pytest_could_not_collect(output):
+    """True for pytest collection failures, not for a failed assertion."""
+    if "ERROR collecting" in output:
+        return True
+    return re.search(r"(?:^|\s)\d+ errors?\b", output) is not None
 
 
 def main():
@@ -72,7 +80,7 @@ def main():
     elif result.returncode != 1:
         print(output)
         errors += fail("pytest could not collect the Python Basics tests")
-    elif "ERROR" in output:
+    elif pytest_could_not_collect(output):
         print(output)
         errors += fail("Python Basics tests have collection errors")
 
@@ -131,7 +139,7 @@ def main():
     elif flow.returncode != 1:
         print(flow_output)
         errors += fail("pytest could not collect the Control Flow tests")
-    elif "ERROR" in flow_output:
+    elif pytest_could_not_collect(flow_output):
         print(flow_output)
         errors += fail("Control Flow tests have collection errors")
     if errors:

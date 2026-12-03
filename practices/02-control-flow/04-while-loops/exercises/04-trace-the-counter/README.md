@@ -20,7 +20,7 @@ while number <= 3:
     number = number + 1
 ```
 
-Print a line for each new value of `number`, and a line for each printed value.
+Print a line for each new value of `number`, and a line for each printed value. Include the stored value that makes the condition false. That value is not printed.
 
 A loop that stops at 2 looks like this:
 
@@ -31,8 +31,6 @@ number = 2
 print = 2
 number = 3
 ```
-
-Your trace stops after 3, so the last stored value is 4.
 
 ## Input
 
@@ -87,8 +85,8 @@ number = 0
 
 ## Edge cases
 
-- 4 is stored.
-- 4 is not printed, because the condition is then false.
+- The last stored value makes the condition false.
+- That value is not printed.
 
 ## Steps
 
