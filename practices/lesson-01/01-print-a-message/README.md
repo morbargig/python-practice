@@ -3,7 +3,9 @@
 | | |
 | --- | --- |
 | Exercise ID | `py.l01.e01` |
+| Activity | Write code |
 | Difficulty | Beginner |
+| Exam readiness | Not an official exam. Use: Practice. |
 | Learning objective | Use print() to show one exact line. |
 | Prerequisites | None. Start here. |
 
@@ -15,13 +17,13 @@ Print this line: Hello, Python
 
 This program reads no input.
 
-Call `input()` with no message inside the parentheses.
+Do not call `input()`.
 
 ## Output
 
 Print one line. The line is Hello, Python
 
-Print only the result.
+Print only the result. Do not return it.
 
 ## Examples
 
@@ -30,21 +32,7 @@ Print only the result.
 Input:
 
 ```text
-No input
-```
-
-Output:
-
-```text
-Hello, Python
-```
-
-### Example 2
-
-Input:
-
-```text
-No input again. The program always prints the same line.
+(no input)
 ```
 
 Output:
@@ -66,17 +54,19 @@ Hello, Python
 
 ## Steps
 
-1. Read the task.
-2. Name the input.
-3. Name the output.
-4. Write the steps in words before you write code.
-5. Write the code inside `main`.
-6. Run the examples.
-7. Check the edge cases.
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution in your own words.
 
 ## Hints
 
-- print writes one line and then moves to the next line.
+- print writes one line and then ends the line.
 - The text must be inside quotes.
 
 ## Starter
@@ -96,5 +86,7 @@ From the repository root:
 ```bash
 pytest practices/lesson-01/01-print-a-message
 ```
+
+A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../curriculum/modules/py.l01-variables-io/study-guide.md).

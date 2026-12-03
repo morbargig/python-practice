@@ -9,7 +9,7 @@ The lesson order is fixed in [curriculum/metadata/curriculum.json](curriculum/me
 
 ## Published now
 
-Lesson 01 teaches variables, types, `input()`, `print()`, conversion, and the arithmetic needed to turn input into output. The ten exercises are new practice. They do not replace the PDF exercises. Those stay mapped in [source-map.json](curriculum/metadata/source-map.json) for later lessons.
+Lesson 01 teaches variables, types, `input()`, `print()`, conversion, and the arithmetic needed to turn input into output. The exercises are new practice. They do not replace the PDF exercises. Those stay mapped in [source-map.json](curriculum/metadata/source-map.json) for later lessons. None of the Lesson 01 tasks is an official exam.
 
 ## Next, after instructor approval
 

@@ -3,7 +3,9 @@
 | | |
 | --- | --- |
 | Exercise ID | `py.l01.e03` |
+| Activity | Write code |
 | Difficulty | Easy |
+| Exam readiness | Not an official exam. Use: Practice. |
 | Learning objective | Convert input to integers and add the values. |
 | Prerequisites | py.l01.e02 |
 
@@ -21,7 +23,7 @@ Call `input()` with no message inside the parentheses.
 
 Print the sum as one integer.
 
-Print only the result.
+Print only the result. Do not return it.
 
 ## Examples
 
@@ -39,7 +41,6 @@ Output:
 ```text
 11
 ```
-
 ### Example 2
 
 Input:
@@ -69,17 +70,19 @@ Output:
 
 ## Steps
 
-1. Read the task.
-2. Name the input.
-3. Name the output.
-4. Write the steps in words before you write code.
-5. Write the code inside `main`.
-6. Run the examples.
-7. Check the edge cases.
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution in your own words.
 
 ## Hints
 
-- input() returns a string. int() turns that string into an integer.
+- input() gives you a string. int() turns that string into an integer.
 - The string "8" plus the string "3" is "83". The integer 8 plus the integer 3 is 11.
 
 ## Starter
@@ -99,5 +102,7 @@ From the repository root:
 ```bash
 pytest practices/lesson-01/03-add-two-numbers
 ```
+
+A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../curriculum/modules/py.l01-variables-io/study-guide.md).

@@ -2,6 +2,8 @@
 
 Answer in words or in a few lines of code. This page has no answer key. The instructor grades it.
 
+These questions are not the auto-graded exercises. A pytest pass does not answer this page.
+
 ## 1. Trace the output
 
 What does this program print?
@@ -10,6 +12,8 @@ What does this program print?
 print("Hello, Python")
 print(3 + 4)
 ```
+
+Write the two lines. Then name the type of each printed value.
 
 ## 2. Input
 
@@ -28,6 +32,8 @@ Write the corrected line.
 ## 4. Groups and leftover
 
 What are `17 // 5` and `17 % 5`?
+
+Say which sign means whole groups and which sign means the leftover.
 
 ## 5. Find the bug
 
@@ -48,3 +54,7 @@ The length is already in `length`. The width is already in `width`. Write the li
 ## 7. Edge case
 
 The price is 15 and the payment is 15. How many coins of 10, of 5, and of 1 are printed? Say why.
+
+## 8. Explain
+
+In a few sentences, explain how you would split 90 seconds into hours, minutes, and seconds. Name each step. Do not only write the final three numbers.

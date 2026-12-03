@@ -3,9 +3,11 @@
 | | |
 | --- | --- |
 | Exercise ID | `py.l01.e08` |
-| Difficulty | Exam Level |
+| Activity | Write code |
+| Difficulty | Intermediate |
+| Exam readiness | Not an official exam. Use: Lesson check. |
 | Learning objective | Multiply each price by its quantity, then add the two costs. |
-| Prerequisites | py.l01.e05 |
+| Prerequisites | py.l01.e05 and py.l01.c02 |
 
 ## Task
 
@@ -21,7 +23,7 @@ Call `input()` with no message inside the parentheses.
 
 Print one integer. It is the total cost.
 
-Print only the result.
+Print only the result. Do not return it.
 
 ## Examples
 
@@ -41,7 +43,6 @@ Output:
 ```text
 32
 ```
-
 ### Example 2
 
 Input:
@@ -61,7 +62,7 @@ Output:
 
 ## Restrictions
 
-- Cost of one item is price times quantity.
+- The cost of one item is price times quantity.
 - Do not use a list or a loop.
 - Do not use sum().
 
@@ -72,13 +73,15 @@ Output:
 
 ## Steps
 
-1. Read the task.
-2. Name the input.
-3. Name the output.
-4. Write the steps in words before you write code.
-5. Write the code inside `main`.
-6. Run the examples.
-7. Check the edge cases.
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution in your own words.
 
 ## Hints
 
@@ -103,5 +106,7 @@ From the repository root:
 ```bash
 pytest practices/lesson-01/08-shopping-bill
 ```
+
+A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../curriculum/modules/py.l01-variables-io/study-guide.md).

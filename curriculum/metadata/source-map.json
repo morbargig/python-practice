@@ -1,5 +1,5 @@
 {
-  "note": "PDF requirements stay unchanged. status is planned until the exercise file exists. Lesson 01 does not implement any of these ids.",
+  "note": "PDF requirements stay unchanged. status is planned until the exercise file exists. Each id has one primary lessonId. Lesson 01 does not implement any of these ids. proposedDifficulty value Exam Level is not an official exam label. No exam syllabus has been supplied. Do not treat it as official. Review it before that lesson is written.",
   "exercises": [
     {
       "id": "src.logic.01",

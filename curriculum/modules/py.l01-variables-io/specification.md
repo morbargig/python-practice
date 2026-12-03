@@ -25,25 +25,59 @@ None. This is the first lesson.
 6. Add, subtract, multiply, and divide.
 7. Use `//` and `%` to count whole groups and the leftover.
 8. Name the input and the output before writing code.
-9. Check zero and other stated edge cases.
+9. Trace the algorithm by hand.
+10. Check zero and other stated edge cases.
+11. Explain the result in a few sentences.
 
-## Exercises
+## Nine steps
 
-| ID | Difficulty | Path |
+Every student page uses the same nine steps: read the problem, identify the input, identify the expected output, design the algorithm, trace it by hand, write the code, test the result, check the edge cases, and explain the solution.
+
+## Difficulty
+
+Difficulty describes the task. It is not an official exam label.
+
+| Level | Rule for this lesson |
+| --- | --- |
+| Beginner | One idea. No arithmetic, or a one-step trace. |
+| Easy | One calculation. |
+| Intermediate | Two or more calculations, or a formatted float. |
+| Advanced | A sequence of `//` and `%` steps. |
+| Challenge | Several steps and the largest-coin rule. |
+
+Area and minutes-to-seconds are Easy. Each is one multiplication. The seconds split is Advanced. The average is Intermediate. The coin task is Challenge because of the order rule and the edge cases.
+
+## Exam readiness
+
+Exam readiness is a second label.
+
+| Value | Student text | Meaning |
 | --- | --- | --- |
-| py.l01.e01 | Beginner | [01 — Print a Message](../../../practices/lesson-01/01-print-a-message/README.md) |
-| py.l01.e02 | Beginner | [02 — Read and Print a Name](../../../practices/lesson-01/02-read-and-print-a-name/README.md) |
-| py.l01.e03 | Easy | [03 — Add Two Numbers](../../../practices/lesson-01/03-add-two-numbers/README.md) |
-| py.l01.e04 | Easy | [04 — Calculate Age Next Year](../../../practices/lesson-01/04-age-next-year/README.md) |
-| py.l01.e05 | Intermediate | [05 — Calculate Rectangle Area](../../../practices/lesson-01/05-rectangle-area/README.md) |
-| py.l01.e06 | Intermediate | [06 — Convert Minutes to Seconds](../../../practices/lesson-01/06-minutes-to-seconds/README.md) |
-| py.l01.e07 | Exam Level | [07 — Convert Seconds to Hours, Minutes and Seconds](../../../practices/lesson-01/07-seconds-to-hours/README.md) |
-| py.l01.e08 | Exam Level | [08 — Calculate a Shopping Bill](../../../practices/lesson-01/08-shopping-bill/README.md) |
-| py.l01.e09 | Challenge | [09 — Calculate an Average](../../../practices/lesson-01/09-calculate-an-average/README.md) |
-| py.l01.e10 | Challenge | [10 — Calculate Change Using Coins](../../../practices/lesson-01/10-change-in-coins/README.md) |
+| intro-practice | Practice | Early work in the lesson. |
+| lesson-check | Lesson check | Useful at the end of the lesson. |
 
-Two exercises sit at each difficulty. None of these ten is a PDF source exercise. The PDF map stays in [source-map.json](../../metadata/source-map.json) for later lessons.
+Do not use `official-exam` until the instructor supplies a syllabus. Lesson 01 has no official exam items.
+
+## Activities
+
+| Activity | Count | Why this count |
+| --- | --- | --- |
+| Write code | 10 | One new idea at a time, then the two longer algorithms. |
+| Predict the output | 5 | Print, string versus integer, three divisions, a new time split, a new coin case. |
+| Trace table | 3 | One addition, the time split, and the coin split. |
+| Find and fix a bug | 3 | Missing `int()`, two strings multiplied, `/` used instead of `//`. |
+| Complete the code | 3 | Subtract, one item cost, then groups and leftover before the time split. |
+| Explain the algorithm | 2 | Why `83` is not `11`, and why the largest coin comes first. |
+| Combined challenge | 2 | A greeting with an age, then cost plus coins. |
+
+The counts match the lesson target. Each activity uses a different mistake or a different step. The folder order groups the types. The study order on the practice page is the teaching order.
 
 ## Not in this lesson
 
 Loops, lists, conditions, and returning a value are later lessons. Coin counts use `//` and `%` only.
+
+No Lesson 01 exercise implements a PDF source id. The PDF map stays in [source-map.json](../../metadata/source-map.json).
+
+## Tests
+
+Public tests compare printed text. They include zero, negatives where the task allows them, and the boundaries named in each exercise. They do not prove that the program avoids a loop, and they do not measure speed. Explanation tests only check that the placeholder is gone.

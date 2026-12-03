@@ -14,7 +14,8 @@ Lesson 01 is the only published lesson. Later lessons are listed in [ROADMAP.md]
 | [Progress](PROGRESS.md) | Checklist |
 | [Glossary](curriculum/glossary.md) | English and Hebrew terms |
 | [Lesson 01](lessons/lesson-01/README.md) | Variables, input, and output |
-| [Exercises](practices/lesson-01/README.md) | The ten Lesson 01 tasks |
+| [Exercises](practices/lesson-01/README.md) | Lesson 01 tasks, in study order |
+| [Templates](curriculum/templates/README.md) | The pattern for a later lesson |
 | [Notebook](labs/README.md) | Google Colab |
 
 ## Who it is for
@@ -31,15 +32,19 @@ Students who can open a folder and run a Python file. Lesson 01 uses variables, 
 6. Run the test for that exercise.
 7. Check the edge cases named in the exercise.
 
-For every task, use the same seven steps: read the problem, name the input, name the output, write the steps in words, write the code, test the examples, and check the edge cases.
+For every task, use the same nine steps: read the problem, identify the input, identify the expected output, design the algorithm, trace the algorithm by hand, write the code, test the result, check the edge cases, and explain the solution.
 
 ## Install
+
+macOS and Linux:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
+
+Windows commands, Git, and GitHub steps are in [Getting started](docs/getting-started.md).
 
 ## Run the tests
 
@@ -55,7 +60,7 @@ All of Lesson 01:
 pytest practices/lesson-01
 ```
 
-A failing test means that exercise is not finished, or the printed lines do not match. The unfinished starter fails until you write the program.
+A failing test means that exercise is not finished, or the printed lines do not match. The message shows the input, the expected lines, and the printed lines. The unfinished starter fails until you write the program. A passing test checks those printed lines. It does not prove speed, and it does not prove that every restriction was followed.
 
 ## GitHub Actions
 

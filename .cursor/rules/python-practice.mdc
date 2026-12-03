@@ -33,6 +33,11 @@ If a prose file and the metadata disagree on an id or a title, follow the metada
 - A student writes the program inside `main()` and prints the result.
 - Do not add a library for a lesson that teaches the steps by hand.
 - Do not add a loop, a list, or a later-lesson tool to a Lesson 01 exercise.
+- Use the nine steps: read, identify the input, identify the output, design the algorithm, trace by hand, write the code, test, check edge cases, explain.
+- Difficulty labels are Beginner, Easy, Intermediate, Advanced, and Challenge.
+- Do not mark a task as an official exam without a syllabus. Exam readiness is a separate field.
+- Activity types are write code, predict the output, trace table, debug, complete the code, explain, and combined challenge.
+- Do not add repeated tasks only to reach a count.
 
 ## Tests and CI
 

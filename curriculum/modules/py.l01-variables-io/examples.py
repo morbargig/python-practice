@@ -1,6 +1,18 @@
 # Working examples for Lesson 01.
 # These numbers are not the exercise tests.
 # Run: python curriculum/modules/py.l01-variables-io/examples.py
+#
+# 4000 seconds, shown as a diagram in the study guide:
+#   hours   = 4000 // 3600 = 1
+#   left    = 4000 %  3600 = 400
+#   minutes =  400 //   60 = 6
+#   seconds =  400 %    60 = 40
+#
+# Change for price 37 and payment 80:
+#   change = 43
+#   coins of 10 = 4, left = 3
+#   coins of 5 = 0, left = 3
+#   coins of 1 = 3
 
 # print writes a line.
 print("Hello, Python")

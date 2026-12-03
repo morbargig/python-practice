@@ -19,7 +19,9 @@ Terms are locked in [curriculum/glossary.md](curriculum/glossary.md).
 
 Print and return stay different. Lesson 01 prints.
 
-The lesson has two exercises at each level: Beginner, Easy, Intermediate, Exam Level, and Challenge.
+The lesson uses seven activity types: write code, predict the output, complete a trace table, find and fix a bug, complete missing code, explain an algorithm, and solve a combined challenge. The study order is on the [practice page](practices/lesson-01/README.md).
+
+Difficulty is Beginner, Easy, Intermediate, Advanced, or Challenge. Exam readiness is separate. Lesson 01 has Practice and Lesson check only. Neither label is an official exam. No exam syllabus has been supplied.
 
 ## Lessons 02–24 — not published
 

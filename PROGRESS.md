@@ -1,8 +1,10 @@
 # Progress
 
-Mark a box when the test for that exercise passes on your computer.
+Mark a box when the test for that exercise passes on your computer. Follow the study order on the [practice page](practices/lesson-01/README.md).
 
 ## Lesson 01 — Variables, input, and output
+
+### Write code
 
 - [ ] py.l01.e01 Print a Message
 - [ ] py.l01.e02 Read and Print a Name
@@ -15,6 +17,44 @@ Mark a box when the test for that exercise passes on your computer.
 - [ ] py.l01.e09 Calculate an Average
 - [ ] py.l01.e10 Calculate Change Using Coins
 
+### Predict the output
+
+- [ ] py.l01.p01 Predict Two Printed Lines
+- [ ] py.l01.p02 Predict Text and a Number
+- [ ] py.l01.p03 Predict Three Divisions
+- [ ] py.l01.p04 Predict 125 Seconds
+- [ ] py.l01.p05 Predict the Coin Lines
+
+### Trace table
+
+- [ ] py.l01.t01 Trace Age Next Year
+- [ ] py.l01.t02 Trace 5000 Seconds
+- [ ] py.l01.t03 Trace Change of 54
+
+### Find and fix a bug
+
+- [ ] py.l01.d01 Fix a Joined Sum
+- [ ] py.l01.d02 Fix an Item Cost
+- [ ] py.l01.d03 Fix the Time Split
+
+### Complete the code
+
+- [ ] py.l01.c01 Complete the Difference
+- [ ] py.l01.c02 Complete One Item Cost
+- [ ] py.l01.c03 Complete Groups and Leftover
+
+### Explain the algorithm
+
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
+
+- [ ] py.l01.w01 Explain 83 and 11
+- [ ] py.l01.w02 Explain the Largest Coin
+
+### Combined challenge
+
+- [ ] py.l01.m01 Greeting and Next Year
+- [ ] py.l01.m02 Cost and Change
+
 Study guide, notebook, homework, and assessment: [Lesson 01](lessons/lesson-01/README.md).
 
 ## Not published yet
@@ -23,11 +63,12 @@ Lessons 02–24, the mock exams, and the expert track are not in this repository
 
 ## Repository status
 
-Checked on 2026-12-03, before the first publication of Lesson 01:
+Checked on 2026-12-03, while Lesson 01 starters are unfinished:
 
-- The ten starter files raise `NotImplementedError`.
-- Structure, Markdown links, and Python syntax passed.
-- The working examples printed the expected lines.
-- The six notebook demonstration cells ran.
-- Temporary reference programs passed the ten exercise tests, then the starters were restored.
-- Those reference programs are not in this repository.
+- Coding starters raise `NotImplementedError`.
+- Explanation files still contain the placeholder.
+- Structure, Markdown links, and Python syntax are checked by `python scripts/validate_repo.py`.
+- The working examples and the notebook demonstration cells are checked by the same workflow.
+- `pytest practices/lesson-01` fails until the programs and the explanations are written.
+- Temporary reference programs are not stored in this repository.
+- No Lesson 01 task is an official exam.

@@ -25,8 +25,17 @@ Use these words in every lesson. A new term is added here before a lesson uses i
 | index | אינדקס | The position number of an element. The first index is 0. |
 | element | איבר | One value in a list. |
 | position | מיקום | Where an element sits. |
-| consecutive | רצוף | Next to each other, with nothing between them. |
-| non-consecutive | לא רצוף | Not next to each other. |
+| consecutive | רצוף | In order, with nothing missing between them. The numbers 4, 5, and 6 are consecutive. |
+| non-consecutive | לא רצוף | A gap exists between them. |
+| adjacent | סמוך | Sharing a side. A diagonal cell is not adjacent unless the task says so. |
+| row | שורה | A horizontal line of cells. The first row index is 0. |
+| column | עמודה | A vertical line of cells. The first column index is 0. |
+| algorithm | אלגוריתם | The steps that turn the input into the output. |
+| trace | מעקב | Write each step and each value by hand. |
+| original data | נתונים מקוריים | The values you start with. |
+| new data | נתונים חדשים | Values you build. The original data stays as it was. |
+| bill | חשבון | The total cost. |
+| coin | מטבע | A piece used to make change. Lesson 01 uses coins of 10, 5, and 1. |
 | change the original list | לשנות את הרשימה המקורית | Write new values into the same list. |
 | create a new list | ליצור רשימה חדשה | Build another list and leave the original as it was. |
 | edge case | מקרה קצה | An allowed input at a limit, such as 0. |

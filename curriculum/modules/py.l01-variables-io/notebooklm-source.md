@@ -6,19 +6,19 @@ This document is the spoken source for the lesson. It uses the same order as the
 
 The student learns to read a small problem and turn it into input, steps, and printed output. The goal is the habit, not a long list of Python features.
 
-The habit has seven steps. Read the problem. Name the input. Name the output. Write the steps in words. Write the code. Test the examples. Check the edge cases.
+The habit has nine steps. Read the problem. Identify the input. Identify the expected output. Design the algorithm. Trace the algorithm by hand. Write the code. Test the result. Check the edge cases. Explain the solution.
 
-An edge case is an allowed input at a limit. Zero is the first edge case in this lesson.
+An algorithm is the steps that turn the input into the output. An edge case is an allowed input at a limit. Zero is the first edge case in this lesson.
 
 ## Variables and types
 
-A variable keeps a value under a name. In `age = 17`, the name is age and the value is 17.
+A variable keeps a value under a name. In `age = 17`, the name is age and the value is 17. The next line, `print(age + 1)`, prints 18.
 
 An integer is a whole number. Zero and negative numbers are integers when the task allows them.
 
 A float is a number that can have a fraction. Division with `/` produces a float. `7 / 2` is `3.5`.
 
-A string is text. Quotes mark a string. `input()` always returns a string, even when the person types digits.
+A string is text. Quotes mark a string. `input()` always gives a string, even when the person types digits.
 
 ## print and input
 
@@ -40,9 +40,11 @@ Addition, subtraction, and multiplication stay on integers when both values are 
 
 `//` answers how many whole groups fit inside an amount. `%` answers what is left. Together they split one number into larger units.
 
-One minute is 60 seconds. One hour is 3600 seconds. For 4000 seconds, the hours are `4000 // 3600`, which is 1. The leftover is `4000 % 3600`, which is 400. The minutes are `400 // 60`, which is 6. The leftover seconds are `400 % 60`, which is 40. The printed line is `1 6 40`. Minutes and seconds stay from 0 to 59 because the leftover is always smaller than the group size.
+One minute is 60 seconds. One hour is 3600 seconds. For 4000 seconds, the hours are `4000 // 3600`, which is 1. The leftover is `4000 % 3600`, which is 400. The minutes are `400 // 60`, which is 6. The leftover seconds are `400 % 60`, which is 40. The printed line is `1 6 40`. Minutes and seconds stay from 0 to 59 because the leftover is always smaller than the group size. The minutes must start from 400, not from 4000.
 
-The same two operations make change. Change is payment minus price. For price 37 and payment 80, the change is 43. Coins of 10: 4, and 3 left. Coins of 5: 0, and 3 left. Coins of 1: 3. The largest coin comes first. The lesson does not use a loop for this.
+The same two operations make change. Change is payment minus price. For price 37 and payment 80, the change is 43. Coins of 10: 4, and 3 left. Coins of 5: 0, and 3 left. Coins of 1: 3. The largest coin comes first. If coins of 5 came first, the counts would not follow the rule. The lesson does not use a loop for this.
+
+The original price and payment stay as they were. The change and the coin counts are new values.
 
 ## Average
 
@@ -52,10 +54,22 @@ There are always three lines in that exercise. The student does not read a count
 
 ## What the student practices
 
-Ten exercises go from one printed line, to a name, to addition, age next year, rectangle area, minutes to seconds, seconds to hours, a two-item bill, an average, and coins. Each exercise adds one idea. None of them asks for a list, a condition, or a loop.
+The practice page has a study order. It starts with one printed line and a name. Then it adds integers, a prediction of 83 and 11, a bug where two strings are joined, age next year, and a short trace. Later it adds area, minutes, one item cost, a two-item bill, groups and leftover, the time split, the average, and coins. The last combined task finds a cost and then the coins for the change.
+
+Prediction tasks ask the student to print the output of a shown program. Trace tasks ask for every name and every value. Debug tasks show a broken program in `buggy.py`. Completion tasks already read the input. Explanation tasks are sentences in `answer.md`. Pytest does not grade those sentences.
+
+Each coding exercise adds one idea or joins two ideas that were already practiced. None of them asks for a list, a condition, or a loop.
 
 The PDF exercises about a purchase, change, and minutes stay in later lessons. Lesson 01 uses new numbers and new tasks so those source exercises are still unused.
+
+## Visual tools
+
+Python Tutor is the visual tool for this lesson. The student can step through a variable, a string join, and the three division signs. VisuAlgo is for later searching and sorting lessons. This lesson uses text diagrams for the 4000 second split and the coin split.
 
 ## Check
 
 Before the student says an exercise is finished, the examples match and the edge cases in the exercise page have been checked. Zero, an exact group, and a leftover smaller than the next coin are the checks for this lesson.
+
+A green GitHub check does not grade the exercises. The student runs pytest locally. A passing test checks the printed lines in that test file. It does not prove the speed of the program, and it does not prove that a forbidden tool was avoided.
+
+No task in this lesson is an official exam. Lesson check means the task is useful at the end of the lesson.

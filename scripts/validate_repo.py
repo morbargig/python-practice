@@ -6,7 +6,6 @@ It does not grade those exercises.
 
 import ast
 import json
-import os
 import re
 import subprocess
 import sys
@@ -14,7 +13,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 LINK = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
-DIFFICULTIES = ("Beginner", "Easy", "Intermediate", "Exam Level", "Challenge")
+DIFFICULTIES = ("Beginner", "Easy", "Intermediate", "Advanced", "Challenge")
+ACTIVITIES = (
+    "write-code",
+    "predict-output",
+    "trace-table",
+    "debug",
+    "complete-code",
+    "explain",
+    "combined",
+)
+EXAM_READINESS = ("intro-practice", "lesson-check")
 EXAMPLE_OUTPUT = """Hello, Python
 Hello, Ada
 11
@@ -61,43 +70,96 @@ def check_lesson_01():
     metadata = json.loads((ROOT / "curriculum/metadata/curriculum.json").read_text())
     lesson = next(item for item in metadata["lessons"] if item["id"] == "py.l01")
     exercises = lesson["exercises"]
-    if len(exercises) != 10:
-        errors += fail("Lesson 01 must list 10 exercises")
+    if len(exercises) < 10:
+        errors += fail("Lesson 01 must list the 10 coding exercises plus the other activities")
     counts = {name: 0 for name in DIFFICULTIES}
+    activity_counts = {name: 0 for name in ACTIVITIES}
     ids = set()
+    paths = set()
     for exercise in exercises:
         if exercise["id"] in ids:
             errors += fail(f"Duplicate id {exercise['id']}")
         ids.add(exercise["id"])
+        if exercise["path"] in paths:
+            errors += fail(f"Duplicate path {exercise['path']}")
+        paths.add(exercise["path"])
+        if exercise["difficulty"] not in DIFFICULTIES:
+            errors += fail(f"{exercise['id']} has unknown difficulty {exercise['difficulty']}")
+        if exercise["activityType"] not in ACTIVITIES:
+            errors += fail(f"{exercise['id']} has unknown activity {exercise['activityType']}")
+        if exercise["examReadiness"] not in EXAM_READINESS:
+            errors += fail(f"{exercise['id']} has unknown exam readiness")
+        if exercise["examReadiness"] == "official-exam":
+            errors += fail(f"{exercise['id']} is marked as an official exam")
+        if exercise["sourceId"] is not None:
+            errors += fail(f"{exercise['id']} must not implement a PDF source id yet")
         counts[exercise["difficulty"]] = counts.get(exercise["difficulty"], 0) + 1
+        activity_counts[exercise["activityType"]] = (
+            activity_counts.get(exercise["activityType"], 0) + 1
+        )
         folder = ROOT / exercise["path"]
-        for name in ("README.md", "exercise.py", "test_exercise.py"):
-            if not (folder / name).is_file():
-                errors += fail(f"Missing {folder.relative_to(ROOT) / name}")
-        readme = (folder / "README.md").read_text(encoding="utf-8")
-        for heading in ("## Task", "## Input", "## Output", "## Examples", "## Edge cases"):
+        readme_path = folder / "README.md"
+        test_path = folder / "test_exercise.py"
+        if not readme_path.is_file():
+            errors += fail(f"Missing {readme_path.relative_to(ROOT)}")
+            continue
+        if not test_path.is_file():
+            errors += fail(f"Missing {test_path.relative_to(ROOT)}")
+        readme = readme_path.read_text(encoding="utf-8")
+        for heading in ("## Task", "## Input", "## Output", "## Examples", "## Edge cases", "## Steps"):
             if heading not in readme:
                 errors += fail(f"{exercise['id']} README is missing {heading}")
+        if "Trace the algorithm by hand." not in readme:
+            errors += fail(f"{exercise['id']} README is missing the hand trace step")
         if exercise["id"] not in readme:
             errors += fail(f"{exercise['id']} is missing from its README")
-        if os.environ.get("CHECK_STARTERS") == "1":
-            source = (folder / "exercise.py").read_text(encoding="utf-8")
-            tree = ast.parse(source)
-            if "NotImplementedError" not in source:
-                errors += fail(f"{exercise['id']} starter does not raise NotImplementedError")
-            compile(tree, str(folder / "exercise.py"), "exec")
+        if "Exam Level" in readme:
+            errors += fail(f"{exercise['id']} still says Exam Level")
+        if exercise["activityType"] == "explain":
+            answer = folder / "answer.md"
+            if not answer.is_file():
+                errors += fail(f"{exercise['id']} is missing answer.md")
+            elif "Write your explanation here." not in answer.read_text(encoding="utf-8"):
+                errors += fail(f"{exercise['id']} answer.md is missing the placeholder")
+        else:
+            exercise_file = folder / "exercise.py"
+            if not exercise_file.is_file():
+                errors += fail(f"Missing {exercise_file.relative_to(ROOT)}")
+            else:
+                source = exercise_file.read_text(encoding="utf-8")
+                tree = ast.parse(source)
+                if "NotImplementedError" not in source:
+                    errors += fail(f"{exercise['id']} starter does not raise NotImplementedError")
+                compile(tree, str(exercise_file), "exec")
+        if exercise["activityType"] == "debug":
+            buggy = folder / "buggy.py"
+            if not buggy.is_file():
+                errors += fail(f"{exercise['id']} is missing buggy.py")
+            else:
+                compile(ast.parse(buggy.read_text(encoding="utf-8")), str(buggy), "exec")
+    if activity_counts["write-code"] != 10:
+        errors += fail("Lesson 01 must keep 10 write-code exercises")
+    for name in ACTIVITIES:
+        if activity_counts.get(name, 0) < 1:
+            errors += fail(f"Lesson 01 has no {name} activity")
     for name in DIFFICULTIES:
-        if counts.get(name) != 2:
-            errors += fail(f"Lesson 01 has {counts.get(name, 0)} {name} exercises, expected 2")
+        if counts.get(name, 0) < 1:
+            errors += fail(f"Lesson 01 has no {name} exercise")
+    pytest_ini = (ROOT / "pytest.ini").read_text(encoding="utf-8")
+    if "--import-mode=importlib" not in pytest_ini:
+        errors += fail("pytest.ini must use importlib so every test_exercise.py can run together")
     source_map = json.loads((ROOT / "curriculum/metadata/source-map.json").read_text())
     if len(source_map["exercises"]) != 90:
         errors += fail("source-map.json must contain 90 exercises")
     source_ids = [item["id"] for item in source_map["exercises"]]
     if len(source_ids) != len(set(source_ids)):
         errors += fail("source-map.json has a duplicate id")
-    implemented = [item for item in source_map["exercises"] if item["status"] == "implemented"]
-    if implemented:
-        errors += fail("No PDF source exercise is implemented in this stage")
+    lesson_ids = {item["id"] for item in metadata["lessons"]}
+    for item in source_map["exercises"]:
+        if item["lessonId"] not in lesson_ids:
+            errors += fail(f"{item['id']} points at unknown lesson {item['lessonId']}")
+        if item["status"] != "planned":
+            errors += fail(f"{item['id']} is marked {item['status']}. No PDF exercise is implemented yet")
     return errors
 
 

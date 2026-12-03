@@ -15,77 +15,260 @@
         "Read with input() and print with print().",
         "Convert a numeric string with int().",
         "Use addition, subtraction, multiplication, division, integer division, and remainder.",
-        "Name the input and the output before writing code."
+        "Name the input and the output before writing code.",
+        "Trace an algorithm by hand and explain the result."
       ],
       "exercises": [
         {
           "id": "py.l01.e01",
           "title": "Print a Message",
+          "activityType": "write-code",
           "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
           "path": "practices/lesson-01/01-print-a-message",
           "sourceId": null
         },
         {
           "id": "py.l01.e02",
           "title": "Read and Print a Name",
+          "activityType": "write-code",
           "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
           "path": "practices/lesson-01/02-read-and-print-a-name",
           "sourceId": null
         },
         {
           "id": "py.l01.e03",
           "title": "Add Two Numbers",
+          "activityType": "write-code",
           "difficulty": "Easy",
+          "examReadiness": "intro-practice",
           "path": "practices/lesson-01/03-add-two-numbers",
           "sourceId": null
         },
         {
           "id": "py.l01.e04",
           "title": "Calculate Age Next Year",
+          "activityType": "write-code",
           "difficulty": "Easy",
+          "examReadiness": "intro-practice",
           "path": "practices/lesson-01/04-age-next-year",
           "sourceId": null
         },
         {
           "id": "py.l01.e05",
           "title": "Calculate Rectangle Area",
-          "difficulty": "Intermediate",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
           "path": "practices/lesson-01/05-rectangle-area",
           "sourceId": null
         },
         {
           "id": "py.l01.e06",
           "title": "Convert Minutes to Seconds",
-          "difficulty": "Intermediate",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
           "path": "practices/lesson-01/06-minutes-to-seconds",
           "sourceId": null
         },
         {
           "id": "py.l01.e07",
           "title": "Convert Seconds to Hours, Minutes and Seconds",
-          "difficulty": "Exam Level",
+          "activityType": "write-code",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
           "path": "practices/lesson-01/07-seconds-to-hours",
           "sourceId": null
         },
         {
           "id": "py.l01.e08",
           "title": "Calculate a Shopping Bill",
-          "difficulty": "Exam Level",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
           "path": "practices/lesson-01/08-shopping-bill",
           "sourceId": null
         },
         {
           "id": "py.l01.e09",
           "title": "Calculate an Average",
-          "difficulty": "Challenge",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
           "path": "practices/lesson-01/09-calculate-an-average",
           "sourceId": null
         },
         {
           "id": "py.l01.e10",
           "title": "Calculate Change Using Coins",
+          "activityType": "write-code",
           "difficulty": "Challenge",
+          "examReadiness": "lesson-check",
           "path": "practices/lesson-01/10-change-in-coins",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.p01",
+          "title": "Predict Two Printed Lines",
+          "activityType": "predict-output",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/11-predict-two-lines",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.p02",
+          "title": "Predict Text and a Number",
+          "activityType": "predict-output",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/12-predict-text-and-number",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.p03",
+          "title": "Predict Three Divisions",
+          "activityType": "predict-output",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/13-predict-three-divisions",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.p04",
+          "title": "Predict 125 Seconds",
+          "activityType": "predict-output",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "practices/lesson-01/14-predict-125-seconds",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.p05",
+          "title": "Predict the Coin Lines",
+          "activityType": "predict-output",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "practices/lesson-01/15-predict-change",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.t01",
+          "title": "Trace Age Next Year",
+          "activityType": "trace-table",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/16-trace-next-year",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.t02",
+          "title": "Trace 5000 Seconds",
+          "activityType": "trace-table",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "practices/lesson-01/17-trace-5000-seconds",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.t03",
+          "title": "Trace Change of 54",
+          "activityType": "trace-table",
+          "difficulty": "Challenge",
+          "examReadiness": "lesson-check",
+          "path": "practices/lesson-01/18-trace-change",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.d01",
+          "title": "Fix a Joined Sum",
+          "activityType": "debug",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/19-debug-joined-text",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.d02",
+          "title": "Fix an Item Cost",
+          "activityType": "debug",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/20-debug-item-cost",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.d03",
+          "title": "Fix the Time Split",
+          "activityType": "debug",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "practices/lesson-01/21-debug-hours",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.c01",
+          "title": "Complete the Difference",
+          "activityType": "complete-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/22-complete-difference",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.c02",
+          "title": "Complete One Item Cost",
+          "activityType": "complete-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/23-complete-one-item",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.c03",
+          "title": "Complete Groups and Leftover",
+          "activityType": "complete-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "practices/lesson-01/24-complete-groups",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.w01",
+          "title": "Explain 83 and 11",
+          "activityType": "explain",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/25-explain-text-and-number",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.w02",
+          "title": "Explain the Largest Coin",
+          "activityType": "explain",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "practices/lesson-01/26-explain-largest-coin",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.m01",
+          "title": "Greeting and Next Year",
+          "activityType": "combined",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/lesson-01/27-combined-greeting-and-age",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.m02",
+          "title": "Cost and Change",
+          "activityType": "combined",
+          "difficulty": "Challenge",
+          "examReadiness": "lesson-check",
+          "path": "practices/lesson-01/28-combined-cost-and-change",
           "sourceId": null
         }
       ]

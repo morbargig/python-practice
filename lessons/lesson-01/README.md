@@ -8,6 +8,8 @@
 - Convert a numeric string with `int()`.
 - Use `+`, `-`, `*`, `/`, `//`, and `%`.
 - Name the input and the output before you write code.
+- Trace an algorithm by hand.
+- Explain the result in a few sentences.
 
 ## Materials
 
@@ -25,7 +27,11 @@
 
 ## Order
 
-Finish the study guide, then the exercises from 01 to 10. The notebook shows the same ideas with different numbers. It is not a substitute for the exercises.
+Finish the study guide, then follow the study order on the practice page. The order is not the folder number. Prediction, tracing, debugging, completion, explanation, and combined tasks sit between the coding exercises.
+
+The notebook shows the same ideas with different numbers. It is not a substitute for the exercises.
+
+None of these tasks is an official exam.
 
 ## Run
 

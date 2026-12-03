@@ -1,44 +1,237 @@
 # Getting started
 
-You need Python 3.11 or newer.
+You need Python 3.11 or newer, Git, and a GitHub account.
 
-## Install
+Use the official guides linked below. The commands are the short form for this course.
 
-From the repository root:
+## 1. Install Python
+
+Check the version after you install it.
+
+```bash
+python3 --version
+```
+
+On Windows, `python --version` may work after you turn on the PATH option.
+
+### Windows
+
+Download Python from [python.org/downloads](https://www.python.org/downloads/).
+
+During setup, turn on **Add python.exe to PATH**.
+
+The Windows guide is [Using Python on Windows](https://docs.python.org/3/using/windows.html).
+
+### macOS
+
+Download Python from [python.org/downloads](https://www.python.org/downloads/).
+
+The macOS guide is [Using Python on a Mac](https://docs.python.org/3/using/mac.html).
+
+### Linux
+
+Install Python 3 and the venv package from your distribution. On Debian or Ubuntu:
+
+```bash
+sudo apt update
+sudo apt install python3 python3-venv python3-pip
+```
+
+The Linux guide is [Using Python on Unix platforms](https://docs.python.org/3/using/unix.html).
+
+## 2. Install Git
+
+Download Git from [git-scm.com/downloads](https://git-scm.com/downloads).
+
+Check it:
+
+```bash
+git --version
+```
+
+The Git book is [Pro Git](https://git-scm.com/book/en/v2).
+
+## 3. Create a GitHub account
+
+Open [github.com/signup](https://github.com/signup) and create a free account.
+
+## 4. Fork the repository
+
+A fork is your own copy on GitHub.
+
+1. Open [github.com/morbargig/python-practice](https://github.com/morbargig/python-practice).
+2. Click **Fork**.
+3. Keep the fork under your account.
+
+The GitHub guide is [Fork a repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo).
+
+## 5. Clone the repository
+
+Clone your fork, not the original repository. Replace `YOUR-NAME` with your GitHub name.
+
+```bash
+git clone https://github.com/YOUR-NAME/python-practice.git
+cd python-practice
+```
+
+The GitHub guide is [Cloning a repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
+
+## 6. Open the folder
+
+### VS Code
+
+1. Install [Visual Studio Code](https://code.visualstudio.com/).
+2. Install the Python extension when VS Code asks for it.
+3. Choose **File**, then **Open Folder**, and open `python-practice`.
+4. Choose the interpreter inside `.venv` after you create it in the next step.
+
+The VS Code guide is [Getting Started with Python in VS Code](https://code.visualstudio.com/docs/python/python-tutorial).
+
+### PyCharm
+
+1. Install [PyCharm Community](https://www.jetbrains.com/pycharm/download/).
+2. Choose **Open** and select the `python-practice` folder.
+3. Set the interpreter to the `.venv` you create in the next step.
+
+The PyCharm guide is [Quick start guide](https://www.jetbrains.com/help/pycharm/quick-start-guide.html).
+
+## 7. Create a virtual environment
+
+Run these commands from the repository folder. The official page is [venv](https://docs.python.org/3/library/venv.html).
+
+### macOS and Linux
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
 ```
 
-## Open Lesson 01
+### Windows PowerShell
 
-1. Read [the study guide](../curriculum/modules/py.l01-variables-io/study-guide.md).
-2. Open [Print a Message](../practices/lesson-01/01-print-a-message/README.md).
-3. Edit `exercise.py`. Write inside `main`.
-4. Run the program:
+```powershell
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+```
+
+### Windows Command Prompt
+
+```bat
+py -m venv .venv
+.venv\Scripts\activate.bat
+```
+
+The start of the line shows `(.venv)` when the environment is active.
+
+## 8. Install the dependencies
+
+The only dependency is pytest. The official pip page is [Installing Python Modules](https://docs.python.org/3/installing/index.html).
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+If `python` is not found, use `python3`.
+
+## 9. Run a Python file
+
+The unfinished exercise stops on purpose.
 
 ```bash
 python practices/lesson-01/01-print-a-message/exercise.py
 ```
 
-5. Run the test:
+You should see `NotImplementedError`. That means the starter is still empty. Write your program inside `main`. Then run the file again.
+
+## 10. Run one test
 
 ```bash
 pytest practices/lesson-01/01-print-a-message
 ```
 
-The starter fails the test until the program prints the required line. That failure is expected.
+The pytest guide is [How to invoke pytest](https://docs.pytest.org/en/stable/how-to/usage.html).
 
-## Input
+## 11. Run all Lesson 01 tests
 
-Call `input()` with no message inside the parentheses. Each value is on its own line. Print only the result.
+```bash
+pytest practices/lesson-01
+```
 
-## Notebook
+Run this when you want to see the whole lesson. One exercise folder is enough while you are still working on that exercise.
 
-You can also open the lesson in Colab from [labs/README.md](../labs/README.md). The notebook explains the ideas. The graded exercises stay in `practices/`.
+## 12. Read a test failure
 
-## What GitHub checks
+Two failures are normal.
 
-The GitHub Action checks the course files and the demonstration notebook. It does not check your solutions. Use `pytest` locally to know if an exercise passes.
+**The exercise is not finished.** `main` still raises `NotImplementedError`. Write the program.
+
+**The printed output does not match.** The message has three parts:
+
+- Input: the lines the test sent
+- Expected: the lines the test wants
+- Got: the lines your program printed
+
+Check the capital letters, spaces, and the number of lines. `print` adds a line end. Do not add a second blank line.
+
+A passed test checks the printed lines for the cases in that test file. It does not prove that every possible input is correct. It does not measure speed.
+
+## 13. Commit and push
+
+Save your work in Git, then send it to your fork.
+
+```bash
+git status
+git add practices/lesson-01/01-print-a-message/exercise.py
+git commit -m "Finish print a message"
+git push
+```
+
+Add the files you changed. Do not commit `.venv`.
+
+The Git book section is [Recording Changes to the Repository](https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository).
+
+## 14. Update your fork
+
+Do this when the instructor publishes a new lesson.
+
+1. Add the original repository once:
+
+```bash
+git remote add upstream https://github.com/morbargig/python-practice.git
+```
+
+2. Bring in the new commits:
+
+```bash
+git fetch upstream
+git merge upstream/main
+git push
+```
+
+If Git says the remote already exists, skip the first command.
+
+The GitHub guide is [Syncing a fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork).
+
+## 15. Submit an assignment
+
+1. Finish the exercises named in the Classroom post.
+2. Run pytest for those exercises.
+3. Commit and push to your fork.
+4. Paste the link to your fork in Google Classroom.
+
+The Classroom text for Lesson 01 is [classroom.md](../curriculum/modules/py.l01-variables-io/classroom.md).
+
+## 16. Use Google Colab
+
+Colab runs the lesson notebook in the browser. It does not grade `practices/`.
+
+1. Open [labs/README.md](../labs/README.md).
+2. Click **Open in Colab**.
+3. Run the cells from top to bottom.
+
+You can also upload the notebook at [colab.research.google.com](https://colab.research.google.com/).
+
+The notebook explains the ideas. Write the graded programs in `exercise.py` on your computer.
+
+## Where to go next
+
+Read the [Lesson 01 study guide](../curriculum/modules/py.l01-variables-io/study-guide.md). Then open [Print a Message](../practices/lesson-01/01-print-a-message/README.md).

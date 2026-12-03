@@ -11,4 +11,8 @@ pytest practices/lesson-01
 
 Install pytest from [requirements.txt](../requirements.txt) first. Steps are in [the getting started guide](../docs/getting-started.md).
 
-GitHub validation does not run these tests. Unfinished starters fail here, and that is expected until you write the program.
+GitHub validation runs these tests only to confirm that unfinished starters still fail. A green GitHub check does not mean your solution is graded. Unfinished starters fail here, and that is expected until you write the program.
+
+A wrong answer shows the input, the expected lines, and the printed lines. A passing test checks those lines. It does not prove speed, and it does not prove that a forbidden tool was avoided.
+
+Every test file is named `test_exercise.py`. `pytest.ini` uses importlib mode so `pytest practices/lesson-01` can collect them together.

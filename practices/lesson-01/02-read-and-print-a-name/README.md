@@ -3,7 +3,9 @@
 | | |
 | --- | --- |
 | Exercise ID | `py.l01.e02` |
+| Activity | Write code |
 | Difficulty | Beginner |
+| Exam readiness | Not an official exam. Use: Practice. |
 | Learning objective | Read one string with input() and print it in a sentence. |
 | Prerequisites | py.l01.e01 |
 
@@ -21,7 +23,7 @@ Call `input()` with no message inside the parentheses.
 
 One line in this form: Hello, Ada
 
-Print only the result.
+Print only the result. Do not return it.
 
 ## Examples
 
@@ -38,7 +40,6 @@ Output:
 ```text
 Hello, Ada
 ```
-
 ### Example 2
 
 Input:
@@ -66,13 +67,15 @@ Hello, Noa
 
 ## Steps
 
-1. Read the task.
-2. Name the input.
-3. Name the output.
-4. Write the steps in words before you write code.
-5. Write the code inside `main`.
-6. Run the examples.
-7. Check the edge cases.
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution in your own words.
 
 ## Hints
 
@@ -96,5 +99,7 @@ From the repository root:
 ```bash
 pytest practices/lesson-01/02-read-and-print-a-name
 ```
+
+A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../curriculum/modules/py.l01-variables-io/study-guide.md).

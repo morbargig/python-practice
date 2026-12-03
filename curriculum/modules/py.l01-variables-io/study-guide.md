@@ -14,18 +14,31 @@ You will learn to:
 - Add, subtract, multiply, and divide.
 - Split one amount into groups with `//` and `%`.
 - Name the input and the output before you write code.
+- Trace an algorithm by hand.
 
-## Seven steps for every problem
+## Nine steps for every problem
 
 1. Read the problem.
-2. Name the input.
-3. Name the output.
-4. Write the steps in words.
-5. Write the code.
-6. Test the examples.
-7. Check the edge cases.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution in your own words.
 
 An edge case is a limit the problem still allows. Zero is a common edge case. A negative number is an edge case only when the problem allows it.
+
+## Words that stay different
+
+Use the [glossary](../../glossary.md).
+
+- `print` writes a line. `return` gives a value back from a function. This lesson prints. It does not return.
+- A value is the number or the text. An index is a position number. This lesson does not use an index.
+- Input is what the program reads. Output is what the program prints.
+- Greater than does not include equal. Greater than or equal to does include equal.
+- The original data is what you start with. New data is what you build.
 
 ## A variable
 
@@ -40,6 +53,14 @@ age = 17
 ```python
 print(age + 1)
 ```
+
+The screen shows `18`.
+
+Watch the same steps in [Python Tutor](https://pythontutor.com/render.html#code=age%20%3D%2017%0Aprint%28age%20%2B%201%29%0A&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false).
+
+Python Tutor shows one line at a time. It is useful for variables, conditions, loops, functions, lists, nested loops, and recursion. This lesson uses it for variables and arithmetic only.
+
+[VisuAlgo](https://visualgo.net/en) shows searching, sorting, and data structures. This lesson does not use it. Later lessons will.
 
 ## Three types
 
@@ -85,9 +106,13 @@ Each value in these exercises is on its own line. Two numbers need two calls to 
 `input()` always gives a string. The string `"8"` is not the integer `8`.
 
 ```python
-"8" + "3"    # the string 83
-int("8") + int("3")    # the integer 11
+print("8" + "3")
+print(int("8") + int("3"))
 ```
+
+The first line prints `83`. The second line prints `11`.
+
+Watch both lines in [Python Tutor](https://pythontutor.com/render.html#code=print%28%228%22%20%2B%20%223%22%29%0Aprint%28int%28%228%22%29%20%2B%20int%28%223%22%29%29%0A&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false).
 
 `int()` turns a string into an integer. Use it when the problem asks for a number.
 
@@ -96,7 +121,7 @@ int("8") + int("3")    # the integer 11
 | Sign | Meaning | Example | Result |
 | --- | --- | --- | --- |
 | `+` | add | `8 + 3` | `11` |
-| `-` | subtract | `50 - 24` | `26` |
+| `-` | subtract | `10 - 3` | `7` |
 | `*` | multiply | `4 * 6` | `24` |
 | `/` | divide | `7 / 2` | `3.5` |
 | `//` | how many whole groups | `7 // 2` | `3` |
@@ -104,29 +129,51 @@ int("8") + int("3")    # the integer 11
 
 `/` gives a float. `//` and `%` give integers when both numbers are integers.
 
+`/` is not the same as `//`. Greater than is not the same as greater than or equal to. This lesson uses greater than or equal to only for the coin rule: the payment is greater than or equal to the price.
+
+Watch the three division lines in [Python Tutor](https://pythontutor.com/render.html#code=print%287%20%2F%202%29%0Aprint%287%20%2F%2F%202%29%0Aprint%287%20%25%202%29%0A&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false).
+
 ### Hours, minutes, and seconds
 
 One minute is 60 seconds. One hour is 3600 seconds.
 
 Worked example: 4000 seconds.
 
-1. How many whole hours? `4000 // 3600` is `1`.
-2. What is left? `4000 % 3600` is `400`.
-3. How many whole minutes in 400? `400 // 60` is `6`.
-4. What is left? `400 % 60` is `40`.
+```text
+4000 seconds
 
-The output is `1 6 40`.
+hours   = 4000 // 3600 = 1
+left    = 4000 %  3600 = 400
+minutes =  400 //   60 = 6
+seconds =  400 %    60 = 40
+
+Output: 1 6 40
+```
+
+Start the minutes from the leftover, not from 4000. Minutes and seconds stay from 0 to 59 because the leftover is smaller than the group size.
 
 ### Coins of 10, 5, and 1
 
 Worked example: the price is 37 and the payment is 80.
 
-1. Change is `80 - 37`, so change is `43`.
-2. Coins of 10: `43 // 10` is `4`. Left: `43 % 10` is `3`.
-3. Coins of 5: `3 // 5` is `0`. Left: `3 % 5` is `3`.
-4. Coins of 1: `3`.
+```text
+price = 37
+payment = 80
+change = 80 - 37 = 43
+
+coins of 10:  43 // 10 = 4     left = 43 % 10 = 3
+coins of 5:    3 //  5 = 0     left =  3 %  5 = 3
+coins of 1: 3
+
+Output:
+4
+0
+3
+```
 
 Use the largest coin first. Then the next coin. This uses no loop.
+
+The original numbers stay 37 and 80. The change and the coin counts are new values.
 
 ## An average
 
@@ -139,16 +186,38 @@ print(f"{average:.2f}")
 
 The output is `5.00`. Two digits after the decimal point means `5.00`, not `5`.
 
+`7 / 2` prints `3.5`. That line does not ask for two digits. Use the `.2f` form only when the task asks for two digits.
+
 ## Where you write the program
 
-Each exercise has `exercise.py`. Write inside `main`. The last two lines run `main` when you start the file.
+Each coding exercise has `exercise.py`. Write inside `main`. The last two lines run `main` when you start the file.
 
 ```bash
 python exercise.py
 ```
 
+## Activity types
+
+The lesson uses seven kinds of work. Do them in the order on the [practice page](../../../practices/lesson-01/README.md).
+
+| Activity | What you do |
+| --- | --- |
+| Write code | Write the whole program inside `main`. |
+| Predict the output | Read a short program. Print what it would print. |
+| Trace table | Print each name and each value. |
+| Find and fix a bug | Read `buggy.py`. Write the fixed program. |
+| Complete the code | The input is already read. Write the missing lines. |
+| Explain the algorithm | Write a few sentences in `answer.md`. |
+| Combined challenge | Use two earlier ideas in one program. |
+
+## What this lesson does not use
+
+Loops, lists, conditions, and returning a value are later lessons. Coin counts use `//` and `%` only.
+
+A row, a column, and an adjacent cell are defined in the glossary for later lessons. This lesson does not use them.
+
 ## Practice
 
-The ten exercises are in [the lesson 01 practice list](../../../practices/lesson-01/README.md). Finish them in order.
+The exercises are in [the lesson 01 practice list](../../../practices/lesson-01/README.md).
 
-The same examples, with output, are in [examples.py](examples.py).
+The same worked examples, with output, are in [examples.py](examples.py). Those numbers are not the exercise tests.

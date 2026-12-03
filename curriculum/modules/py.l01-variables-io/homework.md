@@ -1,6 +1,6 @@
 # Lesson 01 homework
 
-Do this after the ten exercises. Write the seven steps in words before you write code.
+Do this after the study order. Use the nine steps before you write code.
 
 This homework is not graded by pytest. Keep it in a new file, or write the number answers on paper.
 
@@ -34,11 +34,13 @@ A film is 135 minutes long. How many seconds is that?
 
 Write the operation. Then write the number.
 
-## Task 5 — 5000 seconds, on paper
+## Task 5 — 8125 seconds, on paper
 
-5000 seconds is how many hours, minutes, and seconds?
+8125 seconds is how many hours, minutes, and seconds?
 
 Write the `//` and `%` steps. The minutes and the seconds must be from 0 to 59.
+
+This is not the 4000 second example and not the 5000 second trace.
 
 ## Task 6 — Three scores
 
@@ -46,7 +48,7 @@ The scores are 70, 80, and 90. Print the average with two digits after the decim
 
 ## Task 7 — Coins, on paper
 
-The price is 46. The payment is 100.
+The price is 19. The payment is 50.
 
 How many coins of 10, of 5, and of 1 make the change?
 

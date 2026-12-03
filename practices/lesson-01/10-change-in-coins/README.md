@@ -3,9 +3,11 @@
 | | |
 | --- | --- |
 | Exercise ID | `py.l01.e10` |
+| Activity | Write code |
 | Difficulty | Challenge |
+| Exam readiness | Not an official exam. Use: Lesson check. |
 | Learning objective | Subtract, then split the change into coins of 10, 5, and 1. |
-| Prerequisites | py.l01.e07 |
+| Prerequisites | py.l01.e07 and py.l01.t03 |
 
 ## Task
 
@@ -21,7 +23,7 @@ Call `input()` with no message inside the parentheses.
 
 Print three lines. Line 1 is the number of coins of 10. Line 2 is the number of coins of 5. Line 3 is the number of coins of 1.
 
-Print only the result.
+Print only the result. Do not return it.
 
 ## Examples
 
@@ -41,7 +43,6 @@ Output:
 1
 1
 ```
-
 ### Example 2
 
 Input:
@@ -74,19 +75,22 @@ Output:
 
 ## Steps
 
-1. Read the task.
-2. Name the input.
-3. Name the output.
-4. Write the steps in words before you write code.
-5. Write the code inside `main`.
-6. Run the examples.
-7. Check the edge cases.
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution in your own words.
 
 ## Hints
 
 - Find the change first.
 - The same // and % steps from the seconds exercise work here.
 - The group sizes are 10 and then 5, not 3600 and 60.
+- A worked diagram is in the study guide.
 
 ## Starter
 
@@ -105,5 +109,7 @@ From the repository root:
 ```bash
 pytest practices/lesson-01/10-change-in-coins
 ```
+
+A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../curriculum/modules/py.l01-variables-io/study-guide.md).
