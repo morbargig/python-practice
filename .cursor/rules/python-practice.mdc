@@ -1,0 +1,42 @@
+---
+description: Conventions for the python-practice course. Lesson order, simple English, and no public solutions.
+alwaysApply: true
+---
+
+# python-practice
+
+The canonical ids and lesson order live in `curriculum/metadata/curriculum.json`.
+The source exercise map lives in `curriculum/metadata/source-map.json`.
+If a prose file and the metadata disagree on an id or a title, follow the metadata.
+
+## Scope
+
+- Implement only the lesson the instructor named.
+- Do not start the next lesson until the instructor approves the current one.
+- Do not publish instructor solutions, answer keys, or hidden exam tests in this repository.
+
+## Student language
+
+- Use simple English and short sentences.
+- Use the same term every time. The pairs in `curriculum/glossary.md` are the lock.
+- Print and return are different. Lesson 01 programs print. They do not return a result.
+- A value is not an index. An element is not a position.
+- Greater than is not greater than or equal to.
+- Consecutive is not the same as non-consecutive.
+- Changing the original list is not the same as creating a new list.
+
+## Exercises
+
+- Keep the original PDF requirements when a source exercise is implemented.
+- Do not mark a source id as implemented until that exercise exists.
+- Lesson 01 starters stay unfinished: `raise NotImplementedError` inside `main()`.
+- A student writes the program inside `main()` and prints the result.
+- Do not add a library for a lesson that teaches the steps by hand.
+- Do not add a loop, a list, or a later-lesson tool to a Lesson 01 exercise.
+
+## Tests and CI
+
+- Public tests check printed output.
+- `python scripts/validate_repo.py` must pass while starters are unfinished.
+- GitHub validation does not grade student answers.
+- Students run `pytest` on one exercise folder or on `practices/lesson-01`.

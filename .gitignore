@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Local scratch from before this course. It is not a lesson.
+/test.py

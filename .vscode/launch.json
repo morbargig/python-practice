@@ -1,0 +1,31 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Current File",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "cwd": "${fileDirname}",
+      "justMyCode": true
+    },
+    {
+      "name": "Python: Choose File",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/${input:pythonFile}",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    }
+  ],
+  "inputs": [
+    {
+      "id": "pythonFile",
+      "type": "promptString",
+      "description": "Python file to run (relative to workspace)",
+      "default": "curriculum/modules/py.l01-variables-io/examples.py"
+    }
+  ]
+}

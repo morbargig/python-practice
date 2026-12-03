@@ -1,0 +1,410 @@
+{
+  "courseId": "python-practice",
+  "language": "en",
+  "lesson01PrintsResult": true,
+  "lessons": [
+    {
+      "id": "py.l01",
+      "number": 1,
+      "title": "Variables, Input and Output",
+      "status": "implemented",
+      "prerequisites": [],
+      "objectives": [
+        "Use a variable.",
+        "Use an integer, a float, and a string.",
+        "Read with input() and print with print().",
+        "Convert a numeric string with int().",
+        "Use addition, subtraction, multiplication, division, integer division, and remainder.",
+        "Name the input and the output before writing code."
+      ],
+      "exercises": [
+        {
+          "id": "py.l01.e01",
+          "title": "Print a Message",
+          "difficulty": "Beginner",
+          "path": "practices/lesson-01/01-print-a-message",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.e02",
+          "title": "Read and Print a Name",
+          "difficulty": "Beginner",
+          "path": "practices/lesson-01/02-read-and-print-a-name",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.e03",
+          "title": "Add Two Numbers",
+          "difficulty": "Easy",
+          "path": "practices/lesson-01/03-add-two-numbers",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.e04",
+          "title": "Calculate Age Next Year",
+          "difficulty": "Easy",
+          "path": "practices/lesson-01/04-age-next-year",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.e05",
+          "title": "Calculate Rectangle Area",
+          "difficulty": "Intermediate",
+          "path": "practices/lesson-01/05-rectangle-area",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.e06",
+          "title": "Convert Minutes to Seconds",
+          "difficulty": "Intermediate",
+          "path": "practices/lesson-01/06-minutes-to-seconds",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.e07",
+          "title": "Convert Seconds to Hours, Minutes and Seconds",
+          "difficulty": "Exam Level",
+          "path": "practices/lesson-01/07-seconds-to-hours",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.e08",
+          "title": "Calculate a Shopping Bill",
+          "difficulty": "Exam Level",
+          "path": "practices/lesson-01/08-shopping-bill",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.e09",
+          "title": "Calculate an Average",
+          "difficulty": "Challenge",
+          "path": "practices/lesson-01/09-calculate-an-average",
+          "sourceId": null
+        },
+        {
+          "id": "py.l01.e10",
+          "title": "Calculate Change Using Coins",
+          "difficulty": "Challenge",
+          "path": "practices/lesson-01/10-change-in-coins",
+          "sourceId": null
+        }
+      ]
+    },
+    {
+      "id": "py.l02",
+      "number": 2,
+      "title": "Arithmetic and Operators",
+      "status": "planned",
+      "prerequisites": [
+        "py.l01"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l03",
+      "number": 3,
+      "title": "Conditions",
+      "status": "planned",
+      "prerequisites": [
+        "py.l02"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l04",
+      "number": 4,
+      "title": "For Loops",
+      "status": "planned",
+      "prerequisites": [
+        "py.l03"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l05",
+      "number": 5,
+      "title": "While Loops",
+      "status": "planned",
+      "prerequisites": [
+        "py.l04"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l06",
+      "number": 6,
+      "title": "Nested Loops",
+      "status": "planned",
+      "prerequisites": [
+        "py.l04"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l07",
+      "number": 7,
+      "title": "Functions",
+      "status": "planned",
+      "prerequisites": [
+        "py.l01",
+        "py.l02",
+        "py.l03",
+        "py.l04",
+        "py.l05",
+        "py.l06"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l08",
+      "number": 8,
+      "title": "Number and Digit Algorithms",
+      "status": "planned",
+      "prerequisites": [
+        "py.l07"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l09",
+      "number": 9,
+      "title": "Mathematical Algorithms",
+      "status": "planned",
+      "prerequisites": [
+        "py.l04",
+        "py.l07"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l10",
+      "number": 10,
+      "title": "Counters and Accumulators",
+      "status": "planned",
+      "prerequisites": [
+        "py.l04",
+        "py.l05",
+        "py.l07"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l11",
+      "number": 11,
+      "title": "Strings",
+      "status": "planned",
+      "prerequisites": [
+        "py.l08"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l12",
+      "number": 12,
+      "title": "List Fundamentals",
+      "status": "planned",
+      "prerequisites": [
+        "py.l07",
+        "py.l10"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l13",
+      "number": 13,
+      "title": "List Traversal and Neighbors",
+      "status": "planned",
+      "prerequisites": [
+        "py.l12"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l14",
+      "number": 14,
+      "title": "Searching Algorithms",
+      "status": "planned",
+      "prerequisites": [
+        "py.l12",
+        "py.l13"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l15",
+      "number": 15,
+      "title": "Sorting Algorithms",
+      "status": "planned",
+      "prerequisites": [
+        "py.l13",
+        "py.l14"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l16",
+      "number": 16,
+      "title": "Advanced List Manipulation",
+      "status": "planned",
+      "prerequisites": [
+        "py.l12",
+        "py.l13",
+        "py.l14",
+        "py.l15"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l17",
+      "number": 17,
+      "title": "Sequences and Subarrays",
+      "status": "planned",
+      "prerequisites": [
+        "py.l13"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l18",
+      "number": 18,
+      "title": "Time and Space Complexity",
+      "status": "planned",
+      "prerequisites": [
+        "py.l06",
+        "py.l16"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l19",
+      "number": 19,
+      "title": "Two Pointers",
+      "status": "planned",
+      "prerequisites": [
+        "py.l13",
+        "py.l18"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l20",
+      "number": 20,
+      "title": "Sliding Window",
+      "status": "planned",
+      "prerequisites": [
+        "py.l17",
+        "py.l18"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l21",
+      "number": 21,
+      "title": "Prefix and Suffix Algorithms",
+      "status": "planned",
+      "prerequisites": [
+        "py.l12",
+        "py.l18"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l22",
+      "number": 22,
+      "title": "Matrix Fundamentals",
+      "status": "planned",
+      "prerequisites": [
+        "py.l06",
+        "py.l12"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l23",
+      "number": 23,
+      "title": "Advanced Matrix Algorithms",
+      "status": "planned",
+      "prerequisites": [
+        "py.l22"
+      ],
+      "objectives": [],
+      "exercises": []
+    },
+    {
+      "id": "py.l24",
+      "number": 24,
+      "title": "Grid Traversal",
+      "status": "planned",
+      "prerequisites": [
+        "py.l14",
+        "py.l20",
+        "py.l22"
+      ],
+      "objectives": [],
+      "exercises": []
+    }
+  ],
+  "expertTrack": [
+    {
+      "id": "py.x01",
+      "title": "Dictionaries",
+      "status": "planned"
+    },
+    {
+      "id": "py.x02",
+      "title": "Sets",
+      "status": "planned"
+    },
+    {
+      "id": "py.x03",
+      "title": "Recursion",
+      "status": "planned"
+    },
+    {
+      "id": "py.x04",
+      "title": "Stacks",
+      "status": "planned"
+    },
+    {
+      "id": "py.x05",
+      "title": "Queues",
+      "status": "planned"
+    },
+    {
+      "id": "py.x06",
+      "title": "Backtracking",
+      "status": "planned"
+    },
+    {
+      "id": "py.x07",
+      "title": "Dynamic Programming",
+      "status": "planned"
+    },
+    {
+      "id": "py.x08",
+      "title": "Graphs",
+      "status": "planned"
+    }
+  ]
+}
