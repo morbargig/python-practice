@@ -25,7 +25,7 @@
       "id": "pythonFile",
       "type": "promptString",
       "description": "Python file to run (relative to workspace)",
-      "default": "modules/01-python-basics/examples.py"
+      "default": "practices/01-python-basics/examples.py"
     }
   ]
 }

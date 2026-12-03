@@ -105,4 +105,4 @@ pytest challenges/27-combined-greeting-and-age
 
 A test failure shows the input, the expected output, and the output your program printed.
 
-The study guide is [study-guide.md](../../modules/01-python-basics/study-guide.md).
+The study guide is [study-guide.md](../../practices/01-python-basics/study-guide.md).

@@ -22,7 +22,7 @@ Every subject uses these steps:
 
 | Template | Use |
 | --- | --- |
-| [lesson-readme.md](lesson-readme.md) | `modules/<module>/<subject>/README.md` |
+| [lesson-readme.md](lesson-readme.md) | `practices/<module>/<subject>/README.md` |
 | [study-guide.md](study-guide.md) | The student study guide |
 | [specification.md](specification.md) | The instructor specification |
 | [exercise-write-code.md](exercise-write-code.md) | Write a program |

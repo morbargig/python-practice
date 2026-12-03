@@ -14,8 +14,8 @@ Python Basics is the published module. It keeps the Lesson 01 activities. Later 
 | [Paths](paths/README.md) | Exam, professional, and expert order |
 | [Progress](PROGRESS.md) | Checklist |
 | [Glossary](curriculum/glossary.md) | English and Hebrew terms |
-| [Python Basics](modules/01-python-basics/README.md) | The published subjects |
-| [Modules](modules/README.md) | All 14 modules |
+| [Python Basics](practices/01-python-basics/README.md) | The published subjects |
+| [Practices](practices/README.md) | All 14 modules |
 | [Challenges](challenges/README.md) | Combined tasks |
 | [Templates](curriculum/templates/README.md) | The pattern for a later subject |
 | [Notebook](labs/README.md) | Google Colab |
@@ -26,9 +26,9 @@ Students who can open a folder and run a Python file. Python Basics uses variabl
 
 ## How a practice works
 
-1. Open [Python Basics](modules/01-python-basics/README.md).
+1. Open [Python Basics](practices/01-python-basics/README.md).
 2. Read the subject page.
-3. Open the next exercise, starting at [Print a Message](modules/01-python-basics/input-and-output/exercises/01-print-a-message/README.md).
+3. Open the next exercise, starting at [Print a Message](practices/01-python-basics/input-and-output/exercises/01-print-a-message/README.md).
 4. Write the program inside `main` in `exercise.py`.
 5. Print the result. Do not return it.
 6. Run the test for that exercise.
@@ -53,13 +53,13 @@ Windows commands, Git, and GitHub steps are in [Getting started](docs/getting-st
 One exercise:
 
 ```bash
-pytest modules/01-python-basics/input-and-output/exercises/01-print-a-message
+pytest practices/01-python-basics/input-and-output/exercises/01-print-a-message
 ```
 
 All published Python Basics tests:
 
 ```bash
-pytest modules/01-python-basics challenges
+pytest practices/01-python-basics challenges
 ```
 
 A failing test means that exercise is not finished, or the printed lines do not match. The message shows the input, the expected lines, and the printed lines. The unfinished starter fails until you write the program. A passing test checks those printed lines. It does not prove speed, and it does not prove that every restriction was followed.
@@ -72,12 +72,12 @@ A failing test means that exercise is not finished, or the printed lines do not 
 
 The old Lesson 01 pages still open, and they point here. An old exercise folder URL is not kept as a folder. The map is on the [old practice page](practices/lesson-01/README.md).
 
-A student fork does not update itself. A Google Classroom assignment that already quotes an old path does not update itself. The old Colab URL opens a pointer notebook. The working notebook is `modules/01-python-basics/notebook.ipynb`.
+A student fork does not update itself. A Google Classroom assignment that already quotes an old path does not update itself. The old Colab URL opens a pointer notebook. The working notebook is `practices/01-python-basics/notebook.ipynb`.
 
 ## Repository structure
 
 ```text
-modules/        Subjects and their exercises
+practices/      Subjects and their exercises
 paths/          Exam, professional, and expert order
 curriculum/     Metadata, glossary, templates
 docs/           Getting started

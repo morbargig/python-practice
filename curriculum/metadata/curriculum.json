@@ -30,98 +30,98 @@
       "slug": "01-python-basics",
       "title": "Python Basics",
       "status": "implemented",
-      "path": "modules/01-python-basics"
+      "path": "practices/01-python-basics"
     },
     {
       "id": "py.m02",
       "slug": "02-control-flow",
       "title": "Control Flow",
       "status": "planned",
-      "path": "modules/02-control-flow"
+      "path": "practices/02-control-flow"
     },
     {
       "id": "py.m03",
       "slug": "03-functions",
       "title": "Functions",
       "status": "planned",
-      "path": "modules/03-functions"
+      "path": "practices/03-functions"
     },
     {
       "id": "py.m04",
       "slug": "04-data-structures",
       "title": "Data Structures",
       "status": "planned",
-      "path": "modules/04-data-structures"
+      "path": "practices/04-data-structures"
     },
     {
       "id": "py.m05",
       "slug": "05-algorithmic-thinking",
       "title": "Algorithmic Thinking",
       "status": "planned",
-      "path": "modules/05-algorithmic-thinking"
+      "path": "practices/05-algorithmic-thinking"
     },
     {
       "id": "py.m06",
       "slug": "06-list-algorithms",
       "title": "List Algorithms",
       "status": "planned",
-      "path": "modules/06-list-algorithms"
+      "path": "practices/06-list-algorithms"
     },
     {
       "id": "py.m07",
       "slug": "07-advanced-algorithms",
       "title": "Advanced Algorithms",
       "status": "planned",
-      "path": "modules/07-advanced-algorithms"
+      "path": "practices/07-advanced-algorithms"
     },
     {
       "id": "py.m08",
       "slug": "08-matrices",
       "title": "Matrices",
       "status": "planned",
-      "path": "modules/08-matrices"
+      "path": "practices/08-matrices"
     },
     {
       "id": "py.m09",
       "slug": "09-grid-algorithms",
       "title": "Grid Algorithms",
       "status": "planned",
-      "path": "modules/09-grid-algorithms"
+      "path": "practices/09-grid-algorithms"
     },
     {
       "id": "py.m10",
       "slug": "10-object-oriented-programming",
       "title": "Object-Oriented Programming",
       "status": "planned",
-      "path": "modules/10-object-oriented-programming"
+      "path": "practices/10-object-oriented-programming"
     },
     {
       "id": "py.m11",
       "slug": "11-advanced-python",
       "title": "Advanced Python",
       "status": "planned",
-      "path": "modules/11-advanced-python"
+      "path": "practices/11-advanced-python"
     },
     {
       "id": "py.m12",
       "slug": "12-practical-python",
       "title": "Practical Python",
       "status": "planned",
-      "path": "modules/12-practical-python"
+      "path": "practices/12-practical-python"
     },
     {
       "id": "py.m13",
       "slug": "13-professional-python",
       "title": "Professional Python",
       "status": "planned",
-      "path": "modules/13-professional-python"
+      "path": "practices/13-professional-python"
     },
     {
       "id": "py.m14",
       "slug": "14-expert-algorithms",
       "title": "Expert Algorithms",
       "status": "planned",
-      "path": "modules/14-expert-algorithms"
+      "path": "practices/14-expert-algorithms"
     }
   ],
   "subjects": [
@@ -145,7 +145,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/01-python-basics/variables",
+      "path": "practices/01-python-basics/variables",
       "exercises": [
         {
           "id": "py.l01.e04",
@@ -153,7 +153,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/variables/exercises/04-age-next-year",
+          "path": "practices/01-python-basics/variables/exercises/04-age-next-year",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -165,7 +165,7 @@
           "activityType": "trace-table",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/variables/exercises/16-trace-next-year",
+          "path": "practices/01-python-basics/variables/exercises/16-trace-next-year",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -177,7 +177,7 @@
           "activityType": "predict-output",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/variables/exercises/05-predict-a-new-value",
+          "path": "practices/01-python-basics/variables/exercises/05-predict-a-new-value",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -189,7 +189,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/variables/exercises/06-update-a-stored-number",
+          "path": "practices/01-python-basics/variables/exercises/06-update-a-stored-number",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -201,7 +201,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/variables/exercises/07-keep-two-values",
+          "path": "practices/01-python-basics/variables/exercises/07-keep-two-values",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -213,7 +213,7 @@
           "activityType": "trace-table",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/variables/exercises/08-trace-an-update",
+          "path": "practices/01-python-basics/variables/exercises/08-trace-an-update",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -225,7 +225,7 @@
           "activityType": "explain",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/variables/exercises/09-explain-a-clear-name",
+          "path": "practices/01-python-basics/variables/exercises/09-explain-a-clear-name",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -254,7 +254,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/01-python-basics/data-types",
+      "path": "practices/01-python-basics/data-types",
       "exercises": [
         {
           "id": "py.m01.dt.e01",
@@ -262,7 +262,7 @@
           "activityType": "write-code",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/data-types/exercises/01-print-four-types",
+          "path": "practices/01-python-basics/data-types/exercises/01-print-four-types",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -274,7 +274,7 @@
           "activityType": "predict-output",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/data-types/exercises/02-predict-value-and-text",
+          "path": "practices/01-python-basics/data-types/exercises/02-predict-value-and-text",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -286,7 +286,7 @@
           "activityType": "trace-table",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/data-types/exercises/03-trace-four-names",
+          "path": "practices/01-python-basics/data-types/exercises/03-trace-four-names",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -298,7 +298,7 @@
           "activityType": "debug",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/data-types/exercises/04-fix-a-quoted-number",
+          "path": "practices/01-python-basics/data-types/exercises/04-fix-a-quoted-number",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -329,7 +329,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/01-python-basics/input-and-output",
+      "path": "practices/01-python-basics/input-and-output",
       "exercises": [
         {
           "id": "py.l01.e01",
@@ -337,7 +337,7 @@
           "activityType": "write-code",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/input-and-output/exercises/01-print-a-message",
+          "path": "practices/01-python-basics/input-and-output/exercises/01-print-a-message",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -349,7 +349,7 @@
           "activityType": "write-code",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/input-and-output/exercises/02-read-and-print-a-name",
+          "path": "practices/01-python-basics/input-and-output/exercises/02-read-and-print-a-name",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -361,7 +361,7 @@
           "activityType": "predict-output",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/input-and-output/exercises/11-predict-two-lines",
+          "path": "practices/01-python-basics/input-and-output/exercises/11-predict-two-lines",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -373,7 +373,7 @@
           "activityType": "write-code",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/input-and-output/exercises/03-print-two-values",
+          "path": "practices/01-python-basics/input-and-output/exercises/03-print-two-values",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -385,7 +385,7 @@
           "activityType": "predict-output",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/input-and-output/exercises/04-predict-a-space",
+          "path": "practices/01-python-basics/input-and-output/exercises/04-predict-a-space",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -397,7 +397,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/input-and-output/exercises/05-read-two-lines",
+          "path": "practices/01-python-basics/input-and-output/exercises/05-read-two-lines",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -409,7 +409,7 @@
           "activityType": "debug",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/input-and-output/exercises/06-fix-an-input-prompt",
+          "path": "practices/01-python-basics/input-and-output/exercises/06-fix-an-input-prompt",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -440,7 +440,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/01-python-basics/type-conversion",
+      "path": "practices/01-python-basics/type-conversion",
       "exercises": [
         {
           "id": "py.l01.p02",
@@ -448,7 +448,7 @@
           "activityType": "predict-output",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/type-conversion/exercises/12-predict-text-and-number",
+          "path": "practices/01-python-basics/type-conversion/exercises/12-predict-text-and-number",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -460,7 +460,7 @@
           "activityType": "debug",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/type-conversion/exercises/19-debug-joined-text",
+          "path": "practices/01-python-basics/type-conversion/exercises/19-debug-joined-text",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -472,7 +472,7 @@
           "activityType": "explain",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/type-conversion/exercises/25-explain-text-and-number",
+          "path": "practices/01-python-basics/type-conversion/exercises/25-explain-text-and-number",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -484,7 +484,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/type-conversion/exercises/04-read-a-decimal",
+          "path": "practices/01-python-basics/type-conversion/exercises/04-read-a-decimal",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -496,7 +496,7 @@
           "activityType": "predict-output",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/type-conversion/exercises/05-predict-str-and-int",
+          "path": "practices/01-python-basics/type-conversion/exercises/05-predict-str-and-int",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -508,7 +508,7 @@
           "activityType": "debug",
           "difficulty": "Intermediate",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/type-conversion/exercises/06-fix-a-decimal",
+          "path": "practices/01-python-basics/type-conversion/exercises/06-fix-a-decimal",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -520,7 +520,7 @@
           "activityType": "complete-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/type-conversion/exercises/07-complete-text-from-a-number",
+          "path": "practices/01-python-basics/type-conversion/exercises/07-complete-text-from-a-number",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -550,7 +550,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/01-python-basics/arithmetic",
+      "path": "practices/01-python-basics/arithmetic",
       "exercises": [
         {
           "id": "py.l01.e03",
@@ -558,7 +558,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/arithmetic/exercises/03-add-two-numbers",
+          "path": "practices/01-python-basics/arithmetic/exercises/03-add-two-numbers",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -570,7 +570,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/arithmetic/exercises/05-rectangle-area",
+          "path": "practices/01-python-basics/arithmetic/exercises/05-rectangle-area",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -582,7 +582,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/arithmetic/exercises/06-minutes-to-seconds",
+          "path": "practices/01-python-basics/arithmetic/exercises/06-minutes-to-seconds",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -594,7 +594,7 @@
           "activityType": "write-code",
           "difficulty": "Intermediate",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/arithmetic/exercises/08-shopping-bill",
+          "path": "practices/01-python-basics/arithmetic/exercises/08-shopping-bill",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -606,7 +606,7 @@
           "activityType": "write-code",
           "difficulty": "Intermediate",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/arithmetic/exercises/09-calculate-an-average",
+          "path": "practices/01-python-basics/arithmetic/exercises/09-calculate-an-average",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -618,7 +618,7 @@
           "activityType": "debug",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/arithmetic/exercises/20-debug-item-cost",
+          "path": "practices/01-python-basics/arithmetic/exercises/20-debug-item-cost",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -630,7 +630,7 @@
           "activityType": "complete-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/arithmetic/exercises/22-complete-difference",
+          "path": "practices/01-python-basics/arithmetic/exercises/22-complete-difference",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -642,7 +642,7 @@
           "activityType": "complete-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/arithmetic/exercises/23-complete-one-item",
+          "path": "practices/01-python-basics/arithmetic/exercises/23-complete-one-item",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -654,7 +654,7 @@
           "activityType": "predict-output",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/arithmetic/exercises/11-predict-precedence",
+          "path": "practices/01-python-basics/arithmetic/exercises/11-predict-precedence",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -666,7 +666,7 @@
           "activityType": "write-code",
           "difficulty": "Intermediate",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/arithmetic/exercises/12-add-then-multiply",
+          "path": "practices/01-python-basics/arithmetic/exercises/12-add-then-multiply",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -678,7 +678,7 @@
           "activityType": "trace-table",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/arithmetic/exercises/13-trace-a-two-step-cost",
+          "path": "practices/01-python-basics/arithmetic/exercises/13-trace-a-two-step-cost",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -708,7 +708,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/01-python-basics/integer-division",
+      "path": "practices/01-python-basics/integer-division",
       "exercises": [
         {
           "id": "py.l01.e07",
@@ -716,7 +716,7 @@
           "activityType": "write-code",
           "difficulty": "Advanced",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/07-seconds-to-hours",
+          "path": "practices/01-python-basics/integer-division/exercises/07-seconds-to-hours",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -728,7 +728,7 @@
           "activityType": "write-code",
           "difficulty": "Challenge",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/10-change-in-coins",
+          "path": "practices/01-python-basics/integer-division/exercises/10-change-in-coins",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -740,7 +740,7 @@
           "activityType": "predict-output",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/integer-division/exercises/13-predict-three-divisions",
+          "path": "practices/01-python-basics/integer-division/exercises/13-predict-three-divisions",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -752,7 +752,7 @@
           "activityType": "predict-output",
           "difficulty": "Advanced",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/14-predict-125-seconds",
+          "path": "practices/01-python-basics/integer-division/exercises/14-predict-125-seconds",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -764,7 +764,7 @@
           "activityType": "predict-output",
           "difficulty": "Advanced",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/15-predict-change",
+          "path": "practices/01-python-basics/integer-division/exercises/15-predict-change",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -776,7 +776,7 @@
           "activityType": "trace-table",
           "difficulty": "Advanced",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/17-trace-5000-seconds",
+          "path": "practices/01-python-basics/integer-division/exercises/17-trace-5000-seconds",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -788,7 +788,7 @@
           "activityType": "trace-table",
           "difficulty": "Challenge",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/18-trace-change",
+          "path": "practices/01-python-basics/integer-division/exercises/18-trace-change",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -800,7 +800,7 @@
           "activityType": "debug",
           "difficulty": "Advanced",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/21-debug-hours",
+          "path": "practices/01-python-basics/integer-division/exercises/21-debug-hours",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -812,7 +812,7 @@
           "activityType": "complete-code",
           "difficulty": "Intermediate",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/24-complete-groups",
+          "path": "practices/01-python-basics/integer-division/exercises/24-complete-groups",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -824,7 +824,7 @@
           "activityType": "explain",
           "difficulty": "Advanced",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/26-explain-largest-coin",
+          "path": "practices/01-python-basics/integer-division/exercises/26-explain-largest-coin",
           "sourceId": null,
           "legacyLessonId": "py.l01",
           "resultStyle": "print",
@@ -836,7 +836,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/integer-division/exercises/16-print-the-last-digit",
+          "path": "practices/01-python-basics/integer-division/exercises/16-print-the-last-digit",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -848,7 +848,7 @@
           "activityType": "predict-output",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "modules/01-python-basics/integer-division/exercises/17-predict-two-digits",
+          "path": "practices/01-python-basics/integer-division/exercises/17-predict-two-digits",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -860,7 +860,7 @@
           "activityType": "write-code",
           "difficulty": "Intermediate",
           "examReadiness": "lesson-check",
-          "path": "modules/01-python-basics/integer-division/exercises/18-split-tens-and-ones",
+          "path": "practices/01-python-basics/integer-division/exercises/18-split-tens-and-ones",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -888,7 +888,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/02-control-flow/comparisons",
+      "path": "practices/02-control-flow/comparisons",
       "exercises": []
     },
     {
@@ -911,7 +911,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/02-control-flow/conditions",
+      "path": "practices/02-control-flow/conditions",
       "exercises": []
     },
     {
@@ -934,7 +934,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/02-control-flow/for-loops",
+      "path": "practices/02-control-flow/for-loops",
       "exercises": []
     },
     {
@@ -957,7 +957,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/02-control-flow/while-loops",
+      "path": "practices/02-control-flow/while-loops",
       "exercises": []
     },
     {
@@ -980,7 +980,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/02-control-flow/nested-loops",
+      "path": "practices/02-control-flow/nested-loops",
       "exercises": []
     },
     {
@@ -1004,7 +1004,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/02-control-flow/basic-counters",
+      "path": "practices/02-control-flow/basic-counters",
       "exercises": []
     },
     {
@@ -1031,7 +1031,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/03-functions/defining-functions",
+      "path": "practices/03-functions/defining-functions",
       "exercises": []
     },
     {
@@ -1054,7 +1054,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/03-functions/parameters-and-return",
+      "path": "practices/03-functions/parameters-and-return",
       "exercises": []
     },
     {
@@ -1075,7 +1075,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/03-functions/default-arguments",
+      "path": "practices/03-functions/default-arguments",
       "exercises": []
     },
     {
@@ -1096,7 +1096,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/03-functions/keyword-arguments",
+      "path": "practices/03-functions/keyword-arguments",
       "exercises": []
     },
     {
@@ -1117,7 +1117,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/03-functions/variable-arguments",
+      "path": "practices/03-functions/variable-arguments",
       "exercises": []
     },
     {
@@ -1138,7 +1138,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/03-functions/variable-scope",
+      "path": "practices/03-functions/variable-scope",
       "exercises": []
     },
     {
@@ -1162,7 +1162,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/04-data-structures/strings",
+      "path": "practices/04-data-structures/strings",
       "exercises": []
     },
     {
@@ -1187,7 +1187,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/04-data-structures/lists",
+      "path": "practices/04-data-structures/lists",
       "exercises": []
     },
     {
@@ -1210,7 +1210,7 @@
         "professional-python": "required",
         "expert-algorithms": "optional"
       },
-      "path": "modules/04-data-structures/tuples",
+      "path": "practices/04-data-structures/tuples",
       "exercises": []
     },
     {
@@ -1233,7 +1233,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/04-data-structures/dictionaries",
+      "path": "practices/04-data-structures/dictionaries",
       "exercises": []
     },
     {
@@ -1256,7 +1256,7 @@
         "professional-python": "required",
         "expert-algorithms": "optional"
       },
-      "path": "modules/04-data-structures/sets",
+      "path": "practices/04-data-structures/sets",
       "exercises": []
     },
     {
@@ -1281,7 +1281,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/05-algorithmic-thinking/counting-algorithms",
+      "path": "practices/05-algorithmic-thinking/counting-algorithms",
       "exercises": []
     },
     {
@@ -1306,7 +1306,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/05-algorithmic-thinking/number-and-digit-algorithms",
+      "path": "practices/05-algorithmic-thinking/number-and-digit-algorithms",
       "exercises": []
     },
     {
@@ -1330,7 +1330,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/05-algorithmic-thinking/mathematical-algorithms",
+      "path": "practices/05-algorithmic-thinking/mathematical-algorithms",
       "exercises": []
     },
     {
@@ -1352,7 +1352,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/06-list-algorithms/traversal-and-neighbors",
+      "path": "practices/06-list-algorithms/traversal-and-neighbors",
       "exercises": []
     },
     {
@@ -1374,7 +1374,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/06-list-algorithms/searching",
+      "path": "practices/06-list-algorithms/searching",
       "exercises": []
     },
     {
@@ -1396,7 +1396,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/06-list-algorithms/sorting",
+      "path": "practices/06-list-algorithms/sorting",
       "exercises": []
     },
     {
@@ -1418,7 +1418,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/06-list-algorithms/sequences-and-subarrays",
+      "path": "practices/06-list-algorithms/sequences-and-subarrays",
       "exercises": []
     },
     {
@@ -1441,7 +1441,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/07-advanced-algorithms/list-manipulation",
+      "path": "practices/07-advanced-algorithms/list-manipulation",
       "exercises": []
     },
     {
@@ -1464,7 +1464,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/07-advanced-algorithms/complexity",
+      "path": "practices/07-advanced-algorithms/complexity",
       "exercises": []
     },
     {
@@ -1487,7 +1487,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/07-advanced-algorithms/two-pointers",
+      "path": "practices/07-advanced-algorithms/two-pointers",
       "exercises": []
     },
     {
@@ -1510,7 +1510,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/07-advanced-algorithms/sliding-window",
+      "path": "practices/07-advanced-algorithms/sliding-window",
       "exercises": []
     },
     {
@@ -1533,7 +1533,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/07-advanced-algorithms/prefix-and-suffix",
+      "path": "practices/07-advanced-algorithms/prefix-and-suffix",
       "exercises": []
     },
     {
@@ -1556,7 +1556,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/08-matrices/cells-rows-columns",
+      "path": "practices/08-matrices/cells-rows-columns",
       "exercises": []
     },
     {
@@ -1578,7 +1578,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/08-matrices/matrix-sums",
+      "path": "practices/08-matrices/matrix-sums",
       "exercises": []
     },
     {
@@ -1600,7 +1600,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/08-matrices/diagonals",
+      "path": "practices/08-matrices/diagonals",
       "exercises": []
     },
     {
@@ -1623,7 +1623,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/08-matrices/matrix-transforms",
+      "path": "practices/08-matrices/matrix-transforms",
       "exercises": []
     },
     {
@@ -1646,7 +1646,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/09-grid-algorithms/grid-search",
+      "path": "practices/09-grid-algorithms/grid-search",
       "exercises": []
     },
     {
@@ -1668,7 +1668,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/09-grid-algorithms/grid-neighbors",
+      "path": "practices/09-grid-algorithms/grid-neighbors",
       "exercises": []
     },
     {
@@ -1690,7 +1690,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/09-grid-algorithms/blocks-and-spiral",
+      "path": "practices/09-grid-algorithms/blocks-and-spiral",
       "exercises": []
     },
     {
@@ -1712,7 +1712,7 @@
         "algorithmic-exam": "required",
         "expert-algorithms": "required"
       },
-      "path": "modules/09-grid-algorithms/islands",
+      "path": "practices/09-grid-algorithms/islands",
       "exercises": []
     },
     {
@@ -1733,7 +1733,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/10-object-oriented-programming/classes-and-objects",
+      "path": "practices/10-object-oriented-programming/classes-and-objects",
       "exercises": []
     },
     {
@@ -1754,7 +1754,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/10-object-oriented-programming/methods",
+      "path": "practices/10-object-oriented-programming/methods",
       "exercises": []
     },
     {
@@ -1775,7 +1775,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/10-object-oriented-programming/inheritance",
+      "path": "practices/10-object-oriented-programming/inheritance",
       "exercises": []
     },
     {
@@ -1796,7 +1796,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/10-object-oriented-programming/special-methods",
+      "path": "practices/10-object-oriented-programming/special-methods",
       "exercises": []
     },
     {
@@ -1818,7 +1818,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/11-advanced-python/first-class-functions",
+      "path": "practices/11-advanced-python/first-class-functions",
       "exercises": []
     },
     {
@@ -1839,7 +1839,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/11-advanced-python/lambda-functions",
+      "path": "practices/11-advanced-python/lambda-functions",
       "exercises": []
     },
     {
@@ -1860,7 +1860,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/11-advanced-python/higher-order-functions",
+      "path": "practices/11-advanced-python/higher-order-functions",
       "exercises": []
     },
     {
@@ -1882,7 +1882,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/11-advanced-python/closures",
+      "path": "practices/11-advanced-python/closures",
       "exercises": []
     },
     {
@@ -1904,7 +1904,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/11-advanced-python/decorators",
+      "path": "practices/11-advanced-python/decorators",
       "exercises": []
     },
     {
@@ -1926,7 +1926,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/11-advanced-python/iterable-objects",
+      "path": "practices/11-advanced-python/iterable-objects",
       "exercises": []
     },
     {
@@ -1947,7 +1947,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/11-advanced-python/iterators",
+      "path": "practices/11-advanced-python/iterators",
       "exercises": []
     },
     {
@@ -1969,7 +1969,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/11-advanced-python/generators",
+      "path": "practices/11-advanced-python/generators",
       "exercises": []
     },
     {
@@ -1991,7 +1991,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/11-advanced-python/comprehensions",
+      "path": "practices/11-advanced-python/comprehensions",
       "exercises": []
     },
     {
@@ -2013,7 +2013,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/12-practical-python/exception-handling",
+      "path": "practices/12-practical-python/exception-handling",
       "exercises": []
     },
     {
@@ -2035,7 +2035,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/12-practical-python/file-handling",
+      "path": "practices/12-practical-python/file-handling",
       "exercises": []
     },
     {
@@ -2057,7 +2057,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/12-practical-python/json",
+      "path": "practices/12-practical-python/json",
       "exercises": []
     },
     {
@@ -2078,7 +2078,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/12-practical-python/modules-and-packages",
+      "path": "practices/12-practical-python/modules-and-packages",
       "exercises": []
     },
     {
@@ -2100,7 +2100,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/12-practical-python/context-managers",
+      "path": "practices/12-practical-python/context-managers",
       "exercises": []
     },
     {
@@ -2121,7 +2121,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/13-professional-python/type-hints",
+      "path": "practices/13-professional-python/type-hints",
       "exercises": []
     },
     {
@@ -2142,7 +2142,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/13-professional-python/automated-testing",
+      "path": "practices/13-professional-python/automated-testing",
       "exercises": []
     },
     {
@@ -2163,7 +2163,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/13-professional-python/logging",
+      "path": "practices/13-professional-python/logging",
       "exercises": []
     },
     {
@@ -2185,7 +2185,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "modules/13-professional-python/project-layout",
+      "path": "practices/13-professional-python/project-layout",
       "exercises": []
     },
     {
@@ -2208,7 +2208,7 @@
       "paths": {
         "expert-algorithms": "required"
       },
-      "path": "modules/14-expert-algorithms/recursion",
+      "path": "practices/14-expert-algorithms/recursion",
       "exercises": []
     },
     {
@@ -2229,7 +2229,7 @@
       "paths": {
         "expert-algorithms": "required"
       },
-      "path": "modules/14-expert-algorithms/stacks",
+      "path": "practices/14-expert-algorithms/stacks",
       "exercises": []
     },
     {
@@ -2250,7 +2250,7 @@
       "paths": {
         "expert-algorithms": "required"
       },
-      "path": "modules/14-expert-algorithms/queues",
+      "path": "practices/14-expert-algorithms/queues",
       "exercises": []
     },
     {
@@ -2271,7 +2271,7 @@
       "paths": {
         "expert-algorithms": "required"
       },
-      "path": "modules/14-expert-algorithms/backtracking",
+      "path": "practices/14-expert-algorithms/backtracking",
       "exercises": []
     },
     {
@@ -2293,7 +2293,7 @@
       "paths": {
         "expert-algorithms": "required"
       },
-      "path": "modules/14-expert-algorithms/dynamic-programming",
+      "path": "practices/14-expert-algorithms/dynamic-programming",
       "exercises": []
     },
     {
@@ -2315,7 +2315,7 @@
       "paths": {
         "expert-algorithms": "required"
       },
-      "path": "modules/14-expert-algorithms/graphs",
+      "path": "practices/14-expert-algorithms/graphs",
       "exercises": []
     }
   ],

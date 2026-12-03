@@ -137,7 +137,7 @@ If `python` is not found, use `python3`.
 The unfinished exercise stops on purpose.
 
 ```bash
-python modules/01-python-basics/input-and-output/exercises/01-print-a-message/exercise.py
+python practices/01-python-basics/input-and-output/exercises/01-print-a-message/exercise.py
 ```
 
 You should see `NotImplementedError`. That means the starter is still empty. Write your program inside `main`. Then run the file again.
@@ -145,7 +145,7 @@ You should see `NotImplementedError`. That means the starter is still empty. Wri
 ## 10. Run one test
 
 ```bash
-pytest modules/01-python-basics/input-and-output/exercises/01-print-a-message
+pytest practices/01-python-basics/input-and-output/exercises/01-print-a-message
 ```
 
 The pytest guide is [How to invoke pytest](https://docs.pytest.org/en/stable/how-to/usage.html).
@@ -153,7 +153,7 @@ The pytest guide is [How to invoke pytest](https://docs.pytest.org/en/stable/how
 ## 11. Run all Python Basics tests
 
 ```bash
-pytest modules/01-python-basics challenges
+pytest practices/01-python-basics challenges
 ```
 
 Run this when you want to see every published exercise. One exercise folder is enough while you are still working on that exercise.
@@ -180,7 +180,7 @@ Save your work in Git, then send it to your fork.
 
 ```bash
 git status
-git add modules/01-python-basics/input-and-output/exercises/01-print-a-message/exercise.py
+git add practices/01-python-basics/input-and-output/exercises/01-print-a-message/exercise.py
 git commit -m "Finish print a message"
 git push
 ```
@@ -218,11 +218,11 @@ The GitHub guide is [Syncing a fork](https://docs.github.com/en/pull-requests/co
 3. Commit and push to your fork.
 4. Paste the link to your fork in Google Classroom.
 
-The Classroom text for Python Basics is [classroom.md](../modules/01-python-basics/classroom.md). An assignment that was already pasted does not change by itself.
+The Classroom text for Python Basics is [classroom.md](../practices/01-python-basics/classroom.md). An assignment that was already pasted does not change by itself.
 
 ## 16. Use Google Colab
 
-Colab runs the notebook in the browser. It does not grade the exercises. The old Colab URL opens a pointer notebook. The working notebook is `modules/01-python-basics/notebook.ipynb`.
+Colab runs the notebook in the browser. It does not grade the exercises. The old Colab URL opens a pointer notebook. The working notebook is `practices/01-python-basics/notebook.ipynb`.
 
 1. Open [labs/README.md](../labs/README.md).
 2. Click **Open in Colab**.
@@ -234,4 +234,4 @@ The notebook explains the ideas. Write the graded programs in `exercise.py` on y
 
 ## Where to go next
 
-Read the [Python Basics study guide](../modules/01-python-basics/study-guide.md). Then open [Print a Message](../modules/01-python-basics/input-and-output/exercises/01-print-a-message/README.md).
+Read the [Python Basics study guide](../practices/01-python-basics/study-guide.md). Then open [Print a Message](../practices/01-python-basics/input-and-output/exercises/01-print-a-message/README.md).

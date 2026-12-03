@@ -10,7 +10,7 @@ The root [README.md](README.md) is the map. Keep detail in the README next to th
 | Paths | [paths/README.md](paths/README.md) |
 | Student checklist | [PROGRESS.md](PROGRESS.md) |
 | Ids and source map | [curriculum/metadata/curriculum.json](curriculum/metadata/curriculum.json) |
-| One subject | `modules/<module>/<subject>/README.md` |
+| One subject | `practices/<module>/<subject>/README.md` |
 | One exercise | the `exercises/` folder inside that subject |
 | Combined challenge | `challenges/` |
 | Study materials | the subject folder, plus shared files on a published module |

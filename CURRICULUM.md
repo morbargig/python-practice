@@ -28,7 +28,7 @@ Tuples, dictionaries, and sets are required on the professional path. They are o
 
 ## Python Basics — published
 
-[Python Basics](modules/01-python-basics/README.md) covers:
+[Python Basics](practices/01-python-basics/README.md) covers:
 
 - Variables
 - Integers, floats, and strings
@@ -40,7 +40,7 @@ Tuples, dictionaries, and sets are required on the professional path. They are o
 
 Print and return stay different. Python Basics prints.
 
-The module uses seven activity types: write code, predict the output, complete a trace table, find and fix a bug, complete missing code, explain an algorithm, and solve a combined challenge. The study order is on the [module page](modules/01-python-basics/README.md).
+The module uses seven activity types: write code, predict the output, complete a trace table, find and fix a bug, complete missing code, explain an algorithm, and solve a combined challenge. The study order is on the [module page](practices/01-python-basics/README.md).
 
 ## Difficulty
 
@@ -56,19 +56,19 @@ Exam readiness on a published task is Practice or Lesson check. Neither label is
 
 | ID | Module |
 | --- | --- |
-| py.m02 | [Control Flow](modules/02-control-flow/README.md) |
-| py.m03 | [Functions](modules/03-functions/README.md) |
-| py.m04 | [Data Structures](modules/04-data-structures/README.md) |
-| py.m05 | [Algorithmic Thinking](modules/05-algorithmic-thinking/README.md) |
-| py.m06 | [List Algorithms](modules/06-list-algorithms/README.md) |
-| py.m07 | [Advanced Algorithms](modules/07-advanced-algorithms/README.md) |
-| py.m08 | [Matrices](modules/08-matrices/README.md) |
-| py.m09 | [Grid Algorithms](modules/09-grid-algorithms/README.md) |
-| py.m10 | [Object-Oriented Programming](modules/10-object-oriented-programming/README.md) |
-| py.m11 | [Advanced Python](modules/11-advanced-python/README.md) |
-| py.m12 | [Practical Python](modules/12-practical-python/README.md) |
-| py.m13 | [Professional Python](modules/13-professional-python/README.md) |
-| py.m14 | [Expert Algorithms](modules/14-expert-algorithms/README.md) |
+| py.m02 | [Control Flow](practices/02-control-flow/README.md) |
+| py.m03 | [Functions](practices/03-functions/README.md) |
+| py.m04 | [Data Structures](practices/04-data-structures/README.md) |
+| py.m05 | [Algorithmic Thinking](practices/05-algorithmic-thinking/README.md) |
+| py.m06 | [List Algorithms](practices/06-list-algorithms/README.md) |
+| py.m07 | [Advanced Algorithms](practices/07-advanced-algorithms/README.md) |
+| py.m08 | [Matrices](practices/08-matrices/README.md) |
+| py.m09 | [Grid Algorithms](practices/09-grid-algorithms/README.md) |
+| py.m10 | [Object-Oriented Programming](practices/10-object-oriented-programming/README.md) |
+| py.m11 | [Advanced Python](practices/11-advanced-python/README.md) |
+| py.m12 | [Practical Python](practices/12-practical-python/README.md) |
+| py.m13 | [Professional Python](practices/13-professional-python/README.md) |
+| py.m14 | [Expert Algorithms](practices/14-expert-algorithms/README.md) |
 
 Each planned subject has a page with objectives and prerequisites. It has no exercises yet. The 90 PDF exercises stay planned.
 

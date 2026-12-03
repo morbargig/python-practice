@@ -52,5 +52,5 @@ Subject ids and exercise ids stay stable when the teaching order changes.
 - Public tests check printed output.
 - `python scripts/validate_repo.py` must pass while starters are unfinished.
 - GitHub validation does not grade student answers.
-- Students run `pytest` on one exercise folder, on `modules/01-python-basics`, or on `challenges`.
+- Students run `pytest` on one exercise folder, on `practices/01-python-basics`, or on `challenges`.
 - Do not run `scripts/build_lesson01_exercises.py`. It is retired and must not write files.

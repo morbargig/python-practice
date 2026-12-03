@@ -6,7 +6,7 @@ import traceback
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOK = ROOT / "modules/01-python-basics/notebook.ipynb"
+NOTEBOOK = ROOT / "practices/01-python-basics/notebook.ipynb"
 
 
 def main():

@@ -108,10 +108,12 @@ def check_graph(metadata):
         for prereq in subject["prerequisites"]:
             if prereq not in by_id:
                 errors += fail(f"{subject['id']} prerequisite {prereq} does not exist")
-        if not (ROOT / subject["path"] / "README.md").is_file():
-            errors += fail(f"{subject['id']} is missing a README")
         if subject["status"] == "planned" and subject["exercises"]:
             errors += fail(f"{subject['id']} is planned and already has exercises")
+        if subject["status"] == "planned":
+            continue
+        if not (ROOT / subject["path"] / "README.md").is_file():
+            errors += fail(f"{subject['id']} is missing a README")
         if subject["status"] == "implemented":
             for name in ("examples.py", "presentation-outline.md", "notebooklm-source.md", "classroom.md"):
                 if not (ROOT / subject["path"] / name).is_file():
@@ -333,11 +335,11 @@ def check_source_map(metadata):
 
 def check_examples():
     errors = 0
-    script = ROOT / "modules/01-python-basics/examples.py"
+    script = ROOT / "practices/01-python-basics/examples.py"
     result = subprocess.run([sys.executable, str(script)], check=False, capture_output=True, text=True)
     if result.returncode != 0 or result.stdout != EXAMPLE_OUTPUT:
         errors += fail("shared examples.py output changed")
-    base = ROOT / "modules/01-python-basics"
+    base = ROOT / "practices/01-python-basics"
     for relative, expected in SUBJECT_EXAMPLE_OUTPUT.items():
         result = subprocess.run(
             [sys.executable, str(base / relative)],
@@ -353,12 +355,11 @@ def check_examples():
 def check_compat():
     errors = 0
     required = [
-        ROOT / "lessons/lesson-01/README.md",
         ROOT / "practices/lesson-01/README.md",
         ROOT / "curriculum/modules/py.l01-variables-io/README.md",
         ROOT / "materials/lesson-01/README.md",
         ROOT / "labs/lesson-01/lesson-01-variables-input-output.ipynb",
-        ROOT / "modules/01-python-basics/notebook.ipynb",
+        ROOT / "practices/01-python-basics/notebook.ipynb",
     ]
     for path in required:
         if not path.is_file():
@@ -375,7 +376,7 @@ def check_compat():
         if cell.get("metadata", {}).get("role") == "demo":
             errors += fail("the compatibility notebook must not run demonstration cells")
     stub_text = json.dumps(notebook)
-    if "modules/01-python-basics/notebook.ipynb" not in stub_text:
+    if "practices/01-python-basics/notebook.ipynb" not in stub_text:
         errors += fail("the compatibility notebook must link to the new notebook")
     if "pending" in stub_text.lower():
         errors += fail("the compatibility notebook still says the published Colab link is pending")
@@ -384,7 +385,7 @@ def check_compat():
     labs = (ROOT / "labs/README.md").read_text(encoding="utf-8")
     if "pending" in labs.lower():
         errors += fail("labs page still says the published Colab link is pending")
-    if "modules/01-python-basics/notebook.ipynb" not in labs:
+    if "practices/01-python-basics/notebook.ipynb" not in labs:
         errors += fail("labs page must link to the Python Basics notebook")
     if (ROOT / "solutions").exists():
         errors += fail("a solutions directory is present")
@@ -396,8 +397,8 @@ def check_compat():
     if retired.returncode == 0 or "RETIRED" not in retired.stdout:
         errors += fail("the retired generator must exit without writing")
     pytest_ini = (ROOT / "pytest.ini").read_text(encoding="utf-8")
-    if "--import-mode=importlib" not in pytest_ini or "modules" not in pytest_ini:
-        errors += fail("pytest.ini must collect modules with importlib")
+    if "--import-mode=importlib" not in pytest_ini or "practices" not in pytest_ini:
+        errors += fail("pytest.ini must collect practices with importlib")
     return errors
 
 

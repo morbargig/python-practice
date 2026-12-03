@@ -1,6 +1,6 @@
 # Progress
 
-Mark a box when the test for that exercise passes on your computer. Follow the study order on the [Python Basics page](modules/01-python-basics/README.md).
+Mark a box when the test for that exercise passes on your computer. Follow the study order on the [Python Basics page](practices/01-python-basics/README.md).
 
 ## Python Basics
 
@@ -80,7 +80,7 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 - [ ] py.l01.m01 Greeting and Next Year
 - [ ] py.l01.m02 Cost and Change
 
-Study guide, notebook, homework, and assessment: [Python Basics](modules/01-python-basics/README.md).
+Study guide, notebook, homework, and assessment: [Python Basics](practices/01-python-basics/README.md).
 
 ## Not published yet
 
@@ -96,6 +96,6 @@ Checked while the Python Basics starters are unfinished:
 - Explanation files still contain the placeholder.
 - Structure, Markdown links, and Python syntax are checked by `python scripts/validate_repo.py`.
 - The working examples and the notebook demonstration cells are checked by the same workflow.
-- `pytest modules/01-python-basics challenges` fails until the programs and the explanations are written.
+- `pytest practices/01-python-basics challenges` fails until the programs and the explanations are written.
 - Temporary reference programs are not stored in this repository.
 - No Python Basics task is an official exam.

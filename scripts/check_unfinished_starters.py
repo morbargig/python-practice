@@ -21,10 +21,10 @@ def fail(message):
 
 def main():
     errors = 0
-    print_exercise = ROOT / "modules/01-python-basics/input-and-output/exercises/01-print-a-message"
+    print_exercise = ROOT / "practices/01-python-basics/input-and-output/exercises/01-print-a-message"
     explanation = (
         ROOT
-        / "modules/01-python-basics/type-conversion/exercises/25-explain-text-and-number/answer.md"
+        / "practices/01-python-basics/type-conversion/exercises/25-explain-text-and-number/answer.md"
     )
     try:
         run_program(print_exercise, "")
@@ -47,7 +47,7 @@ def main():
             sys.executable,
             "-m",
             "pytest",
-            "modules/01-python-basics",
+            "practices/01-python-basics",
             "challenges",
             "-q",
             "--tb=line",

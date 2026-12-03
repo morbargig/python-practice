@@ -8,14 +8,14 @@
 
 | Material | File |
 | --- | --- |
-| Subject page | `modules/MODULE/SUBJECT/README.md` |
-| Exercises | `modules/MODULE/SUBJECT/exercises/` |
-| Notebook | `modules/MODULE/notebook.ipynb` |
-| Gamma slides | `modules/MODULE/SUBJECT/presentation-outline.md` |
-| NotebookLM source | `modules/MODULE/SUBJECT/notebooklm-source.md` |
-| Classroom text | `modules/MODULE/SUBJECT/classroom.md` |
-| Homework | `modules/MODULE/homework.md` |
-| Assessment | `modules/MODULE/assessment.md` |
+| Subject page | `practices/MODULE/SUBJECT/README.md` |
+| Exercises | `practices/MODULE/SUBJECT/exercises/` |
+| Notebook | `practices/MODULE/notebook.ipynb` |
+| Gamma slides | `practices/MODULE/SUBJECT/presentation-outline.md` |
+| NotebookLM source | `practices/MODULE/SUBJECT/notebooklm-source.md` |
+| Classroom text | `practices/MODULE/SUBJECT/classroom.md` |
+| Homework | `practices/MODULE/homework.md` |
+| Assessment | `practices/MODULE/assessment.md` |
 
 ## Order
 
@@ -24,5 +24,5 @@ Finish the study guide. Then follow the study order on the practice page.
 ## Run
 
 ```bash
-pytest modules/MODULE/SUBJECT
+pytest practices/MODULE/SUBJECT
 ```

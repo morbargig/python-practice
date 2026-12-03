@@ -8,6 +8,6 @@
 | [metadata/source-map.json](metadata/source-map.json) | The 90 PDF exercises |
 | [templates](templates/README.md) | Patterns for a later subject |
 
-Student pages for Python Basics start at [modules/01-python-basics](../modules/01-python-basics/README.md).
+Student pages for Python Basics start at [practices/01-python-basics](../practices/01-python-basics/README.md).
 
 The old Lesson 01 folder is a pointer: [py.l01-variables-io](modules/py.l01-variables-io/README.md).
