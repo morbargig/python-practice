@@ -1,10 +1,8 @@
-# Exercise: py.l01.e09
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    first = int(input())
+    second = int(input())
+    third = int(input())
+    print(f"{(first + second + third) / 3:.2f}")
 
 
 if __name__ == "__main__":

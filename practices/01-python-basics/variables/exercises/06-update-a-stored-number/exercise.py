@@ -1,10 +1,7 @@
-# Exercise: py.m01.var.e01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    number = int(input())
+    number = number + 5
+    print(number)
 
 
 if __name__ == "__main__":

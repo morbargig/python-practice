@@ -1,10 +1,7 @@
-# Exercise: py.m01.id.p01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    number = 83
+    print(number // 10)
+    print(number % 10)
 
 
 if __name__ == "__main__":

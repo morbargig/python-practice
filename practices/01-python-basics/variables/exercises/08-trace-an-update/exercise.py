@@ -1,10 +1,7 @@
-# Exercise: py.m01.var.t01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    print("score = 10")
+    print("score = 15")
+    print("print = 15")
 
 
 if __name__ == "__main__":

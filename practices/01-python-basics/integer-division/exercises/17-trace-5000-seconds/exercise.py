@@ -1,10 +1,9 @@
-# Exercise: py.l01.t02
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    print("total_seconds = 5000")
+    print("hours = 1")
+    print("left = 1400")
+    print("minutes = 23")
+    print("seconds = 20")
 
 
 if __name__ == "__main__":

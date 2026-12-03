@@ -1,10 +1,7 @@
-# Exercise: py.l01.d02
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    price = int(input())
+    quantity = int(input())
+    print(price * quantity)
 
 
 if __name__ == "__main__":

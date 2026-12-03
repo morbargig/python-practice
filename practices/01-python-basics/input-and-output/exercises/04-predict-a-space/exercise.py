@@ -1,10 +1,6 @@
-# Exercise: py.m01.io.p01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    print("cat" + "dog")
+    print("cat", "dog")
 
 
 if __name__ == "__main__":

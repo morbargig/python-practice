@@ -1,10 +1,7 @@
-# Exercise: py.m01.ar.t01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    print("price = 8")
+    print("count = 3")
+    print("cost = 24")
 
 
 if __name__ == "__main__":

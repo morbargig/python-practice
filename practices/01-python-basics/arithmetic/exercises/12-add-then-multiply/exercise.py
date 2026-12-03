@@ -1,10 +1,8 @@
-# Exercise: py.m01.ar.e01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    first = int(input())
+    second = int(input())
+    third = int(input())
+    print((first + second) * third)
 
 
 if __name__ == "__main__":

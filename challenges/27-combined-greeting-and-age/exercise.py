@@ -1,10 +1,8 @@
-# Exercise: py.l01.m01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    name = input()
+    age = int(input())
+    print(f"Hello, {name}")
+    print(f"Next year: {age + 1}")
 
 
 if __name__ == "__main__":

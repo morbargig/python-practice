@@ -1,10 +1,8 @@
-# Exercise: py.m01.dt.t01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    print("whole = 17")
+    print("price = 3.5")
+    print("name = Ada")
+    print("ready = True")
 
 
 if __name__ == "__main__":

@@ -1,10 +1,7 @@
-# Exercise: py.l01.e05
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    width = int(input())
+    height = int(input())
+    print(width * height)
 
 
 if __name__ == "__main__":

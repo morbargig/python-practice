@@ -1,10 +1,13 @@
-# Exercise: py.l01.p05
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    change = 34
+    tens = change // 10
+    left = change % 10
+    fives = left // 5
+    ones = left % 5
+    print(change)
+    print(tens)
+    print(fives)
+    print(ones)
 
 
 if __name__ == "__main__":

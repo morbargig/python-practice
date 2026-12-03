@@ -1,10 +1,7 @@
-# Exercise: py.l01.p03
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    print(7 / 2)
+    print(7 // 2)
+    print(7 % 2)
 
 
 if __name__ == "__main__":

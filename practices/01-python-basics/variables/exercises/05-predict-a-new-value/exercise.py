@@ -1,10 +1,8 @@
-# Exercise: py.m01.var.p01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    name = "Ada"
+    print(name)
+    name = "Noa"
+    print(name)
 
 
 if __name__ == "__main__":

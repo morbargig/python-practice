@@ -1,10 +1,6 @@
-# Exercise: py.m01.ar.p01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    print(2 + 3 * 4)
+    print((2 + 3) * 4)
 
 
 if __name__ == "__main__":

@@ -1,10 +1,7 @@
-# Exercise: py.m01.tc.p01
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    print("8" + "3")
+    print(float("2.5"))
+    print(int(2.9))
 
 
 if __name__ == "__main__":

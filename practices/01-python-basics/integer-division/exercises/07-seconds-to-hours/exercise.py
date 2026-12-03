@@ -1,10 +1,10 @@
-# Exercise: py.l01.e07
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    total = int(input())
+    hours = total // 3600
+    left = total % 3600
+    minutes = left // 60
+    seconds = left % 60
+    print(hours, minutes, seconds)
 
 
 if __name__ == "__main__":

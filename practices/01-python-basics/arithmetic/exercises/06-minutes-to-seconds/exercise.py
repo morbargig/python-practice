@@ -1,10 +1,6 @@
-# Exercise: py.l01.e06
-# Write your program inside main.
-# Print the result. Do not return it.
-
-
 def main():
-    raise NotImplementedError
+    minutes = int(input())
+    print(minutes * 60)
 
 
 if __name__ == "__main__":
