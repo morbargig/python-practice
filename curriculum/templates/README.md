@@ -1,12 +1,12 @@
-# Lesson templates
+# Subject templates
 
-Copy a template when a new lesson is approved. Replace the words in capitals. Do not copy a template into Lesson 02 until the instructor approves that lesson.
+Copy a template when a new subject is approved. Replace the words in capitals. Do not start the next subject batch until the instructor approves it.
 
 The student pages use simple English and the words in [the glossary](../glossary.md).
 
 ## Nine steps
 
-Every lesson uses these steps:
+Every subject uses these steps:
 
 1. Read the problem.
 2. Identify the input.
@@ -22,7 +22,7 @@ Every lesson uses these steps:
 
 | Template | Use |
 | --- | --- |
-| [lesson-readme.md](lesson-readme.md) | `lessons/lesson-NN/README.md` |
+| [lesson-readme.md](lesson-readme.md) | `modules/<module>/<subject>/README.md` |
 | [study-guide.md](study-guide.md) | The student study guide |
 | [specification.md](specification.md) | The instructor specification |
 | [exercise-write-code.md](exercise-write-code.md) | Write a program |
@@ -47,7 +47,7 @@ Keep exam readiness separate. Use Practice or Lesson check. Do not write officia
 
 ## Activity target
 
-A complete lesson can use 10 coding exercises, 5 predictions, 3 traces, 3 debugging tasks, 3 completions, 2 explanations, and 2 combined challenges.
+A complete subject can use several activities. Python Basics used 10 coding exercises, 5 predictions, 3 traces, 3 debugging tasks, 3 completions, 2 explanations, and 2 combined challenges.
 
 Use fewer when more tasks would repeat the same idea. Do not add a task only to reach a number.
 
@@ -55,4 +55,4 @@ Use fewer when more tasks would repeat the same idea. Do not add a task only to 
 
 Public tests check printed output. A passing test does not prove speed, and it does not prove that every restriction was followed.
 
-Lesson 01 programs print. They do not return a result. Starters raise `NotImplementedError` inside `main`.
+Python Basics programs print. They do not return a result. Starters raise `NotImplementedError` inside `main`. Expert is a track, not a difficulty level.

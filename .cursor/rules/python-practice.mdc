@@ -1,25 +1,29 @@
 ---
-description: Conventions for the python-practice course. Lesson order, simple English, and no public solutions.
+description: Conventions for the python-practice course. Subject order, simple English, and no public solutions.
 alwaysApply: true
 ---
 
 # python-practice
 
-The canonical ids and lesson order live in `curriculum/metadata/curriculum.json`.
+The canonical ids and prerequisite order live in `curriculum/metadata/curriculum.json`.
 The source exercise map lives in `curriculum/metadata/source-map.json`.
 If a prose file and the metadata disagree on an id or a title, follow the metadata.
 
+A module number is a folder. Teach by subject prerequisites, not by module number.
+Subject ids and exercise ids stay stable when the teaching order changes.
+
 ## Scope
 
-- Implement only the lesson the instructor named.
-- Do not start the next lesson until the instructor approves the current one.
+- Implement only the subject batch the instructor named.
+- Do not start the next batch until the instructor approves the current one.
 - Do not publish instructor solutions, answer keys, or hidden exam tests in this repository.
+- Do not generate exercises for a planned subject.
 
 ## Student language
 
 - Use simple English and short sentences.
 - Use the same term every time. The pairs in `curriculum/glossary.md` are the lock.
-- Print and return are different. Lesson 01 programs print. They do not return a result.
+- Print and return are different. Python Basics programs print. They do not return a result.
 - A value is not an index. An element is not a position.
 - Greater than is not greater than or equal to.
 - Consecutive is not the same as non-consecutive.
@@ -29,13 +33,17 @@ If a prose file and the metadata disagree on an id or a title, follow the metada
 
 - Keep the original PDF requirements when a source exercise is implemented.
 - Do not mark a source id as implemented until that exercise exists.
-- Lesson 01 starters stay unfinished: `raise NotImplementedError` inside `main()`.
+- Python Basics starters stay unfinished: `raise NotImplementedError` inside `main()`.
 - A student writes the program inside `main()` and prints the result.
-- Do not add a library for a lesson that teaches the steps by hand.
-- Do not add a loop, a list, or a later-lesson tool to a Lesson 01 exercise.
+- Do not add a library for a subject that teaches the steps by hand.
+- Do not add a loop, a list, or a later tool to a Python Basics exercise.
+- Do not make tuples, dictionaries, or sets a prerequisite of a mapped exam exercise unless that exercise requires them.
+- Keep an original restriction that forbids a dictionary, a set, or a list.
 - Use the nine steps: read, identify the input, identify the output, design the algorithm, trace by hand, write the code, test, check edge cases, explain.
 - Difficulty labels are Beginner, Easy, Intermediate, Advanced, and Challenge.
+- Expert names the expert-algorithms track. It is not a difficulty.
 - Do not mark a task as an official exam without a syllabus. Exam readiness is a separate field.
+- Do not present source-map Exam Level as a verified official exam classification.
 - Activity types are write code, predict the output, trace table, debug, complete the code, explain, and combined challenge.
 - Do not add repeated tasks only to reach a count.
 
@@ -44,4 +52,5 @@ If a prose file and the metadata disagree on an id or a title, follow the metada
 - Public tests check printed output.
 - `python scripts/validate_repo.py` must pass while starters are unfinished.
 - GitHub validation does not grade student answers.
-- Students run `pytest` on one exercise folder or on `practices/lesson-01`.
+- Students run `pytest` on one exercise folder, on `modules/01-python-basics`, or on `challenges`.
+- Do not run `scripts/build_lesson01_exercises.py`. It is retired and must not write files.

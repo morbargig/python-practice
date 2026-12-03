@@ -1,4 +1,4 @@
-"""Confirm Lesson 01 tests run, and unfinished starters fail.
+"""Confirm Python Basics tests run, and unfinished starters fail.
 
 A passing student suite would mean a solution was left in the repository.
 This script does not grade a finished student folder.
@@ -21,8 +21,13 @@ def fail(message):
 
 def main():
     errors = 0
+    print_exercise = ROOT / "modules/01-python-basics/input-and-output/exercises/01-print-a-message"
+    explanation = (
+        ROOT
+        / "modules/01-python-basics/type-conversion/exercises/25-explain-text-and-number/answer.md"
+    )
     try:
-        run_program(ROOT / "practices/lesson-01/01-print-a-message", "")
+        run_program(print_exercise, "")
     except AssertionError as error:
         if "not finished" not in str(error):
             errors += fail(f"Unexpected starter failure: {error}")
@@ -30,9 +35,7 @@ def main():
         errors += fail("The print exercise starter did not fail")
 
     try:
-        expect_explanation_started(
-            ROOT / "practices/lesson-01/25-explain-text-and-number/answer.md"
-        )
+        expect_explanation_started(explanation)
     except AssertionError as error:
         if "not written" not in str(error):
             errors += fail(f"Unexpected explanation failure: {error}")
@@ -44,7 +47,8 @@ def main():
             sys.executable,
             "-m",
             "pytest",
-            "practices/lesson-01",
+            "modules/01-python-basics",
+            "challenges",
             "-q",
             "--tb=line",
         ],
@@ -56,16 +60,16 @@ def main():
     output = result.stdout + result.stderr
     if result.returncode == 0:
         print(output)
-        errors += fail("Unfinished Lesson 01 exercises passed")
+        errors += fail("Unfinished Python Basics exercises passed")
     elif result.returncode != 1:
         print(output)
-        errors += fail("pytest could not collect the Lesson 01 tests")
+        errors += fail("pytest could not collect the Python Basics tests")
     elif "ERROR" in output:
         print(output)
-        errors += fail("Lesson 01 tests have collection errors")
+        errors += fail("Python Basics tests have collection errors")
     if errors:
         return 1
-    print("Unfinished Lesson 01 exercises fail as expected")
+    print("Unfinished Python Basics exercises fail as expected")
     return 0
 
 

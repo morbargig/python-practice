@@ -1,20 +1,22 @@
 # Progress
 
-Mark a box when the test for that exercise passes on your computer. Follow the study order on the [practice page](practices/lesson-01/README.md).
+Mark a box when the test for that exercise passes on your computer. Follow the study order on the [Python Basics page](modules/01-python-basics/README.md).
 
-## Lesson 01 — Variables, input, and output
+## Python Basics
+
+The subject pages explain the ideas. This checklist keeps the original exercise ids.
 
 ### Write code
 
+- [ ] py.l01.e04 Calculate Age Next Year
 - [ ] py.l01.e01 Print a Message
 - [ ] py.l01.e02 Read and Print a Name
 - [ ] py.l01.e03 Add Two Numbers
-- [ ] py.l01.e04 Calculate Age Next Year
 - [ ] py.l01.e05 Calculate Rectangle Area
 - [ ] py.l01.e06 Convert Minutes to Seconds
-- [ ] py.l01.e07 Convert Seconds to Hours, Minutes and Seconds
 - [ ] py.l01.e08 Calculate a Shopping Bill
 - [ ] py.l01.e09 Calculate an Average
+- [ ] py.l01.e07 Convert Seconds to Hours, Minutes and Seconds
 - [ ] py.l01.e10 Calculate Change Using Coins
 
 ### Predict the output
@@ -55,20 +57,20 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 - [ ] py.l01.m01 Greeting and Next Year
 - [ ] py.l01.m02 Cost and Change
 
-Study guide, notebook, homework, and assessment: [Lesson 01](lessons/lesson-01/README.md).
+Study guide, notebook, homework, and assessment: [Python Basics](modules/01-python-basics/README.md).
 
 ## Not published yet
 
-Lessons 02–24, the mock exams, and the expert track are not in this repository yet.
+Modules 02 through 14, the mock exams, and the expert track have subject pages only. Their exercises are not in this repository yet.
 
 ## Repository status
 
-Checked on 2026-12-03, while Lesson 01 starters are unfinished:
+Checked while the Python Basics starters are unfinished:
 
 - Coding starters raise `NotImplementedError`.
 - Explanation files still contain the placeholder.
 - Structure, Markdown links, and Python syntax are checked by `python scripts/validate_repo.py`.
 - The working examples and the notebook demonstration cells are checked by the same workflow.
-- `pytest practices/lesson-01` fails until the programs and the explanations are written.
+- `pytest modules/01-python-basics challenges` fails until the programs and the explanations are written.
 - Temporary reference programs are not stored in this repository.
-- No Lesson 01 task is an official exam.
+- No Python Basics task is an official exam.

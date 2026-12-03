@@ -1,49 +1,30 @@
 # Roadmap
 
-The lesson order is fixed in [curriculum/metadata/curriculum.json](curriculum/metadata/curriculum.json).
+The subject order is the prerequisite order in [curriculum/metadata/curriculum.json](curriculum/metadata/curriculum.json). A module number does not override a prerequisite.
 
-| Status | Lessons |
+| Status | What |
 | --- | --- |
-| Published | 01 — Variables, input, and output |
-| Not written yet | 02 through 24, the five mock exams, and the expert track |
+| Published | Python Basics: variables, data types, input and output, type conversion, arithmetic, integer division, and two combined challenges |
+| Planned pages only | Modules 02 through 14, the five mock exams |
 
 ## Published now
 
-Lesson 01 teaches variables, types, `input()`, `print()`, conversion, and the arithmetic needed to turn input into output. The exercises are new practice. They do not replace the PDF exercises. Those stay mapped in [source-map.json](curriculum/metadata/source-map.json) for later lessons. None of the Lesson 01 tasks is an official exam.
+Python Basics teaches variables, types, `input()`, `print()`, conversion, and the arithmetic needed to turn input into output. The exercises are the old Lesson 01 activities. They do not replace the PDF exercises. Those stay mapped in [source-map.json](curriculum/metadata/source-map.json). None of the published tasks is an official exam.
 
 ## Next, after instructor approval
 
-Lesson 02 — Arithmetic and operators. It will use the first PDF logic exercises: purchase total, change, equal split, and minutes to hours.
+Control flow: comparisons, conditions, for loops, while loops, nested loops, and basic counters. Do not start that batch until the instructor approves it.
 
-## Later mandatory lessons
+## Later modules
 
-3. Conditions
-4. For loops
-5. While loops
-6. Nested loops
-7. Functions
-8. Number and digit algorithms
-9. Mathematical algorithms
-10. Counters and accumulators
-11. Strings
-12. List fundamentals
-13. List traversal and neighbors
-14. Searching algorithms
-15. Sorting algorithms
-16. Advanced list manipulation
-17. Sequences and subarrays
-18. Time and space complexity
-19. Two pointers
-20. Sliding window
-21. Prefix and suffix algorithms
-22. Matrix fundamentals
-23. Advanced matrix algorithms
-24. Grid traversal
+The planned modules are control flow, functions, data structures, algorithmic thinking, list algorithms, advanced algorithms, matrices, grid algorithms, object-oriented programming, advanced Python, practical Python, professional Python, and the expert track.
+
+Lists use basic counters from control flow. The harder counting problems stay in algorithmic thinking. Tuples, dictionaries, and sets are professional subjects and optional on the exam path.
 
 ## Expert track
 
-Dictionaries, sets, recursion, stacks, queues, backtracking, dynamic programming, and graphs. This track is separate from the exam lessons. It is not published.
+Recursion, stacks, queues, backtracking, dynamic programming, and graphs. Expert is the track name. It is not a difficulty level. This track is not required for the exam path.
 
 ## Exams
 
-Five mock exams are planned, from tracing through combined list and matrix problems. They are not published. They are not an official exam until the instructor supplies the syllabus.
+Five mock exams are planned. They are not published. They are not an official exam until the instructor supplies the syllabus.

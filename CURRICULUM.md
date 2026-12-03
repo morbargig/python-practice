@@ -1,56 +1,75 @@
 # Curriculum
 
-Students learn to understand a problem, name the input and the output, design the steps, and then write code. Python syntax is the tool. The exam habit is the goal.
+Students learn to understand a problem, name the input and the output, design the steps, and then write code. Python syntax is the tool. The exam habit is one path. Professional Python is the other path.
 
 The ids and the order live in [curriculum/metadata/curriculum.json](curriculum/metadata/curriculum.json). The PDF map lives in [curriculum/metadata/source-map.json](curriculum/metadata/source-map.json). If this page and the metadata disagree on an id, follow the metadata.
 
 Terms are locked in [curriculum/glossary.md](curriculum/glossary.md).
 
-## Lesson 01 — published
+## How the course is organized
 
-[Lesson 01](lessons/lesson-01/README.md) covers:
+A module is a folder. A subject inside it is the teaching unit. Subject ids stay the same when a teacher changes the session plan.
+
+One subject can fill one classroom session. Several subjects can share a session. One subject can run across sessions.
+
+The recommended order follows prerequisites. It does not follow the module number alone. Lists are in module 04 and depend on basic counters in module 02. They do not depend on the counting algorithms in module 05.
+
+## Paths
+
+| Path | Who it is for | Page |
+| --- | --- | --- |
+| Algorithmic exam preparation | Problem solving, tracing, numbers, lists, matrices, and grids | [path](paths/algorithmic-exam/README.md) |
+| Professional Python development | Language features, functions, objects, files, tests, and logging | [path](paths/professional-python/README.md) |
+| Expert algorithms | A separate track after the exam subjects it needs | [path](paths/expert-algorithms/README.md) |
+
+Strings and lists are required on both the exam path and the professional path.
+
+Tuples, dictionaries, and sets are required on the professional path. They are optional on the exam path. They are not prerequisites for the mapped exam exercises. Restrictions inside an original exercise stay as written. Some of those exercises forbid a dictionary or a set.
+
+## Python Basics — published
+
+[Python Basics](modules/01-python-basics/README.md) covers:
 
 - Variables
 - Integers, floats, and strings
 - `input()` and `print()`
 - `int()` conversion
-- `+`, `-`, `*`, `/`, `//`, and `%`
+- `+`, `-`, `*`, and `/`
+- `//` and `%`
 - Naming input and output before coding
 
-Print and return stay different. Lesson 01 prints.
+Print and return stay different. Python Basics prints.
 
-The lesson uses seven activity types: write code, predict the output, complete a trace table, find and fix a bug, complete missing code, explain an algorithm, and solve a combined challenge. The study order is on the [practice page](practices/lesson-01/README.md).
+The module uses seven activity types: write code, predict the output, complete a trace table, find and fix a bug, complete missing code, explain an algorithm, and solve a combined challenge. The study order is on the [module page](modules/01-python-basics/README.md).
 
-Difficulty is Beginner, Easy, Intermediate, Advanced, or Challenge. Exam readiness is separate. Lesson 01 has Practice and Lesson check only. Neither label is an official exam. No exam syllabus has been supplied.
+## Difficulty
 
-## Lessons 02–24 — not published
+Use Beginner, Easy, Intermediate, Advanced, or Challenge.
 
-| ID | Lesson | PDF exercises placed here |
-| --- | --- | --- |
-| py.l02 | Arithmetic and Operators | 4 |
-| py.l03 | Conditions | 3 |
-| py.l04 | For Loops | 1 |
-| py.l05 | While Loops | 0 |
-| py.l06 | Nested Loops | 0 |
-| py.l07 | Functions | 0 |
-| py.l08 | Number and Digit Algorithms | 8 |
-| py.l09 | Mathematical Algorithms | 1 |
-| py.l10 | Counters and Accumulators | 4 |
-| py.l11 | Strings | 0 |
-| py.l12 | List Fundamentals | 8 |
-| py.l13 | List Traversal and Neighbors | 8 |
-| py.l14 | Searching Algorithms | 4 |
-| py.l15 | Sorting Algorithms | 0 |
-| py.l16 | Advanced List Manipulation | 7 |
-| py.l17 | Sequences and Subarrays | 2 |
-| py.l18 | Time and Space Complexity | 0 |
-| py.l19 | Two Pointers | 3 |
-| py.l20 | Sliding Window | 4 |
-| py.l21 | Prefix and Suffix Algorithms | 3 |
-| py.l22 | Matrix Fundamentals | 9 |
-| py.l23 | Advanced Matrix Algorithms | 13 |
-| py.l24 | Grid Traversal | 8 |
+Expert names the expert track. It is not a difficulty level.
 
-A lesson with no PDF exercise still belongs in the order. It teaches a tool the later PDF exercises need. Strings, manual sorting, and complexity are examples.
+The source map keeps the PDF label in `pdfLevel` and the older repository label in `proposedDifficulty`. Twenty-four rows still say Exam Level. That label is not a verified official exam classification. Do not copy it onto a student page.
 
-The full titles and source ids are in the metadata files. Do not treat this course as the official exam until the instructor provides that syllabus.
+Exam readiness on a published task is Practice or Lesson check. Neither label is an official exam. No exam syllabus has been supplied.
+
+## Modules still planned
+
+| ID | Module |
+| --- | --- |
+| py.m02 | [Control Flow](modules/02-control-flow/README.md) |
+| py.m03 | [Functions](modules/03-functions/README.md) |
+| py.m04 | [Data Structures](modules/04-data-structures/README.md) |
+| py.m05 | [Algorithmic Thinking](modules/05-algorithmic-thinking/README.md) |
+| py.m06 | [List Algorithms](modules/06-list-algorithms/README.md) |
+| py.m07 | [Advanced Algorithms](modules/07-advanced-algorithms/README.md) |
+| py.m08 | [Matrices](modules/08-matrices/README.md) |
+| py.m09 | [Grid Algorithms](modules/09-grid-algorithms/README.md) |
+| py.m10 | [Object-Oriented Programming](modules/10-object-oriented-programming/README.md) |
+| py.m11 | [Advanced Python](modules/11-advanced-python/README.md) |
+| py.m12 | [Practical Python](modules/12-practical-python/README.md) |
+| py.m13 | [Professional Python](modules/13-professional-python/README.md) |
+| py.m14 | [Expert Algorithms](modules/14-expert-algorithms/README.md) |
+
+Each planned subject has a page with objectives and prerequisites. It has no exercises yet. The 90 PDF exercises stay planned.
+
+Do not treat this course as the official exam until the instructor provides that syllabus.

@@ -1,7 +1,7 @@
 # Materials
 
-The lesson text has one copy, under `curriculum/modules/`. This folder points to that copy.
+Published subject text lives in the subject folder. This folder points at the older entry.
 
-| Lesson | Index |
+| Old entry | Index |
 | --- | --- |
 | 01 | [materials/lesson-01](lesson-01/README.md) |

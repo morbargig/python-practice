@@ -1,158 +1,161 @@
 {
   "courseId": "python-practice",
   "language": "en",
-  "lesson01PrintsResult": true,
-  "lessons": [
+  "difficultyLevels": [
+    "Beginner",
+    "Easy",
+    "Intermediate",
+    "Advanced",
+    "Challenge"
+  ],
+  "expertTrackNote": "Expert names the expert-algorithms track. It is not a difficulty level.",
+  "sourceDifficultyNote": "source-map.json keeps pdfLevel and proposedDifficulty. Exam Level is an old label. It is not a verified official exam classification.",
+  "activityTypes": [
+    "write-code",
+    "predict-output",
+    "trace-table",
+    "debug",
+    "complete-code",
+    "explain",
+    "combined"
+  ],
+  "examReadiness": [
+    "intro-practice",
+    "lesson-check"
+  ],
+  "basicsPrintResult": true,
+  "modules": [
     {
-      "id": "py.l01",
-      "number": 1,
-      "title": "Variables, Input and Output",
+      "id": "py.m01",
+      "slug": "01-python-basics",
+      "title": "Python Basics",
+      "status": "implemented",
+      "path": "modules/01-python-basics"
+    },
+    {
+      "id": "py.m02",
+      "slug": "02-control-flow",
+      "title": "Control Flow",
+      "status": "planned",
+      "path": "modules/02-control-flow"
+    },
+    {
+      "id": "py.m03",
+      "slug": "03-functions",
+      "title": "Functions",
+      "status": "planned",
+      "path": "modules/03-functions"
+    },
+    {
+      "id": "py.m04",
+      "slug": "04-data-structures",
+      "title": "Data Structures",
+      "status": "planned",
+      "path": "modules/04-data-structures"
+    },
+    {
+      "id": "py.m05",
+      "slug": "05-algorithmic-thinking",
+      "title": "Algorithmic Thinking",
+      "status": "planned",
+      "path": "modules/05-algorithmic-thinking"
+    },
+    {
+      "id": "py.m06",
+      "slug": "06-list-algorithms",
+      "title": "List Algorithms",
+      "status": "planned",
+      "path": "modules/06-list-algorithms"
+    },
+    {
+      "id": "py.m07",
+      "slug": "07-advanced-algorithms",
+      "title": "Advanced Algorithms",
+      "status": "planned",
+      "path": "modules/07-advanced-algorithms"
+    },
+    {
+      "id": "py.m08",
+      "slug": "08-matrices",
+      "title": "Matrices",
+      "status": "planned",
+      "path": "modules/08-matrices"
+    },
+    {
+      "id": "py.m09",
+      "slug": "09-grid-algorithms",
+      "title": "Grid Algorithms",
+      "status": "planned",
+      "path": "modules/09-grid-algorithms"
+    },
+    {
+      "id": "py.m10",
+      "slug": "10-object-oriented-programming",
+      "title": "Object-Oriented Programming",
+      "status": "planned",
+      "path": "modules/10-object-oriented-programming"
+    },
+    {
+      "id": "py.m11",
+      "slug": "11-advanced-python",
+      "title": "Advanced Python",
+      "status": "planned",
+      "path": "modules/11-advanced-python"
+    },
+    {
+      "id": "py.m12",
+      "slug": "12-practical-python",
+      "title": "Practical Python",
+      "status": "planned",
+      "path": "modules/12-practical-python"
+    },
+    {
+      "id": "py.m13",
+      "slug": "13-professional-python",
+      "title": "Professional Python",
+      "status": "planned",
+      "path": "modules/13-professional-python"
+    },
+    {
+      "id": "py.m14",
+      "slug": "14-expert-algorithms",
+      "title": "Expert Algorithms",
+      "status": "planned",
+      "path": "modules/14-expert-algorithms"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "py.m01.variables",
+      "moduleId": "py.m01",
+      "slug": "variables",
+      "title": "Variables",
       "status": "implemented",
       "prerequisites": [],
       "objectives": [
-        "Use a variable.",
-        "Use an integer, a float, and a string.",
-        "Read with input() and print with print().",
-        "Convert a numeric string with int().",
-        "Use addition, subtraction, multiplication, division, integer division, and remainder.",
-        "Name the input and the output before writing code.",
-        "Trace an algorithm by hand and explain the result."
+        "Store a value under a name.",
+        "Use the name in a later line.",
+        "Tell the original value from the new value."
       ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/01-python-basics/variables",
       "exercises": [
-        {
-          "id": "py.l01.e01",
-          "title": "Print a Message",
-          "activityType": "write-code",
-          "difficulty": "Beginner",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/01-print-a-message",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.e02",
-          "title": "Read and Print a Name",
-          "activityType": "write-code",
-          "difficulty": "Beginner",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/02-read-and-print-a-name",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.e03",
-          "title": "Add Two Numbers",
-          "activityType": "write-code",
-          "difficulty": "Easy",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/03-add-two-numbers",
-          "sourceId": null
-        },
         {
           "id": "py.l01.e04",
           "title": "Calculate Age Next Year",
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/04-age-next-year",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.e05",
-          "title": "Calculate Rectangle Area",
-          "activityType": "write-code",
-          "difficulty": "Easy",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/05-rectangle-area",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.e06",
-          "title": "Convert Minutes to Seconds",
-          "activityType": "write-code",
-          "difficulty": "Easy",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/06-minutes-to-seconds",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.e07",
-          "title": "Convert Seconds to Hours, Minutes and Seconds",
-          "activityType": "write-code",
-          "difficulty": "Advanced",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/07-seconds-to-hours",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.e08",
-          "title": "Calculate a Shopping Bill",
-          "activityType": "write-code",
-          "difficulty": "Intermediate",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/08-shopping-bill",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.e09",
-          "title": "Calculate an Average",
-          "activityType": "write-code",
-          "difficulty": "Intermediate",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/09-calculate-an-average",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.e10",
-          "title": "Calculate Change Using Coins",
-          "activityType": "write-code",
-          "difficulty": "Challenge",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/10-change-in-coins",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.p01",
-          "title": "Predict Two Printed Lines",
-          "activityType": "predict-output",
-          "difficulty": "Beginner",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/11-predict-two-lines",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.p02",
-          "title": "Predict Text and a Number",
-          "activityType": "predict-output",
-          "difficulty": "Easy",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/12-predict-text-and-number",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.p03",
-          "title": "Predict Three Divisions",
-          "activityType": "predict-output",
-          "difficulty": "Easy",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/13-predict-three-divisions",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.p04",
-          "title": "Predict 125 Seconds",
-          "activityType": "predict-output",
-          "difficulty": "Advanced",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/14-predict-125-seconds",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.p05",
-          "title": "Predict the Coin Lines",
-          "activityType": "predict-output",
-          "difficulty": "Advanced",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/15-predict-change",
-          "sourceId": null
+          "path": "modules/01-python-basics/variables/exercises/04-age-next-year",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.variables"
         },
         {
           "id": "py.l01.t01",
@@ -160,26 +163,132 @@
           "activityType": "trace-table",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/16-trace-next-year",
-          "sourceId": null
+          "path": "modules/01-python-basics/variables/exercises/16-trace-next-year",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.variables"
+        }
+      ]
+    },
+    {
+      "id": "py.m01.data-types",
+      "moduleId": "py.m01",
+      "slug": "data-types",
+      "title": "Data Types",
+      "status": "implemented",
+      "prerequisites": [
+        "py.m01.variables"
+      ],
+      "objectives": [
+        "Recognize an integer, a float, and a string.",
+        "See that quotes mark text.",
+        "See that zero and a negative number can be integers."
+      ],
+      "note": "The exercises that use a type live in the later Python Basics subjects. This subject does not add a filler exercise.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/01-python-basics/data-types",
+      "exercises": []
+    },
+    {
+      "id": "py.m01.input-output",
+      "moduleId": "py.m01",
+      "slug": "input-and-output",
+      "title": "Input and Output",
+      "status": "implemented",
+      "prerequisites": [
+        "py.m01.variables",
+        "py.m01.data-types"
+      ],
+      "objectives": [
+        "Print one line with print().",
+        "Read one line with input().",
+        "Call input() with empty parentheses."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/01-python-basics/input-and-output",
+      "exercises": [
+        {
+          "id": "py.l01.e01",
+          "title": "Print a Message",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/input-and-output/exercises/01-print-a-message",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.input-output"
         },
         {
-          "id": "py.l01.t02",
-          "title": "Trace 5000 Seconds",
-          "activityType": "trace-table",
-          "difficulty": "Advanced",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/17-trace-5000-seconds",
-          "sourceId": null
+          "id": "py.l01.e02",
+          "title": "Read and Print a Name",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/input-and-output/exercises/02-read-and-print-a-name",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.input-output"
         },
         {
-          "id": "py.l01.t03",
-          "title": "Trace Change of 54",
-          "activityType": "trace-table",
-          "difficulty": "Challenge",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/18-trace-change",
-          "sourceId": null
+          "id": "py.l01.p01",
+          "title": "Predict Two Printed Lines",
+          "activityType": "predict-output",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/input-and-output/exercises/11-predict-two-lines",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.input-output"
+        }
+      ]
+    },
+    {
+      "id": "py.m01.type-conversion",
+      "moduleId": "py.m01",
+      "slug": "type-conversion",
+      "title": "Type Conversion",
+      "status": "implemented",
+      "prerequisites": [
+        "py.m01.input-output",
+        "py.m01.data-types"
+      ],
+      "objectives": [
+        "See that input() returns a string.",
+        "Turn a numeric string into an integer with int().",
+        "Tell a joined string from a numeric sum."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/01-python-basics/type-conversion",
+      "exercises": [
+        {
+          "id": "py.l01.p02",
+          "title": "Predict Text and a Number",
+          "activityType": "predict-output",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/type-conversion/exercises/12-predict-text-and-number",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.type-conversion"
         },
         {
           "id": "py.l01.d01",
@@ -187,53 +296,11 @@
           "activityType": "debug",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/19-debug-joined-text",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.d02",
-          "title": "Fix an Item Cost",
-          "activityType": "debug",
-          "difficulty": "Easy",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/20-debug-item-cost",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.d03",
-          "title": "Fix the Time Split",
-          "activityType": "debug",
-          "difficulty": "Advanced",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/21-debug-hours",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.c01",
-          "title": "Complete the Difference",
-          "activityType": "complete-code",
-          "difficulty": "Easy",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/22-complete-difference",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.c02",
-          "title": "Complete One Item Cost",
-          "activityType": "complete-code",
-          "difficulty": "Easy",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/23-complete-one-item",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.c03",
-          "title": "Complete Groups and Leftover",
-          "activityType": "complete-code",
-          "difficulty": "Intermediate",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/24-complete-groups",
-          "sourceId": null
+          "path": "modules/01-python-basics/type-conversion/exercises/19-debug-joined-text",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.type-conversion"
         },
         {
           "id": "py.l01.w01",
@@ -241,8 +308,263 @@
           "activityType": "explain",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/25-explain-text-and-number",
-          "sourceId": null
+          "path": "modules/01-python-basics/type-conversion/exercises/25-explain-text-and-number",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.type-conversion"
+        }
+      ]
+    },
+    {
+      "id": "py.m01.arithmetic",
+      "moduleId": "py.m01",
+      "slug": "arithmetic",
+      "title": "Arithmetic Operators",
+      "status": "implemented",
+      "prerequisites": [
+        "py.m01.type-conversion"
+      ],
+      "objectives": [
+        "Add, subtract, multiply, and divide.",
+        "See that / can produce a float.",
+        "Print an average with two digits when the task asks for them."
+      ],
+      "note": "Whole groups and leftovers are the next subject.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/01-python-basics/arithmetic",
+      "exercises": [
+        {
+          "id": "py.l01.e03",
+          "title": "Add Two Numbers",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/arithmetic/exercises/03-add-two-numbers",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.l01.e05",
+          "title": "Calculate Rectangle Area",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/arithmetic/exercises/05-rectangle-area",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.l01.e06",
+          "title": "Convert Minutes to Seconds",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/arithmetic/exercises/06-minutes-to-seconds",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.l01.e08",
+          "title": "Calculate a Shopping Bill",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/arithmetic/exercises/08-shopping-bill",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.l01.e09",
+          "title": "Calculate an Average",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/arithmetic/exercises/09-calculate-an-average",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.l01.d02",
+          "title": "Fix an Item Cost",
+          "activityType": "debug",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/arithmetic/exercises/20-debug-item-cost",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.l01.c01",
+          "title": "Complete the Difference",
+          "activityType": "complete-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/arithmetic/exercises/22-complete-difference",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        },
+        {
+          "id": "py.l01.c02",
+          "title": "Complete One Item Cost",
+          "activityType": "complete-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/arithmetic/exercises/23-complete-one-item",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.arithmetic"
+        }
+      ]
+    },
+    {
+      "id": "py.m01.integer-division",
+      "moduleId": "py.m01",
+      "slug": "integer-division",
+      "title": "Integer Division and Remainder",
+      "status": "implemented",
+      "prerequisites": [
+        "py.m01.arithmetic"
+      ],
+      "objectives": [
+        "Use // for how many whole groups fit.",
+        "Use % for what is left.",
+        "Take the largest coin first when making change."
+      ],
+      "note": "This subject does not use a loop.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/01-python-basics/integer-division",
+      "exercises": [
+        {
+          "id": "py.l01.e07",
+          "title": "Convert Seconds to Hours, Minutes and Seconds",
+          "activityType": "write-code",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/integer-division/exercises/07-seconds-to-hours",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.l01.e10",
+          "title": "Calculate Change Using Coins",
+          "activityType": "write-code",
+          "difficulty": "Challenge",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/integer-division/exercises/10-change-in-coins",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.l01.p03",
+          "title": "Predict Three Divisions",
+          "activityType": "predict-output",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "modules/01-python-basics/integer-division/exercises/13-predict-three-divisions",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.l01.p04",
+          "title": "Predict 125 Seconds",
+          "activityType": "predict-output",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/integer-division/exercises/14-predict-125-seconds",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.l01.p05",
+          "title": "Predict the Coin Lines",
+          "activityType": "predict-output",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/integer-division/exercises/15-predict-change",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.l01.t02",
+          "title": "Trace 5000 Seconds",
+          "activityType": "trace-table",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/integer-division/exercises/17-trace-5000-seconds",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.l01.t03",
+          "title": "Trace Change of 54",
+          "activityType": "trace-table",
+          "difficulty": "Challenge",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/integer-division/exercises/18-trace-change",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.l01.d03",
+          "title": "Fix the Time Split",
+          "activityType": "debug",
+          "difficulty": "Advanced",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/integer-division/exercises/21-debug-hours",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
+        },
+        {
+          "id": "py.l01.c03",
+          "title": "Complete Groups and Leftover",
+          "activityType": "complete-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "modules/01-python-basics/integer-division/exercises/24-complete-groups",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
         },
         {
           "id": "py.l01.w02",
@@ -250,344 +572,1930 @@
           "activityType": "explain",
           "difficulty": "Advanced",
           "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/26-explain-largest-coin",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.m01",
-          "title": "Greeting and Next Year",
-          "activityType": "combined",
-          "difficulty": "Intermediate",
-          "examReadiness": "intro-practice",
-          "path": "practices/lesson-01/27-combined-greeting-and-age",
-          "sourceId": null
-        },
-        {
-          "id": "py.l01.m02",
-          "title": "Cost and Change",
-          "activityType": "combined",
-          "difficulty": "Challenge",
-          "examReadiness": "lesson-check",
-          "path": "practices/lesson-01/28-combined-cost-and-change",
-          "sourceId": null
+          "path": "modules/01-python-basics/integer-division/exercises/26-explain-largest-coin",
+          "sourceId": null,
+          "legacyLessonId": "py.l01",
+          "resultStyle": "print",
+          "subjectId": "py.m01.integer-division"
         }
       ]
     },
     {
-      "id": "py.l02",
-      "number": 2,
-      "title": "Arithmetic and Operators",
+      "id": "py.m02.comparisons",
+      "moduleId": "py.m02",
+      "slug": "comparisons",
+      "title": "Comparisons",
       "status": "planned",
       "prerequisites": [
-        "py.l01"
+        "py.m01.arithmetic"
       ],
-      "objectives": [],
+      "objectives": [
+        "Compare two values.",
+        "Keep greater-than different from greater-than-or-equal.",
+        "Choose the comparison the problem states."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/02-control-flow/comparisons",
       "exercises": []
     },
     {
-      "id": "py.l03",
-      "number": 3,
+      "id": "py.m02.conditions",
+      "moduleId": "py.m02",
+      "slug": "conditions",
       "title": "Conditions",
       "status": "planned",
       "prerequisites": [
-        "py.l02"
+        "py.m02.comparisons"
       ],
-      "objectives": [],
+      "objectives": [
+        "Choose one branch with if.",
+        "Add another branch with else.",
+        "Test more than one case."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/02-control-flow/conditions",
       "exercises": []
     },
     {
-      "id": "py.l04",
-      "number": 4,
+      "id": "py.m02.for-loops",
+      "moduleId": "py.m02",
+      "slug": "for-loops",
       "title": "For Loops",
       "status": "planned",
       "prerequisites": [
-        "py.l03"
+        "py.m02.conditions"
       ],
-      "objectives": [],
+      "objectives": [
+        "Repeat a step a known number of times.",
+        "Walk a range of integers.",
+        "Name the value that changes on each pass."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/02-control-flow/for-loops",
       "exercises": []
     },
     {
-      "id": "py.l05",
-      "number": 5,
+      "id": "py.m02.while-loops",
+      "moduleId": "py.m02",
+      "slug": "while-loops",
       "title": "While Loops",
       "status": "planned",
       "prerequisites": [
-        "py.l04"
+        "py.m02.conditions"
       ],
-      "objectives": [],
+      "objectives": [
+        "Repeat while a condition stays true.",
+        "Stop when the condition becomes false.",
+        "Update the value that the condition tests."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/02-control-flow/while-loops",
       "exercises": []
     },
     {
-      "id": "py.l06",
-      "number": 6,
+      "id": "py.m02.nested-loops",
+      "moduleId": "py.m02",
+      "slug": "nested-loops",
       "title": "Nested Loops",
       "status": "planned",
       "prerequisites": [
-        "py.l04"
+        "py.m02.for-loops"
       ],
-      "objectives": [],
+      "objectives": [
+        "Put one loop inside another.",
+        "Tell the outer pass from the inner pass.",
+        "Count the steps of both loops."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/02-control-flow/nested-loops",
       "exercises": []
     },
     {
-      "id": "py.l07",
-      "number": 7,
-      "title": "Functions",
+      "id": "py.m02.basic-counters",
+      "moduleId": "py.m02",
+      "slug": "basic-counters",
+      "title": "Basic Counters and Accumulators",
       "status": "planned",
       "prerequisites": [
-        "py.l01",
-        "py.l02",
-        "py.l03",
-        "py.l04",
-        "py.l05",
-        "py.l06"
+        "py.m02.for-loops",
+        "py.m02.while-loops"
       ],
-      "objectives": [],
+      "objectives": [
+        "Count how many times a loop body runs.",
+        "Add values into a running total.",
+        "Start the counter or the total before the loop."
+      ],
+      "note": "This is the small tool later list tasks need. The harder counting problems stay in Counting Algorithms.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/02-control-flow/basic-counters",
       "exercises": []
     },
     {
-      "id": "py.l08",
-      "number": 8,
-      "title": "Number and Digit Algorithms",
+      "id": "py.m03.defining",
+      "moduleId": "py.m03",
+      "slug": "defining-functions",
+      "title": "Defining Functions",
       "status": "planned",
       "prerequisites": [
-        "py.l07"
+        "py.m02.conditions",
+        "py.m02.for-loops",
+        "py.m02.while-loops",
+        "py.m02.nested-loops",
+        "py.m01.arithmetic"
       ],
-      "objectives": [],
+      "objectives": [
+        "Name a block of steps.",
+        "Call that block.",
+        "Keep the steps of the function together."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/03-functions/defining-functions",
       "exercises": []
     },
     {
-      "id": "py.l09",
-      "number": 9,
-      "title": "Mathematical Algorithms",
+      "id": "py.m03.parameters",
+      "moduleId": "py.m03",
+      "slug": "parameters-and-return",
+      "title": "Parameters and Return",
       "status": "planned",
       "prerequisites": [
-        "py.l04",
-        "py.l07"
+        "py.m03.defining"
       ],
-      "objectives": [],
+      "objectives": [
+        "Pass a value into a function.",
+        "Return a value from a function.",
+        "Tell print from return."
+      ],
+      "note": "Exam exercises that use a function signature start here. Python Basics still prints.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/03-functions/parameters-and-return",
       "exercises": []
     },
     {
-      "id": "py.l10",
-      "number": 10,
-      "title": "Counters and Accumulators",
+      "id": "py.m03.defaults",
+      "moduleId": "py.m03",
+      "slug": "default-arguments",
+      "title": "Default Arguments",
       "status": "planned",
       "prerequisites": [
-        "py.l04",
-        "py.l05",
-        "py.l07"
+        "py.m03.parameters"
       ],
-      "objectives": [],
+      "objectives": [
+        "Give a parameter a default value.",
+        "Call the function with and without that argument.",
+        "See which value is used."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/03-functions/default-arguments",
       "exercises": []
     },
     {
-      "id": "py.l11",
-      "number": 11,
+      "id": "py.m03.keywords",
+      "moduleId": "py.m03",
+      "slug": "keyword-arguments",
+      "title": "Keyword Arguments",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.defaults"
+      ],
+      "objectives": [
+        "Pass an argument by parameter name.",
+        "Tell a positional argument from a keyword argument.",
+        "Keep the call readable when a function has several parameters."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/03-functions/keyword-arguments",
+      "exercises": []
+    },
+    {
+      "id": "py.m03.varargs",
+      "moduleId": "py.m03",
+      "slug": "variable-arguments",
+      "title": "Variable-Length Arguments",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.keywords"
+      ],
+      "objectives": [
+        "Accept extra positional arguments with *args.",
+        "Accept extra keyword arguments with **kwargs.",
+        "Tell the two forms apart."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/03-functions/variable-arguments",
+      "exercises": []
+    },
+    {
+      "id": "py.m03.scope",
+      "moduleId": "py.m03",
+      "slug": "variable-scope",
+      "title": "Variable Scope",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.parameters"
+      ],
+      "objectives": [
+        "See which names exist inside a function.",
+        "See which names exist outside it.",
+        "Avoid using a name that is not in scope."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/03-functions/variable-scope",
+      "exercises": []
+    },
+    {
+      "id": "py.m04.strings",
+      "moduleId": "py.m04",
+      "slug": "strings",
       "title": "Strings",
       "status": "planned",
       "prerequisites": [
-        "py.l08"
+        "py.m02.for-loops",
+        "py.m01.type-conversion"
       ],
-      "objectives": [],
+      "objectives": [
+        "Read one character from a string.",
+        "Walk the characters with a loop.",
+        "Build a new string when the task asks for one."
+      ],
+      "note": "Strings are required on both learning paths.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/04-data-structures/strings",
       "exercises": []
     },
     {
-      "id": "py.l12",
-      "number": 12,
-      "title": "List Fundamentals",
+      "id": "py.m04.lists",
+      "moduleId": "py.m04",
+      "slug": "lists",
+      "title": "Lists",
       "status": "planned",
       "prerequisites": [
-        "py.l07",
-        "py.l10"
+        "py.m02.for-loops",
+        "py.m02.basic-counters",
+        "py.m03.parameters"
       ],
-      "objectives": [],
+      "objectives": [
+        "Read a value by index.",
+        "Tell the value from the index.",
+        "Count or total list values with a basic counter."
+      ],
+      "note": "Lists depend on basic counters in Control Flow. They do not depend on Counting Algorithms. Teach the index and the count tasks before the sum of even values and the count above the average.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/04-data-structures/lists",
       "exercises": []
     },
     {
-      "id": "py.l13",
-      "number": 13,
+      "id": "py.m04.tuples",
+      "moduleId": "py.m04",
+      "slug": "tuples",
+      "title": "Tuples",
+      "status": "planned",
+      "prerequisites": [
+        "py.m04.lists"
+      ],
+      "objectives": [
+        "Store a fixed sequence.",
+        "Read a value by index.",
+        "See that a tuple is not changed in place."
+      ],
+      "note": "Required on the professional path. Optional on the algorithmic exam path. Not a prerequisite for the mapped exam exercises.",
+      "paths": {
+        "algorithmic-exam": "optional",
+        "professional-python": "required",
+        "expert-algorithms": "optional"
+      },
+      "path": "modules/04-data-structures/tuples",
+      "exercises": []
+    },
+    {
+      "id": "py.m04.dictionaries",
+      "moduleId": "py.m04",
+      "slug": "dictionaries",
+      "title": "Dictionaries",
+      "status": "planned",
+      "prerequisites": [
+        "py.m04.lists"
+      ],
+      "objectives": [
+        "Store a value under a key.",
+        "Read a value by key.",
+        "Tell a key from a list index."
+      ],
+      "note": "Required on the professional path. Optional on the algorithmic exam path. Not a prerequisite for the mapped exam exercises. Some exam exercises forbid a dictionary.",
+      "paths": {
+        "algorithmic-exam": "optional",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/04-data-structures/dictionaries",
+      "exercises": []
+    },
+    {
+      "id": "py.m04.sets",
+      "moduleId": "py.m04",
+      "slug": "sets",
+      "title": "Sets",
+      "status": "planned",
+      "prerequisites": [
+        "py.m04.lists"
+      ],
+      "objectives": [
+        "Store unique values.",
+        "Test whether a value is present.",
+        "See that a set does not keep a position."
+      ],
+      "note": "Required on the professional path. Optional on the algorithmic exam path. Not a prerequisite for the mapped exam exercises. Some exam exercises forbid a set.",
+      "paths": {
+        "algorithmic-exam": "optional",
+        "professional-python": "required",
+        "expert-algorithms": "optional"
+      },
+      "path": "modules/04-data-structures/sets",
+      "exercises": []
+    },
+    {
+      "id": "py.m05.counting-algorithms",
+      "moduleId": "py.m05",
+      "slug": "counting-algorithms",
+      "title": "Counting Algorithms",
+      "status": "planned",
+      "prerequisites": [
+        "py.m02.basic-counters",
+        "py.m02.conditions",
+        "py.m02.while-loops",
+        "py.m03.parameters"
+      ],
+      "objectives": [
+        "Count one kind of value and total another.",
+        "Stop a count when the input says to stop.",
+        "Track a few running values without storing a list when the task forbids one."
+      ],
+      "note": "These are the harder counting problems from the PDF set. Basic counting stays in Control Flow.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/05-algorithmic-thinking/counting-algorithms",
+      "exercises": []
+    },
+    {
+      "id": "py.m05.digits",
+      "moduleId": "py.m05",
+      "slug": "number-and-digit-algorithms",
+      "title": "Number and Digit Algorithms",
+      "status": "planned",
+      "prerequisites": [
+        "py.m01.integer-division",
+        "py.m02.for-loops",
+        "py.m02.while-loops",
+        "py.m03.parameters"
+      ],
+      "objectives": [
+        "Split a number into digits with // and %.",
+        "Rebuild or compare digits.",
+        "Keep the stated result type."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/05-algorithmic-thinking/number-and-digit-algorithms",
+      "exercises": []
+    },
+    {
+      "id": "py.m05.math",
+      "moduleId": "py.m05",
+      "slug": "mathematical-algorithms",
+      "title": "Mathematical Algorithms",
+      "status": "planned",
+      "prerequisites": [
+        "py.m02.for-loops",
+        "py.m02.conditions",
+        "py.m03.parameters"
+      ],
+      "objectives": [
+        "Walk a range and test a numeric rule.",
+        "Accumulate the values that match.",
+        "Check the ends of the range."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/05-algorithmic-thinking/mathematical-algorithms",
+      "exercises": []
+    },
+    {
+      "id": "py.m06.traversal",
+      "moduleId": "py.m06",
+      "slug": "traversal-and-neighbors",
       "title": "List Traversal and Neighbors",
       "status": "planned",
       "prerequisites": [
-        "py.l12"
+        "py.m04.lists"
       ],
-      "objectives": [],
+      "objectives": [
+        "Visit every element.",
+        "Compare an element with the next one.",
+        "Keep the original list when the task says to."
+      ],
+      "note": "Teach adjacent differences before peak counts.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/06-list-algorithms/traversal-and-neighbors",
       "exercises": []
     },
     {
-      "id": "py.l14",
-      "number": 14,
-      "title": "Searching Algorithms",
+      "id": "py.m06.searching",
+      "moduleId": "py.m06",
+      "slug": "searching",
+      "title": "Searching",
       "status": "planned",
       "prerequisites": [
-        "py.l12",
-        "py.l13"
+        "py.m06.traversal"
       ],
-      "objectives": [],
+      "objectives": [
+        "Find the first index of a value.",
+        "Find every index of a value.",
+        "Tell a missing value from a value that is present."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/06-list-algorithms/searching",
       "exercises": []
     },
     {
-      "id": "py.l15",
-      "number": 15,
-      "title": "Sorting Algorithms",
+      "id": "py.m06.sorting",
+      "moduleId": "py.m06",
+      "slug": "sorting",
+      "title": "Sorting",
       "status": "planned",
       "prerequisites": [
-        "py.l13",
-        "py.l14"
+        "py.m06.searching"
       ],
-      "objectives": [],
+      "objectives": [
+        "Put values in order by hand.",
+        "Tell a sorted list from an unsorted list.",
+        "Say what the sort compares."
+      ],
+      "note": "No PDF exercise is mapped here. Later list tasks need this tool.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/06-list-algorithms/sorting",
       "exercises": []
     },
     {
-      "id": "py.l16",
-      "number": 16,
-      "title": "Advanced List Manipulation",
-      "status": "planned",
-      "prerequisites": [
-        "py.l12",
-        "py.l13",
-        "py.l14",
-        "py.l15"
-      ],
-      "objectives": [],
-      "exercises": []
-    },
-    {
-      "id": "py.l17",
-      "number": 17,
+      "id": "py.m06.sequences",
+      "moduleId": "py.m06",
+      "slug": "sequences-and-subarrays",
       "title": "Sequences and Subarrays",
       "status": "planned",
       "prerequisites": [
-        "py.l13"
+        "py.m06.traversal"
       ],
-      "objectives": [],
+      "objectives": [
+        "Find a run of values.",
+        "Tell consecutive from non-consecutive.",
+        "Name the start and the end of a run."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/06-list-algorithms/sequences-and-subarrays",
       "exercises": []
     },
     {
-      "id": "py.l18",
-      "number": 18,
+      "id": "py.m07.list-manipulation",
+      "moduleId": "py.m07",
+      "slug": "list-manipulation",
+      "title": "Advanced List Manipulation",
+      "status": "planned",
+      "prerequisites": [
+        "py.m06.sorting",
+        "py.m06.traversal"
+      ],
+      "objectives": [
+        "Rearrange values.",
+        "Keep the original list when the task says so.",
+        "Change the original list when the task says so."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/07-advanced-algorithms/list-manipulation",
+      "exercises": []
+    },
+    {
+      "id": "py.m07.complexity",
+      "moduleId": "py.m07",
+      "slug": "complexity",
       "title": "Time and Space Complexity",
       "status": "planned",
       "prerequisites": [
-        "py.l06",
-        "py.l16"
+        "py.m02.nested-loops",
+        "py.m07.list-manipulation"
       ],
-      "objectives": [],
+      "objectives": [
+        "Count the steps an algorithm takes.",
+        "Name the extra memory an algorithm uses.",
+        "Compare two honest ways to solve one task."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/07-advanced-algorithms/complexity",
       "exercises": []
     },
     {
-      "id": "py.l19",
-      "number": 19,
+      "id": "py.m07.two-pointers",
+      "moduleId": "py.m07",
+      "slug": "two-pointers",
       "title": "Two Pointers",
       "status": "planned",
       "prerequisites": [
-        "py.l13",
-        "py.l18"
+        "py.m06.traversal",
+        "py.m07.complexity"
       ],
-      "objectives": [],
+      "objectives": [
+        "Move two indexes through one list.",
+        "Say which pointer moves and why.",
+        "Stop at the stated condition."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/07-advanced-algorithms/two-pointers",
       "exercises": []
     },
     {
-      "id": "py.l20",
-      "number": 20,
+      "id": "py.m07.sliding-window",
+      "moduleId": "py.m07",
+      "slug": "sliding-window",
       "title": "Sliding Window",
       "status": "planned",
       "prerequisites": [
-        "py.l17",
-        "py.l18"
+        "py.m06.sequences",
+        "py.m07.complexity"
       ],
-      "objectives": [],
+      "objectives": [
+        "Keep a fixed-size window.",
+        "Update the window by one step.",
+        "Find the window the task asks for."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/07-advanced-algorithms/sliding-window",
       "exercises": []
     },
     {
-      "id": "py.l21",
-      "number": 21,
+      "id": "py.m07.prefix-suffix",
+      "moduleId": "py.m07",
+      "slug": "prefix-and-suffix",
       "title": "Prefix and Suffix Algorithms",
       "status": "planned",
       "prerequisites": [
-        "py.l12",
-        "py.l18"
+        "py.m04.lists",
+        "py.m07.complexity"
       ],
-      "objectives": [],
+      "objectives": [
+        "Build a running total.",
+        "Use a prefix to answer a later question.",
+        "Tell a prefix from the whole list."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/07-advanced-algorithms/prefix-and-suffix",
       "exercises": []
     },
     {
-      "id": "py.l22",
-      "number": 22,
-      "title": "Matrix Fundamentals",
+      "id": "py.m08.cells",
+      "moduleId": "py.m08",
+      "slug": "cells-rows-columns",
+      "title": "Matrix Cells, Rows, and Columns",
       "status": "planned",
       "prerequisites": [
-        "py.l06",
-        "py.l12"
+        "py.m02.nested-loops",
+        "py.m04.lists"
       ],
-      "objectives": [],
+      "objectives": [
+        "Read one cell by row and column.",
+        "Read one row and one column.",
+        "Tell a row index from a column index."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/08-matrices/cells-rows-columns",
       "exercises": []
     },
     {
-      "id": "py.l23",
-      "number": 23,
-      "title": "Advanced Matrix Algorithms",
+      "id": "py.m08.sums",
+      "moduleId": "py.m08",
+      "slug": "matrix-sums",
+      "title": "Matrix Sums",
       "status": "planned",
       "prerequisites": [
-        "py.l22"
+        "py.m08.cells"
       ],
-      "objectives": [],
+      "objectives": [
+        "Total selected cells.",
+        "Total each row or each column.",
+        "Find the row with the largest sum."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/08-matrices/matrix-sums",
       "exercises": []
     },
     {
-      "id": "py.l24",
-      "number": 24,
-      "title": "Grid Traversal",
+      "id": "py.m08.diagonals",
+      "moduleId": "py.m08",
+      "slug": "diagonals",
+      "title": "Diagonals and Symmetry",
       "status": "planned",
       "prerequisites": [
-        "py.l14",
-        "py.l20",
-        "py.l22"
+        "py.m08.cells"
       ],
-      "objectives": [],
+      "objectives": [
+        "Read the main diagonal.",
+        "Read the secondary diagonal.",
+        "Test whether a matrix matches its transpose."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/08-matrices/diagonals",
+      "exercises": []
+    },
+    {
+      "id": "py.m08.transforms",
+      "moduleId": "py.m08",
+      "slug": "matrix-transforms",
+      "title": "Matrix Transforms",
+      "status": "planned",
+      "prerequisites": [
+        "py.m08.sums",
+        "py.m08.diagonals"
+      ],
+      "objectives": [
+        "Build a new matrix when the task asks for one.",
+        "Change the original matrix when the task says so.",
+        "Keep row and column indexes straight after a flip or a turn."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/08-matrices/matrix-transforms",
+      "exercises": []
+    },
+    {
+      "id": "py.m09.grid-search",
+      "moduleId": "py.m09",
+      "slug": "grid-search",
+      "title": "Grid Search",
+      "status": "planned",
+      "prerequisites": [
+        "py.m08.cells",
+        "py.m06.searching"
+      ],
+      "objectives": [
+        "Find the first cell that holds a value.",
+        "Report the row and the column.",
+        "Say what happens when the value is missing."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/09-grid-algorithms/grid-search",
+      "exercises": []
+    },
+    {
+      "id": "py.m09.neighbors",
+      "moduleId": "py.m09",
+      "slug": "grid-neighbors",
+      "title": "Grid Neighbors",
+      "status": "planned",
+      "prerequisites": [
+        "py.m08.cells"
+      ],
+      "objectives": [
+        "Find the cells that share a side.",
+        "Leave out a diagonal neighbor unless the task includes it.",
+        "Handle a cell on the edge."
+      ],
+      "note": "",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/09-grid-algorithms/grid-neighbors",
+      "exercises": []
+    },
+    {
+      "id": "py.m09.blocks",
+      "moduleId": "py.m09",
+      "slug": "blocks-and-spiral",
+      "title": "Blocks and Spiral Order",
+      "status": "planned",
+      "prerequisites": [
+        "py.m09.neighbors"
+      ],
+      "objectives": [
+        "Visit a rectangular block.",
+        "Walk cells in spiral order.",
+        "Mark which cells have already been used."
+      ],
+      "note": "A one-dimensional window is related, and it is not a prerequisite.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/09-grid-algorithms/blocks-and-spiral",
+      "exercises": []
+    },
+    {
+      "id": "py.m09.islands",
+      "moduleId": "py.m09",
+      "slug": "islands",
+      "title": "Islands",
+      "status": "planned",
+      "prerequisites": [
+        "py.m09.neighbors"
+      ],
+      "objectives": [
+        "Group cells that share a side.",
+        "Count the groups.",
+        "Use a waiting list inside this subject."
+      ],
+      "note": "Teach the waiting list here. This subject does not require the Queues subject. Do not change the matrix.",
+      "paths": {
+        "algorithmic-exam": "required",
+        "expert-algorithms": "required"
+      },
+      "path": "modules/09-grid-algorithms/islands",
+      "exercises": []
+    },
+    {
+      "id": "py.m10.classes",
+      "moduleId": "py.m10",
+      "slug": "classes-and-objects",
+      "title": "Classes and Objects",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.parameters"
+      ],
+      "objectives": [
+        "Define a class.",
+        "Create an object.",
+        "Keep data on the object."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/10-object-oriented-programming/classes-and-objects",
+      "exercises": []
+    },
+    {
+      "id": "py.m10.methods",
+      "moduleId": "py.m10",
+      "slug": "methods",
+      "title": "Methods",
+      "status": "planned",
+      "prerequisites": [
+        "py.m10.classes"
+      ],
+      "objectives": [
+        "Write a method.",
+        "Use the object as self.",
+        "Call a method on an object."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/10-object-oriented-programming/methods",
+      "exercises": []
+    },
+    {
+      "id": "py.m10.inheritance",
+      "moduleId": "py.m10",
+      "slug": "inheritance",
+      "title": "Inheritance",
+      "status": "planned",
+      "prerequisites": [
+        "py.m10.methods"
+      ],
+      "objectives": [
+        "Build a class from another class.",
+        "Reuse a method.",
+        "Override a method when the new class needs different steps."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/10-object-oriented-programming/inheritance",
+      "exercises": []
+    },
+    {
+      "id": "py.m10.special-methods",
+      "moduleId": "py.m10",
+      "slug": "special-methods",
+      "title": "Special Methods",
+      "status": "planned",
+      "prerequisites": [
+        "py.m10.methods"
+      ],
+      "objectives": [
+        "Recognize a special method name.",
+        "Use one to support a normal operation.",
+        "Keep the method's job small."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/10-object-oriented-programming/special-methods",
+      "exercises": []
+    },
+    {
+      "id": "py.m11.first-class",
+      "moduleId": "py.m11",
+      "slug": "first-class-functions",
+      "title": "First-Class Functions",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.parameters",
+        "py.m03.scope"
+      ],
+      "objectives": [
+        "Pass a function as a value.",
+        "Store a function under a name.",
+        "Call the function that was passed."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/11-advanced-python/first-class-functions",
+      "exercises": []
+    },
+    {
+      "id": "py.m11.lambda",
+      "moduleId": "py.m11",
+      "slug": "lambda-functions",
+      "title": "Lambda Functions",
+      "status": "planned",
+      "prerequisites": [
+        "py.m11.first-class"
+      ],
+      "objectives": [
+        "Write a small function with lambda.",
+        "Tell a lambda from a def function.",
+        "Use it where a function value is expected."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/11-advanced-python/lambda-functions",
+      "exercises": []
+    },
+    {
+      "id": "py.m11.higher-order",
+      "moduleId": "py.m11",
+      "slug": "higher-order-functions",
+      "title": "Higher-Order Functions",
+      "status": "planned",
+      "prerequisites": [
+        "py.m11.first-class"
+      ],
+      "objectives": [
+        "Write a function that takes a function.",
+        "Write a function that returns a function.",
+        "Trace which function runs."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/11-advanced-python/higher-order-functions",
+      "exercises": []
+    },
+    {
+      "id": "py.m11.closures",
+      "moduleId": "py.m11",
+      "slug": "closures",
+      "title": "Closures",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.scope",
+        "py.m11.first-class"
+      ],
+      "objectives": [
+        "Return a function that uses a name from the outer function.",
+        "See which value that name keeps.",
+        "Call the inner function after the outer call has finished."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/11-advanced-python/closures",
+      "exercises": []
+    },
+    {
+      "id": "py.m11.decorators",
+      "moduleId": "py.m11",
+      "slug": "decorators",
+      "title": "Decorators",
+      "status": "planned",
+      "prerequisites": [
+        "py.m11.closures",
+        "py.m11.higher-order"
+      ],
+      "objectives": [
+        "Wrap a function with another function.",
+        "Keep the original function available.",
+        "Say what the wrapper adds."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/11-advanced-python/decorators",
+      "exercises": []
+    },
+    {
+      "id": "py.m11.iterables",
+      "moduleId": "py.m11",
+      "slug": "iterable-objects",
+      "title": "Iterable Objects",
+      "status": "planned",
+      "prerequisites": [
+        "py.m02.for-loops",
+        "py.m04.lists"
+      ],
+      "objectives": [
+        "Name values a for loop can walk.",
+        "Tell an iterable from an index.",
+        "Walk a string, a list, and a range."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/11-advanced-python/iterable-objects",
+      "exercises": []
+    },
+    {
+      "id": "py.m11.iterators",
+      "moduleId": "py.m11",
+      "slug": "iterators",
+      "title": "Iterators",
+      "status": "planned",
+      "prerequisites": [
+        "py.m11.iterables"
+      ],
+      "objectives": [
+        "Ask an iterator for the next value.",
+        "See when the iterator is exhausted.",
+        "Tell an iterable from an iterator."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/11-advanced-python/iterators",
+      "exercises": []
+    },
+    {
+      "id": "py.m11.generators",
+      "moduleId": "py.m11",
+      "slug": "generators",
+      "title": "Generators",
+      "status": "planned",
+      "prerequisites": [
+        "py.m11.iterators",
+        "py.m03.parameters"
+      ],
+      "objectives": [
+        "Write a generator function.",
+        "Use yield to produce one value.",
+        "Resume after yield."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/11-advanced-python/generators",
+      "exercises": []
+    },
+    {
+      "id": "py.m11.comprehensions",
+      "moduleId": "py.m11",
+      "slug": "comprehensions",
+      "title": "Comprehensions",
+      "status": "planned",
+      "prerequisites": [
+        "py.m02.for-loops",
+        "py.m04.lists"
+      ],
+      "objectives": [
+        "Build a list in one expression.",
+        "Filter values in that expression.",
+        "Tell the comprehension from the loop it replaces."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/11-advanced-python/comprehensions",
+      "exercises": []
+    },
+    {
+      "id": "py.m12.exceptions",
+      "moduleId": "py.m12",
+      "slug": "exception-handling",
+      "title": "Exception Handling",
+      "status": "planned",
+      "prerequisites": [
+        "py.m02.conditions",
+        "py.m03.defining"
+      ],
+      "objectives": [
+        "Catch an exception.",
+        "Choose a specific exception type.",
+        "Leave a useful message when the input is not allowed."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/12-practical-python/exception-handling",
+      "exercises": []
+    },
+    {
+      "id": "py.m12.files",
+      "moduleId": "py.m12",
+      "slug": "file-handling",
+      "title": "File Handling",
+      "status": "planned",
+      "prerequisites": [
+        "py.m12.exceptions",
+        "py.m01.input-output"
+      ],
+      "objectives": [
+        "Read text from a file.",
+        "Write text to a file.",
+        "Close the file."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/12-practical-python/file-handling",
+      "exercises": []
+    },
+    {
+      "id": "py.m12.json",
+      "moduleId": "py.m12",
+      "slug": "json",
+      "title": "JSON",
+      "status": "planned",
+      "prerequisites": [
+        "py.m12.files",
+        "py.m04.dictionaries"
+      ],
+      "objectives": [
+        "Read a JSON object into a dictionary.",
+        "Write a dictionary as JSON.",
+        "Tell a JSON string from a Python string."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/12-practical-python/json",
+      "exercises": []
+    },
+    {
+      "id": "py.m12.modules",
+      "moduleId": "py.m12",
+      "slug": "modules-and-packages",
+      "title": "Modules and Packages",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.defining"
+      ],
+      "objectives": [
+        "Put functions in another file.",
+        "Import a name.",
+        "Group modules in a package."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/12-practical-python/modules-and-packages",
+      "exercises": []
+    },
+    {
+      "id": "py.m12.context-managers",
+      "moduleId": "py.m12",
+      "slug": "context-managers",
+      "title": "Context Managers",
+      "status": "planned",
+      "prerequisites": [
+        "py.m12.exceptions",
+        "py.m12.files"
+      ],
+      "objectives": [
+        "Open a resource with with.",
+        "See that the resource closes.",
+        "Say when the cleanup runs."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/12-practical-python/context-managers",
+      "exercises": []
+    },
+    {
+      "id": "py.m13.type-hints",
+      "moduleId": "py.m13",
+      "slug": "type-hints",
+      "title": "Type Hints",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.parameters"
+      ],
+      "objectives": [
+        "Mark the type of a parameter.",
+        "Mark the type a function returns.",
+        "See that a hint does not by itself convert a value."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/13-professional-python/type-hints",
+      "exercises": []
+    },
+    {
+      "id": "py.m13.testing",
+      "moduleId": "py.m13",
+      "slug": "automated-testing",
+      "title": "Automated Testing",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.parameters"
+      ],
+      "objectives": [
+        "Write a test that calls a function.",
+        "Compare the actual result with the expected result.",
+        "Read a failure."
+      ],
+      "note": "Students already run pytest on exercises. This subject teaches how to write a test.",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/13-professional-python/automated-testing",
+      "exercises": []
+    },
+    {
+      "id": "py.m13.logging",
+      "moduleId": "py.m13",
+      "slug": "logging",
+      "title": "Logging",
+      "status": "planned",
+      "prerequisites": [
+        "py.m12.modules"
+      ],
+      "objectives": [
+        "Record a message while a program runs.",
+        "Choose a level for the message.",
+        "Keep the log separate from the result the user needs."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/13-professional-python/logging",
+      "exercises": []
+    },
+    {
+      "id": "py.m13.project-layout",
+      "moduleId": "py.m13",
+      "slug": "project-layout",
+      "title": "Project Layout",
+      "status": "planned",
+      "prerequisites": [
+        "py.m12.modules",
+        "py.m13.testing"
+      ],
+      "objectives": [
+        "Place source, tests, and data in clear folders.",
+        "Run the tests from the project root.",
+        "Keep a small project easy to open."
+      ],
+      "note": "",
+      "paths": {
+        "professional-python": "required"
+      },
+      "path": "modules/13-professional-python/project-layout",
+      "exercises": []
+    },
+    {
+      "id": "py.m14.recursion",
+      "moduleId": "py.m14",
+      "slug": "recursion",
+      "title": "Recursion",
+      "status": "planned",
+      "prerequisites": [
+        "py.m03.parameters",
+        "py.m02.for-loops",
+        "py.m02.while-loops"
+      ],
+      "objectives": [
+        "Write a function that calls itself.",
+        "Write the stop condition.",
+        "Trace the calls on a small input."
+      ],
+      "note": "",
+      "paths": {
+        "expert-algorithms": "required"
+      },
+      "path": "modules/14-expert-algorithms/recursion",
+      "exercises": []
+    },
+    {
+      "id": "py.m14.stacks",
+      "moduleId": "py.m14",
+      "slug": "stacks",
+      "title": "Stacks",
+      "status": "planned",
+      "prerequisites": [
+        "py.m04.lists"
+      ],
+      "objectives": [
+        "Add and remove at the same end.",
+        "Say what the top value is.",
+        "Use a stack for nested work."
+      ],
+      "note": "",
+      "paths": {
+        "expert-algorithms": "required"
+      },
+      "path": "modules/14-expert-algorithms/stacks",
+      "exercises": []
+    },
+    {
+      "id": "py.m14.queues",
+      "moduleId": "py.m14",
+      "slug": "queues",
+      "title": "Queues",
+      "status": "planned",
+      "prerequisites": [
+        "py.m04.lists"
+      ],
+      "objectives": [
+        "Add at one end and remove at the other.",
+        "Keep the waiting order.",
+        "Tell a queue from a stack."
+      ],
+      "note": "The islands subject teaches a waiting list without this subject.",
+      "paths": {
+        "expert-algorithms": "required"
+      },
+      "path": "modules/14-expert-algorithms/queues",
+      "exercises": []
+    },
+    {
+      "id": "py.m14.backtracking",
+      "moduleId": "py.m14",
+      "slug": "backtracking",
+      "title": "Backtracking",
+      "status": "planned",
+      "prerequisites": [
+        "py.m14.recursion"
+      ],
+      "objectives": [
+        "Try a choice.",
+        "Undo the choice.",
+        "Stop when a solution is found or the choices run out."
+      ],
+      "note": "",
+      "paths": {
+        "expert-algorithms": "required"
+      },
+      "path": "modules/14-expert-algorithms/backtracking",
+      "exercises": []
+    },
+    {
+      "id": "py.m14.dynamic-programming",
+      "moduleId": "py.m14",
+      "slug": "dynamic-programming",
+      "title": "Dynamic Programming",
+      "status": "planned",
+      "prerequisites": [
+        "py.m14.recursion",
+        "py.m07.complexity"
+      ],
+      "objectives": [
+        "Reuse a result that was already computed.",
+        "Store that result.",
+        "Say why the stored result is safe to reuse."
+      ],
+      "note": "",
+      "paths": {
+        "expert-algorithms": "required"
+      },
+      "path": "modules/14-expert-algorithms/dynamic-programming",
+      "exercises": []
+    },
+    {
+      "id": "py.m14.graphs",
+      "moduleId": "py.m14",
+      "slug": "graphs",
+      "title": "Graphs",
+      "status": "planned",
+      "prerequisites": [
+        "py.m14.queues",
+        "py.m04.dictionaries"
+      ],
+      "objectives": [
+        "Name a node and an edge.",
+        "Walk the neighbors of a node.",
+        "Tell a visited node from a new node."
+      ],
+      "note": "This track subject requires dictionaries. The exam path does not.",
+      "paths": {
+        "expert-algorithms": "required"
+      },
+      "path": "modules/14-expert-algorithms/graphs",
       "exercises": []
     }
   ],
-  "expertTrack": [
+  "challenges": [
+    {
+      "id": "py.l01.m01",
+      "title": "Greeting and Next Year",
+      "activityType": "combined",
+      "difficulty": "Intermediate",
+      "examReadiness": "intro-practice",
+      "path": "challenges/27-combined-greeting-and-age",
+      "sourceId": null,
+      "legacyLessonId": "py.l01",
+      "resultStyle": "print",
+      "moduleId": "py.m01",
+      "prerequisiteSubjectIds": [
+        "py.m01.input-output",
+        "py.m01.variables"
+      ],
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      }
+    },
+    {
+      "id": "py.l01.m02",
+      "title": "Cost and Change",
+      "activityType": "combined",
+      "difficulty": "Challenge",
+      "examReadiness": "lesson-check",
+      "path": "challenges/28-combined-cost-and-change",
+      "sourceId": null,
+      "legacyLessonId": "py.l01",
+      "resultStyle": "print",
+      "moduleId": "py.m01",
+      "prerequisiteSubjectIds": [
+        "py.m01.arithmetic",
+        "py.m01.integer-division"
+      ],
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      }
+    }
+  ],
+  "paths": {
+    "algorithmic-exam": {
+      "title": "Algorithmic Exam Preparation",
+      "required": [
+        "py.m01.variables",
+        "py.m01.data-types",
+        "py.m01.input-output",
+        "py.m01.type-conversion",
+        "py.m01.arithmetic",
+        "py.m01.integer-division",
+        "py.m02.comparisons",
+        "py.m02.conditions",
+        "py.m02.for-loops",
+        "py.m02.while-loops",
+        "py.m02.nested-loops",
+        "py.m02.basic-counters",
+        "py.m03.defining",
+        "py.m03.parameters",
+        "py.m05.counting-algorithms",
+        "py.m05.digits",
+        "py.m05.math",
+        "py.m04.strings",
+        "py.m04.lists",
+        "py.m06.traversal",
+        "py.m06.searching",
+        "py.m06.sorting",
+        "py.m06.sequences",
+        "py.m07.list-manipulation",
+        "py.m07.complexity",
+        "py.m07.two-pointers",
+        "py.m07.sliding-window",
+        "py.m07.prefix-suffix",
+        "py.m08.cells",
+        "py.m08.sums",
+        "py.m08.diagonals",
+        "py.m08.transforms",
+        "py.m09.grid-search",
+        "py.m09.neighbors",
+        "py.m09.blocks",
+        "py.m09.islands"
+      ],
+      "optional": [
+        "py.m04.tuples",
+        "py.m04.dictionaries",
+        "py.m04.sets"
+      ]
+    },
+    "professional-python": {
+      "title": "Professional Python Development",
+      "required": [
+        "py.m01.variables",
+        "py.m01.data-types",
+        "py.m01.input-output",
+        "py.m01.type-conversion",
+        "py.m01.arithmetic",
+        "py.m01.integer-division",
+        "py.m02.comparisons",
+        "py.m02.conditions",
+        "py.m02.for-loops",
+        "py.m02.while-loops",
+        "py.m02.nested-loops",
+        "py.m02.basic-counters",
+        "py.m03.defining",
+        "py.m03.parameters",
+        "py.m03.defaults",
+        "py.m03.keywords",
+        "py.m03.varargs",
+        "py.m03.scope",
+        "py.m04.strings",
+        "py.m04.lists",
+        "py.m04.tuples",
+        "py.m04.dictionaries",
+        "py.m04.sets",
+        "py.m11.first-class",
+        "py.m11.lambda",
+        "py.m11.higher-order",
+        "py.m11.closures",
+        "py.m11.decorators",
+        "py.m11.iterables",
+        "py.m11.iterators",
+        "py.m11.generators",
+        "py.m11.comprehensions",
+        "py.m12.exceptions",
+        "py.m12.files",
+        "py.m12.json",
+        "py.m12.context-managers",
+        "py.m12.modules",
+        "py.m10.classes",
+        "py.m10.methods",
+        "py.m10.inheritance",
+        "py.m10.special-methods",
+        "py.m13.type-hints",
+        "py.m13.testing",
+        "py.m13.logging",
+        "py.m13.project-layout"
+      ],
+      "optional": []
+    },
+    "expert-algorithms": {
+      "title": "Expert Algorithms",
+      "required": [
+        "py.m01.variables",
+        "py.m01.data-types",
+        "py.m01.input-output",
+        "py.m01.type-conversion",
+        "py.m01.arithmetic",
+        "py.m01.integer-division",
+        "py.m02.comparisons",
+        "py.m02.conditions",
+        "py.m02.for-loops",
+        "py.m02.while-loops",
+        "py.m02.nested-loops",
+        "py.m02.basic-counters",
+        "py.m03.defining",
+        "py.m03.parameters",
+        "py.m05.counting-algorithms",
+        "py.m05.digits",
+        "py.m05.math",
+        "py.m04.strings",
+        "py.m04.lists",
+        "py.m04.dictionaries",
+        "py.m06.traversal",
+        "py.m06.searching",
+        "py.m06.sorting",
+        "py.m06.sequences",
+        "py.m07.list-manipulation",
+        "py.m07.complexity",
+        "py.m07.two-pointers",
+        "py.m07.sliding-window",
+        "py.m07.prefix-suffix",
+        "py.m08.cells",
+        "py.m08.sums",
+        "py.m08.diagonals",
+        "py.m08.transforms",
+        "py.m09.grid-search",
+        "py.m09.neighbors",
+        "py.m09.blocks",
+        "py.m09.islands",
+        "py.m14.recursion",
+        "py.m14.stacks",
+        "py.m14.queues",
+        "py.m14.backtracking",
+        "py.m14.dynamic-programming",
+        "py.m14.graphs"
+      ],
+      "optional": [
+        "py.m04.tuples",
+        "py.m04.sets"
+      ]
+    }
+  },
+  "studyOrders": {
+    "py.m01": [
+      "py.l01.e01",
+      "py.l01.p01",
+      "py.l01.e02",
+      "py.l01.e03",
+      "py.l01.p02",
+      "py.l01.w01",
+      "py.l01.d01",
+      "py.l01.e04",
+      "py.l01.t01",
+      "py.l01.m01",
+      "py.l01.c01",
+      "py.l01.e05",
+      "py.l01.e06",
+      "py.l01.c02",
+      "py.l01.d02",
+      "py.l01.e08",
+      "py.l01.p03",
+      "py.l01.c03",
+      "py.l01.t02",
+      "py.l01.p04",
+      "py.l01.e07",
+      "py.l01.d03",
+      "py.l01.e09",
+      "py.l01.p05",
+      "py.l01.t03",
+      "py.l01.w02",
+      "py.l01.e10",
+      "py.l01.m02"
+    ]
+  },
+  "legacyLessons": [
+    {
+      "id": "py.l01",
+      "title": "Variables, Input and Output",
+      "subjectIds": [
+        "py.m01.variables",
+        "py.m01.data-types",
+        "py.m01.input-output",
+        "py.m01.type-conversion",
+        "py.m01.arithmetic",
+        "py.m01.integer-division"
+      ]
+    },
+    {
+      "id": "py.l02",
+      "title": "Arithmetic and Operators",
+      "subjectIds": [
+        "py.m01.arithmetic",
+        "py.m01.integer-division"
+      ]
+    },
+    {
+      "id": "py.l03",
+      "title": "Conditions",
+      "subjectIds": [
+        "py.m02.conditions"
+      ]
+    },
+    {
+      "id": "py.l04",
+      "title": "For Loops",
+      "subjectIds": [
+        "py.m02.for-loops"
+      ]
+    },
+    {
+      "id": "py.l05",
+      "title": "While Loops",
+      "subjectIds": [
+        "py.m02.while-loops"
+      ]
+    },
+    {
+      "id": "py.l06",
+      "title": "Nested Loops",
+      "subjectIds": [
+        "py.m02.nested-loops"
+      ]
+    },
+    {
+      "id": "py.l07",
+      "title": "Functions",
+      "subjectIds": [
+        "py.m03.defining",
+        "py.m03.parameters"
+      ]
+    },
+    {
+      "id": "py.l08",
+      "title": "Number and Digit Algorithms",
+      "subjectIds": [
+        "py.m05.digits"
+      ]
+    },
+    {
+      "id": "py.l09",
+      "title": "Mathematical Algorithms",
+      "subjectIds": [
+        "py.m05.math"
+      ]
+    },
+    {
+      "id": "py.l10",
+      "title": "Counters and Accumulators",
+      "subjectIds": [
+        "py.m02.basic-counters",
+        "py.m05.counting-algorithms"
+      ]
+    },
+    {
+      "id": "py.l11",
+      "title": "Strings",
+      "subjectIds": [
+        "py.m04.strings"
+      ]
+    },
+    {
+      "id": "py.l12",
+      "title": "List Fundamentals",
+      "subjectIds": [
+        "py.m04.lists"
+      ]
+    },
+    {
+      "id": "py.l13",
+      "title": "List Traversal and Neighbors",
+      "subjectIds": [
+        "py.m06.traversal"
+      ]
+    },
+    {
+      "id": "py.l14",
+      "title": "Searching Algorithms",
+      "subjectIds": [
+        "py.m06.searching"
+      ]
+    },
+    {
+      "id": "py.l15",
+      "title": "Sorting Algorithms",
+      "subjectIds": [
+        "py.m06.sorting"
+      ]
+    },
+    {
+      "id": "py.l16",
+      "title": "Advanced List Manipulation",
+      "subjectIds": [
+        "py.m07.list-manipulation"
+      ]
+    },
+    {
+      "id": "py.l17",
+      "title": "Sequences and Subarrays",
+      "subjectIds": [
+        "py.m06.sequences"
+      ]
+    },
+    {
+      "id": "py.l18",
+      "title": "Time and Space Complexity",
+      "subjectIds": [
+        "py.m07.complexity"
+      ]
+    },
+    {
+      "id": "py.l19",
+      "title": "Two Pointers",
+      "subjectIds": [
+        "py.m07.two-pointers"
+      ]
+    },
+    {
+      "id": "py.l20",
+      "title": "Sliding Window",
+      "subjectIds": [
+        "py.m07.sliding-window"
+      ]
+    },
+    {
+      "id": "py.l21",
+      "title": "Prefix and Suffix Algorithms",
+      "subjectIds": [
+        "py.m07.prefix-suffix"
+      ]
+    },
+    {
+      "id": "py.l22",
+      "title": "Matrix Fundamentals",
+      "subjectIds": [
+        "py.m08.cells",
+        "py.m08.sums"
+      ]
+    },
+    {
+      "id": "py.l23",
+      "title": "Advanced Matrix Algorithms",
+      "subjectIds": [
+        "py.m08.sums",
+        "py.m08.diagonals",
+        "py.m08.transforms"
+      ]
+    },
+    {
+      "id": "py.l24",
+      "title": "Grid Traversal",
+      "subjectIds": [
+        "py.m09.grid-search",
+        "py.m09.neighbors",
+        "py.m09.blocks",
+        "py.m09.islands"
+      ]
+    },
     {
       "id": "py.x01",
       "title": "Dictionaries",
-      "status": "planned"
+      "subjectIds": [
+        "py.m04.dictionaries"
+      ]
     },
     {
       "id": "py.x02",
       "title": "Sets",
-      "status": "planned"
+      "subjectIds": [
+        "py.m04.sets"
+      ]
     },
     {
       "id": "py.x03",
       "title": "Recursion",
-      "status": "planned"
+      "subjectIds": [
+        "py.m14.recursion"
+      ]
     },
     {
       "id": "py.x04",
       "title": "Stacks",
-      "status": "planned"
+      "subjectIds": [
+        "py.m14.stacks"
+      ]
     },
     {
       "id": "py.x05",
       "title": "Queues",
-      "status": "planned"
+      "subjectIds": [
+        "py.m14.queues"
+      ]
     },
     {
       "id": "py.x06",
       "title": "Backtracking",
-      "status": "planned"
+      "subjectIds": [
+        "py.m14.backtracking"
+      ]
     },
     {
       "id": "py.x07",
       "title": "Dynamic Programming",
-      "status": "planned"
+      "subjectIds": [
+        "py.m14.dynamic-programming"
+      ]
     },
     {
       "id": "py.x08",
       "title": "Graphs",
-      "status": "planned"
+      "subjectIds": [
+        "py.m14.graphs"
+      ]
     }
   ]
 }

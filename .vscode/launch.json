@@ -25,7 +25,7 @@
       "id": "pythonFile",
       "type": "promptString",
       "description": "Python file to run (relative to workspace)",
-      "default": "curriculum/modules/py.l01-variables-io/examples.py"
+      "default": "modules/01-python-basics/examples.py"
     }
   ]
 }

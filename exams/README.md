@@ -2,8 +2,8 @@
 
 Five mock exams are planned. They are not written yet.
 
-The planned mix is tracing, predicted output, finding a bug, completing a missing line, and writing a function. Later exams add number, list, and matrix problems.
+They follow the algorithmic exam path: tracing, numbers, lists, matrices, and a combined paper.
 
-These exams are practice. They are not an official exam until the instructor provides the syllabus and the grading rules.
+These exams are practice. They are not an official exam until the instructor provides the syllabus and the grading rules. Labels in the source map, including Exam Level, are not that syllabus.
 
 A public answer key will not be stored in this repository.

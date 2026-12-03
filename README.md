@@ -1,32 +1,34 @@
 # Python Practice
 
-Practice for students who are learning Python and algorithmic thinking. Each exercise is a short task, a starter file, and a test. The test checks what the program prints.
+Practice for two paths: algorithmic exam preparation, and professional Python development. Each subject is a small unit. A teacher can teach one subject in a session, several subjects in one session, or one subject across sessions.
 
-Lesson 01 is the only published lesson. Later lessons are listed in [ROADMAP.md](ROADMAP.md) and are not written yet.
+Python Basics is the published module. It keeps the Lesson 01 activities. Later subjects are planned and are not written yet.
 
 ## Contents
 
 | | Where to go |
 | --- | --- |
 | [Start here](docs/getting-started.md) | Install and run one test |
-| [Curriculum](CURRICULUM.md) | Lesson order and objectives |
+| [Curriculum](CURRICULUM.md) | Modules, subjects, and rules |
 | [Roadmap](ROADMAP.md) | What is published |
+| [Paths](paths/README.md) | Exam, professional, and expert order |
 | [Progress](PROGRESS.md) | Checklist |
 | [Glossary](curriculum/glossary.md) | English and Hebrew terms |
-| [Lesson 01](lessons/lesson-01/README.md) | Variables, input, and output |
-| [Exercises](practices/lesson-01/README.md) | Lesson 01 tasks, in study order |
-| [Templates](curriculum/templates/README.md) | The pattern for a later lesson |
+| [Python Basics](modules/01-python-basics/README.md) | The published subjects |
+| [Modules](modules/README.md) | All 14 modules |
+| [Challenges](challenges/README.md) | Combined tasks |
+| [Templates](curriculum/templates/README.md) | The pattern for a later subject |
 | [Notebook](labs/README.md) | Google Colab |
 
 ## Who it is for
 
-Students who can open a folder and run a Python file. Lesson 01 uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists.
+Students who can open a folder and run a Python file. Python Basics uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists.
 
 ## How a practice works
 
-1. Open [Lesson 01](lessons/lesson-01/README.md).
-2. Read the study guide.
-3. Open the next exercise, starting at [Print a Message](practices/lesson-01/01-print-a-message/README.md).
+1. Open [Python Basics](modules/01-python-basics/README.md).
+2. Read the subject page.
+3. Open the next exercise, starting at [Print a Message](modules/01-python-basics/input-and-output/exercises/01-print-a-message/README.md).
 4. Write the program inside `main` in `exercise.py`.
 5. Print the result. Do not return it.
 6. Run the test for that exercise.
@@ -51,33 +53,38 @@ Windows commands, Git, and GitHub steps are in [Getting started](docs/getting-st
 One exercise:
 
 ```bash
-pytest practices/lesson-01/01-print-a-message
+pytest modules/01-python-basics/input-and-output/exercises/01-print-a-message
 ```
 
-All of Lesson 01:
+All published Python Basics tests:
 
 ```bash
-pytest practices/lesson-01
+pytest modules/01-python-basics challenges
 ```
 
 A failing test means that exercise is not finished, or the printed lines do not match. The message shows the input, the expected lines, and the printed lines. The unfinished starter fails until you write the program. A passing test checks those printed lines. It does not prove speed, and it does not prove that every restriction was followed.
 
 ## GitHub Actions
 
-`.github/workflows/validate.yml` checks the repository structure, the lesson metadata, the working examples, and the notebook demonstrations. It does not grade your exercises. A green check does not mean the exercises are solved. Run `pytest` on your computer for that.
+`.github/workflows/validate.yml` checks the repository structure, the subject metadata, the working examples, and the notebook demonstrations. It does not grade your exercises. A green check does not mean the exercises are solved. Run `pytest` on your computer for that.
+
+## Old Lesson 01 paths
+
+The old Lesson 01 pages still open, and they point here. An old exercise folder URL is not kept as a folder. The map is on the [old practice page](practices/lesson-01/README.md).
+
+A student fork does not update itself. A Google Classroom assignment that already quotes an old path does not update itself. The remote Colab link is pending until this repository is published.
 
 ## Repository structure
 
 ```text
-curriculum/     Lesson metadata, study guide, glossary
+modules/        Subjects and their exercises
+paths/          Exam, professional, and expert order
+curriculum/     Metadata, glossary, templates
 docs/           Getting started
-lessons/        Lesson map
-practices/      Starter code and tests
-labs/           Colab notebook
-materials/      Links to the lesson sources
-tests/          Shared test helper
+challenges/     Combined tasks
 exams/          Mock exams, not written yet
-challenges/     Expert track, not written yet
+labs/           Old Colab entry
+tests/          Shared test helper
 ```
 
-`test.py` in a local copy may be an old scratch file. It is not a lesson, and it is not part of this repository.
+`test.py` in a local copy may be an old scratch file. It is not a subject, and it is not part of this repository.

@@ -1,41 +1,16 @@
-# Lesson 01 — Variables, input, and output
+# Lesson 01 — moved
 
-## Objectives
+Lesson 01 is now the Python Basics module.
 
-- Use a variable.
-- Use an integer, a float, and a string.
-- Read with `input()` and print with `print()`.
-- Convert a numeric string with `int()`.
-- Use `+`, `-`, `*`, `/`, `//`, and `%`.
-- Name the input and the output before you write code.
-- Trace an algorithm by hand.
-- Explain the result in a few sentences.
+Start at [Python Basics](../../modules/01-python-basics/README.md).
 
-## Materials
-
-| Material | File |
+| Subject | Page |
 | --- | --- |
-| Study guide | [study-guide.md](../../curriculum/modules/py.l01-variables-io/study-guide.md) |
-| Working examples | [examples.py](../../curriculum/modules/py.l01-variables-io/examples.py) |
-| Exercises | [practices/lesson-01](../../practices/lesson-01/README.md) |
-| Notebook | [lesson-01 notebook](../../labs/lesson-01/lesson-01-variables-input-output.ipynb) |
-| Gamma slides | [presentation-outline.md](../../curriculum/modules/py.l01-variables-io/presentation-outline.md) |
-| NotebookLM source | [notebooklm-source.md](../../curriculum/modules/py.l01-variables-io/notebooklm-source.md) |
-| Classroom text | [classroom.md](../../curriculum/modules/py.l01-variables-io/classroom.md) |
-| Homework | [homework.md](../../curriculum/modules/py.l01-variables-io/homework.md) |
-| Assessment | [assessment.md](../../curriculum/modules/py.l01-variables-io/assessment.md) |
+| Variables | [variables](../../modules/01-python-basics/variables/README.md) |
+| Data types | [data types](../../modules/01-python-basics/data-types/README.md) |
+| Input and output | [input and output](../../modules/01-python-basics/input-and-output/README.md) |
+| Type conversion | [type conversion](../../modules/01-python-basics/type-conversion/README.md) |
+| Arithmetic operators | [arithmetic](../../modules/01-python-basics/arithmetic/README.md) |
+| Integer division and remainder | [integer division](../../modules/01-python-basics/integer-division/README.md) |
 
-## Order
-
-Finish the study guide, then follow the study order on the practice page. The order is not the folder number. Prediction, tracing, debugging, completion, explanation, and combined tasks sit between the coding exercises.
-
-The notebook shows the same ideas with different numbers. It is not a substitute for the exercises.
-
-None of these tasks is an official exam.
-
-## Run
-
-```bash
-python curriculum/modules/py.l01-variables-io/examples.py
-pytest practices/lesson-01
-```
+The old exercise folder names are listed on the [practice entry page](../../practices/lesson-01/README.md).

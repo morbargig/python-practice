@@ -5,7 +5,7 @@ Use these words in every lesson. A new term is added here before a lesson uses i
 | English | Hebrew | Meaning in this course |
 | --- | --- | --- |
 | print | הדפסה | Write a line on the screen. |
-| return | החזרה | Give a value back from a function. Lesson 01 does not return. |
+| return | החזרה | Give a value back from a function. Python Basics subjects print. They do not return. |
 | input | קלט | A value the program reads. |
 | output | פלט | A value the program prints. |
 | variable | משתנה | A name that keeps a value. |
@@ -35,7 +35,7 @@ Use these words in every lesson. A new term is added here before a lesson uses i
 | original data | נתונים מקוריים | The values you start with. |
 | new data | נתונים חדשים | Values you build. The original data stays as it was. |
 | bill | חשבון | The total cost. |
-| coin | מטבע | A piece used to make change. Lesson 01 uses coins of 10, 5, and 1. |
+| coin | מטבע | A piece used to make change. Python Basics uses coins of 10, 5, and 1. |
 | change the original list | לשנות את הרשימה המקורית | Write new values into the same list. |
 | create a new list | ליצור רשימה חדשה | Build another list and leave the original as it was. |
 | edge case | מקרה קצה | An allowed input at a limit, such as 0. |

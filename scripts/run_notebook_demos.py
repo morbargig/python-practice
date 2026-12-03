@@ -1,4 +1,4 @@
-"""Execute every demonstration code cell in the Lesson 01 notebook."""
+"""Execute every demonstration code cell in the Python Basics notebook."""
 
 import json
 import sys
@@ -6,7 +6,7 @@ import traceback
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NOTEBOOK = ROOT / "labs/lesson-01/lesson-01-variables-input-output.ipynb"
+NOTEBOOK = ROOT / "modules/01-python-basics/notebook.ipynb"
 
 
 def main():

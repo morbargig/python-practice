@@ -1,4 +1,4 @@
-"""Check structure, links, Lesson 01 metadata, and the working examples.
+"""Check structure, links, subject metadata, and the Python Basics examples.
 
 GitHub runs this while student exercises are still unfinished.
 It does not grade those exercises.
@@ -37,6 +37,21 @@ Hello, Ada
 0
 3
 """
+SUBJECT_EXAMPLE_OUTPUT = {
+    "variables/examples.py": "18\n",
+    "data-types/examples.py": "",
+    "input-and-output/examples.py": "Hello, Python\nHello, Ada\n",
+    "type-conversion/examples.py": "11\n",
+    "arithmetic/examples.py": "24\n120\n32\n5.00\n",
+    "integer-division/examples.py": "1 6 40\n4\n0\n3\n",
+}
+STUDY_ORDER = [
+    "py.l01.e01", "py.l01.p01", "py.l01.e02", "py.l01.e03", "py.l01.p02", "py.l01.w01",
+    "py.l01.d01", "py.l01.e04", "py.l01.t01", "py.l01.m01", "py.l01.c01", "py.l01.e05",
+    "py.l01.e06", "py.l01.c02", "py.l01.d02", "py.l01.e08", "py.l01.p03", "py.l01.c03",
+    "py.l01.t02", "py.l01.p04", "py.l01.e07", "py.l01.d03", "py.l01.e09", "py.l01.p05",
+    "py.l01.t03", "py.l01.w02", "py.l01.e10", "py.l01.m02",
+]
 
 
 def fail(message):
@@ -47,7 +62,7 @@ def fail(message):
 def check_links():
     errors = 0
     for path in ROOT.rglob("*.md"):
-        if ".venv" in path.parts:
+        if ".venv" in path.parts or ".git" in path.parts:
             continue
         text = path.read_text(encoding="utf-8")
         for match in LINK.finditer(text):
@@ -56,7 +71,7 @@ def check_links():
                 continue
             if target.startswith("#"):
                 continue
-            path_part, _, _fragment = target.partition("#")
+            path_part = target.partition("#")[0]
             if path_part == "":
                 continue
             resolved = (path.parent / path_part).resolve()
@@ -65,46 +80,164 @@ def check_links():
     return errors
 
 
-def check_lesson_01():
+def load_metadata():
+    return json.loads((ROOT / "curriculum/metadata/curriculum.json").read_text(encoding="utf-8"))
+
+
+def check_graph(metadata):
     errors = 0
-    metadata = json.loads((ROOT / "curriculum/metadata/curriculum.json").read_text())
-    lesson = next(item for item in metadata["lessons"] if item["id"] == "py.l01")
-    exercises = lesson["exercises"]
-    if len(exercises) < 10:
-        errors += fail("Lesson 01 must list the 10 coding exercises plus the other activities")
+    if metadata["difficultyLevels"] != list(DIFFICULTIES):
+        errors += fail("difficulty levels must be the five standard levels")
+    if "Expert" in metadata["difficultyLevels"]:
+        errors += fail("Expert is a track, not a difficulty")
+    modules = metadata["modules"]
+    subjects = metadata["subjects"]
+    module_ids = [item["id"] for item in modules]
+    subject_ids = [item["id"] for item in subjects]
+    if len(module_ids) != len(set(module_ids)):
+        errors += fail("duplicate module id")
+    if len(subject_ids) != len(set(subject_ids)):
+        errors += fail("duplicate subject id")
+    if len(modules) != 14:
+        errors += fail("expected 14 modules")
+    by_id = {item["id"]: item for item in subjects}
+    module_set = set(module_ids)
+    for subject in subjects:
+        if subject["moduleId"] not in module_set:
+            errors += fail(f"{subject['id']} names unknown module {subject['moduleId']}")
+        for prereq in subject["prerequisites"]:
+            if prereq not in by_id:
+                errors += fail(f"{subject['id']} prerequisite {prereq} does not exist")
+        if not (ROOT / subject["path"] / "README.md").is_file():
+            errors += fail(f"{subject['id']} is missing a README")
+        if subject["status"] == "planned" and subject["exercises"]:
+            errors += fail(f"{subject['id']} is planned and already has exercises")
+        if subject["status"] == "implemented":
+            for name in ("examples.py", "presentation-outline.md", "notebooklm-source.md", "classroom.md"):
+                if not (ROOT / subject["path"] / name).is_file():
+                    errors += fail(f"{subject['id']} is missing {name}")
+    lists = by_id["py.m04.lists"]
+    if "py.m05.counting-algorithms" in lists["prerequisites"]:
+        errors += fail("lists depend on advanced counting algorithms")
+    if "py.m02.basic-counters" not in lists["prerequisites"]:
+        errors += fail("lists must depend on basic counters")
+    visiting = set()
+    visited = set()
+
+    def walk(subject_id):
+        nonlocal errors
+        if subject_id in visited:
+            return
+        if subject_id in visiting:
+            errors += fail(f"cycle at {subject_id}")
+            return
+        visiting.add(subject_id)
+        for prereq in by_id[subject_id]["prerequisites"]:
+            if prereq in by_id:
+                walk(prereq)
+        visiting.remove(subject_id)
+        visited.add(subject_id)
+
+    for subject_id in by_id:
+        walk(subject_id)
+    listed = set()
+    for path_id, path in metadata["paths"].items():
+        required = path["required"]
+        optional = path["optional"]
+        if len(required) != len(set(required)):
+            errors += fail(f"duplicate required subject in {path_id}")
+        overlap = set(required) & set(optional)
+        if overlap:
+            errors += fail(f"{path_id} repeats {sorted(overlap)}")
+        position = {subject_id: index for index, subject_id in enumerate(required)}
+        for subject_id in required + optional:
+            if subject_id not in by_id:
+                errors += fail(f"{path_id} names unknown subject {subject_id}")
+        for subject_id in required:
+            for prereq in by_id[subject_id]["prerequisites"]:
+                if prereq not in position:
+                    errors += fail(
+                        f"{path_id} required {subject_id} depends on {prereq}, which is not required earlier"
+                    )
+                elif position[prereq] > position[subject_id]:
+                    errors += fail(f"{path_id} lists {prereq} after {subject_id}")
+            for prereq in by_id[subject_id]["prerequisites"]:
+                if prereq in optional:
+                    errors += fail(f"{path_id} required {subject_id} depends on optional {prereq}")
+        for subject_id in optional:
+            for prereq in by_id[subject_id]["prerequisites"]:
+                if prereq not in position:
+                    errors += fail(f"optional {subject_id} on {path_id} depends on {prereq}")
+        listed.update(required)
+        listed.update(optional)
+        page = ROOT / "paths" / path_id / "README.md"
+        if not page.is_file():
+            errors += fail(f"missing path page {path_id}")
+        else:
+            text = page.read_text(encoding="utf-8")
+            for subject_id in required + optional:
+                if subject_id not in text and by_id[subject_id]["title"] not in text:
+                    errors += fail(f"{path_id} page omits {subject_id}")
+    missing = set(by_id) - listed
+    if missing:
+        errors += fail(f"subjects missing from every path: {sorted(missing)}")
+    for subject_id in ("py.m04.strings", "py.m04.lists"):
+        for path_id in ("algorithmic-exam", "professional-python"):
+            if subject_id not in metadata["paths"][path_id]["required"]:
+                errors += fail(f"{subject_id} must be required on {path_id}")
+    for subject_id in ("py.m04.tuples", "py.m04.dictionaries", "py.m04.sets"):
+        if subject_id not in metadata["paths"]["professional-python"]["required"]:
+            errors += fail(f"{subject_id} must be required on the professional path")
+        if subject_id not in metadata["paths"]["algorithmic-exam"]["optional"]:
+            errors += fail(f"{subject_id} must stay optional on the exam path")
+    if "py.m04.dictionaries" not in metadata["paths"]["expert-algorithms"]["required"]:
+        errors += fail("graphs require dictionaries on the expert track")
+    return errors
+
+
+def all_published_exercises(metadata):
+    exercises = []
+    for subject in metadata["subjects"]:
+        exercises.extend(subject["exercises"])
+    exercises.extend(metadata["challenges"])
+    return exercises
+
+
+def check_published_exercises(metadata):
+    errors = 0
+    exercises = all_published_exercises(metadata)
+    if [item["id"] for item in exercises] != [] and len(exercises) != 28:
+        errors += fail(f"expected 28 published activities, found {len(exercises)}")
+    if metadata["studyOrders"]["py.m01"] != STUDY_ORDER:
+        errors += fail("Python Basics study order changed")
+    by_id = {item["id"]: item for item in exercises}
+    if list(by_id) != [item["id"] for item in exercises]:
+        errors += fail("duplicate published exercise id")
+    if set(by_id) != set(STUDY_ORDER):
+        errors += fail("published exercise ids do not match the study order")
     counts = {name: 0 for name in DIFFICULTIES}
     activity_counts = {name: 0 for name in ACTIVITIES}
-    ids = set()
-    paths = set()
     for exercise in exercises:
-        if exercise["id"] in ids:
-            errors += fail(f"Duplicate id {exercise['id']}")
-        ids.add(exercise["id"])
-        if exercise["path"] in paths:
-            errors += fail(f"Duplicate path {exercise['path']}")
-        paths.add(exercise["path"])
         if exercise["difficulty"] not in DIFFICULTIES:
             errors += fail(f"{exercise['id']} has unknown difficulty {exercise['difficulty']}")
         if exercise["activityType"] not in ACTIVITIES:
             errors += fail(f"{exercise['id']} has unknown activity {exercise['activityType']}")
         if exercise["examReadiness"] not in EXAM_READINESS:
             errors += fail(f"{exercise['id']} has unknown exam readiness")
-        if exercise["examReadiness"] == "official-exam":
-            errors += fail(f"{exercise['id']} is marked as an official exam")
         if exercise["sourceId"] is not None:
-            errors += fail(f"{exercise['id']} must not implement a PDF source id yet")
+            errors += fail(f"{exercise['id']} must not implement a PDF source id")
+        if exercise["resultStyle"] != "print":
+            errors += fail(f"{exercise['id']} must print")
+        if exercise["legacyLessonId"] != "py.l01":
+            errors += fail(f"{exercise['id']} lost its legacy lesson id")
         counts[exercise["difficulty"]] = counts.get(exercise["difficulty"], 0) + 1
-        activity_counts[exercise["activityType"]] = (
-            activity_counts.get(exercise["activityType"], 0) + 1
-        )
+        activity_counts[exercise["activityType"]] += 1
         folder = ROOT / exercise["path"]
         readme_path = folder / "README.md"
         test_path = folder / "test_exercise.py"
-        if not readme_path.is_file():
-            errors += fail(f"Missing {readme_path.relative_to(ROOT)}")
+        if not readme_path.is_file() or not test_path.is_file():
+            errors += fail(f"{exercise['id']} is missing its README or test")
             continue
-        if not test_path.is_file():
-            errors += fail(f"Missing {test_path.relative_to(ROOT)}")
         readme = readme_path.read_text(encoding="utf-8")
         for heading in ("## Task", "## Input", "## Output", "## Examples", "## Edge cases", "## Steps"):
             if heading not in readme:
@@ -115,6 +248,8 @@ def check_lesson_01():
             errors += fail(f"{exercise['id']} is missing from its README")
         if "Exam Level" in readme:
             errors += fail(f"{exercise['id']} still says Exam Level")
+        if f"pytest {exercise['path']}" not in readme:
+            errors += fail(f"{exercise['id']} README does not show its pytest path")
         if exercise["activityType"] == "explain":
             answer = folder / "answer.md"
             if not answer.is_file():
@@ -124,13 +259,12 @@ def check_lesson_01():
         else:
             exercise_file = folder / "exercise.py"
             if not exercise_file.is_file():
-                errors += fail(f"Missing {exercise_file.relative_to(ROOT)}")
+                errors += fail(f"{exercise['id']} is missing exercise.py")
             else:
                 source = exercise_file.read_text(encoding="utf-8")
-                tree = ast.parse(source)
                 if "NotImplementedError" not in source:
                     errors += fail(f"{exercise['id']} starter does not raise NotImplementedError")
-                compile(tree, str(exercise_file), "exec")
+                compile(ast.parse(source), str(exercise_file), "exec")
         if exercise["activityType"] == "debug":
             buggy = folder / "buggy.py"
             if not buggy.is_file():
@@ -138,53 +272,125 @@ def check_lesson_01():
             else:
                 compile(ast.parse(buggy.read_text(encoding="utf-8")), str(buggy), "exec")
     if activity_counts["write-code"] != 10:
-        errors += fail("Lesson 01 must keep 10 write-code exercises")
+        errors += fail("Python Basics must keep 10 write-code exercises")
     for name in ACTIVITIES:
-        if activity_counts.get(name, 0) < 1:
-            errors += fail(f"Lesson 01 has no {name} activity")
+        if activity_counts[name] < 1:
+            errors += fail(f"Python Basics has no {name} activity")
     for name in DIFFICULTIES:
-        if counts.get(name, 0) < 1:
-            errors += fail(f"Lesson 01 has no {name} exercise")
-    pytest_ini = (ROOT / "pytest.ini").read_text(encoding="utf-8")
-    if "--import-mode=importlib" not in pytest_ini:
-        errors += fail("pytest.ini must use importlib so every test_exercise.py can run together")
-    source_map = json.loads((ROOT / "curriculum/metadata/source-map.json").read_text())
-    if len(source_map["exercises"]) != 90:
+        if counts[name] < 1:
+            errors += fail(f"Python Basics has no {name} exercise")
+    data_types = next(item for item in metadata["subjects"] if item["id"] == "py.m01.data-types")
+    if data_types["exercises"]:
+        errors += fail("data types must not gain a filler exercise")
+    return errors
+
+
+def check_source_map(metadata):
+    errors = 0
+    source_map = json.loads((ROOT / "curriculum/metadata/source-map.json").read_text(encoding="utf-8"))
+    exercises = source_map["exercises"]
+    if len(exercises) != 90:
         errors += fail("source-map.json must contain 90 exercises")
-    source_ids = [item["id"] for item in source_map["exercises"]]
-    if len(source_ids) != len(set(source_ids)):
+    ids = [item["id"] for item in exercises]
+    if len(ids) != len(set(ids)):
         errors += fail("source-map.json has a duplicate id")
-    lesson_ids = {item["id"] for item in metadata["lessons"]}
-    for item in source_map["exercises"]:
-        if item["lessonId"] not in lesson_ids:
-            errors += fail(f"{item['id']} points at unknown lesson {item['lessonId']}")
+    subject_ids = {item["id"] for item in metadata["subjects"]}
+    exam_level = 0
+    for item in exercises:
         if item["status"] != "planned":
-            errors += fail(f"{item['id']} is marked {item['status']}. No PDF exercise is implemented yet")
+            errors += fail(f"{item['id']} is marked {item['status']}. No PDF exercise is implemented")
+        if item["subjectId"] not in subject_ids:
+            errors += fail(f"{item['id']} points at unknown subject {item['subjectId']}")
+        if "legacyLessonId" not in item or "lessonId" not in item:
+            errors += fail(f"{item['id']} lost its old lesson id")
+        if item["proposedDifficulty"] == "Exam Level":
+            exam_level += 1
+        if "pdfLevel" not in item:
+            errors += fail(f"{item['id']} lost pdfLevel")
+    if exam_level != 24:
+        errors += fail(f"expected 24 Exam Level source rows, found {exam_level}")
+    note = source_map.get("note", "")
+    if "not a verified official exam classification" not in note:
+        errors += fail("source map note must say Exam Level is not a verified official exam classification")
     return errors
 
 
 def check_examples():
-    script = ROOT / "curriculum/modules/py.l01-variables-io/examples.py"
-    result = subprocess.run(
-        [sys.executable, str(script)],
-        check=False,
-        capture_output=True,
-        text=True,
-    )
-    if result.returncode != 0:
-        print(result.stderr)
-        return fail("examples.py failed")
-    if result.stdout != EXAMPLE_OUTPUT:
-        print("Expected:")
-        print(EXAMPLE_OUTPUT)
-        print("Got:")
-        print(result.stdout)
-        return fail("examples.py output changed")
-    return 0
+    errors = 0
+    script = ROOT / "modules/01-python-basics/examples.py"
+    result = subprocess.run([sys.executable, str(script)], check=False, capture_output=True, text=True)
+    if result.returncode != 0 or result.stdout != EXAMPLE_OUTPUT:
+        errors += fail("shared examples.py output changed")
+    base = ROOT / "modules/01-python-basics"
+    for relative, expected in SUBJECT_EXAMPLE_OUTPUT.items():
+        result = subprocess.run(
+            [sys.executable, str(base / relative)],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0 or result.stdout != expected:
+            errors += fail(f"{relative} output changed")
+    return errors
+
+
+def check_compat():
+    errors = 0
+    required = [
+        ROOT / "lessons/lesson-01/README.md",
+        ROOT / "practices/lesson-01/README.md",
+        ROOT / "curriculum/modules/py.l01-variables-io/README.md",
+        ROOT / "materials/lesson-01/README.md",
+        ROOT / "labs/lesson-01/lesson-01-variables-input-output.ipynb",
+        ROOT / "modules/01-python-basics/notebook.ipynb",
+    ]
+    for path in required:
+        if not path.is_file():
+            errors += fail(f"missing compatibility file {path.relative_to(ROOT)}")
+    pointer = ROOT / "practices/lesson-01/README.md"
+    if pointer.is_file():
+        text = pointer.read_text(encoding="utf-8")
+        if "does not update itself" not in text:
+            errors += fail("old practice page must say forks and Classroom assignments do not update themselves")
+        if "01-print-a-message" not in text:
+            errors += fail("old practice page must map the exercise folders")
+    notebook = json.loads((ROOT / "labs/lesson-01/lesson-01-variables-input-output.ipynb").read_text(encoding="utf-8"))
+    for cell in notebook["cells"]:
+        if cell.get("metadata", {}).get("role") == "demo":
+            errors += fail("the compatibility notebook must not run demonstration cells")
+    stub_text = json.dumps(notebook)
+    if "modules/01-python-basics/notebook.ipynb" not in stub_text:
+        errors += fail("the compatibility notebook must link to the new notebook")
+    if "pending" not in stub_text.lower():
+        errors += fail("the compatibility notebook must mark the remote Colab link as pending")
+    labs = (ROOT / "labs/README.md").read_text(encoding="utf-8")
+    if "pending" not in labs.lower():
+        errors += fail("labs page must mark the remote Colab link as pending")
+    if (ROOT / "solutions").exists():
+        errors += fail("a solutions directory is present")
+    generator = ROOT / "scripts/build_lesson01_exercises.py"
+    generator_text = generator.read_text(encoding="utf-8")
+    if "RETIRED" not in generator_text or "write_text" in generator_text:
+        errors += fail("the Lesson 01 generator is not retired")
+    retired = subprocess.run([sys.executable, str(generator)], check=False, capture_output=True, text=True)
+    if retired.returncode == 0 or "RETIRED" not in retired.stdout:
+        errors += fail("the retired generator must exit without writing")
+    pytest_ini = (ROOT / "pytest.ini").read_text(encoding="utf-8")
+    if "--import-mode=importlib" not in pytest_ini or "modules" not in pytest_ini:
+        errors += fail("pytest.ini must collect modules with importlib")
+    return errors
 
 
 def main():
-    errors = check_links() + check_lesson_01() + check_examples()
+    metadata = load_metadata()
+    errors = (
+        check_links()
+        + check_graph(metadata)
+        + check_published_exercises(metadata)
+        + check_source_map(metadata)
+        + check_examples()
+        + check_compat()
+    )
     if errors:
         print(f"{errors} check(s) failed")
         return 1

@@ -1,18 +1,12 @@
-# Expert track
+# Combined challenges
 
-This folder is reserved for the optional expert track. Nothing is published here yet.
+A combined challenge uses more than one subject. It is not a new subject.
 
-Planned modules:
+| ID | Challenge | Subjects |
+| --- | --- | --- |
+| py.l01.m01 | [Greeting and Next Year](27-combined-greeting-and-age/README.md) | Input and output, variables |
+| py.l01.m02 | [Cost and Change](28-combined-cost-and-change/README.md) | Arithmetic, integer division |
 
-| ID | Topic |
-| --- | --- |
-| py.x01 | Dictionaries |
-| py.x02 | Sets |
-| py.x03 | Recursion |
-| py.x04 | Stacks |
-| py.x05 | Queues |
-| py.x06 | Backtracking |
-| py.x07 | Dynamic programming |
-| py.x08 | Graphs |
+The expert track is [module 14](../modules/14-expert-algorithms/README.md). Expert is a track, not a difficulty level.
 
-The exam lessons do not require this track. Some mandatory exercises forbid a set or a dictionary on purpose, so the student writes the steps first.
+No answer key is stored here.

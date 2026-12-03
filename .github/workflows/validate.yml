@@ -19,7 +19,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Check Python syntax
-        run: python -m compileall -q practices curriculum labs scripts tests lessons
+        run: python -m compileall -q modules challenges curriculum labs scripts tests lessons practices paths
 
       - name: Validate structure, links, and examples
         run: python scripts/validate_repo.py

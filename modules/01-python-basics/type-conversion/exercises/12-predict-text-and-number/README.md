@@ -1,0 +1,81 @@
+# 12 — Predict Text and a Number
+
+| | |
+| --- | --- |
+| Exercise ID | `py.l01.p02` |
+| Activity | Predict the output |
+| Difficulty | Easy |
+| Exam readiness | Not an official exam. Use: Practice. |
+| Learning objective | See the difference between joining strings and adding integers. |
+| Prerequisites | py.l01.e03 |
+
+## Task
+
+Read this program. Predict both lines. Print only that output.
+
+```python
+print("8" + "3")
+print(int("8") + int("3"))
+```
+
+## Input
+
+The program reads no input.
+
+Do not call `input()`.
+
+## Output
+
+Print two lines.
+
+Print only the result. Do not return it.
+
+## Examples
+
+No sample output is given for this task. Compute the output by hand. The task shows the program or the line labels.
+
+## Restrictions
+
+- Do not copy the program into exercise.py.
+
+## Edge cases
+
+- The quotes make the first values strings.
+
+## Steps
+
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution in your own words.
+
+## Hints
+
+- A string joined to a string stays text. int() makes an integer before the add.
+
+## Starter
+
+Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
+
+Run the program from this folder:
+
+```bash
+python exercise.py
+```
+
+## Test
+
+From the repository root:
+
+```bash
+pytest modules/01-python-basics/type-conversion/exercises/12-predict-text-and-number
+```
+
+A test failure shows the input, the expected output, and the output your program printed.
+
+The study guide is [study-guide.md](../../README.md).

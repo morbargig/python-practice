@@ -5,8 +5,8 @@ Exercise tests live next to each starter, in `test_exercise.py`. The shared help
 From the repository root:
 
 ```bash
-pytest practices/lesson-01/03-add-two-numbers
-pytest practices/lesson-01
+pytest modules/01-python-basics/arithmetic/exercises/03-add-two-numbers
+pytest modules/01-python-basics
 ```
 
 Install pytest from [requirements.txt](../requirements.txt) first. Steps are in [the getting started guide](../docs/getting-started.md).
@@ -15,4 +15,4 @@ GitHub validation runs these tests only to confirm that unfinished starters stil
 
 A wrong answer shows the input, the expected lines, and the printed lines. A passing test checks those lines. It does not prove speed, and it does not prove that a forbidden tool was avoided.
 
-Every test file is named `test_exercise.py`. `pytest.ini` uses importlib mode so `pytest practices/lesson-01` can collect them together.
+Every test file is named `test_exercise.py`. `pytest.ini` uses importlib mode so the tests can be collected together.

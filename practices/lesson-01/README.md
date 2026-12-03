@@ -1,129 +1,44 @@
-# Lesson 01 exercises
+# Lesson 01 exercises — moved
 
-Do these in the study order. Each one uses only ideas from the [study guide](../../curriculum/modules/py.l01-variables-io/study-guide.md).
+These exercises now live with their subjects. This page keeps the old entry point.
 
-None of these tasks is an official exam. No exam syllabus has been supplied.
+The study order is on the [Python Basics page](../../modules/01-python-basics/README.md).
 
-## Difficulty
+An old link to one exercise folder is not preserved as a folder. Use the new path in the table. A student fork does not update itself. A Google Classroom assignment that already quotes an old path does not update itself.
 
-| Level | Meaning in this lesson |
+| Old folder | New folder |
 | --- | --- |
-| Beginner | One idea. No arithmetic, or a trace of one addition. |
-| Easy | One calculation after you read the input. |
-| Intermediate | Two or more calculations, or a float with two decimal places. |
-| Advanced | Several steps that use `//` and `%`. |
-| Challenge | Several steps, plus the rule to take the largest coin first. |
+| `practices/lesson-01/01-print-a-message` | `modules/01-python-basics/input-and-output/exercises/01-print-a-message` |
+| `practices/lesson-01/02-read-and-print-a-name` | `modules/01-python-basics/input-and-output/exercises/02-read-and-print-a-name` |
+| `practices/lesson-01/03-add-two-numbers` | `modules/01-python-basics/arithmetic/exercises/03-add-two-numbers` |
+| `practices/lesson-01/04-age-next-year` | `modules/01-python-basics/variables/exercises/04-age-next-year` |
+| `practices/lesson-01/05-rectangle-area` | `modules/01-python-basics/arithmetic/exercises/05-rectangle-area` |
+| `practices/lesson-01/06-minutes-to-seconds` | `modules/01-python-basics/arithmetic/exercises/06-minutes-to-seconds` |
+| `practices/lesson-01/07-seconds-to-hours` | `modules/01-python-basics/integer-division/exercises/07-seconds-to-hours` |
+| `practices/lesson-01/08-shopping-bill` | `modules/01-python-basics/arithmetic/exercises/08-shopping-bill` |
+| `practices/lesson-01/09-calculate-an-average` | `modules/01-python-basics/arithmetic/exercises/09-calculate-an-average` |
+| `practices/lesson-01/10-change-in-coins` | `modules/01-python-basics/integer-division/exercises/10-change-in-coins` |
+| `practices/lesson-01/11-predict-two-lines` | `modules/01-python-basics/input-and-output/exercises/11-predict-two-lines` |
+| `practices/lesson-01/12-predict-text-and-number` | `modules/01-python-basics/type-conversion/exercises/12-predict-text-and-number` |
+| `practices/lesson-01/13-predict-three-divisions` | `modules/01-python-basics/integer-division/exercises/13-predict-three-divisions` |
+| `practices/lesson-01/14-predict-125-seconds` | `modules/01-python-basics/integer-division/exercises/14-predict-125-seconds` |
+| `practices/lesson-01/15-predict-change` | `modules/01-python-basics/integer-division/exercises/15-predict-change` |
+| `practices/lesson-01/16-trace-next-year` | `modules/01-python-basics/variables/exercises/16-trace-next-year` |
+| `practices/lesson-01/17-trace-5000-seconds` | `modules/01-python-basics/integer-division/exercises/17-trace-5000-seconds` |
+| `practices/lesson-01/18-trace-change` | `modules/01-python-basics/integer-division/exercises/18-trace-change` |
+| `practices/lesson-01/19-debug-joined-text` | `modules/01-python-basics/type-conversion/exercises/19-debug-joined-text` |
+| `practices/lesson-01/20-debug-item-cost` | `modules/01-python-basics/arithmetic/exercises/20-debug-item-cost` |
+| `practices/lesson-01/21-debug-hours` | `modules/01-python-basics/integer-division/exercises/21-debug-hours` |
+| `practices/lesson-01/22-complete-difference` | `modules/01-python-basics/arithmetic/exercises/22-complete-difference` |
+| `practices/lesson-01/23-complete-one-item` | `modules/01-python-basics/arithmetic/exercises/23-complete-one-item` |
+| `practices/lesson-01/24-complete-groups` | `modules/01-python-basics/integer-division/exercises/24-complete-groups` |
+| `practices/lesson-01/25-explain-text-and-number` | `modules/01-python-basics/type-conversion/exercises/25-explain-text-and-number` |
+| `practices/lesson-01/26-explain-largest-coin` | `modules/01-python-basics/integer-division/exercises/26-explain-largest-coin` |
+| `practices/lesson-01/27-combined-greeting-and-age` | `challenges/27-combined-greeting-and-age` |
+| `practices/lesson-01/28-combined-cost-and-change` | `challenges/28-combined-cost-and-change` |
 
-Exam readiness is separate. **Practice** means early work. **Lesson check** means a good task at the end of the lesson. Neither label means an official exam.
-
-## Study order
-
-1. [01 — Print a Message](01-print-a-message/README.md)
-2. [11 — Predict Two Printed Lines](11-predict-two-lines/README.md)
-3. [02 — Read and Print a Name](02-read-and-print-a-name/README.md)
-4. [03 — Add Two Numbers](03-add-two-numbers/README.md)
-5. [12 — Predict Text and a Number](12-predict-text-and-number/README.md)
-6. [25 — Explain 83 and 11](25-explain-text-and-number/README.md)
-7. [19 — Fix a Joined Sum](19-debug-joined-text/README.md)
-8. [04 — Calculate Age Next Year](04-age-next-year/README.md)
-9. [16 — Trace Age Next Year](16-trace-next-year/README.md)
-10. [27 — Greeting and Next Year](27-combined-greeting-and-age/README.md)
-11. [22 — Complete the Difference](22-complete-difference/README.md)
-12. [05 — Calculate Rectangle Area](05-rectangle-area/README.md)
-13. [06 — Convert Minutes to Seconds](06-minutes-to-seconds/README.md)
-14. [23 — Complete One Item Cost](23-complete-one-item/README.md)
-15. [20 — Fix an Item Cost](20-debug-item-cost/README.md)
-16. [08 — Calculate a Shopping Bill](08-shopping-bill/README.md)
-17. [13 — Predict Three Divisions](13-predict-three-divisions/README.md)
-18. [24 — Complete Groups and Leftover](24-complete-groups/README.md)
-19. [17 — Trace 5000 Seconds](17-trace-5000-seconds/README.md)
-20. [14 — Predict 125 Seconds](14-predict-125-seconds/README.md)
-21. [07 — Convert Seconds to Hours, Minutes and Seconds](07-seconds-to-hours/README.md)
-22. [21 — Fix the Time Split](21-debug-hours/README.md)
-23. [09 — Calculate an Average](09-calculate-an-average/README.md)
-24. [15 — Predict the Coin Lines](15-predict-change/README.md)
-25. [18 — Trace Change of 54](18-trace-change/README.md)
-26. [26 — Explain the Largest Coin](26-explain-largest-coin/README.md)
-27. [10 — Calculate Change Using Coins](10-change-in-coins/README.md)
-28. [28 — Cost and Change](28-combined-cost-and-change/README.md)
-
-## Write code
-
-| ID | Difficulty | Exercise |
-| --- | --- | --- |
-| py.l01.e01 | Beginner | [01 — Print a Message](01-print-a-message/README.md) |
-| py.l01.e02 | Beginner | [02 — Read and Print a Name](02-read-and-print-a-name/README.md) |
-| py.l01.e03 | Easy | [03 — Add Two Numbers](03-add-two-numbers/README.md) |
-| py.l01.e04 | Easy | [04 — Calculate Age Next Year](04-age-next-year/README.md) |
-| py.l01.e05 | Easy | [05 — Calculate Rectangle Area](05-rectangle-area/README.md) |
-| py.l01.e06 | Easy | [06 — Convert Minutes to Seconds](06-minutes-to-seconds/README.md) |
-| py.l01.e07 | Advanced | [07 — Convert Seconds to Hours, Minutes and Seconds](07-seconds-to-hours/README.md) |
-| py.l01.e08 | Intermediate | [08 — Calculate a Shopping Bill](08-shopping-bill/README.md) |
-| py.l01.e09 | Intermediate | [09 — Calculate an Average](09-calculate-an-average/README.md) |
-| py.l01.e10 | Challenge | [10 — Calculate Change Using Coins](10-change-in-coins/README.md) |
-
-## Predict the output
-
-| ID | Difficulty | Exercise |
-| --- | --- | --- |
-| py.l01.p01 | Beginner | [11 — Predict Two Printed Lines](11-predict-two-lines/README.md) |
-| py.l01.p02 | Easy | [12 — Predict Text and a Number](12-predict-text-and-number/README.md) |
-| py.l01.p03 | Easy | [13 — Predict Three Divisions](13-predict-three-divisions/README.md) |
-| py.l01.p04 | Advanced | [14 — Predict 125 Seconds](14-predict-125-seconds/README.md) |
-| py.l01.p05 | Advanced | [15 — Predict the Coin Lines](15-predict-change/README.md) |
-
-## Trace table
-
-| ID | Difficulty | Exercise |
-| --- | --- | --- |
-| py.l01.t01 | Beginner | [16 — Trace Age Next Year](16-trace-next-year/README.md) |
-| py.l01.t02 | Advanced | [17 — Trace 5000 Seconds](17-trace-5000-seconds/README.md) |
-| py.l01.t03 | Challenge | [18 — Trace Change of 54](18-trace-change/README.md) |
-
-## Find and fix a bug
-
-| ID | Difficulty | Exercise |
-| --- | --- | --- |
-| py.l01.d01 | Easy | [19 — Fix a Joined Sum](19-debug-joined-text/README.md) |
-| py.l01.d02 | Easy | [20 — Fix an Item Cost](20-debug-item-cost/README.md) |
-| py.l01.d03 | Advanced | [21 — Fix the Time Split](21-debug-hours/README.md) |
-
-## Complete the code
-
-| ID | Difficulty | Exercise |
-| --- | --- | --- |
-| py.l01.c01 | Easy | [22 — Complete the Difference](22-complete-difference/README.md) |
-| py.l01.c02 | Easy | [23 — Complete One Item Cost](23-complete-one-item/README.md) |
-| py.l01.c03 | Intermediate | [24 — Complete Groups and Leftover](24-complete-groups/README.md) |
-
-## Explain the algorithm
-
-Pytest does not grade these words. Your instructor does.
-
-| ID | Difficulty | Exercise |
-| --- | --- | --- |
-| py.l01.w01 | Easy | [25 — Explain 83 and 11](25-explain-text-and-number/README.md) |
-| py.l01.w02 | Advanced | [26 — Explain the Largest Coin](26-explain-largest-coin/README.md) |
-
-## Combined challenge
-
-| ID | Difficulty | Exercise |
-| --- | --- | --- |
-| py.l01.m01 | Intermediate | [27 — Greeting and Next Year](27-combined-greeting-and-age/README.md) |
-| py.l01.m02 | Challenge | [28 — Cost and Change](28-combined-cost-and-change/README.md) |
-
-## Run the tests
-
-All Lesson 01 tests:
+Run the published tests with:
 
 ```bash
-pytest practices/lesson-01
+pytest modules/01-python-basics
 ```
-
-One exercise:
-
-```bash
-pytest practices/lesson-01/01-print-a-message
-```
-
-Unfinished starters fail. That failure is expected until you write the program. How to read a failure is in the [getting started guide](../../docs/getting-started.md).
