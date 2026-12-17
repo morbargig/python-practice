@@ -83,23 +83,27 @@ python -m pytest practices/03-functions challenges/35-call-the-right-message
 
 A failing test means that exercise is not finished, or the printed lines do not match. The message shows the input, the expected lines, and the printed lines. The unfinished starter fails until you write the program. A passing test checks those printed lines. It does not prove speed, and it does not prove that every restriction was followed.
 
-[Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) also names the check, shows a short hint, and names what to review. The other exercises keep the shorter message.
+[Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) and [Trace the Calls](practices/03-functions/defining-functions/exercises/05-trace-the-calls/README.md) also name the check, show a short hint, and name what to review. The other exercises keep the shorter message.
+
+The practice steps are in [Practice workflow](docs/practice-workflow.md). A passing test means PASS. An unfinished starter is UNRESOLVED. A submitted program that fails a required test is FAIL.
 
 ## GitHub Actions
 
-`.github/workflows/exercise-tests.yml` grades the practices. It runs when a practice, a challenge, a test, or the workflow changes. Each subject is one check. Inside that check, every exercise folder is tested.
+Two workflows have different jobs.
 
-A starter that still raises `NotImplementedError` fails. A wrong printed line fails. The check is green only when every exercise passes. Open the **Progress report** artifact to see which exercises passed and which failed.
+**Repository integrity** is [validate.yml](.github/workflows/validate.yml). It runs on this branch and on pull requests. It checks syntax, metadata, exercise ids, structure, links, the test helpers, the notebook demonstrations, and the unfinished starters. An unfinished starter is valid. A green check does not grade your solution.
 
-Run the same check on your computer:
+**Grade submissions** is [exercise-tests.yml](.github/workflows/exercise-tests.yml). It runs on the `student/answers` branch, on a pull request into that branch, or when an instructor starts the workflow on a selected branch. It does not run on the teaching branch. A starter fails there until the program is written. A wrong printed line fails. Each subject is one check. Open the **Progress report** artifact for the total, passed, failed, and unresolved exercises, and the completion percentage.
+
+Run the same grade on a submission checkout:
 
 ```bash
 python scripts/run_practice_ci.py
 ```
 
-The report is written to `reports/progress-report.md`.
+The report is written to `reports/progress-report.md`. On the teaching branch this command fails because the starters are unfinished. That failure is expected there.
 
-`.github/workflows/validate.yml` is separate. It checks the repository structure, the subject metadata, the working examples, and the notebook demonstrations. That check stays green while the starters are unfinished. It does not grade your answers. On `student/answers`, the unfinished-starter rule is skipped, and the exercise-test workflow is the grade.
+The simplest submission path is `student/answers`, or a pull request into that branch. GitHub Classroom is not required.
 
 ## Old Lesson 01 paths
 
@@ -113,7 +117,7 @@ A student fork does not update itself. A Google Classroom assignment that alread
 practices/      Subjects and their exercises
 paths/          Exam, professional, and expert order
 curriculum/     Metadata, glossary, templates
-docs/           Getting started
+docs/           Getting started and the practice workflow
 .devcontainer/  Python environment for VS Code and Codespaces
 challenges/     Combined tasks
 exams/          Mock exams, not written yet

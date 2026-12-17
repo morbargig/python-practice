@@ -4,6 +4,8 @@ You need Python 3.11 or newer, Git, and a GitHub account.
 
 You can skip the Python install on your computer. Open the [dev container](../.devcontainer/README.md). It provides Python 3.12 and pytest inside Visual Studio Code or GitHub Codespaces. If you use it, skip sections 1, 7, and 8 below.
 
+Docker and Codespaces are optional. The local install on this page is enough. The practice steps are in [Practice workflow](practice-workflow.md).
+
 Use the official guides linked below. The commands are the short form for this course.
 
 ## 1. Install Python
@@ -178,15 +180,17 @@ Two failures are normal.
 
 **The exercise is not finished.** `main` still raises `NotImplementedError`. Write the program.
 
-**The printed output does not match.** The message has three parts:
+**The printed output does not match.** The message shows three parts:
 
 - Input: the lines the test sent
 - Expected: the lines the test wants
 - Got: the lines your program printed
 
+Trace Age Next Year and Trace the Calls also name the check, give a hint, and name what to review. The other exercises keep this shorter message.
+
 Check the capital letters, spaces, and the number of lines. `print` adds a line end. Do not add a second blank line.
 
-A passed test checks the printed lines for the cases in that test file. It does not prove that every possible input is correct. It does not measure speed.
+A passed test checks the printed lines for the cases in that test file. That status is PASS. The practice steps are in [Practice workflow](practice-workflow.md).
 
 ## 13. Commit and push
 

@@ -1,6 +1,12 @@
 # Tests
 
-Exercise tests live next to each starter, in `test_exercise.py`. The shared helper is [support.py](support.py). It runs `exercise.py` and captures the printed text. After the data-types lesson, a test can also read the names stored in `main`. That list is what `locals()` returns. A program that does not finish is stopped after a short time.
+Exercise tests live next to each starter, in `test_exercise.py`. The shared helper is [support.py](support.py). It runs `exercise.py` and captures the printed text. After the data-types lesson, a test can also read the names stored in `main`.
+
+The inspector in [inspect_main.py](inspect_main.py) watches the function object stored as `main`. It reads that frame's local names. It does not call `locals()`. A nested function that is also named `main` is ignored. Students do not call `locals()`. They print the result.
+
+A program that does not finish is stopped after a short time. The message says the program did not finish. It does not decide the cause. A crash shows the exception line. The full traceback stays available when `PY_PRACTICE_TRACEBACK=1`.
+
+These checks compare behavior. A restriction such as "do not use a list" stays with the instructor when the printed lines cannot show it.
 
 From the repository root:
 
@@ -11,7 +17,7 @@ python -m pytest practices/01-python-basics
 
 Install pytest from [requirements.txt](../requirements.txt) first. Steps are in [the getting started guide](../docs/getting-started.md).
 
-GitHub validation runs these tests only to confirm that unfinished starters still fail. A green GitHub check does not mean your solution is graded. Unfinished starters fail here, and that is expected until you write the program.
+GitHub integrity runs the helper tests and confirms that unfinished starters still fail. A green integrity check does not grade your solution. Grade submissions runs on `student/answers`, or when an instructor starts it. An unfinished starter is UNRESOLVED. A wrong program is FAIL. A collection failure is an infrastructure error, not a student status.
 
 A wrong answer shows the input, the expected lines, and the printed lines. A passing test checks those lines. It does not prove speed, and it does not prove that a forbidden tool was avoided.
 
@@ -19,7 +25,21 @@ A wrong answer shows the input, the expected lines, and the printed lines. A pas
 
 `expect_output` and `expect_program` accept three optional notes: `checked`, `hint`, and `review`. When a test passes them, a failure names the check, shows the expected result and the actual result, then shows the hint and the review line. The notes do not guess the cause.
 
-Trace Age Next Year is the only exercise that passes those notes. The other exercises keep the shorter message. `expect_student_region` checks the two edit comments in that exercise. The check is a study aid. It is not a security boundary.
+Trace Age Next Year and Trace the Calls pass those notes. The other exercises keep the shorter message.
+
+`expect_student_region` checks the two edit comments and the `main()` call in Trace Age Next Year. The check is visual guidance plus a marker check. It is not a security boundary. It does not compare the other lines. A change outside the comments can still pass.
+
+`expect_protected_unchanged` is an optional text comparison of the lines outside the region. Beginner exercises do not call it. It still is not a security boundary. Comments cannot stop an edit.
+
+A failure can name one of these results: output mismatch, incorrect type, wrong stored value, missing variable, incorrect call sequence, a runtime exception, a timeout, or modified protected code. The message does not guess the cause.
+
+## Editing boundaries
+
+| Stage | Shape |
+| --- | --- |
+| Beginner | One `exercise.py`. The entry point calls `main()`. Trace Age Next Year marks the edit region. |
+| Intermediate | A separate function file and a test file, when a later subject teaches a returned value. The instructor demonstration uses that shape. It is not a published exercise. |
+| Advanced | More than one function when the subject asks for them. Trace the Calls asks for two functions above `main`. |
 
 Run the helper tests from the repository root:
 
@@ -29,4 +49,4 @@ python -m pytest tests
 
 The design notes are in [feedback-prototype.md](../curriculum/feedback-prototype.md).
 
-Every test file is named `test_exercise.py`. `pytest.ini` uses importlib mode so the tests can be collected together.
+Each exercise test file is named `test_exercise.py`. `pytest.ini` uses importlib mode so those tests can be collected together. The helper tests live in this folder. They are not exercise tests.

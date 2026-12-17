@@ -2,7 +2,9 @@
 
 A dev container is a Python environment that runs inside Visual Studio Code or GitHub Codespaces. It uses Python 3.12, the same version GitHub Actions uses. It creates a virtual environment and installs pytest from [requirements.txt](../requirements.txt).
 
-You do not install Python on your computer. You still need Git and a GitHub account when you work in Visual Studio Code. Codespaces already includes Git.
+You do not install Python on your computer when you use this container. You still need Git and a GitHub account when you work in Visual Studio Code. Codespaces already includes Git.
+
+Docker and Codespaces are optional. The local install in [Getting started](../docs/getting-started.md) is enough.
 
 The local install steps stay in [Getting started](../docs/getting-started.md). If you open this dev container, skip the Python install and the virtual environment steps there. `python` in the container terminal is already the course environment.
 

@@ -1,8 +1,14 @@
 # Progress
 
-Mark a box when the test for that exercise passes on your computer. Follow the study order on the [Python Basics page](practices/01-python-basics/README.md).
+Three statuses:
 
-A checked box means that test passed. Mastery also includes explaining the steps to your instructor.
+- **UNRESOLVED.** No solution yet, or the starter is still incomplete. Leave the box empty.
+- **PASS.** All required tests pass. Mark the box when that happens.
+- **FAIL.** A submitted program fails one or more required tests.
+
+The progress report uses these three statuses. An infrastructure error is a problem in the tests or the grading setup. It is not a fourth status.
+
+Follow the study order on the [Python Basics page](practices/01-python-basics/README.md). The steps for one exercise are in [Practice workflow](docs/practice-workflow.md).
 
 ## Python Basics
 
@@ -251,5 +257,8 @@ Checked while the Python Basics starters are unfinished:
 - Structure, Markdown links, and Python syntax are checked by `python scripts/validate_repo.py`.
 - The working examples and the notebook demonstration cells are checked by the same workflow.
 - `python -m pytest practices/01-python-basics challenges` fails until the programs and the explanations are written.
+- The Repository integrity check stays green while those starters are unfinished.
+- Grade submissions runs on `student/answers`, or when an instructor starts it. It still fails an unfinished or incorrect program.
+- PASS is a passing public test. UNRESOLVED is an unfinished starter. FAIL is a submitted program that fails a required test.
 - Temporary reference programs are not stored in this repository.
 - No Python Basics task is an official exam.

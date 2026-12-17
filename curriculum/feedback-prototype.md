@@ -1,6 +1,6 @@
 # Feedback prototype
 
-Trace Age Next Year (`py.l01.t01`) is the one prototype. The other published exercises keep their current tests. Do not start Parameters and Return from this note. Do not copy the new failure text into another exercise until the instructor approves it.
+Trace Age Next Year (`py.l01.t01`) is the first prototype. Trace the Calls (`py.m03.def.t01`) is the second. The other published exercises keep their current tests. Do not start Parameters and Return from this note. Do not copy the new failure text into another exercise until the instructor approves it.
 
 ## 1. Repository audit
 
@@ -10,9 +10,9 @@ What already works:
 
 - Each exercise has a page, a starter, and a public test.
 - Python Basics and Control Flow programs print. Defining Functions prints from a call. Those programs do not return a value.
-- After data types, a test may also read the names stored in `main`. Students do not call `locals()`. The inspector in [inspect_main.py](../tests/inspect_main.py) does that work.
-- [validate.yml](../.github/workflows/validate.yml) checks structure, links, examples, and unfinished starters. It does not grade a finished student folder.
-- [exercise-tests.yml](../.github/workflows/exercise-tests.yml) grades each subject. A starter fails there until the program is written. That failure is the grade, so it should stay.
+- After data types, a test may also read the names stored in `main`. Students do not call `locals()`. The inspector in [inspect_main.py](../tests/inspect_main.py) reads the frame's local names. It does not call `locals()`.
+- [validate.yml](../.github/workflows/validate.yml) is repository integrity. It checks structure, links, examples, helper tests, and unfinished starters. It stays green while the starters are unfinished. It does not grade a finished student folder.
+- [exercise-tests.yml](../.github/workflows/exercise-tests.yml) grades a submission on `student/answers`, on a pull request into that branch, or when an instructor starts it. It does not run on the teaching branch. A starter fails there until the program is written. A wrong program fails there too.
 - Explain tasks only check that the placeholder in `answer.md` is gone. The instructor reads the words.
 - The nine steps, the glossary, and the activity types are consistent.
 
@@ -97,7 +97,7 @@ Hint: a reminder that does not name the cause
 Review: the idea and the page to open
 ```
 
-Pass `checked`, `hint`, and `review` only from the exercise that the instructor has approved. Omit them and the old message stays the same.
+Pass `checked`, `hint`, and `review` only from Trace Age Next Year and Trace the Calls. Omit them and the old message stays the same.
 
 `expect_student_region` is a second test. It asks for the two comment lines inside `main()`, and for the `if __name__` block that calls `main()`. A correct program can still fail this test when those lines were removed. The message tells the student to put them back. The comments do not protect the file.
 
@@ -130,7 +130,7 @@ python scripts/validate_repo.py
 
 `pytest tests` must pass. The exercise command must fail on the unfinished starter and pass the region check. `validate_repo.py` must pass while the starter is unfinished.
 
-GitHub validation now runs `python -m pytest tests -q` before the structure check. The exercise-test workflow still grades the practices. This change does not make a starter pass.
+GitHub integrity runs `python -m pytest tests -q` before the structure check. Grade submissions does not run on the teaching branch. This change does not make a starter pass.
 
 ## 9. Files
 
@@ -157,4 +157,10 @@ GitHub validation now runs `python -m pytest tests -q` before the structure chec
 
 ## 11. Next step
 
-Review this prototype. After approval, use the same notes on one more trace, [Trace an Update](../practices/01-python-basics/01-variables/exercises/06-trace-an-update/README.md) (`py.m01.var.t01`). Stop there. Do not rewrite a module, and do not start Parameters and Return, until the instructor asks for that batch.
+Phase 2, approved in the student-experience request, adds study notes to [Trace the Calls](../practices/03-functions/defining-functions/exercises/05-trace-the-calls/README.md) (`py.m03.def.t01`) and an instructor-only return demonstration. Do not copy the study notes onto another exercise until the instructor approves the next one.
+
+The published Trace the Calls contract still stores `called`. The proposal to check only the printed lines is in [the demonstrations index](demonstrations/README.md). Do not apply it without approval.
+
+Do not start Parameters and Return as a subject. The demonstration does not change that status.
+
+A later small batch can use the same notes on [Trace an Update](../practices/01-python-basics/01-variables/exercises/06-trace-an-update/README.md) (`py.m01.var.t01`). Stop there until the instructor asks for that batch.

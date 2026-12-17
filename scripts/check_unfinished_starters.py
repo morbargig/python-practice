@@ -1,8 +1,8 @@
-"""Confirm Python Basics tests run, and unfinished starters fail.
+"""Confirm published tests run, and unfinished starters fail.
 
 A passing student suite would mean a solution was left in the repository.
 This script does not grade a finished student folder.
-The answers branch is graded by the exercise-test workflow instead.
+The answers branch is graded by the grade-submissions workflow instead.
 """
 
 import re
@@ -142,6 +142,43 @@ def main():
     elif pytest_could_not_collect(flow_output):
         print(flow_output)
         errors += fail("Control Flow tests have collection errors")
+
+    functions_starter = (
+        ROOT / "practices/03-functions/defining-functions/exercises/02-print-a-welcome"
+    )
+    try:
+        run_program(functions_starter, "")
+    except AssertionError as error:
+        if "not finished" not in str(error):
+            errors += fail(f"Unexpected Defining Functions starter failure: {error}")
+    else:
+        errors += fail("The Defining Functions starter did not fail")
+
+    functions = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "pytest",
+            "practices/03-functions",
+            "challenges/35-call-the-right-message",
+            "-q",
+            "--tb=line",
+        ],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    functions_output = functions.stdout + functions.stderr
+    if functions.returncode == 0:
+        print(functions_output)
+        errors += fail("Unfinished Defining Functions exercises passed")
+    elif functions.returncode != 1:
+        print(functions_output)
+        errors += fail("pytest could not collect the Defining Functions tests")
+    elif pytest_could_not_collect(functions_output):
+        print(functions_output)
+        errors += fail("Defining Functions tests have collection errors")
     if errors:
         return 1
     print("Unfinished starters fail as expected")
