@@ -1,8 +1,9 @@
 """Decide whether this checkout must keep unfinished exercise starters.
 
-The public student branch keeps `raise NotImplementedError` in each starter.
+The teaching branch keeps `raise NotImplementedError` in each starter.
 `student/answers` is the checkout used to grade finished programs, so those
-starter rules do not apply there. Exercise tests grade that branch.
+starter rules do not apply there. Grade submissions runs on that branch,
+on a pull request into that branch, or when an instructor starts it.
 """
 
 from __future__ import annotations

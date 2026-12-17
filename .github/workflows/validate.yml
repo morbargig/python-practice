@@ -1,4 +1,9 @@
-name: Validate
+name: Repository integrity
+
+# Runs on the teaching branch and on pull requests.
+# An unfinished starter is valid when it follows the repository contract.
+# This workflow does not grade a student submission.
+# Grading is .github/workflows/exercise-tests.yml.
 
 on:
   push:
@@ -32,5 +37,7 @@ jobs:
 
       # student/answers is graded by exercise-tests.yml. starter_policy.py
       # skips the unfinished-starter rules on that branch.
+      # A failing starter is the expected student file. This step passes
+      # when those starters still fail for the right reason.
       - name: Confirm unfinished exercises fail
         run: python scripts/check_unfinished_starters.py

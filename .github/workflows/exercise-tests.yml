@@ -1,8 +1,17 @@
-name: Exercise tests
+name: Grade submissions
+
+# Grades a finished submission. It does not run on the teaching branch.
+# Unfinished starters fail here on purpose. That failure is the grade.
+# Repository integrity is .github/workflows/validate.yml.
+#
+# The simplest submission path is the student/answers branch, or a pull
+# request into that branch. An instructor can also start this workflow
+# on a selected branch. GitHub Classroom is not required.
 
 on:
   push:
-    branches: ["**"]
+    branches:
+      - student/answers
     paths:
       - "practices/**"
       - "challenges/**"
@@ -12,6 +21,8 @@ on:
       - "pytest.ini"
       - ".github/workflows/**"
   pull_request:
+    branches:
+      - student/answers
     paths:
       - "practices/**"
       - "challenges/**"
@@ -91,6 +102,8 @@ jobs:
       - name: Fail unless every practice passed
         run: |
           if [[ "${{ needs.subject_suite.result }}" != "success" ]]; then
-            echo "The run is incomplete. A subject fails when an exercise is still the starter or the printed lines do not match (result=${{ needs.subject_suite.result }})."
+            echo "This workflow grades a submission. It does not run on the teaching branch."
+            echo "A subject fails when an exercise is still the starter or the printed lines do not match (result=${{ needs.subject_suite.result }})."
+            echo "Repository integrity is the Repository integrity workflow."
             exit 1
           fi

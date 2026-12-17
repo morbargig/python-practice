@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Run every practice subject the way GitHub Actions does, then write the progress report."""
+"""Grade every practice subject on this checkout, then write the progress report.
+
+This is the local grading command. On the teaching branch the starters are
+unfinished, so this command fails. That failure is expected there.
+Repository integrity is `python scripts/validate_repo.py` and `python -m pytest tests`.
+"""
 
 from __future__ import annotations
 

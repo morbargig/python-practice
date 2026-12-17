@@ -1,8 +1,12 @@
 # Progress
 
-Mark a box when the test for that exercise passes on your computer. Follow the study order on the [Python Basics page](practices/01-python-basics/README.md).
+Three statuses:
 
-A checked box means that test passed. Mastery also includes explaining the steps to your instructor.
+- **Not started.** The starter is still incomplete.
+- **Practice complete.** The public tests pass. Mark the box when that happens.
+- **Concept understood.** You can explain the steps and show the logic. A passing test does not set this status.
+
+Follow the study order on the [Python Basics page](practices/01-python-basics/README.md). The steps for one exercise are in [Practice workflow](docs/practice-workflow.md).
 
 ## Python Basics
 
@@ -251,5 +255,8 @@ Checked while the Python Basics starters are unfinished:
 - Structure, Markdown links, and Python syntax are checked by `python scripts/validate_repo.py`.
 - The working examples and the notebook demonstration cells are checked by the same workflow.
 - `python -m pytest practices/01-python-basics challenges` fails until the programs and the explanations are written.
+- The Repository integrity check stays green while those starters are unfinished.
+- Grade submissions runs on `student/answers`, or when an instructor starts it. It still fails an unfinished or incorrect program.
+- Practice complete is a passing public test. Concept understood is a separate status.
 - Temporary reference programs are not stored in this repository.
 - No Python Basics task is an official exam.

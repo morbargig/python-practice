@@ -1,7 +1,9 @@
 # Exercise: py.m03.def.t01
-# Write your program inside main.
-# Define each function above main, then call it from main.
+# Define print_a and print_b above main.
+# Defining a function does not run it. A call runs it.
+# Inside main, store called, then call the function.
 # Print the result. Do not return it.
+# Do not call locals().
 
 
 def main():
