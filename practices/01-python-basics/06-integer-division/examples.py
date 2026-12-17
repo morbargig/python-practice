@@ -7,7 +7,9 @@ def show_seconds():
     left = total_seconds % 3600
     mins = left // 60
     secs = left % 60
-    print(hours, mins, secs)
+    print("hours", hours)
+    print("minutes", mins)
+    print("seconds", secs)
 
 
 def show_coins():
@@ -18,9 +20,9 @@ def show_coins():
     left_change = change % 10
     fives = left_change // 5
     ones = left_change % 5
-    print(tens)
-    print(fives)
-    print(ones)
+    print("tens", tens)
+    print("fives", fives)
+    print("ones", ones)
 
 
 def show_digits():

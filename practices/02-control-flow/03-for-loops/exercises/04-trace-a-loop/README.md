@@ -18,15 +18,13 @@ for number in range(1, 4):
     print(number)
 ```
 
-Print `number = ...` and `print = ...` for each pass.
+Use the name `number`. Print `number` on each pass. The check reads each value stored in `number`.
 
 A shorter loop, `range(1, 3)`, has this trace:
 
 ```text
-number = 1
-print = 1
-number = 2
-print = 2
+1
+2
 ```
 
 Your trace uses `range(1, 4)`.
@@ -39,7 +37,7 @@ Do not call `input()`.
 
 ## Output
 
-Print six lines. Three passes, and two lines for each pass.
+Print one number per pass.
 
 Print only the result. Do not return it.
 
@@ -54,25 +52,8 @@ The program reads no input.
 Output:
 
 ```text
-number = 1
-print = 1
-number = 2
-print = 2
-```
-
-### Example 2
-
-Input:
-
-The program reads no input.
-
-Output:
-
-```text
-number = 2
-print = 2
-number = 4
-print = 4
+1
+2
 ```
 
 ## Restrictions

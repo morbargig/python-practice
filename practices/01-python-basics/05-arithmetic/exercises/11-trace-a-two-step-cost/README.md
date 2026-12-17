@@ -17,13 +17,16 @@ Trace this algorithm by hand.
 2. Store 3 in `count`.
 3. Store `price * count` in `cost`.
 
-The form below uses different numbers. Your trace uses 8 and 3.
+Your program uses 8 and 3. Store them in `price` and `count`, and store the product in `cost`. Print only `cost`.
 
-```text
+```python
 price = 2
 count = 2
-cost = 4
+cost = price * count
+print(cost)
 ```
+
+That program prints `4`. The check reads `price`, `count`, and `cost`.
 
 ## Input
 
@@ -33,7 +36,7 @@ Do not call `input()`.
 
 ## Output
 
-Print three lines. Use the same labels as the form.
+Print one integer, the product.
 
 Print only the result. Do not return it.
 
@@ -43,11 +46,11 @@ No sample output is given for this task. Compute the output by hand.
 
 ## Restrictions
 
-- Print each name when it gets a value.
+- Print each value when it is stored.
 
 ## Edge cases
 
-- `cost` is 24, not 8 or 3.
+- Print the product on its own line. Do not print only the price and the count.
 
 ## Steps
 

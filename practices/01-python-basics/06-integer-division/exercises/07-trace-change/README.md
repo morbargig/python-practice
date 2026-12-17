@@ -19,17 +19,17 @@ The price is 46. The payment is 100. Trace the change by hand.
 4. Store the coins of 5.
 5. Store the coins of 1.
 
-This form uses a change of 0. Your trace uses price 46 and payment 100.
+Use the names `price`, `payment`, `change`, `tens`, `left`, `fives`, and `ones`, in that order. Print the three coin counts: `tens`, then `fives`, then `ones`.
+
+When the price and the payment are both 10, every later value is 0. The program prints:
 
 ```text
-price = 10
-payment = 10
-change = 0
-tens = 0
-left = 0
-fives = 0
-ones = 0
+0
+0
+0
 ```
+
+Your program uses price 46 and payment 100. The check reads every name.
 
 ## Input
 
@@ -39,13 +39,13 @@ Do not call `input()`.
 
 ## Output
 
-Print seven lines with those labels.
+Print three lines: the coins of 10, of 5, and of 1.
 
 Print only the result. Do not return it.
 
 ## Examples
 
-No sample output is given for this task. Compute the output by hand. The task shows the program or the line labels.
+No sample output is given for price 46 and payment 100. Compute that output by hand. The form above uses a change of 0.
 
 ## Restrictions
 

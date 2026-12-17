@@ -11,7 +11,7 @@
 
 ## Task
 
-Read one age. The age is a whole number and is not negative. Print the age next year.
+Read one age. The age is a whole number and is not negative. Store it in `age`. Print `age + 1`. The check reads `age`.
 
 ## Input
 

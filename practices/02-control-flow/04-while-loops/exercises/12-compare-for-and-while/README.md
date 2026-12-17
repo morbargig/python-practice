@@ -32,8 +32,6 @@ Do not call `input()`.
 
 Write the explanation under `Answer:` in `answer.md`.
 
-Print only the result. Do not return it.
-
 ## Examples
 
 ### Example 1
@@ -77,7 +75,7 @@ Stop at 0 is a sentinel
 3. Identify the expected output.
 4. Design the algorithm. An algorithm is the steps that turn the input into the output.
 5. Trace the algorithm by hand.
-6. Write the code.
+6. Write the explanation under Answer: in `answer.md`.
 7. Test the result.
 8. Check the edge cases.
 9. Explain the solution in your own words.

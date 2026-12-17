@@ -30,7 +30,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print four lines: count, sum, smallest, largest.
+Print four lines: `count`, `sum`, `smallest`, and `largest`. Use one `print` for the name and the value. The comma between them adds one space. Do not join them with `+`. When there is no smallest or largest, print the word `none`.
 
 Print only the result. Do not return it.
 
@@ -49,10 +49,10 @@ Input:
 Output:
 
 ```text
-2
-3
--1
-4
+count 2
+sum 3
+smallest -1
+largest 4
 ```
 
 ### Example 2
@@ -66,10 +66,10 @@ Input:
 Output:
 
 ```text
-0
-0
-none
-none
+count 0
+sum 0
+smallest none
+largest none
 ```
 
 ## Restrictions

@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print three integers on one line. Separate them with one space. The order is hours, then minutes, then seconds. Minutes and seconds are from 0 to 59.
+Print three lines: `hours`, `minutes`, and `seconds`. Use one `print` for the name and the value. Store those results in `hours`, `minutes`, and `seconds`. The check reads those names. Minutes and seconds are from 0 to 59.
 
 Print only the result. Do not return it.
 
@@ -38,7 +38,9 @@ Input:
 Output:
 
 ```text
-0 0 0
+hours 0
+minutes 0
+seconds 0
 ```
 ### Example 2
 
@@ -51,7 +53,9 @@ Input:
 Output:
 
 ```text
-1 2 3
+hours 1
+minutes 2
+seconds 3
 ```
 
 ## Restrictions
@@ -64,8 +68,8 @@ Output:
 
 ## Edge cases
 
-- Less than one minute, such as 59. The result is 0 0 59.
-- An exact hour, such as 3600. The result is 1 0 0.
+- Less than one minute, such as 59. The minutes are 0 and the seconds are 59.
+- An exact hour, such as 3600. The minutes and the seconds are 0.
 
 ## Steps
 

@@ -13,13 +13,12 @@
 
 The values are -4, then -1, then -7. The largest starts as the first value.
 
-Print `largest = ...` after the start and after each later value. Then print `print = -1`.
+Store the largest value in `largest`. Start with the first value. Replace it only when a later value is larger. Print `largest`. The check reads each value stored in `largest`. A smaller value must not be stored.
 
 A single value, -5, looks like this:
 
 ```text
-largest = -5
-print = -5
+-5
 ```
 
 Do not start at 0. Zero is not one of the values.
@@ -32,7 +31,7 @@ Do not call `input()`.
 
 ## Output
 
-Print the trace lines in order.
+Print one line, the largest value.
 
 Print only the result. Do not return it.
 
@@ -47,23 +46,7 @@ The program reads no input.
 Output:
 
 ```text
-largest = -5
-print = -5
-```
-
-### Example 2
-
-Input:
-
-The program reads no input.
-
-Output:
-
-```text
-largest = 3
-largest = 3
-largest = 3
-print = 3
+-5
 ```
 
 ## Restrictions

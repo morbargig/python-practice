@@ -19,10 +19,12 @@ hours = total / 3600
 left = total % 3600
 minutes = left / 60
 seconds = left % 60
-print(hours, minutes, seconds)
+print("hours", hours)
+print("minutes", minutes)
+print("seconds", seconds)
 ```
 
-For 3723 seconds it does not print `1 2 3`. Write a fixed program in `exercise.py`.
+For 3723 seconds the hours, minutes, and seconds are wrong. The bug is `/` where the task needs `//`. Write a fixed program in `exercise.py`.
 
 ## Input
 
@@ -32,7 +34,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print hours, minutes, and seconds on one line, separated by one space.
+Print three lines: `hours`, `minutes`, and `seconds`. Use one `print` for the name and the value. Do not join them with `+`.
 
 Print only the result. Do not return it.
 
@@ -49,7 +51,9 @@ Input:
 Output:
 
 ```text
-1 2 3
+hours 1
+minutes 2
+seconds 3
 ```
 ### Example 2
 
@@ -62,7 +66,9 @@ Input:
 Output:
 
 ```text
-1 6 40
+hours 1
+minutes 6
+seconds 40
 ```
 
 ## Restrictions
@@ -72,8 +78,8 @@ Output:
 
 ## Edge cases
 
-- 3600 seconds is 1 0 0.
-- 59 seconds is 0 0 59.
+- 3600 seconds has 1 hour and 0 minutes.
+- 59 seconds has 0 hours and 0 minutes.
 
 ## Steps
 

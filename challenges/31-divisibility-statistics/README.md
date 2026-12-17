@@ -11,7 +11,7 @@
 
 ## Task
 
-Read start, stop, and a divisor. The divisor is not zero. Look at every integer from start through stop. Print how many are divisible by the divisor, then print their sum. If start is greater than stop, print 0 and then 0. Include 0 when it is in the range and divisible.
+Read start, stop, and a divisor. The divisor is not zero. Look at every integer from start through stop. Print `count` and how many are divisible by the divisor. Then print `sum` and their sum. Use one `print` for the name and the value. Do not join them with `+`. If start is greater than stop, both results are 0. Include 0 when it is in the range and divisible.
 
 ## Input
 
@@ -40,8 +40,8 @@ Input:
 Output:
 
 ```text
-3
-18
+count 3
+sum 18
 ```
 
 ### Example 2
@@ -57,8 +57,8 @@ Input:
 Output:
 
 ```text
-0
-0
+count 0
+sum 0
 ```
 
 ## Restrictions

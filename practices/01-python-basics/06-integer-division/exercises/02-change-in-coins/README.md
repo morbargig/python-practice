@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print three lines. Line 1 is the number of coins of 10. Line 2 is the number of coins of 5. Line 3 is the number of coins of 1.
+Print three lines: `tens`, `fives`, and `ones`. Use one `print` for the name and the value. The comma between them adds one space. Do not join them with `+`.
 
 Print only the result. Do not return it.
 
@@ -39,9 +39,9 @@ Input:
 Output:
 
 ```text
-2
-1
-1
+tens 2
+fives 1
+ones 1
 ```
 ### Example 2
 
@@ -55,9 +55,9 @@ Input:
 Output:
 
 ```text
-0
-0
-0
+tens 0
+fives 0
+ones 0
 ```
 
 ## Restrictions
@@ -69,9 +69,9 @@ Output:
 
 ## Edge cases
 
-- Change 0. Print 0, then 0, then 0.
-- Change less than 5, such as 4. The result is 0, 0, and 4.
-- Change less than 10 but not less than 5, such as 8. The result is 0, 1, and 3.
+- Change 0 prints `tens 0`, `fives 0`, and `ones 0`.
+- Change less than 5, such as 4, has ones only.
+- Change 8 has one coin of 5 and three coins of 1.
 
 ## Steps
 

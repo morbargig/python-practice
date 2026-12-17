@@ -49,7 +49,7 @@ Subject ids and exercise ids stay stable when the teaching order changes.
 
 ## Tests and CI
 
-- Public tests check printed output.
+- Public tests check printed output. After data types, a test may also check the names and values stored in `main`. Students do not call `locals()` as the answer.
 - `python scripts/validate_repo.py` must pass while starters are unfinished.
 - GitHub validation does not grade student answers.
 - Students run `pytest` on one exercise folder, on `practices/01-python-basics`, or on `challenges`.

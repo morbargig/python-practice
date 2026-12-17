@@ -17,13 +17,15 @@ Trace this algorithm by hand for age 17.
 2. Store `age + 1` in `next_age`.
 3. Print `next_age`.
 
-The form below uses a different age. It shows the labels only. Your trace uses age 17.
+The form below uses age 4. Your program uses 17. Store the age in `age` and the next age in `next_age`. Print only `next_age`.
 
-```text
+```python
 age = 4
-next_age = 5
-print = 5
+next_age = age + 1
+print(next_age)
 ```
+
+That program prints `5`. The check reads `age` and `next_age`. You do not call `locals()`.
 
 ## Input
 
@@ -33,7 +35,7 @@ Do not call `input()`.
 
 ## Output
 
-Print three lines. Use the same labels as the form.
+Print one integer, the next age.
 
 Print only the result. Do not return it.
 
@@ -43,7 +45,8 @@ No sample output is given for this task. Compute the output by hand. The task sh
 
 ## Restrictions
 
-- Print the trace. Do not print only the final number.
+- Use the names `age` and `next_age`.
+- Print only the next age.
 
 ## Edge cases
 

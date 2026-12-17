@@ -11,7 +11,7 @@
 
 ## Task
 
-Read one score. The score is a whole number. Add 5 and store the result back in `score`. Print `score`.
+Read one score. The score is a whole number. Store it in `score`. Add 5 and store the result back in `score`. Print `score`. The check reads both stored values.
 
 ## Input
 

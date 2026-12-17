@@ -1,8 +1,14 @@
 from pathlib import Path
 
-from tests.support import expect_output
+from tests.support import expect_program
 
 EXERCISE = Path(__file__).resolve().parent
 
+
 def test_trace_17():
-    expect_output(EXERCISE, '', 'age = 17\nnext_age = 18\nprint = 18\n')
+    expect_program(
+        EXERCISE,
+        "",
+        "18\n",
+        steps=[("age", 17), ("next_age", 18)],
+    )

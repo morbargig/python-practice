@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print four lines. Line 1 is the cost. The next three lines are the coins of 10, of 5, and of 1.
+Print four lines: `cost`, `tens`, `fives`, and `ones`. Use one `print` for the name and the value. The comma between them adds one space. Do not join them with `+`.
 
 Print only the result. Do not return it.
 
@@ -40,10 +40,10 @@ Input:
 Output:
 
 ```text
-20
-3
-0
-0
+cost 20
+tens 3
+fives 0
+ones 0
 ```
 ### Example 2
 
@@ -58,10 +58,10 @@ Input:
 Output:
 
 ```text
-7
-0
-0
-0
+cost 7
+tens 0
+fives 0
+ones 0
 ```
 
 ## Restrictions

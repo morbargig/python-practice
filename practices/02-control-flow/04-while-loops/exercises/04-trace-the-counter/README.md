@@ -20,16 +20,13 @@ while number <= 3:
     number = number + 1
 ```
 
-Print a line for each new value of `number`, and a line for each printed value. Include the stored value that makes the condition false. That value is not printed.
+Use the name `number`. Print each value the loop prints. The last stored value makes the condition false, so do not print it. The check still reads that last value.
 
 A loop that stops at 2 looks like this:
 
 ```text
-number = 1
-print = 1
-number = 2
-print = 2
-number = 3
+1
+2
 ```
 
 ## Input
@@ -40,7 +37,7 @@ Do not call `input()`.
 
 ## Output
 
-Print the trace lines in order.
+Print the values the loop prints, one per line. Do not print the last stored value.
 
 Print only the result. Do not return it.
 
@@ -55,32 +52,14 @@ The program reads no input.
 Output:
 
 ```text
-number = 1
-print = 1
-number = 2
-print = 2
-number = 3
-```
-
-### Example 2
-
-Input:
-
-The program reads no input.
-
-Output:
-
-```text
-number = 2
-print = 2
-number = 1
-print = 1
-number = 0
+1
+2
 ```
 
 ## Restrictions
 
-- Print the trace, including the last update.
+- Print the values the loop prints.
+- Store the last update in `number`. Do not print that value.
 - Do not use a list.
 
 ## Edge cases

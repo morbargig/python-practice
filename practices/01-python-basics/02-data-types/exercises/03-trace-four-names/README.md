@@ -18,13 +18,19 @@ Trace this algorithm by hand.
 3. Store `Ada` in `name`.
 4. Store `True` in `ready`.
 
-The form below uses different values. It shows the labels only. Your trace uses the values in the steps.
+Store each value in the name from the steps. Then print the four values, one per line. The check reads the names and their types.
 
-```text
+A different group looks like this:
+
+```python
 whole = 1
 price = 2.0
-name = Bo
+name = "Bo"
 ready = False
+print(whole)
+print(price)
+print(name)
+print(ready)
 ```
 
 ## Input
@@ -35,7 +41,7 @@ Do not call `input()`.
 
 ## Output
 
-Print four lines. Use the same labels as the form.
+Print the four values in the order of the steps. Do not print the type name. The check reads the type of each object.
 
 Print only the result. Do not return it.
 

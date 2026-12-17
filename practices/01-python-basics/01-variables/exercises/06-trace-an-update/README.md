@@ -17,13 +17,15 @@ Trace this algorithm by hand for score 10.
 2. Store `score + 5` back in `score`.
 3. Print `score`.
 
-The form below uses a different score. Your trace uses 10.
+The form below uses score 1. Your program uses 10. Store both values in `score`. Print the score after the update.
 
-```text
+```python
 score = 1
-score = 6
-print = 6
+score = score + 5
+print(score)
 ```
+
+That program prints `6`. The check reads `score` before the update and after it.
 
 ## Input
 
@@ -33,7 +35,7 @@ Do not call `input()`.
 
 ## Output
 
-Print three lines. Use the same labels as the form.
+Print one integer, the score after the update.
 
 Print only the result. Do not return it.
 
@@ -47,7 +49,7 @@ No sample output is given for this task. Compute the output by hand.
 
 ## Edge cases
 
-- The second `score` line is 15, not 10.
+- Print the score after it changes. Do not print only the first score.
 
 ## Steps
 

@@ -11,7 +11,7 @@
 
 ## Task
 
-Read one whole number from 0 to 99. Print how many tens it contains, then the ones digit. Put one space between them.
+Read one whole number from 0 to 99. Print `tens` and how many tens it contains. Then print `ones` and the ones digit. Use one `print` for the name and the value. Do not join them with `+`.
 
 ## Input
 
@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print two integers on one line. The first is `number // 10`. The second is `number % 10`.
+Print two lines. `tens` is `number // 10`. `ones` is `number % 10`.
 
 Print only the result. Do not return it.
 
@@ -38,7 +38,8 @@ Input:
 Output:
 
 ```text
-8 3
+tens 8
+ones 3
 ```
 
 ### Example 2
@@ -52,7 +53,8 @@ Input:
 Output:
 
 ```text
-0 7
+tens 0
+ones 7
 ```
 
 ## Restrictions
@@ -63,7 +65,7 @@ Output:
 ## Edge cases
 
 - A number below 10 has 0 tens.
-- `0` prints `0 0`.
+- `0` prints `tens 0` and `ones 0`.
 
 ## Steps
 

@@ -22,14 +22,12 @@ else:
 print(label)
 ```
 
-Print a line for `score`, a line for `label`, and a line for the printed word.
+Store the score in `score` and the chosen word in `label`. Print `label`. The check reads both names.
 
 A score of 40 uses the other branch:
 
 ```text
-score = 40
-label = Fail
-print = Fail
+Fail
 ```
 
 ## Input
@@ -40,7 +38,7 @@ Do not call `input()`.
 
 ## Output
 
-Print three lines. Use the labels `score`, `label`, and `print`.
+Print one line, the chosen word.
 
 Print only the result. Do not return it.
 
@@ -55,9 +53,7 @@ The program reads no input.
 Output:
 
 ```text
-score = 40
-label = Fail
-print = Fail
+Fail
 ```
 
 ### Example 2
@@ -69,9 +65,7 @@ The program reads no input.
 Output:
 
 ```text
-score = 75
-label = Pass
-print = Pass
+Pass
 ```
 
 ## Restrictions
@@ -99,7 +93,7 @@ print = Pass
 ## Hints
 
 - Test `60 >= 60` first.
-- That test is True, so the label is Pass.
+- That test is True, so the first branch runs.
 
 ## Starter
 

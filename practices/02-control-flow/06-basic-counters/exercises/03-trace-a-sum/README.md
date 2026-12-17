@@ -13,15 +13,12 @@
 
 Trace the sum of 1, 2, and 3. The total starts at 0.
 
-Print `total = ...` after the start and after each addition. Then print `print = 6`.
+Store every total in `total`, starting at 0. Print the final total. The check reads each stored total.
 
 The sum of 1 and 2 looks like this:
 
 ```text
-total = 0
-total = 1
-total = 3
-print = 3
+3
 ```
 
 Your trace adds 3 as well.
@@ -34,7 +31,7 @@ Do not call `input()`.
 
 ## Output
 
-Print the trace lines in order.
+Print one line, the final total.
 
 Print only the result. Do not return it.
 
@@ -49,36 +46,19 @@ The program reads no input.
 Output:
 
 ```text
-total = 0
-total = 1
-total = 3
-print = 3
-```
-
-### Example 2
-
-Input:
-
-The program reads no input.
-
-Output:
-
-```text
-total = 0
-total = 1
-print = 1
+3
 ```
 
 ## Restrictions
 
-- Print every update.
+- Print the final total. Do not print each update.
 - Do not use sum().
 - Do not use a list.
 
 ## Edge cases
 
 - The first stored total is 0.
-- The last total is 6.
+- The printed number is the last total.
 
 ## Steps
 

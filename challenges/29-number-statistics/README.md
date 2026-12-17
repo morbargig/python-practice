@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print sum, average, minimum, and maximum on four lines.
+Print four lines: `sum`, `average`, `smallest`, and `largest`. Use one `print` for the name and the value. The comma between them adds one space. Do not join them with `+`. Print the average with `print("average", f"{average:.2f}")`.
 
 Print only the result. Do not return it.
 
@@ -41,10 +41,10 @@ Input:
 Output:
 
 ```text
-8
-2.67
--2
-5
+sum 8
+average 2.67
+smallest -2
+largest 5
 ```
 
 ### Example 2
@@ -59,10 +59,10 @@ Input:
 Output:
 
 ```text
-4
-4.00
-4
-4
+sum 4
+average 4.00
+smallest 4
+largest 4
 ```
 
 ## Restrictions

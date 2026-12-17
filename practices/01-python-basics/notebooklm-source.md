@@ -46,7 +46,7 @@ The last digit of a non-negative whole number is `number % 10`. For 83, `83 // 1
 
 `//` answers how many whole groups fit inside an amount. `%` answers what is left. Together they split one number into larger units.
 
-One minute is 60 seconds. One hour is 3600 seconds. For 4000 seconds, the hours are `4000 // 3600`, which is 1. The leftover is `4000 % 3600`, which is 400. The minutes are `400 // 60`, which is 6. The leftover seconds are `400 % 60`, which is 40. The printed line is `1 6 40`. Minutes and seconds stay from 0 to 59 because the leftover is always smaller than the group size. The minutes must start from 400, not from 4000.
+One minute is 60 seconds. One hour is 3600 seconds. For 4000 seconds, the hours are `4000 // 3600`, which is 1. The leftover is `4000 % 3600`, which is 400. The minutes are `400 // 60`, which is 6. The leftover seconds are `400 % 60`, which is 40. The program prints `hours 1`, then `minutes 6`, then `seconds 40`. Minutes and seconds stay from 0 to 59 because the leftover is always smaller than the group size. The minutes must start from 400, not from 4000.
 
 The same two operations make change. Change is payment minus price. For price 37 and payment 80, the change is 43. Coins of 10: 4, and 3 left. Coins of 5: 0, and 3 left. Coins of 1: 3. The largest coin comes first. If coins of 5 came first, the counts would not follow the rule. The lesson does not use a loop for this.
 

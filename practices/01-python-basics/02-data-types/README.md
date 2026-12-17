@@ -37,6 +37,28 @@ A bool is `True` or `False`. `True` is not the string `"True"`.
 
 Do not use a condition or a loop to show a type.
 
+## Names and objects
+
+A value is an object. It has a type.
+
+```python
+whole = 4
+print(type(whole).__name__)
+print(whole)
+```
+
+The screen shows `int`, then `4`. `4` is not the exercise value.
+
+Inside `main`, `locals()` is the list of names and the objects they hold at that moment. You may call it while you are learning, so you can see your names. Do not print `locals()` as the answer. The exercises still print the result.
+
+The check reads that list for you. The check grows with the practice:
+
+- Data types: each named value has the right type.
+- Variables: the stored values match, including a value before and after it changes.
+- A trace: each change is read in order. You print the result, not a line for every step.
+- A later result with several names, such as hours, minutes, and seconds: the printed lines and those names are both checked.
+- A loop that only prints a sequence: the printed lines are the result. Names are checked when the task names them.
+
 ## Working examples
 
 Run [examples.py](examples.py) from this folder.

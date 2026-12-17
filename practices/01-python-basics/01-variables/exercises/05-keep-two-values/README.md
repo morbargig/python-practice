@@ -11,7 +11,7 @@
 
 ## Task
 
-Read a name, then an age. Store each value in its own variable. Print the name, then the age, then the name again.
+Read a name, then an age. Store the name in `name` and the age in `age`. Leave the age as text. Print the name, then the age, then the name again. The check reads both names.
 
 ## Input
 

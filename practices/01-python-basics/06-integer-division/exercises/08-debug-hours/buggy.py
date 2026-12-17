@@ -8,7 +8,9 @@ def main():
     left = total % 3600
     minutes = left / 60
     seconds = left % 60
-    print(hours, minutes, seconds)
+    print("hours", hours)
+    print("minutes", minutes)
+    print("seconds", seconds)
 
 
 if __name__ == "__main__":

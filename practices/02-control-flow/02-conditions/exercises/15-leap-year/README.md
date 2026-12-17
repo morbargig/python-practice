@@ -67,7 +67,6 @@ No
 - Do not use a list.
 - Do not add a library.
 - Use `%`.
-- Do not use a library.
 - Do not use a loop.
 
 ## Edge cases

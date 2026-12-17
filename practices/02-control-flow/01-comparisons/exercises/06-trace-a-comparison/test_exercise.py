@@ -1,8 +1,19 @@
 from pathlib import Path
 
-from tests.support import expect_output
+from tests.support import expect_program
 
 EXERCISE = Path(__file__).resolve().parent
 
-def test_equal_values():
-    expect_output(EXERCISE, '', 'left = 6\nright = 6\nis_greater = False\nis_equal = True\n')
+
+def test_equal_six():
+    expect_program(
+        EXERCISE,
+        "",
+        "False\nTrue\n",
+        steps=[
+            ("left", 6),
+            ("right", 6),
+            ("is_greater", False),
+            ("is_equal", True),
+        ],
+    )

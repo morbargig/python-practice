@@ -33,7 +33,10 @@ hours   = 4000 // 3600 = 1
 left    = 4000 %  3600 = 400
 minutes =  400 //   60 = 6
 seconds =  400 %    60 = 40
-Output: 1 6 40
+Output:
+hours 1
+minutes 6
+seconds 40
 ```
 
 Start the minutes from the leftover, not from 4000.

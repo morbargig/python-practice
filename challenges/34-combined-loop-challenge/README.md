@@ -20,7 +20,7 @@ Print four lines:
 3. Their sum.
 4. The largest, or `none` when there were no integers.
 
-If the first integer is 0, print 0, 0, 0, and `none`.
+If the first integer is 0, the count, even count, and sum are 0, and the largest is `none`.
 
 ## Input
 
@@ -30,7 +30,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print count, even count, sum, and largest.
+Print four lines: `count`, `even`, `sum`, and `largest`. Use one `print` for the name and the value. The comma between them adds one space. Do not join them with `+`. When there is no largest, print the word `none`.
 
 Print only the result. Do not return it.
 
@@ -50,10 +50,10 @@ Input:
 Output:
 
 ```text
-3
-2
-1
-3
+count 3
+even 2
+sum 1
+largest 3
 ```
 
 ### Example 2
@@ -67,10 +67,10 @@ Input:
 Output:
 
 ```text
-0
-0
-0
-none
+count 0
+even 0
+sum 0
+largest none
 ```
 
 ## Restrictions

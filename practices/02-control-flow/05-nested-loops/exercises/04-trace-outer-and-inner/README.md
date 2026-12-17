@@ -19,17 +19,23 @@ for row in range(1, 3):
         print(row, col)
 ```
 
-Print `row = ...` when the outer value changes. Print `col = ...` on every inner pass. Do not print the pair itself.
+Use the names `row` and `col`. Print `row` and `col` on one line for every inner pass. The check reads each change of `row` and `col`.
 
 One row and two columns looks like this:
 
 ```text
-row = 1
-col = 1
-col = 2
+1 1
+1 2
 ```
 
 Your trace uses two rows and two columns.
+
+Two rows and one column look like this:
+
+```text
+1 1
+2 1
+```
 
 ## Input
 
@@ -39,7 +45,7 @@ Do not call `input()`.
 
 ## Output
 
-Print the trace lines in order.
+Print one line for each inner pass. Put one space between the row and the column.
 
 Print only the result. Do not return it.
 
@@ -54,9 +60,8 @@ The program reads no input.
 Output:
 
 ```text
-row = 1
-col = 1
-col = 2
+1 1
+1 2
 ```
 
 ### Example 2
@@ -68,15 +73,14 @@ The program reads no input.
 Output:
 
 ```text
-row = 1
-col = 1
-row = 2
-col = 1
+1 1
+2 1
 ```
 
 ## Restrictions
 
-- Print the trace. Do not print the coordinate pairs.
+- Print one pair per inner pass.
+- Use the names `row` and `col`.
 - Do not use a list.
 
 ## Edge cases

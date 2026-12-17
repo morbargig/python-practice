@@ -6,27 +6,27 @@
 | Activity | Trace table |
 | Difficulty | Easy |
 | Exam readiness | Not an official exam. Use: Practice. |
-| Learning objective | Write each name and each Boolean in a comparison. |
+| Learning objective | Print each stored number and each Boolean. |
 | Prerequisites | py.m02.cmp.e03 |
 
 ## Task
 
-Trace this program by hand. Print one line each time a name gets a value.
+Trace this program by hand. Use these names. Print `is_greater`, then `is_equal`. The check reads each stored object. Do not call `locals()`.
 
 ```python
 left = 6
 right = 6
 is_greater = left > right
 is_equal = left == right
+print(is_greater)
+print(is_equal)
 ```
 
-A shorter trace looks like this when `left` is 3 and `right` is 1:
+When `left` is 3 and `right` is 1, the program prints:
 
 ```text
-left = 3
-right = 1
-is_greater = True
-is_equal = False
+True
+False
 ```
 
 Your trace uses 6 and 6.
@@ -39,7 +39,7 @@ Do not call `input()`.
 
 ## Output
 
-Print four lines. Use the same labels as the short trace.
+Print two lines: the greater-than result, then the equal result.
 
 Print only the result. Do not return it.
 
@@ -54,10 +54,8 @@ The program reads no input.
 Output:
 
 ```text
-left = 3
-right = 1
-is_greater = True
-is_equal = False
+True
+False
 ```
 
 ### Example 2
@@ -69,10 +67,8 @@ The program reads no input.
 Output:
 
 ```text
-left = 2
-right = 9
-is_greater = False
-is_equal = False
+False
+False
 ```
 
 ## Restrictions

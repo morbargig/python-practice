@@ -11,7 +11,7 @@
 
 ## Task
 
-Read integers until you read 0. Print two lines: how many values were greater than zero, then how many were less than zero. Do not count 0. If the first value is 0, print 0 and then 0.
+Read integers until you read 0. Print `positive` and how many values were greater than zero. Then print `negative` and how many were less than zero. Do not count 0. Use one `print` for the name and the value. Do not join them with `+`. If the first value is 0, both counts are 0.
 
 ## Input
 
@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print the positive count, then the negative count.
+Print `positive` and the positive count. Then print `negative` and the negative count.
 
 Print only the result. Do not return it.
 
@@ -40,8 +40,8 @@ Input:
 Output:
 
 ```text
-1
-1
+positive 1
+negative 1
 ```
 
 ### Example 2
@@ -55,8 +55,8 @@ Input:
 Output:
 
 ```text
-0
-0
+positive 0
+negative 0
 ```
 
 ## Restrictions

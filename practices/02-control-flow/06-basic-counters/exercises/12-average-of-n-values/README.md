@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print one number with two digits after the decimal point.
+Print one number with two digits after the decimal point. Use `print(f"{average:.2f}")`.
 
 Print only the result. Do not return it.
 

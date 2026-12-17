@@ -1,8 +1,14 @@
 from pathlib import Path
 
-from tests.support import expect_output
+from tests.support import expect_program
 
 EXERCISE = Path(__file__).resolve().parent
 
+
 def test_three_passes():
-    expect_output(EXERCISE, '', 'number = 1\nprint = 1\nnumber = 2\nprint = 2\nnumber = 3\nprint = 3\n')
+    expect_program(
+        EXERCISE,
+        "",
+        "1\n2\n3\n",
+        steps=[("number", 1), ("number", 2), ("number", 3)],
+    )

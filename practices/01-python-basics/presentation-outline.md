@@ -78,7 +78,7 @@ Paste this outline into Gamma. One heading is one slide. Speaker notes are the b
 - Left: `4000 % 3600` is `400`.
 - Minutes: `400 // 60` is `6`.
 - Seconds: `400 % 60` is `40`.
-- Print `1 6 40`.
+- Print `hours 1`, then `minutes 6`, then `seconds 40`.
 - Start the minutes from the leftover.
 
 ## Slide 11 — Change in coins

@@ -19,15 +19,17 @@ Trace 5000 seconds by hand.
 4. Store the whole minutes in `minutes`.
 5. Store the leftover seconds in `seconds`.
 
-This form uses 60 seconds. Your trace uses 5000 seconds.
+Use the names `total_seconds`, `hours`, `left`, `minutes`, and `seconds`, in that order. Print `hours`, then `minutes`, then `seconds`, one number per line.
+
+For 60 seconds the stored values are 60, 0, 60, 1, and 0. The program prints:
 
 ```text
-total_seconds = 60
-hours = 0
-left = 60
-minutes = 1
-seconds = 0
+0
+1
+0
 ```
+
+Your program uses 5000 seconds. The check reads every name.
 
 ## Input
 
@@ -37,13 +39,13 @@ Do not call `input()`.
 
 ## Output
 
-Print five lines with those labels.
+Print three lines: hours, minutes, and seconds.
 
 Print only the result. Do not return it.
 
 ## Examples
 
-No sample output is given for this task. Compute the output by hand. The task shows the program or the line labels.
+No sample output is given for 5000 seconds. Compute that output by hand. The form above uses 60 seconds.
 
 ## Restrictions
 

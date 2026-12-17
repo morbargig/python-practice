@@ -86,6 +86,8 @@ A float is a number that can have a fraction. `3.5` and `20.0` are floats.
 
 A string is text. `"Ada"` and `"Hello, Python"` are strings. The quotes mark the text. They are not part of the value.
 
+Each of these values is an object. `type(4).__name__` prints `int`. Inside `main`, `locals()` lists the names and the objects they hold. You may call it to look. The check reads that list. You still print the result the task asks for.
+
 ## print
 
 `print` writes a value, then ends the line.
@@ -163,7 +165,10 @@ left    = 4000 %  3600 = 400
 minutes =  400 //   60 = 6
 seconds =  400 %    60 = 40
 
-Output: 1 6 40
+Output:
+hours 1
+minutes 6
+seconds 40
 ```
 
 Start the minutes from the leftover, not from 4000. Minutes and seconds stay from 0 to 59 because the leftover is smaller than the group size.
@@ -182,9 +187,9 @@ coins of 5:    3 //  5 = 0     left =  3 %  5 = 3
 coins of 1: 3
 
 Output:
-4
-0
-3
+tens 4
+fives 0
+ones 3
 ```
 
 Use the largest coin first. Then the next coin. This uses no loop.
