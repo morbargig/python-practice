@@ -30,8 +30,11 @@ def test_summary_keeps_the_three_statuses():
         "failed": 1,
         "unresolved": 1,
         "infrastructure_errors": 1,
-        "percent": 25.0,
+        "percent": None,
     }
+    complete = summarize([{"status": PASS}, {"status": UNRESOLVED}, {"status": FAIL}])
+    assert complete["percent"] == 33.33
+    assert complete["infrastructure_errors"] == 0
 
 
 def test_report_uses_the_three_student_labels():
@@ -76,7 +79,8 @@ def test_report_uses_the_three_student_labels():
     assert "Passed exercises: 1" in report
     assert "Failed exercises: 0" in report
     assert "Unresolved exercises: 1" in report
-    assert "Completion: 33.33%" in report
+    assert "Completion: unavailable" in report
+    assert "33.33%" not in report
     assert "Infrastructure errors: 1" in report
     assert "not a student status" in report
     assert "| Sample | Pass | 1 | 0 |  |" in report
@@ -114,8 +118,11 @@ def test_only_unfinished_starter_failures(tmp_path):
         tmp_path,
         "\n".join(
             [
+                "class ExerciseNotFinished(AssertionError):",
+                "    pass",
+                "",
                 "def test_starter():",
-                "    raise AssertionError(",
+                "    raise ExerciseNotFinished(",
                 "        'The exercise is not finished. Write your program inside main().'",
                 "    )",
                 "",
@@ -185,13 +192,76 @@ def test_only_incorrect_code_failures(tmp_path):
     ) == FAIL
 
 
+def test_unrelated_assertion_containing_not_finished_is_fail(tmp_path):
+    row = _grade(
+        tmp_path,
+        "\n".join(
+            [
+                "def test_comment():",
+                "    raise AssertionError(",
+                "        'The comment says not finished, but the printed line is wrong.'",
+                "    )",
+                "",
+            ]
+        ),
+    )
+    assert "not finished" in row["output"].lower()
+    assert row["status"] == FAIL
+    assert row["infrastructure_error"] is False
+    assert classify(
+        [
+            {
+                "outcome": "failed",
+                "message": (
+                    "AssertionError: The comment says not finished, "
+                    "but the printed line is wrong."
+                ),
+            }
+        ],
+        1,
+    ) == FAIL
+
+
+def test_skipped_required_test_is_infrastructure(tmp_path):
+    assert classify(
+        [
+            {"outcome": "passed", "message": ""},
+            {"outcome": "skipped", "message": "required check is off"},
+        ],
+        0,
+    ) is None
+    row = _grade(
+        tmp_path,
+        "\n".join(
+            [
+                "import pytest",
+                "",
+                "def test_one():",
+                "    assert 1 == 1",
+                "",
+                "@pytest.mark.skip(reason='required check is off')",
+                "def test_two():",
+                "    assert 1 == 1",
+                "",
+            ]
+        ),
+    )
+    assert row["status"] is None
+    assert row["infrastructure_error"] is True
+    assert row["status"] not in {UNRESOLVED, PASS, FAIL}
+    assert row["detail"] == "A required test was skipped."
+
+
 def test_mixed_unfinished_and_incorrect_failures(tmp_path):
     row = _grade(
         tmp_path,
         "\n".join(
             [
+                "class ExerciseNotFinished(AssertionError):",
+                "    pass",
+                "",
                 "def test_starter():",
-                "    raise AssertionError(",
+                "    raise ExerciseNotFinished(",
                 "        'The exercise is not finished. Write your program inside main().'",
                 "    )",
                 "",

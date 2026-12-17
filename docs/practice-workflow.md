@@ -38,9 +38,9 @@ The same commands work on Windows, macOS, and Linux. On some computers the comma
 
 A mix of an unfinished starter and incorrect code is FAIL.
 
-The progress report lists total exercises, passed exercises, failed exercises, unresolved exercises, and the completion percentage. Completion is the number of PASS results divided by the total.
+The progress report lists total exercises, passed exercises, failed exercises, and unresolved exercises. When every exercise has one of those three statuses, completion is the number of PASS results divided by the total. When an infrastructure error is present, the report omits the completion percentage.
 
-An infrastructure error means the tests could not be collected, the test setup is broken, or the grading configuration is missing. The report lists that error on its own. It is not a student status.
+An infrastructure error means the tests could not be collected, a required test was skipped, the test setup is broken, or the grading configuration is missing. The report lists that error on its own. It is not a student status.
 
 ## What a failure can say
 
@@ -99,22 +99,26 @@ Another student's fork or Git branch stays independent from yours.
 
 ## Grade a selected submission
 
-The instructor grades one selected submission. Pick the fork or the Git branch that holds that student's work.
+The instructor grades one selected submission.
 
-[Grade submissions](../.github/workflows/exercise-tests.yml) can grade that submission in three ways:
-
-- Push to the `student/answers` Git branch. The workflow runs there.
-- Open a pull request into `student/answers`. The workflow runs on that pull request.
-- Start **Grade submissions** and select the fork or Git branch to grade.
-
-On a checkout of that same submission, run:
+On a checkout of that student's fork or Git branch, run:
 
 ```bash
 python scripts/run_practice_ci.py
 ```
 
+Clone the fork from the link the student submitted. Check out the Git branch that holds the work, then run the command above. The report is `reports/progress-report.md`.
+
+[Grade submissions](../.github/workflows/exercise-tests.yml) runs in the course repository in these cases:
+
+- A push to the `student/answers` Git branch.
+- A pull request into `student/answers`. A student can open that pull request from a fork.
+- **Grade submissions** is started by hand on a Git branch that already exists in the course repository. The branch picker lists branches in that repository. It does not list an external fork.
+
+To grade a fork from GitHub Actions, open the student's fork and start **Grade submissions** there, on a branch of that fork. The course repository cannot select that fork from its own branch list.
+
 The progress report lists each exercise. It keeps the exercise ids. Each exercise is UNRESOLVED, PASS, or FAIL. Open `reports/progress-report.md` locally, or the progress report artifact on the workflow run.
 
-The report shows the total, the passed exercises, the failed exercises, the unresolved exercises, and the completion percentage. Completion is PASS divided by the total.
+The report shows the total, the passed exercises, the failed exercises, and the unresolved exercises. Completion is PASS divided by the total when every exercise has a student status. An infrastructure error leaves the completion percentage out.
 
 Repository integrity checks the course files. It runs while starters are unfinished. The instructor grades the selected submission with Grade submissions.

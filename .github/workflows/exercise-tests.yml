@@ -6,7 +6,8 @@ name: Grade submissions
 #
 # The simplest submission path is the student/answers branch, or a pull
 # request into that branch. An instructor can also start this workflow
-# on a selected branch. GitHub Classroom is not required.
+# on a branch in this repository. workflow_dispatch cannot select an
+# external fork. GitHub Classroom is not required.
 
 on:
   push:

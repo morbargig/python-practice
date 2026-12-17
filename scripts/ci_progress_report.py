@@ -3,7 +3,7 @@
 
 Student statuses are UNRESOLVED, PASS, and FAIL.
 An infrastructure error is reported separately and is not a student status.
-Completion is PASS divided by the total number of exercises.
+Completion is PASS divided by the total when every exercise received a student status.
 """
 
 from __future__ import annotations
@@ -63,7 +63,10 @@ def summarize(records: list[dict]) -> dict:
         elif status == "UNRESOLVED":
             unresolved += 1
     total = len(records)
-    percent = round((passed / total) * 100, 2) if total else 0
+    if infrastructure:
+        percent = None
+    else:
+        percent = round((passed / total) * 100, 2) if total else 0
     return {
         "total": total,
         "passed": passed,
@@ -95,9 +98,17 @@ def render(records: list[dict], ranks: dict[str, int] | None = None) -> str:
         f"Passed exercises: {summary['passed']}",
         f"Failed exercises: {summary['failed']}",
         f"Unresolved exercises: {summary['unresolved']}",
-        f"Completion: {summary['percent']}%",
+        (
+            "Completion: unavailable"
+            if summary["percent"] is None
+            else f"Completion: {summary['percent']}%"
+        ),
         "",
-        "Completion is the number of PASS results divided by the total.",
+        (
+            "Completion is omitted because an infrastructure error left some exercises ungraded."
+            if summary["percent"] is None
+            else "Completion is the number of PASS results divided by the total."
+        ),
         "UNRESOLVED means no solution yet, or the starter is still incomplete.",
         "PASS means all required tests passed.",
         "FAIL means a submitted program fails one or more required tests.",

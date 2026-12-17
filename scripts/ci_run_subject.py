@@ -24,11 +24,10 @@ PASS = "PASS"
 FAIL = "FAIL"
 STUDENT_STATUSES = frozenset({UNRESOLVED, PASS, FAIL})
 
-# Typed outcomes from the public checks. Message text is the fallback when
-# the failure has no course exception name.
+# Typed outcomes from the public checks.
 _UNRESOLVED_TYPES = frozenset({"ExerciseNotFinished", "MissingExercise"})
-# ProgramError is not in this set. The starter raises NotImplementedError,
-# and that crash is reported as ProgramError with the unfinished message.
+# ProgramError is not in this set. expect_output reports NotImplementedError
+# as ProgramError with the unfinished sentence below.
 _INCORRECT_TYPES = frozenset(
     {
         "OutputMismatch",
@@ -40,13 +39,10 @@ _INCORRECT_TYPES = frozenset(
         "ProtectedTextMismatch",
     }
 )
-_UNRESOLVED_MARKERS = (
-    "not finished",
-    "not written yet",
-    "explanation is not written",
-    "exercise.py is missing",
-    "answer.md is missing",
-)
+# Exact course sentences. A different assertion that merely contains
+# "not finished" is not an unfinished starter.
+_UNFINISHED_SENTENCE = "The exercise is not finished. Write your program inside main()."
+_EXPLANATION_SENTENCE = "The explanation is not written yet."
 
 
 def heading(path: Path, fallback: str) -> str:
@@ -69,23 +65,29 @@ def _exception_name(message: str) -> str:
 
 
 def _unresolved_failure(case: dict) -> bool:
-    """True when this failed test shows an untouched or missing starter."""
+    """True when this failed test is an untouched or missing starter."""
     message = str(case.get("message") or "")
     name = _exception_name(message)
     if name in _INCORRECT_TYPES:
         return False
     if name in _UNRESOLVED_TYPES:
         return True
-    lowered = message.lower()
-    return any(marker in lowered for marker in _UNRESOLVED_MARKERS)
+    if name == "ProgramError" and _UNFINISHED_SENTENCE in message:
+        return True
+    if name == "AssertionError" and _EXPLANATION_SENTENCE in message:
+        return True
+    return False
 
 
 def classify(cases: list[dict] | None, returncode: int) -> str | None:
     """Return UNRESOLVED, PASS, or FAIL.
 
     Return None for an infrastructure error. None is not a student status.
+    A skipped required test is an infrastructure error.
     """
     if not cases or any(case.get("outcome") == "error" for case in cases):
+        return None
+    if any(case.get("outcome") == "skipped" for case in cases):
         return None
     failures = [case for case in cases if case.get("outcome") == "failed"]
     if not failures:
@@ -242,6 +244,8 @@ def infrastructure_detail(cases: list[dict] | None, returncode: int) -> str:
     """Explain an infrastructure error without assigning a student status."""
     if not cases:
         return "Test results could not be read."
+    if any(case.get("outcome") == "skipped" for case in cases):
+        return "A required test was skipped."
     if any(case.get("outcome") == "error" for case in cases):
         return detail_from_cases(cases) or "Pytest could not collect the tests."
     if returncode != 0:
