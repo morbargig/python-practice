@@ -84,7 +84,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
+python -m pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

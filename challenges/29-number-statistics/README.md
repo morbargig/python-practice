@@ -109,7 +109,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest challenges/29-number-statistics
+python -m pytest challenges/29-number-statistics
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

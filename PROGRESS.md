@@ -209,6 +209,6 @@ Checked while the Python Basics starters are unfinished:
 - Explanation files still contain the placeholder.
 - Structure, Markdown links, and Python syntax are checked by `python scripts/validate_repo.py`.
 - The working examples and the notebook demonstration cells are checked by the same workflow.
-- `pytest practices/01-python-basics challenges` fails until the programs and the explanations are written.
+- `python -m pytest practices/01-python-basics challenges` fails until the programs and the explanations are written.
 - Temporary reference programs are not stored in this repository.
 - No Python Basics task is an official exam.

@@ -104,7 +104,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest challenges/30-positive-and-negative-numbers
+python -m pytest challenges/30-positive-and-negative-numbers
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

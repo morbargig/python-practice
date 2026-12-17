@@ -101,7 +101,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/02-control-flow/04-while-loops/exercises/07-fix-an-infinite-loop
+python -m pytest practices/02-control-flow/04-while-loops/exercises/07-fix-an-infinite-loop
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

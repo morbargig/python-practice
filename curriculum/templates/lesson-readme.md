@@ -24,5 +24,5 @@ Finish the study guide. Then follow the study order on the practice page.
 ## Run
 
 ```bash
-pytest practices/MODULE/SUBJECT
+python -m pytest practices/MODULE/SUBJECT
 ```

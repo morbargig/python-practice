@@ -51,22 +51,24 @@ Windows commands, Git, and GitHub steps are in [Getting started](docs/getting-st
 
 ## Run the tests
 
+Run these commands from the repository root after you activate `.venv`. On Windows PowerShell and Command Prompt, use `python -m pytest`.
+
 One exercise:
 
 ```bash
-pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
+python -m pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
 ```
 
 All published Python Basics tests:
 
 ```bash
-pytest practices/01-python-basics challenges/27-combined-greeting-and-age challenges/28-combined-cost-and-change
+python -m pytest practices/01-python-basics challenges/27-combined-greeting-and-age challenges/28-combined-cost-and-change
 ```
 
 Control Flow, after Python Basics:
 
 ```bash
-pytest practices/02-control-flow
+python -m pytest practices/02-control-flow
 ```
 
 A failing test means that exercise is not finished, or the printed lines do not match. The message shows the input, the expected lines, and the printed lines. The unfinished starter fails until you write the program. A passing test checks those printed lines. It does not prove speed, and it does not prove that every restriction was followed.

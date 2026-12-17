@@ -176,13 +176,13 @@ Pytest does not grade these words. Your instructor does.
 All Python Basics tests:
 
 ```bash
-pytest practices/01-python-basics
+python -m pytest practices/01-python-basics
 ```
 
 One exercise:
 
 ```bash
-pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
+python -m pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
 ```
 
 Unfinished starters fail. That failure is expected until you write the program. How to read a failure is in the [getting started guide](../../docs/getting-started.md).

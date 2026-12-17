@@ -107,7 +107,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest challenges/28-combined-cost-and-change
+python -m pytest challenges/28-combined-cost-and-change
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

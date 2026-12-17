@@ -246,19 +246,19 @@ Exam readiness is separate. **Practice** means early work. **Lesson check** mean
 All Control Flow tests:
 
 ```bash
-pytest practices/02-control-flow
+python -m pytest practices/02-control-flow
 ```
 
 One exercise:
 
 ```bash
-pytest practices/02-control-flow/01-comparisons/exercises/02-check-zero
+python -m pytest practices/02-control-flow/01-comparisons/exercises/02-check-zero
 ```
 
 The combined challenges:
 
 ```bash
-pytest challenges/29-number-statistics challenges/30-positive-and-negative-numbers challenges/31-divisibility-statistics challenges/32-increasing-input challenges/33-number-pattern challenges/34-combined-loop-challenge
+python -m pytest challenges/29-number-statistics challenges/30-positive-and-negative-numbers challenges/31-divisibility-statistics challenges/32-increasing-input challenges/33-number-pattern challenges/34-combined-loop-challenge
 ```
 
 Unfinished starters fail. That failure is expected until you write the program. A loop that does not end fails after a short wait.

@@ -40,5 +40,5 @@ An old link to one exercise folder is not preserved as a folder. Use the new pat
 Run the published tests with:
 
 ```bash
-pytest practices/01-python-basics
+python -m pytest practices/01-python-basics
 ```

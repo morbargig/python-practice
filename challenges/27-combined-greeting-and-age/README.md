@@ -100,7 +100,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest challenges/27-combined-greeting-and-age
+python -m pytest challenges/27-combined-greeting-and-age
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

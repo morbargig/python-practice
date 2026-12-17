@@ -106,7 +106,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest challenges/31-divisibility-statistics
+python -m pytest challenges/31-divisibility-statistics
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

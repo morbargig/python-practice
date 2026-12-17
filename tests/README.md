@@ -5,8 +5,8 @@ Exercise tests live next to each starter, in `test_exercise.py`. The shared help
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/05-arithmetic/exercises/01-add-two-numbers
-pytest practices/01-python-basics
+python -m pytest practices/01-python-basics/05-arithmetic/exercises/01-add-two-numbers
+python -m pytest practices/01-python-basics
 ```
 
 Install pytest from [requirements.txt](../requirements.txt) first. Steps are in [the getting started guide](../docs/getting-started.md).

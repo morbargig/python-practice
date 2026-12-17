@@ -105,7 +105,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest challenges/32-increasing-input
+python -m pytest challenges/32-increasing-input
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

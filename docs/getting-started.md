@@ -144,16 +144,28 @@ You should see `NotImplementedError`. That means the starter is still empty. Wri
 
 ## 10. Run one test
 
+Run these commands from the repository root after you activate `.venv`.
+
+Windows PowerShell and Command Prompt:
+
+```powershell
+python -m pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
+```
+
+If your terminal uses `python3`:
+
 ```bash
-pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
+python3 -m pytest practices/01-python-basics/03-input-and-output/exercises/01-print-a-message
 ```
 
 The pytest guide is [How to invoke pytest](https://docs.pytest.org/en/stable/how-to/usage.html).
 
 ## 11. Run all Python Basics tests
 
-```bash
-pytest practices/01-python-basics challenges
+Windows PowerShell and Command Prompt use the same `python -m pytest` command:
+
+```powershell
+python -m pytest practices/01-python-basics challenges
 ```
 
 Run this when you want to see every published exercise. One exercise folder is enough while you are still working on that exercise.
@@ -214,7 +226,7 @@ The GitHub guide is [Syncing a fork](https://docs.github.com/en/pull-requests/co
 ## 15. Submit an assignment
 
 1. Finish the exercises named in the Classroom post.
-2. Run pytest for those exercises.
+2. Run `python -m pytest` for those exercises.
 3. Commit and push to your fork.
 4. Paste the link to your fork in Google Classroom.
 

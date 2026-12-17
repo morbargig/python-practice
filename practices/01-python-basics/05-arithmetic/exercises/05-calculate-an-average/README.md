@@ -106,7 +106,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/05-arithmetic/exercises/05-calculate-an-average
+python -m pytest practices/01-python-basics/05-arithmetic/exercises/05-calculate-an-average
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

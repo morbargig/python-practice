@@ -80,7 +80,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/03-input-and-output/exercises/06-read-two-lines
+python -m pytest practices/01-python-basics/03-input-and-output/exercises/06-read-two-lines
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

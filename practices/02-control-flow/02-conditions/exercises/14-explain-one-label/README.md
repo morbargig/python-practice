@@ -89,7 +89,7 @@ Output:
 From the repository root:
 
 ```bash
-pytest practices/02-control-flow/02-conditions/exercises/14-explain-one-label
+python -m pytest practices/02-control-flow/02-conditions/exercises/14-explain-one-label
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

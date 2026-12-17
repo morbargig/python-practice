@@ -80,7 +80,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/03-input-and-output/exercises/07-fix-an-input-prompt
+python -m pytest practices/01-python-basics/03-input-and-output/exercises/07-fix-an-input-prompt
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

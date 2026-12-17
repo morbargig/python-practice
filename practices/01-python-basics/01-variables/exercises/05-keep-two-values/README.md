@@ -81,7 +81,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/01-variables/exercises/05-keep-two-values
+python -m pytest practices/01-python-basics/01-variables/exercises/05-keep-two-values
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

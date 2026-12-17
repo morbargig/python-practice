@@ -112,7 +112,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/02-control-flow/06-basic-counters/exercises/03-trace-a-sum
+python -m pytest practices/02-control-flow/06-basic-counters/exercises/03-trace-a-sum
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

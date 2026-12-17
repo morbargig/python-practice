@@ -102,7 +102,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/02-control-flow/04-while-loops/exercises/03-countdown
+python -m pytest practices/02-control-flow/04-while-loops/exercises/03-countdown
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

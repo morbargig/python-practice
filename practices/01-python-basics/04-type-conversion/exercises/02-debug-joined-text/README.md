@@ -104,7 +104,7 @@ Write the fixed program in `exercise.py`. The unfinished `main` raises `NotImple
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/04-type-conversion/exercises/02-debug-joined-text
+python -m pytest practices/01-python-basics/04-type-conversion/exercises/02-debug-joined-text
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

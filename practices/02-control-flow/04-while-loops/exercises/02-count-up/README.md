@@ -101,7 +101,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/02-control-flow/04-while-loops/exercises/02-count-up
+python -m pytest practices/02-control-flow/04-while-loops/exercises/02-count-up
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

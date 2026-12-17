@@ -100,7 +100,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/01-python-basics/05-arithmetic/exercises/01-add-two-numbers
+python -m pytest practices/01-python-basics/05-arithmetic/exercises/01-add-two-numbers
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

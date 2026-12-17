@@ -108,7 +108,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/02-control-flow/02-conditions/exercises/16-shopping-discount
+python -m pytest practices/02-control-flow/02-conditions/exercises/16-shopping-discount
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.

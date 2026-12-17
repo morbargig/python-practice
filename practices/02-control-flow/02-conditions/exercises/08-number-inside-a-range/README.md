@@ -103,7 +103,7 @@ python exercise.py
 From the repository root:
 
 ```bash
-pytest practices/02-control-flow/02-conditions/exercises/08-number-inside-a-range
+python -m pytest practices/02-control-flow/02-conditions/exercises/08-number-inside-a-range
 ```
 
 A test failure shows the input, the expected output, and the output your program printed.
