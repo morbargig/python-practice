@@ -2,6 +2,8 @@
 
 Mark a box when the test for that exercise passes on your computer. Follow the study order on the [Python Basics page](practices/01-python-basics/README.md).
 
+A checked box means that test passed. Mastery also includes explaining the steps to your instructor.
+
 ## Python Basics
 
 The subject pages explain the ideas. The original 28 activities are still here. The new ids fill gaps in those subjects.

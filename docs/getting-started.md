@@ -2,6 +2,8 @@
 
 You need Python 3.11 or newer, Git, and a GitHub account.
 
+You can skip the Python install on your computer. Open the [dev container](../.devcontainer/README.md). It provides Python 3.12 and pytest inside Visual Studio Code or GitHub Codespaces. If you use it, skip sections 1, 7, and 8 below.
+
 Use the official guides linked below. The commands are the short form for this course.
 
 ## 1. Install Python

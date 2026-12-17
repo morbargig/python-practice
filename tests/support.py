@@ -2,6 +2,7 @@
 
 After the data-types lesson, a check can also read the names in main.
 That list is what locals() returns. Students still print the result.
+Optional study notes can name the check, a hint, and a page to review.
 """
 
 import json
@@ -13,6 +14,30 @@ from pathlib import Path
 INSPECTOR = Path(__file__).resolve().parent / "inspect_main.py"
 
 EXPLANATION_PLACEHOLDER = "Write your explanation here."
+STUDENT_START = "# STUDENT CODE — START"
+STUDENT_END = "# STUDENT CODE — END"
+
+
+def _with_feedback(message, checked, hint, review):
+    """Attach study notes to a failure. Do not guess the cause."""
+    if checked is None and hint is None and review is None:
+        return message
+    parts = []
+    if checked:
+        parts.append(f"Checked: {checked}")
+        parts.append("Result: failed.")
+        parts.append("")
+    parts.append(message.rstrip("\n"))
+    if hint:
+        parts.append("")
+        parts.append(f"Hint: {hint}")
+    if review:
+        parts.append(f"Review: {review}")
+    return "\n".join(parts) + "\n"
+
+
+def _fail(message, checked=None, hint=None, review=None):
+    raise AssertionError(_with_feedback(message, checked, hint, review)) from None
 
 
 def run_program(exercise_dir, stdin_text, timeout=2):
@@ -45,7 +70,7 @@ def run_program(exercise_dir, stdin_text, timeout=2):
     return result.stdout
 
 
-def expect_output(exercise_dir, stdin_text, expected):
+def _expect_output(exercise_dir, stdin_text, expected):
     """Fail with the input, the expected text, and the printed text."""
     actual = run_program(exercise_dir, stdin_text)
     if actual != expected:
@@ -59,6 +84,14 @@ def expect_output(exercise_dir, stdin_text, expected):
             "--- Got ---\n"
             f"{actual}"
         )
+
+
+def expect_output(exercise_dir, stdin_text, expected, *, checked=None, hint=None, review=None):
+    """Check printed text. Optional notes name the check, a hint, and a review."""
+    try:
+        _expect_output(exercise_dir, stdin_text, expected)
+    except AssertionError as error:
+        _fail(str(error), checked, hint, review)
 
 
 def inspect_program(exercise_dir, stdin_text, timeout=2):
@@ -124,7 +157,7 @@ def _pack_expected(value):
     raise AssertionError(f"The check cannot store {type(value).__name__}.")
 
 
-def expect_program(exercise_dir, stdin_text, printed, steps=None, names=None):
+def _expect_program(exercise_dir, stdin_text, printed, steps=None, names=None):
     """Check the printed result and, when asked, the names stored in main.
 
     steps is the order of changes for the names in that list. Other names
@@ -172,6 +205,80 @@ def expect_program(exercise_dir, stdin_text, printed, steps=None, names=None):
                 raise AssertionError(
                     f"{name} should be {packed!r} ({type_name}), got {shown}."
                 )
+
+
+def expect_program(
+    exercise_dir,
+    stdin_text,
+    printed,
+    steps=None,
+    names=None,
+    *,
+    checked=None,
+    hint=None,
+    review=None,
+):
+    """Check printed text and stored names. Optional notes explain a failure.
+
+    checked, hint, and review are study notes. They are omitted for the
+    exercises that still use the shorter message. The notes do not guess
+    why the program failed.
+    """
+    try:
+        _expect_program(exercise_dir, stdin_text, printed, steps, names)
+    except AssertionError as error:
+        _fail(str(error), checked, hint, review)
+
+
+def _entry_point_at(source):
+    """Return the index of a main() call under if __name__, or -1."""
+    for quote in ('"', "'"):
+        marker = f"if __name__ == {quote}__main__{quote}:"
+        index = source.find(marker)
+        if index < 0:
+            continue
+        after = source[index + len(marker):].lstrip(" \t\r\n")
+        if after.startswith("main()"):
+            return index
+    return -1
+
+
+def expect_student_region(exercise_dir):
+    """Check the edit markers in exercise.py.
+
+    This is a study aid. It is not a security boundary. A student can
+    remove the comments. The check then asks for the comments back.
+    """
+    source = (Path(exercise_dir) / "exercise.py").read_text(encoding="utf-8")
+    start_at = source.find(STUDENT_START)
+    end_at = source.find(STUDENT_END)
+    main_at = source.find("def main():")
+    if main_at < 0 or start_at < 0 or end_at < 0 or not (main_at < start_at < end_at):
+        raise AssertionError(
+            "Checked: the student edit region in exercise.py\n"
+            "Result: failed.\n"
+            "\n"
+            "Keep these two comment lines inside main(), in this order:\n"
+            f"{STUDENT_START}\n"
+            f"{STUDENT_END}\n"
+            "\n"
+            "Write your program between the two comments.\n"
+            "This check is a study aid. It is not a security boundary.\n"
+            "\n"
+            "Hint: Put the two comment lines back inside main().\n"
+            "Review: The exercise page names the lines you may edit.\n"
+        )
+    if _entry_point_at(source) < end_at:
+        raise AssertionError(
+            "Checked: the entry point at the bottom of exercise.py\n"
+            "Result: failed.\n"
+            "\n"
+            "Keep the last lines that call main() when you run the file.\n"
+            "This check is a study aid. It is not a security boundary.\n"
+            "\n"
+            "Hint: Restore the if __name__ block under the student region.\n"
+            "Review: Running python exercise.py calls main().\n"
+        )
 
 
 def expect_explanation_started(answer_path):

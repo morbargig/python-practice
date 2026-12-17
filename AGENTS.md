@@ -15,8 +15,11 @@ The root [README.md](README.md) is the map. Keep detail in the README next to th
 | Combined challenge | `challenges/` |
 | Study materials | the subject folder, plus shared files on a published module |
 | Templates | [curriculum/templates/README.md](curriculum/templates/README.md) |
+| Feedback prototype | [curriculum/feedback-prototype.md](curriculum/feedback-prototype.md) |
 
 Do not implement the next subject batch until the instructor approves the current one. Do not put solutions or an assessment answer key in this repository. Python Basics programs print. They do not return a result.
+
+Trace Age Next Year is the feedback prototype. Do not copy that pattern into another exercise until the instructor approves it.
 
 Subject ids and exercise ids stay stable when the teaching order changes. Follow prerequisites in the metadata. Do not treat a module number as the order.
 
