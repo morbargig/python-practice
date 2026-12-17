@@ -16,7 +16,7 @@ Required subjects, in prerequisite order:
 10. [While Loops](../../practices/02-control-flow/04-while-loops/README.md)
 11. [Nested Loops](../../practices/02-control-flow/05-nested-loops/README.md)
 12. [Basic Counters and Accumulators](../../practices/02-control-flow/06-basic-counters/README.md)
-13. [Defining Functions](../../practices/03-functions/README.md)
+13. [Defining Functions](../../practices/03-functions/defining-functions/README.md)
 14. [Parameters and Return](../../practices/03-functions/README.md)
 15. [Counting Algorithms](../../practices/05-algorithmic-thinking/README.md)
 16. [Number and Digit Algorithms](../../practices/05-algorithmic-thinking/README.md)

@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 NOTEBOOKS = (
     ROOT / "practices/01-python-basics/notebook.ipynb",
     ROOT / "practices/02-control-flow/notebook.ipynb",
+    ROOT / "practices/03-functions/notebook.ipynb",
 )
 
 

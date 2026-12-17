@@ -68,3 +68,6 @@ Use these words in every subject. A new term is added here before a subject uses
 | infinite loop | לולאה אינסופית | A loop whose condition never becomes False. |
 | break | יציאה מהלולאה | Leave the loop now. |
 | continue | המשך לסיבוב הבא | Skip the rest of this pass. |
+| function | פונקציה | A named block of steps. |
+| define | הגדרה | Write a function with `def`. Defining it does not run the steps. |
+| call | קריאה | Run a function. Write its name and parentheses. |

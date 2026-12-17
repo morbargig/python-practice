@@ -21,3 +21,9 @@ Topics: variables, integers, floats, strings, bools, `print`, `input`, `int()`, 
 Local notebook: [notebook.ipynb](../practices/02-control-flow/notebook.ipynb)
 
 Topics: comparisons, conditions, `for`, `while`, nested loops, counters, and accumulators.
+
+## Functions
+
+Local notebook: [notebook.ipynb](../practices/03-functions/notebook.ipynb)
+
+Topics: defining a function and calling it. The function prints. It does not return a value.

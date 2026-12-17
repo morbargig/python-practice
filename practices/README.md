@@ -1,6 +1,6 @@
 # Practices
 
-Each folder is one module. Python Basics and Control Flow contain their subjects and exercises. A planned module is one page. Its subjects are listed on that page and in the curriculum metadata.
+Each folder is one module. Python Basics and Control Flow are complete. Functions has Defining Functions. A planned subject is listed on its module page and in the curriculum metadata.
 
 The recommended order follows prerequisites. It does not follow the module number alone. Lists are in module 04 and depend on basic counters in module 02, not on the counting algorithms in module 05.
 
@@ -8,7 +8,7 @@ The recommended order follows prerequisites. It does not follow the module numbe
 | --- | --- |
 | [Python Basics](01-python-basics/README.md) | implemented |
 | [Control Flow](02-control-flow/README.md) | implemented |
-| [Functions](03-functions/README.md) | planned |
+| [Functions](03-functions/README.md) | partial |
 | [Data Structures](04-data-structures/README.md) | planned |
 | [Algorithmic Thinking](05-algorithmic-thinking/README.md) | planned |
 | [List Algorithms](06-list-algorithms/README.md) | planned |

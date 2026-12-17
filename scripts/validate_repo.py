@@ -56,6 +56,9 @@ CONTROL_FLOW_EXAMPLE_OUTPUT = {
     "05-nested-loops/examples.py": "***\n***\n",
     "06-basic-counters/examples.py": "6\n-1\n",
 }
+FUNCTIONS_EXAMPLE_OUTPUT = {
+    "defining-functions/examples.py": "Tea\nCup\nTea\nCup\n",
+}
 ORIGINAL_STUDY_ORDER = [
     "py.l01.e01", "py.l01.p01", "py.l01.e02", "py.l01.e03", "py.l01.p02", "py.l01.w01",
     "py.l01.d01", "py.l01.e04", "py.l01.t01", "py.l01.m01", "py.l01.c01", "py.l01.e05",
@@ -419,6 +422,16 @@ def check_examples():
         )
         if result.returncode != 0 or result.stdout != expected:
             errors += fail(f"control flow {relative} output changed")
+    functions = ROOT / "practices/03-functions"
+    for relative, expected in FUNCTIONS_EXAMPLE_OUTPUT.items():
+        result = subprocess.run(
+            [sys.executable, str(functions / relative)],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0 or result.stdout != expected:
+            errors += fail(f"functions {relative} output changed")
     return errors
 
 

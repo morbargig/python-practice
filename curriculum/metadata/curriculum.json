@@ -43,7 +43,7 @@
       "id": "py.m03",
       "slug": "03-functions",
       "title": "Functions",
-      "status": "planned",
+      "status": "partial",
       "path": "practices/03-functions"
     },
     {
@@ -1980,7 +1980,7 @@
       "moduleId": "py.m03",
       "slug": "defining-functions",
       "title": "Defining Functions",
-      "status": "planned",
+      "status": "implemented",
       "prerequisites": [
         "py.m02.conditions",
         "py.m02.for-loops",
@@ -2000,7 +2000,140 @@
         "expert-algorithms": "required"
       },
       "path": "practices/03-functions/defining-functions",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "py.m03.def.p01",
+          "title": "Predict Two Calls",
+          "activityType": "predict-output",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/01-predict-two-calls",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.e01",
+          "title": "Print a Welcome",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/02-print-a-welcome",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.e02",
+          "title": "Call a Function Twice",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/03-call-a-function-twice",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.e03",
+          "title": "Two Functions in Order",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/04-two-functions-in-order",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.t01",
+          "title": "Trace the Calls",
+          "activityType": "trace-table",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/05-trace-the-calls",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.c01",
+          "title": "Add the Call",
+          "activityType": "complete-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/06-add-the-call",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.d01",
+          "title": "Fix the Indented Line",
+          "activityType": "debug",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/07-fix-the-indented-line",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.e04",
+          "title": "Read Inside the Function",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/08-read-inside-the-function",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.e05",
+          "title": "One Function Calls Another",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/09-one-function-calls-another",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.e06",
+          "title": "Repeat a Block",
+          "activityType": "write-code",
+          "difficulty": "Advanced",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/defining-functions/exercises/10-repeat-a-block",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        },
+        {
+          "id": "py.m03.def.w01",
+          "title": "Explain Define and Call",
+          "activityType": "explain",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "practices/03-functions/defining-functions/exercises/11-explain-define-and-call",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.defining"
+        }
+      ]
     },
     {
       "id": "py.m03.parameters",
@@ -3479,6 +3612,28 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       }
+    },
+    {
+      "id": "py.m03.def.m01",
+      "title": "Call the Right Message",
+      "activityType": "combined",
+      "difficulty": "Challenge",
+      "examReadiness": "lesson-check",
+      "path": "challenges/35-call-the-right-message",
+      "sourceId": null,
+      "legacyLessonId": null,
+      "resultStyle": "print",
+      "moduleId": "py.m03",
+      "prerequisiteSubjectIds": [
+        "py.m03.defining",
+        "py.m02.conditions",
+        "py.m02.for-loops"
+      ],
+      "paths": {
+        "algorithmic-exam": "required",
+        "professional-python": "required",
+        "expert-algorithms": "required"
+      }
     }
   ],
   "paths": {
@@ -3772,6 +3927,20 @@
       "py.m02.m04",
       "py.m02.m05",
       "py.m02.m06"
+    ],
+    "py.m03": [
+      "py.m03.def.p01",
+      "py.m03.def.e01",
+      "py.m03.def.e02",
+      "py.m03.def.e03",
+      "py.m03.def.t01",
+      "py.m03.def.c01",
+      "py.m03.def.d01",
+      "py.m03.def.e04",
+      "py.m03.def.e05",
+      "py.m03.def.e06",
+      "py.m03.def.w01",
+      "py.m03.def.m01"
     ]
   },
   "legacyLessons": [

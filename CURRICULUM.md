@@ -58,11 +58,16 @@ Exam readiness on a published task is Practice or Lesson check. Neither label is
 
 The original PDF tasks for this module stay planned. Their original problem text is not stored in this repository.
 
+## Functions — Defining Functions published
+
+[Functions](practices/03-functions/README.md) starts with Defining Functions. A function is a named block of steps. You define it, then you call it. The programs print. They do not return a value. They do not pass a value into a function.
+
+Parameters and Return, default arguments, keyword arguments, variable-length arguments, and variable scope stay planned.
+
 ## Modules still planned
 
 | ID | Module |
 | --- | --- |
-| py.m03 | [Functions](practices/03-functions/README.md) |
 | py.m04 | [Data Structures](practices/04-data-structures/README.md) |
 | py.m05 | [Algorithmic Thinking](practices/05-algorithmic-thinking/README.md) |
 | py.m06 | [List Algorithms](practices/06-list-algorithms/README.md) |
@@ -75,6 +80,6 @@ The original PDF tasks for this module stay planned. Their original problem text
 | py.m13 | [Professional Python](practices/13-professional-python/README.md) |
 | py.m14 | [Expert Algorithms](practices/14-expert-algorithms/README.md) |
 
-Each planned subject has a page with objectives and prerequisites. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned.
+Defining Functions is published. Each remaining planned subject has a page with objectives and prerequisites. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned. No PDF row maps to Defining Functions.
 
 Do not treat this course as the official exam until the instructor provides that syllabus.
