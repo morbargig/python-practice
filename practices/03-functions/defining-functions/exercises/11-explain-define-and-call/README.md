@@ -23,6 +23,10 @@ def print_note():
 def main():
     print("Start")
     print_note()
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 The program prints `Start`, then `Note`. If `main` never calls `print_note`, the program prints `Start` only.
