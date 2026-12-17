@@ -178,10 +178,7 @@ def test_only_incorrect_code_failures(tmp_path):
         [
             {
                 "outcome": "failed",
-                "message": (
-                    "tests.support.ProgramError: The program stopped with an error. "
-                    "NameError: name 'age' is not defined"
-                ),
+                "message": "tests.support.ProgramError: The program stopped with an error.",
             }
         ],
         1,
