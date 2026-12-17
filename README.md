@@ -21,6 +21,7 @@ Python Basics, Control Flow, and Defining Functions are published. Python Basics
 | [Challenges](challenges/README.md) | Combined tasks |
 | [Templates](curriculum/templates/README.md) | The pattern for a later subject |
 | [Notebook](labs/README.md) | Google Colab |
+| [Dev container](.devcontainer/README.md) | Python 3.12 inside VS Code or Codespaces |
 
 ## Who it is for
 
@@ -49,6 +50,8 @@ python -m pip install -r requirements.txt
 ```
 
 Windows commands, Git, and GitHub steps are in [Getting started](docs/getting-started.md).
+
+Visual Studio Code and GitHub Codespaces can open the [dev container](.devcontainer/README.md). It provides Python 3.12 and pytest. You do not install Python on your computer.
 
 ## Run the tests
 
@@ -111,6 +114,7 @@ practices/      Subjects and their exercises
 paths/          Exam, professional, and expert order
 curriculum/     Metadata, glossary, templates
 docs/           Getting started
+.devcontainer/  Python environment for VS Code and Codespaces
 challenges/     Combined tasks
 exams/          Mock exams, not written yet
 labs/           Old Colab entry
