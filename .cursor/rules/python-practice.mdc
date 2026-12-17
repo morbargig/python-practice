@@ -50,6 +50,8 @@ Subject ids and exercise ids stay stable when the teaching order changes.
 ## Tests and CI
 
 - Public tests check printed output. After data types, a test may also check the names and values stored in `main`. Students do not call `locals()` as the answer.
+- Trace Age Next Year is the only exercise that adds a hint, a review line, and an edit-region check. Leave the other exercises on the current messages until the instructor approves the next one.
+- The edit-region check is a study aid. It is not a security boundary.
 - `python scripts/validate_repo.py` must pass while starters are unfinished.
 - GitHub validation does not grade student answers.
 - Students run `pytest` on one exercise folder, on `practices/01-python-basics`, or on `challenges`.

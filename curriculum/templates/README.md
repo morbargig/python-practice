@@ -38,6 +38,9 @@ Every subject uses these steps:
 | [presentation-outline.md](presentation-outline.md) | Gamma slides |
 | [notebooklm-source.md](notebooklm-source.md) | Spoken source |
 | [matrix-diagram.md](matrix-diagram.md) | Text diagram for a later matrix lesson |
+| [new-python-feature.md](new-python-feature.md) | A Python tool the student has not used yet |
+
+The feedback prototype is [feedback-prototype.md](../feedback-prototype.md). It applies to Trace Age Next Year only.
 
 ## Difficulty and exam readiness
 

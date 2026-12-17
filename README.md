@@ -80,6 +80,8 @@ python -m pytest practices/03-functions challenges/35-call-the-right-message
 
 A failing test means that exercise is not finished, or the printed lines do not match. The message shows the input, the expected lines, and the printed lines. The unfinished starter fails until you write the program. A passing test checks those printed lines. It does not prove speed, and it does not prove that every restriction was followed.
 
+[Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) also names the check, shows a short hint, and names what to review. The other exercises keep the shorter message.
+
 ## GitHub Actions
 
 `.github/workflows/exercise-tests.yml` grades the practices. It runs when a practice, a challenge, a test, or the workflow changes. Each subject is one check. Inside that check, every exercise folder is tested.

@@ -9,6 +9,12 @@
 | Learning objective | Write each name and each value for a one-step calculation. |
 | Prerequisites | py.l01.e04 |
 
+## What you are learning
+
+A variable is a name that keeps a value. This exercise asks you to trace one calculation. You store a value, store a new value that uses it, and print the new value.
+
+You write the program. The test checks the printed line and the stored names. Your instructor can still ask you to explain the trace.
+
 ## Task
 
 Trace this algorithm by hand for age 17.
@@ -68,15 +74,30 @@ No sample output is given for this task. Compute the output by hand. The task sh
 
 - Write one line each time a variable gets a value.
 
+## Where you write
+
+Open `exercise.py` in this folder. You may edit only the lines inside `main()`, between these two comments:
+
+```text
+# STUDENT CODE — START
+# STUDENT CODE — END
+```
+
+Leave the other lines as they are. The comments show the edit region. They are a study aid. They are not a security boundary.
+
+Remove `raise NotImplementedError` and write your lines in its place.
+
 ## Starter
 
-Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
+The unfinished function raises `NotImplementedError`.
 
 Run the program from this folder:
 
 ```bash
 python exercise.py
 ```
+
+On Windows, macOS, and Linux, use the Python you installed for this course. In Google Colab, paste the file into a notebook cell and call `main()`. Edit the same region.
 
 ## Test
 
@@ -86,6 +107,37 @@ From the repository root:
 python -m pytest practices/01-python-basics/01-variables/exercises/02-trace-next-year
 ```
 
-A test failure shows the input, the expected output, and the output your program printed.
+The public test checks the printed line, then the names `age` and `next_age` in that order.
 
-The study guide is [study-guide.md](../../README.md).
+A second test checks that the two comment lines and the call to `main()` are still in the file. That test is a study aid. It is not a security boundary.
+
+While the starter is unfinished, the failure looks like this:
+
+```text
+Checked: the printed line, then the names age and next_age in order
+Result: failed.
+
+The exercise is not finished. Write your program inside main().
+
+Hint: Use the names age and next_age. Print only next_age.
+Review: A variable is a name that keeps a value. Read the Variables page, then trace age and next_age by hand.
+```
+
+After you write the program, a wrong result shows an Expected block and a Got block. Compare those two blocks. The hint does not tell you the cause.
+
+A passing test checks this trace. It does not grade the reflection below. It does not prove that every restriction was followed.
+
+## Common mistakes
+
+- `raise NotImplementedError` is still inside `main()`.
+- The printed line shows the first stored value.
+- A name in the program is not a name in the task.
+
+## Reflection
+
+Pytest does not read these answers. Write them for your instructor.
+
+1. What value is stored in `age` before `next_age` is stored?
+2. Why is the printed number different from the first stored value?
+
+Read [Variables](../../README.md) before you try again. The module study guide is [study-guide.md](../../../study-guide.md).
