@@ -38,6 +38,8 @@ The same commands work on Windows, macOS, and Linux. On some computers the comma
 
 A passing test does not set concept understood.
 
+The progress report uses the same Not started and Practice complete labels. It uses Needs another try when a public test fails for another reason. An exercise that mixes an unfinished starter with incorrect code is Needs another try.
+
 ## What a failure can say
 
 - The printed output does not match.
@@ -82,3 +84,35 @@ python -m pytest tests -q
 ```
 
 A green helper check means the course tools work. It does not grade your exercises.
+
+## Your own fork or Git branch
+
+Each student works in a separate copy.
+
+A fork is your own copy on GitHub. Follow [Getting started](getting-started.md) to create the fork and clone it. Write the exercises in that copy. Push them to your fork. Paste the fork link where the instructor collects work.
+
+A Git branch is a separate line of commits. Use your own Git branch when you work in a shared repository. Your commits stay on that Git branch. Push that Git branch. Leave `main` unchanged.
+
+Another student's fork or Git branch stays independent from yours.
+
+## Grade a selected submission
+
+The instructor grades one selected submission. Pick the fork or the Git branch that holds that student's work.
+
+[Grade submissions](../.github/workflows/exercise-tests.yml) can grade that submission in three ways:
+
+- Push to the `student/answers` Git branch. The workflow runs there.
+- Open a pull request into `student/answers`. The workflow runs on that pull request.
+- Start **Grade submissions** and select the fork or Git branch to grade.
+
+On a checkout of that same submission, run:
+
+```bash
+python scripts/run_practice_ci.py
+```
+
+The progress report lists each exercise. It keeps the exercise ids, the status, and the passed and failed counts. Open `reports/progress-report.md` locally, or the progress report artifact on the workflow run.
+
+Not started means the failing tests are still the unfinished starter. Needs another try means a public test failed for another reason. An exercise with both an unfinished starter and incorrect code is Needs another try. Practice complete means the public tests passed.
+
+Repository integrity checks the course files. It runs while starters are unfinished. It does not grade the selected submission. Concept understood stays a separate step with the instructor.

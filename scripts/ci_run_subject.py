@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Run one subject's exercise tests and write one NDJSON row per exercise."""
+"""Run one subject's exercise tests and write one NDJSON row per exercise.
+
+Each exercise is graded from its pytest JUnit report. The progress report
+keeps the same row fields and exercise ids.
+"""
 
 from __future__ import annotations
 
@@ -8,7 +12,20 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+# A failure is "not started" only when that test's own message says the
+# starter is still incomplete. One such phrase does not describe the exercise.
+_UNFINISHED_MARKERS = (
+    "not finished",
+    "not written yet",
+    "explanation is not written",
+)
 
 
 def heading(path: Path, fallback: str) -> str:
@@ -25,36 +42,118 @@ def humanize(slug: str) -> str:
     return name[:1].upper() + name[1:] if name else slug
 
 
-def classify(output: str, returncode: int) -> str:
-    """Map one pytest run to a student status. Do not call a pass mastery."""
-    if returncode == 0:
-        return "pass"
-    lowered = output.lower()
-    if (
-        "not finished" in lowered
-        or "not written yet" in lowered
-        or "explanation is not written" in lowered
-    ):
+def _unfinished_message(message: str) -> bool:
+    lowered = message.lower()
+    return any(marker in lowered for marker in _UNFINISHED_MARKERS)
+
+
+def classify(cases: list[dict] | None, returncode: int) -> str:
+    """Map one pytest report to a student status. A pass is not mastery.
+
+    Not started means every failed test is still the unfinished starter.
+    A mixed exercise, a collection error, or a missing report is fail.
+    """
+    if cases is None:
+        return "fail"
+    if any(case.get("outcome") == "error" for case in cases):
+        return "fail"
+    failures = [case for case in cases if case.get("outcome") == "failed"]
+    if not failures:
+        return "pass" if returncode == 0 else "fail"
+    if all(_unfinished_message(str(case.get("message") or "")) for case in failures):
         return "not_started"
     return "fail"
 
 
-def count_tests(output: str) -> tuple[int, int]:
-    summary = ""
-    for line in output.splitlines():
-        if re.search(r"\b(?:passed|failed|error)", line) and " in " in line:
-            summary = line.strip()
-    passed = failed = 0
-    passed_match = re.search(r"(\d+) passed", summary)
-    failed_match = re.search(r"(\d+) failed", summary)
-    error_match = re.search(r"(\d+) error", summary)
-    if passed_match:
-        passed = int(passed_match.group(1))
-    if failed_match:
-        failed = int(failed_match.group(1))
-    if error_match:
-        failed += int(error_match.group(1))
+def count_results(cases: list[dict] | None) -> tuple[int, int]:
+    """Return passed and failed counts from structured results.
+
+    Collection errors count as failed. A missing report counts as neither.
+    """
+    if not cases:
+        return 0, 0
+    passed = sum(case.get("outcome") == "passed" for case in cases)
+    failed = sum(case.get("outcome") in {"failed", "error"} for case in cases)
     return passed, failed
+
+
+def parse_junit(path: Path) -> list[dict] | None:
+    """Read pytest's JUnit report. Return None when it is missing or malformed."""
+    if not path.is_file() or path.stat().st_size == 0:
+        return None
+    try:
+        root = ET.parse(path).getroot()
+    except ET.ParseError:
+        return None
+    if root.tag not in {"testsuites", "testsuite"}:
+        return None
+    cases = [_case_result(case) for case in root.iter("testcase")]
+    if cases:
+        return cases
+    for suite in root.iter("testsuite"):
+        try:
+            problems = int(suite.attrib.get("errors") or 0) + int(suite.attrib.get("failures") or 0)
+        except ValueError:
+            return None
+        if problems:
+            return [{"outcome": "error", "message": "Test results could not be read.", "name": ""}]
+    return cases
+
+
+def _node_message(node: ET.Element) -> str:
+    """Use the structured message. Collection errors keep the last pytest line."""
+    message = (node.attrib.get("message") or "").strip()
+    if message and message != "collection failure":
+        return message
+    extra = ""
+    for line in reversed((node.text or "").splitlines()):
+        stripped = line.strip()
+        if stripped.startswith("E "):
+            extra = stripped[2:].strip()
+            break
+    if message and extra:
+        return f"{message}: {extra}"
+    return message or extra
+
+
+def _case_result(case: ET.Element) -> dict:
+    errors = list(case.findall("error"))
+    failures = list(case.findall("failure"))
+    if errors:
+        outcome = "error"
+        nodes = errors
+    elif failures:
+        outcome = "failed"
+        nodes = failures
+    elif case.find("skipped") is not None:
+        outcome = "skipped"
+        nodes = []
+    else:
+        outcome = "passed"
+        nodes = []
+    messages = [_node_message(node) for node in nodes]
+    messages = [message for message in messages if message]
+    return {
+        "outcome": outcome,
+        "message": "\n".join(messages),
+        "name": case.attrib.get("name", ""),
+    }
+
+
+def detail_from_cases(cases: list[dict]) -> str:
+    """Build the progress-report note from each failed test's own message."""
+    parts = []
+    seen = set()
+    for case in cases:
+        if case.get("outcome") not in {"failed", "error"}:
+            continue
+        message = _strip_exception_prefix(str(case.get("message") or ""))
+        message = re.sub(r"\s+", " ", message).strip()
+        if not message or message in seen:
+            continue
+        seen.add(message)
+        parts.append(message)
+    return " ".join(parts)[:400]
 
 
 def _strip_exception_prefix(text: str) -> str:
@@ -85,6 +184,47 @@ def short_detail(output: str) -> str:
     return text[:400]
 
 
+def collect_results(target: Path, cwd: Path | None = None) -> tuple[list[dict] | None, int, str]:
+    """Run pytest and return structured cases, the exit code, and the terminal text."""
+    with tempfile.TemporaryDirectory() as tmp:
+        report = Path(tmp) / "results.xml"
+        result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "pytest",
+                str(target),
+                "-q",
+                "--tb=line",
+                f"--junitxml={report}",
+            ],
+            cwd=cwd or ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        captured = result.stdout + result.stderr
+        return parse_junit(report), result.returncode, captured
+
+
+def grade_exercise(folder: Path, cwd: Path | None = None) -> dict:
+    """Grade one exercise folder. Status comes from the JUnit cases."""
+    cases, returncode, captured = collect_results(folder, cwd=cwd)
+    if cases is None or (not cases and returncode != 0):
+        detail = "Test results could not be read."
+        passed, failed = 0, 0
+    else:
+        detail = detail_from_cases(cases) or short_detail(captured)
+        passed, failed = count_results(cases)
+    return {
+        "status": classify(cases, returncode),
+        "tests_passed": passed,
+        "tests_failed": failed,
+        "detail": detail,
+        "output": captured,
+    }
+
+
 def exercise_folders(subject: Path) -> list[Path]:
     exercises = subject / "exercises"
     if exercises.is_dir():
@@ -108,16 +248,8 @@ def main() -> int:
     rows = []
     failed = 0
     for folder in exercise_folders(subject):
-        result = subprocess.run(
-            [sys.executable, "-m", "pytest", str(folder), "-q", "--tb=line"],
-            cwd=Path(__file__).resolve().parents[1],
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        captured = result.stdout + result.stderr
-        status = classify(captured, result.returncode)
-        tests_passed, tests_failed = count_tests(captured)
+        graded = grade_exercise(folder)
+        status = graded["status"]
         if status != "pass":
             failed += 1
         number_match = re.match(r"^(\d+)", folder.name)
@@ -132,10 +264,10 @@ def main() -> int:
                 "exercise_number": number_match.group(1) if number_match else "",
                 "exercise_slug": folder.name,
                 "exercise_title": heading(folder, humanize(folder.name)),
-                "path": str(folder.relative_to(Path(__file__).resolve().parents[1])),
-                "tests_passed": tests_passed,
-                "tests_failed": tests_failed,
-                "detail": short_detail(captured),
+                "path": str(folder.relative_to(ROOT)),
+                "tests_passed": graded["tests_passed"],
+                "tests_failed": graded["tests_failed"],
+                "detail": graded["detail"],
             }
         )
         print(f"{status.upper():4} {folder.name}", flush=True)
