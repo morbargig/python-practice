@@ -125,7 +125,7 @@ Review: A variable is a name that keeps a value. Read the Variables page, then t
 
 After you write the program, a wrong result shows an Expected block and a Got block. Compare those two blocks. The hint does not tell you the cause.
 
-A passing test checks this trace. That status is practice complete. It does not grade the reflection below. It does not prove that every restriction was followed. Concept understood means you can answer the reflection questions.
+A passing test checks this trace. That status is PASS. The reflection below is for your instructor.
 
 ## Common mistakes
 

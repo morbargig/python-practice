@@ -99,11 +99,11 @@ jobs:
     if: always()
     runs-on: ubuntu-latest
     steps:
-      - name: Fail unless every practice passed
+      - name: Fail unless every exercise is PASS
         run: |
           if [[ "${{ needs.subject_suite.result }}" != "success" ]]; then
             echo "This workflow grades a submission. It does not run on the teaching branch."
-            echo "A subject fails when an exercise is still the starter or the printed lines do not match (result=${{ needs.subject_suite.result }})."
+            echo "A subject fails when an exercise is UNRESOLVED or FAIL, or when grading hits an infrastructure error (result=${{ needs.subject_suite.result }})."
             echo "Repository integrity is the Repository integrity workflow."
             exit 1
           fi

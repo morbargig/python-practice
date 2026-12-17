@@ -17,7 +17,7 @@ python -m pytest practices/01-python-basics
 
 Install pytest from [requirements.txt](../requirements.txt) first. Steps are in [the getting started guide](../docs/getting-started.md).
 
-GitHub integrity runs the helper tests and confirms that unfinished starters still fail. A green integrity check does not grade your solution. Grade submissions runs on `student/answers`, or when an instructor starts it. An unfinished starter fails that grade. A wrong program fails it too.
+GitHub integrity runs the helper tests and confirms that unfinished starters still fail. A green integrity check does not grade your solution. Grade submissions runs on `student/answers`, or when an instructor starts it. An unfinished starter is UNRESOLVED. A wrong program is FAIL. A collection failure is an infrastructure error, not a student status.
 
 A wrong answer shows the input, the expected lines, and the printed lines. A passing test checks those lines. It does not prove speed, and it does not prove that a forbidden tool was avoided.
 

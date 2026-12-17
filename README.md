@@ -85,7 +85,7 @@ A failing test means that exercise is not finished, or the printed lines do not 
 
 [Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) and [Trace the Calls](practices/03-functions/defining-functions/exercises/05-trace-the-calls/README.md) also name the check, show a short hint, and name what to review. The other exercises keep the shorter message.
 
-The practice steps are in [Practice workflow](docs/practice-workflow.md). A passing test means practice complete. It does not mean the concept is understood.
+The practice steps are in [Practice workflow](docs/practice-workflow.md). A passing test means PASS. An unfinished starter is UNRESOLVED. A submitted program that fails a required test is FAIL.
 
 ## GitHub Actions
 
@@ -93,7 +93,7 @@ Two workflows have different jobs.
 
 **Repository integrity** is [validate.yml](.github/workflows/validate.yml). It runs on this branch and on pull requests. It checks syntax, metadata, exercise ids, structure, links, the test helpers, the notebook demonstrations, and the unfinished starters. An unfinished starter is valid. A green check does not grade your solution.
 
-**Grade submissions** is [exercise-tests.yml](.github/workflows/exercise-tests.yml). It runs on the `student/answers` branch, on a pull request into that branch, or when an instructor starts the workflow on a selected branch. It does not run on the teaching branch. A starter fails there until the program is written. A wrong printed line fails. Each subject is one check. Open the **Progress report** artifact for the subject list, the exercise list, and the passed and failed test counts.
+**Grade submissions** is [exercise-tests.yml](.github/workflows/exercise-tests.yml). It runs on the `student/answers` branch, on a pull request into that branch, or when an instructor starts the workflow on a selected branch. It does not run on the teaching branch. A starter fails there until the program is written. A wrong printed line fails. Each subject is one check. Open the **Progress report** artifact for the total, passed, failed, and unresolved exercises, and the completion percentage.
 
 Run the same grade on a submission checkout:
 

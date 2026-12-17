@@ -19,12 +19,33 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-# A failure is "not started" only when that test's own message says the
-# starter is still incomplete. One such phrase does not describe the exercise.
-_UNFINISHED_MARKERS = (
+UNRESOLVED = "UNRESOLVED"
+PASS = "PASS"
+FAIL = "FAIL"
+STUDENT_STATUSES = frozenset({UNRESOLVED, PASS, FAIL})
+
+# Typed outcomes from the public checks. Message text is the fallback when
+# the failure has no course exception name.
+_UNRESOLVED_TYPES = frozenset({"ExerciseNotFinished", "MissingExercise"})
+# ProgramError is not in this set. The starter raises NotImplementedError,
+# and that crash is reported as ProgramError with the unfinished message.
+_INCORRECT_TYPES = frozenset(
+    {
+        "OutputMismatch",
+        "ProgramTimeout",
+        "StoredValueMismatch",
+        "MissingName",
+        "StoredTypeMismatch",
+        "StepMismatch",
+        "ProtectedTextMismatch",
+    }
+)
+_UNRESOLVED_MARKERS = (
     "not finished",
     "not written yet",
     "explanation is not written",
+    "exercise.py is missing",
+    "answer.md is missing",
 )
 
 
@@ -42,27 +63,37 @@ def humanize(slug: str) -> str:
     return name[:1].upper() + name[1:] if name else slug
 
 
-def _unfinished_message(message: str) -> bool:
+def _exception_name(message: str) -> str:
+    head = message.split(":", 1)[0].strip()
+    return head.rsplit(".", 1)[-1]
+
+
+def _unresolved_failure(case: dict) -> bool:
+    """True when this failed test shows an untouched or missing starter."""
+    message = str(case.get("message") or "")
+    name = _exception_name(message)
+    if name in _INCORRECT_TYPES:
+        return False
+    if name in _UNRESOLVED_TYPES:
+        return True
     lowered = message.lower()
-    return any(marker in lowered for marker in _UNFINISHED_MARKERS)
+    return any(marker in lowered for marker in _UNRESOLVED_MARKERS)
 
 
-def classify(cases: list[dict] | None, returncode: int) -> str:
-    """Map one pytest report to a student status. A pass is not mastery.
+def classify(cases: list[dict] | None, returncode: int) -> str | None:
+    """Return UNRESOLVED, PASS, or FAIL.
 
-    Not started means every failed test is still the unfinished starter.
-    A mixed exercise, a collection error, or a missing report is fail.
+    Return None for an infrastructure error. None is not a student status.
     """
-    if cases is None:
-        return "fail"
-    if any(case.get("outcome") == "error" for case in cases):
-        return "fail"
+    if not cases or any(case.get("outcome") == "error" for case in cases):
+        return None
     failures = [case for case in cases if case.get("outcome") == "failed"]
     if not failures:
-        return "pass" if returncode == 0 else "fail"
-    if all(_unfinished_message(str(case.get("message") or "")) for case in failures):
-        return "not_started"
-    return "fail"
+        passed = returncode == 0 and all(case.get("outcome") == "passed" for case in cases)
+        return PASS if passed else None
+    if all(_unresolved_failure(case) for case in failures):
+        return UNRESOLVED
+    return FAIL
 
 
 def count_results(cases: list[dict] | None) -> tuple[int, int]:
@@ -207,17 +238,32 @@ def collect_results(target: Path, cwd: Path | None = None) -> tuple[list[dict] |
         return parse_junit(report), result.returncode, captured
 
 
+def infrastructure_detail(cases: list[dict] | None, returncode: int) -> str:
+    """Explain an infrastructure error without assigning a student status."""
+    if not cases:
+        return "Test results could not be read."
+    if any(case.get("outcome") == "error" for case in cases):
+        return detail_from_cases(cases) or "Pytest could not collect the tests."
+    if returncode != 0:
+        return "The test run did not finish."
+    return "The test run did not produce a student result."
+
+
 def grade_exercise(folder: Path, cwd: Path | None = None) -> dict:
-    """Grade one exercise folder. Status comes from the JUnit cases."""
+    """Grade one exercise folder from its JUnit cases."""
     cases, returncode, captured = collect_results(folder, cwd=cwd)
-    if cases is None or (not cases and returncode != 0):
-        detail = "Test results could not be read."
-        passed, failed = 0, 0
-    else:
-        detail = detail_from_cases(cases) or short_detail(captured)
+    status = classify(cases, returncode)
+    if cases:
         passed, failed = count_results(cases)
+    else:
+        passed, failed = 0, 0
+    if status is None:
+        detail = infrastructure_detail(cases, returncode)
+    else:
+        detail = detail_from_cases(cases or []) or short_detail(captured)
     return {
-        "status": classify(cases, returncode),
+        "status": status,
+        "infrastructure_error": status is None,
         "tests_passed": passed,
         "tests_failed": failed,
         "detail": detail,
@@ -239,7 +285,14 @@ def exercise_folders(subject: Path) -> list[Path]:
 
 
 def main() -> int:
-    subject = Path(os.environ["CI_SUBJECT_PATH"]).resolve()
+    raw_subject = os.environ.get("CI_SUBJECT_PATH", "").strip()
+    if not raw_subject:
+        print("Infrastructure error: CI_SUBJECT_PATH is not set.", file=sys.stderr)
+        return 2
+    subject = Path(raw_subject).resolve()
+    if not subject.is_dir():
+        print(f"Infrastructure error: {subject} is not a directory.", file=sys.stderr)
+        return 2
     output_path = Path(os.environ.get("CI_RESULT_NDJSON", "reports/subject.ndjson"))
     output_path.parent.mkdir(parents=True, exist_ok=True)
     module_number = os.environ.get("CI_MODULE_NUMBER", "")
@@ -250,13 +303,14 @@ def main() -> int:
     for folder in exercise_folders(subject):
         graded = grade_exercise(folder)
         status = graded["status"]
-        if status != "pass":
+        if status != PASS:
             failed += 1
         number_match = re.match(r"^(\d+)", folder.name)
         rows.append(
             {
                 "mode": "practice",
                 "status": status,
+                "infrastructure_error": graded["infrastructure_error"],
                 "source": "ran",
                 "module_number": module_number,
                 "module_title": module_title,
@@ -270,7 +324,8 @@ def main() -> int:
                 "detail": graded["detail"],
             }
         )
-        print(f"{status.upper():4} {folder.name}", flush=True)
+        label = status if status in STUDENT_STATUSES else "INFRASTRUCTURE"
+        print(f"{label} {folder.name}", flush=True)
     output_path.write_text("".join(json.dumps(row) + "\n" for row in rows), encoding="utf-8")
     return 1 if failed else 0
 

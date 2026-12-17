@@ -190,7 +190,7 @@ Trace Age Next Year and Trace the Calls also name the check, give a hint, and na
 
 Check the capital letters, spaces, and the number of lines. `print` adds a line end. Do not add a second blank line.
 
-A passed test checks the printed lines for the cases in that test file. That status is practice complete. It does not prove that every possible input is correct. It does not measure speed. Concept understood means you can explain the steps. The practice steps are in [Practice workflow](practice-workflow.md).
+A passed test checks the printed lines for the cases in that test file. That status is PASS. The practice steps are in [Practice workflow](practice-workflow.md).
 
 ## 13. Commit and push
 

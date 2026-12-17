@@ -1,14 +1,9 @@
 #!/usr/bin/env python3
 """Merge exercise NDJSON shards into a progress report.
 
-Three statuses are used:
-
-- Not started: the starter is still incomplete.
-- Practice complete: the public tests passed.
-- Needs another try: the program ran and a public test failed.
-
-Concept understood is not in this report. A passing test does not show
-that the student can explain the logic.
+Student statuses are UNRESOLVED, PASS, and FAIL.
+An infrastructure error is reported separately and is not a student status.
+Completion is PASS divided by the total number of exercises.
 """
 
 from __future__ import annotations
@@ -25,10 +20,9 @@ if str(_SCRIPTS) not in sys.path:
 from ci_subject_order import rank_for, teaching_rank  # noqa: E402
 
 STATUS_LABEL = {
-    "pass": "Practice complete",
-    "not_started": "Not started",
-    "fail": "Needs another try",
-    "skipped": "Not started",
+    "UNRESOLVED": "Unresolved",
+    "PASS": "Pass",
+    "FAIL": "Fail",
 }
 
 
@@ -42,23 +36,40 @@ def load_records(source: Path) -> list[dict]:
     return records
 
 
-def status_label(status: str) -> str:
-    return STATUS_LABEL.get(status, "Needs another try")
+def is_infrastructure(row: dict) -> bool:
+    """True when the row is not one of the three student statuses."""
+    if row.get("infrastructure_error"):
+        return True
+    return row.get("status") not in STATUS_LABEL
+
+
+def status_label(row: dict) -> str:
+    if is_infrastructure(row):
+        return "Infrastructure error"
+    return STATUS_LABEL[row["status"]]
 
 
 def summarize(records: list[dict]) -> dict:
-    passed = sum(1 for row in records if row.get("status") == "pass")
-    not_started = sum(1 for row in records if row.get("status") in ("not_started", "skipped"))
-    failed = sum(1 for row in records if row.get("status") == "fail")
-    other = len(records) - passed - not_started - failed
-    failed += other
+    passed = failed = unresolved = infrastructure = 0
+    for row in records:
+        if is_infrastructure(row):
+            infrastructure += 1
+            continue
+        status = row.get("status")
+        if status == "PASS":
+            passed += 1
+        elif status == "FAIL":
+            failed += 1
+        elif status == "UNRESOLVED":
+            unresolved += 1
     total = len(records)
     percent = round((passed / total) * 100, 2) if total else 0
     return {
-        "passed": passed,
-        "not_started": not_started,
-        "failed": failed,
         "total": total,
+        "passed": passed,
+        "failed": failed,
+        "unresolved": unresolved,
+        "infrastructure_errors": infrastructure,
         "percent": percent,
     }
 
@@ -80,19 +91,20 @@ def render(records: list[dict], ranks: dict[str, int] | None = None) -> str:
     lines = [
         "# Practice progress",
         "",
-        (
-            f"{summary['passed']} practice complete, "
-            f"{summary['failed']} need another try, "
-            f"{summary['not_started']} not started, "
-            f"{summary['total']} exercises, {summary['percent']}%."
-        ),
+        f"Total exercises: {summary['total']}",
+        f"Passed exercises: {summary['passed']}",
+        f"Failed exercises: {summary['failed']}",
+        f"Unresolved exercises: {summary['unresolved']}",
+        f"Completion: {summary['percent']}%",
         "",
-        "Practice complete means the public tests passed.",
-        "It does not mean the concept is understood.",
-        "Concept understood means you can explain the steps and show the logic.",
+        "Completion is the number of PASS results divided by the total.",
+        "UNRESOLVED means no solution yet, or the starter is still incomplete.",
+        "PASS means all required tests passed.",
+        "FAIL means a submitted program fails one or more required tests.",
+        "A mix of an unfinished starter and incorrect code is FAIL.",
         "",
-        "Not started means the starter is still incomplete.",
-        "Needs another try means a public test failed after the program ran.",
+        f"Infrastructure errors: {summary['infrastructure_errors']}",
+        "An infrastructure error is a problem in the tests or the grading setup. It is not a student status.",
         "",
     ]
     ordered_groups = sorted(
@@ -103,11 +115,16 @@ def render(records: list[dict], ranks: dict[str, int] | None = None) -> str:
         ),
     )
     for (_number, subject), rows in ordered_groups:
-        subject_passed = sum(1 for row in rows if row.get("status") == "pass")
-        subject_open = len(rows) - subject_passed
+        subject_passed = sum(1 for row in rows if row.get("status") == "PASS" and not is_infrastructure(row))
+        subject_failed = sum(1 for row in rows if row.get("status") == "FAIL" and not is_infrastructure(row))
+        subject_unresolved = sum(
+            1 for row in rows if row.get("status") == "UNRESOLVED" and not is_infrastructure(row)
+        )
         lines.append(f"## {subject}")
         lines.append("")
-        lines.append(f"{subject_passed} practice complete, {subject_open} still open.")
+        lines.append(
+            f"{subject_passed} passed, {subject_failed} failed, {subject_unresolved} unresolved."
+        )
         lines.append("")
         lines.append("| Exercise | Status | Passed | Failed | Note |")
         lines.append("| --- | --- | --- | --- | --- |")
@@ -120,7 +137,7 @@ def render(records: list[dict], ranks: dict[str, int] | None = None) -> str:
             note = _note(row).replace("|", "/")
             lines.append(
                 "| "
-                f"{title} | {status_label(row.get('status', ''))} | "
+                f"{title} | {status_label(row)} | "
                 f"{row.get('tests_passed', '')} | {row.get('tests_failed', '')} | {note} |"
             )
         lines.append("")
@@ -140,7 +157,7 @@ def main() -> int:
         encoding="utf-8",
     )
     print(report)
-    incomplete = summary["failed"] + summary["not_started"]
+    incomplete = summary["failed"] + summary["unresolved"] + summary["infrastructure_errors"]
     return 1 if incomplete else 0
 
 

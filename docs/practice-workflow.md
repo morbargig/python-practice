@@ -24,21 +24,23 @@ python -m pytest practices/01-python-basics/01-variables/exercises/02-trace-next
 10. Read the hint. The hint does not tell you the cause, and it does not give the solution.
 11. Change the program and run the test again.
 12. Answer the reflection questions on the exercise page. Pytest does not read them.
-13. Mark the progress box when the public test passes. That mark means practice complete. Concept understood is a separate step: explain the logic to your instructor.
+13. Mark the progress box when the public tests pass. That status is PASS. The reflection in step 12 is for your instructor.
 
 The same commands work on Windows, macOS, and Linux. On some computers the command is `python3`. In Colab, paste the file into a cell and call `main()`.
 
 ## Three statuses
 
-| Status | Meaning |
-| --- | --- |
-| Not started | The starter is still incomplete. |
-| Practice complete | The public tests pass. |
-| Concept understood | You can explain the steps and show the logic. |
+| Status | Label | Meaning |
+| --- | --- | --- |
+| UNRESOLVED | Unresolved | No solution yet, or the starter is still incomplete. |
+| PASS | Pass | All required tests passed. |
+| FAIL | Fail | A submitted program fails one or more required tests. |
 
-A passing test does not set concept understood.
+A mix of an unfinished starter and incorrect code is FAIL.
 
-The progress report uses the same Not started and Practice complete labels. It uses Needs another try when a public test fails for another reason. An exercise that mixes an unfinished starter with incorrect code is Needs another try.
+The progress report lists total exercises, passed exercises, failed exercises, unresolved exercises, and the completion percentage. Completion is the number of PASS results divided by the total.
+
+An infrastructure error means the tests could not be collected, the test setup is broken, or the grading configuration is missing. The report lists that error on its own. It is not a student status.
 
 ## What a failure can say
 
@@ -111,8 +113,8 @@ On a checkout of that same submission, run:
 python scripts/run_practice_ci.py
 ```
 
-The progress report lists each exercise. It keeps the exercise ids, the status, and the passed and failed counts. Open `reports/progress-report.md` locally, or the progress report artifact on the workflow run.
+The progress report lists each exercise. It keeps the exercise ids. Each exercise is UNRESOLVED, PASS, or FAIL. Open `reports/progress-report.md` locally, or the progress report artifact on the workflow run.
 
-Not started means the failing tests are still the unfinished starter. Needs another try means a public test failed for another reason. An exercise with both an unfinished starter and incorrect code is Needs another try. Practice complete means the public tests passed.
+The report shows the total, the passed exercises, the failed exercises, the unresolved exercises, and the completion percentage. Completion is PASS divided by the total.
 
-Repository integrity checks the course files. It runs while starters are unfinished. It does not grade the selected submission. Concept understood stays a separate step with the instructor.
+Repository integrity checks the course files. It runs while starters are unfinished. The instructor grades the selected submission with Grade submissions.
