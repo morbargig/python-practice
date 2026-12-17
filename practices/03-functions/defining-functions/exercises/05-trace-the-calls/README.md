@@ -6,12 +6,12 @@
 | Activity | Trace table |
 | Difficulty | Easy |
 | Exam readiness | Not an official exam. Use: Practice. |
-| Learning objective | Write each call and the line that call prints. |
+| Learning objective | Store each call name and print the line that call prints. |
 | Prerequisites | py.m03.def.e03 |
 
 ## Task
 
-Trace this program by hand. Print the trace. Do not print only the final line.
+Trace this program by hand. Use the name `called`. Print the line from each call. The check reads each value stored in `called`. Do not call `locals()`.
 
 ```python
 def print_a():
@@ -23,18 +23,22 @@ def print_b():
 
 
 def main():
+    called = "print_a"
     print_a()
+    called = "print_b"
     print_b()
+    called = "print_a"
     print_a()
+
+
+if __name__ == "__main__":
+    main()
 ```
 
-Use these two names in the trace: `call` and `printed`.
-
-A shorter program that calls only `print_a` has this trace:
+A shorter program that calls only `print_a` prints:
 
 ```text
-call = print_a
-printed = A
+A
 ```
 
 Your trace uses all three calls.
@@ -47,7 +51,7 @@ Do not call `input()`.
 
 ## Output
 
-Print two lines for each call: the function name, then the line that call prints.
+Print one line for each call: `A`, then `B`, then `A`.
 
 Print only the result. Do not return it.
 
@@ -62,8 +66,7 @@ The program reads no input.
 Output:
 
 ```text
-call = print_a
-printed = A
+A
 ```
 
 ### Example 2
@@ -75,13 +78,14 @@ The program reads no input.
 Output:
 
 ```text
-call = print_b
-printed = B
+B
+B
 ```
 
 ## Restrictions
 
-- Print the trace. Do not print only `A` and `B`.
+- Print each call's line. Do not print only the last line.
+- Store `called` in `main` before each call.
 - Do not pass a value into a function. The parentheses stay empty.
 - Do not use a list.
 - Do not add a library.
@@ -89,8 +93,8 @@ printed = B
 
 ## Edge cases
 
-- The second call is `print_b`, not another `print_a`.
-- The third call is `print_a` again.
+- The second value stored in `called` is `print_b`.
+- The third value stored in `called` is `print_a`.
 
 ## Steps
 
@@ -106,8 +110,8 @@ printed = B
 
 ## Hints
 
-- Write `call` before you write what that call prints.
-- Follow the calls inside `main`, from top to bottom.
+- Store `called` before the call.
+- The function prints the letter. `main` stores the name.
 
 ## Starter
 

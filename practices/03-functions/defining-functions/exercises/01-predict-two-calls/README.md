@@ -22,6 +22,10 @@ def show_bell():
 def main():
     show_bell()
     show_bell()
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 Defining `show_bell` prints nothing. Each call prints both lines.

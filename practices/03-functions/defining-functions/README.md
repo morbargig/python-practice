@@ -41,6 +41,10 @@ def print_order():
 def main():
     print_order()
     print_order()
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 `def` defines the function. The name is `print_tea`. The parentheses are empty. The indented lines are the steps. Defining the function does not print. The call `print_tea()` runs the steps.

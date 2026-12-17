@@ -47,6 +47,10 @@ def print_order():
 def main():
     print_order()
     print_order()
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 The screen shows Tea, Cup, Tea, Cup. The first call prints Tea and then Cup. The second call does the same work again.
