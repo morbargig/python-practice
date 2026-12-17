@@ -21,6 +21,10 @@ def main():
     print_down()
     print_up()
     print_down()
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 ## 2. Find the bug
@@ -34,6 +38,10 @@ def print_done():
 
 def main():
     print_done
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 ## 3. Complete the line
@@ -47,7 +55,11 @@ def print_bell():
 
 
 def main():
-    # write the call here
+    pass  # write the call here
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 The call uses the function name and parentheses.

@@ -71,6 +71,10 @@ def print_order():
 def main():
     print_order()
     print_order()
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 `print_order` calls `print_tea`, then prints `Cup`. `main` calls `print_order` twice. The screen is:

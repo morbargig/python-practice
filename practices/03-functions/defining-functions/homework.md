@@ -29,6 +29,10 @@ def print_ok():
 
 def main():
     print("Done")
+
+
+if __name__ == "__main__":
+    main()
 ```
 
 What appears on the screen? Say why `OK` is missing. Use the words define and call.
