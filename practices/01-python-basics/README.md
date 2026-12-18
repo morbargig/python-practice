@@ -50,7 +50,7 @@ Exam readiness is separate. **Practice** means early work. **Lesson check** mean
 17. [Read a Decimal](04-type-conversion/exercises/04-read-a-decimal/README.md)
 18. [Fix a Decimal Conversion](04-type-conversion/exercises/06-fix-a-decimal/README.md)
 19. [Complete Text from a Number](04-type-conversion/exercises/07-complete-text-from-a-number/README.md)
-20. [04 — Calculate Age Next Year](01-variables/exercises/01-age-next-year/README.md)
+20. [Calculate Age Next Year](01-variables/exercises/01-age-next-year/README.md)
 21. [Update a Stored Number](01-variables/exercises/04-update-a-stored-number/README.md)
 22. [Keep Two Values](01-variables/exercises/05-keep-two-values/README.md)
 23. [16 — Trace Age Next Year](01-variables/exercises/02-trace-next-year/README.md)
@@ -94,7 +94,7 @@ Exam readiness is separate. **Practice** means early work. **Lesson check** mean
 | py.m01.io.e02 | Easy | [Read Two Lines](03-input-and-output/exercises/06-read-two-lines/README.md) |
 | py.l01.e03 | Easy | [03 — Add Two Numbers](05-arithmetic/exercises/01-add-two-numbers/README.md) |
 | py.m01.tc.e01 | Easy | [Read a Decimal](04-type-conversion/exercises/04-read-a-decimal/README.md) |
-| py.l01.e04 | Easy | [04 — Calculate Age Next Year](01-variables/exercises/01-age-next-year/README.md) |
+| py.l01.e04 | Easy | [Calculate Age Next Year](01-variables/exercises/01-age-next-year/README.md) |
 | py.m01.var.e01 | Easy | [Update a Stored Number](01-variables/exercises/04-update-a-stored-number/README.md) |
 | py.m01.var.e02 | Easy | [Keep Two Values](01-variables/exercises/05-keep-two-values/README.md) |
 | py.l01.e05 | Easy | [05 — Calculate Rectangle Area](05-arithmetic/exercises/02-rectangle-area/README.md) |
