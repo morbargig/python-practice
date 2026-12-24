@@ -17,6 +17,7 @@ follow, such as "do not use a list", stays with the instructor when the
 printed lines cannot show it.
 """
 
+import contextlib
 import json
 import os
 import subprocess
@@ -199,20 +200,36 @@ def _exercise_path(exercise_dir):
     return exercise_path
 
 
+def _skip_debugger_subprocess_patch():
+    """Keep a student check out of the editor debugger.
+
+    Pytest launch configs start debug mode. The debugger then tries to
+    attach to each student process. That wait makes a short test look
+    stuck. The student process still runs. Breakpoints in exercise.py
+    belong to Python: Current File.
+    """
+    try:
+        from _pydev_bundle.pydev_monkey import skip_subprocess_arg_patch
+    except ImportError:
+        return contextlib.nullcontext()
+    return skip_subprocess_arg_patch()
+
+
 def _run_student(command, stdin_text, timeout, cwd):
     try:
-        return subprocess.run(
-            command,
-            input=stdin_text,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            capture_output=True,
-            timeout=timeout,
-            cwd=cwd,
-            check=False,
-            env=_student_env(),
-        )
+        with _skip_debugger_subprocess_patch():
+            return subprocess.run(
+                command,
+                input=stdin_text,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                capture_output=True,
+                timeout=timeout,
+                cwd=cwd,
+                check=False,
+                env=_student_env(),
+            )
     except subprocess.TimeoutExpired as error:
         raise ProgramTimeout(_timeout_message(timeout)) from error
 
