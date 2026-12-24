@@ -197,7 +197,7 @@ def test_selected_maximum_is_100():
 
 def test_missing_manual_grades_keep_final_incomplete():
     exam = load_exam()
-    question = exam["questions"][2]
+    question = exam["questions"][6]
     scored = score_question(question, "PASS", {"test_written_answers_are_started": "passed"}, {"grades": {}})
     assert scored["manualPending"] is True
     assert scored["awarded"] is None
@@ -205,14 +205,56 @@ def test_missing_manual_grades_keep_final_incomplete():
 
 def test_manual_points_cannot_exceed_available():
     exam = load_exam()
-    question = exam["questions"][2]
+    question = exam["questions"][6]
     scored = score_question(
         question,
         "PASS",
         {"test_written_answers_are_started": "passed"},
-        {"grades": {"q03": {"a": 99, "b": 3, "c": 3}}},
+        {"grades": {"q07": {"a": 99, "b": 7}}},
     )
+    assert scored["awarded"] == 15
+
+
+def test_q03_is_automated_and_worth_12():
+    exam = load_exam()
+    question = exam["questions"][2]
+    assert question["id"] == "q03"
+    assert question["points"] == 12
+    assert [part["assessment"] for part in question["subparts"]] == [
+        "automated",
+        "automated",
+        "automated",
+    ]
+    assert [part["points"] for part in question["subparts"]] == [6, 3, 3]
+    assert [part["tests"] for part in question["subparts"]] == [
+        ["test_part_a_choice"],
+        ["test_part_b_choice"],
+        ["test_part_c_choice"],
+    ]
+    scored = score_question(
+        question,
+        "PASS",
+        {
+            "test_part_a_choice": "passed",
+            "test_part_b_choice": "passed",
+            "test_part_c_choice": "passed",
+        },
+        {"grades": {}},
+    )
+    assert scored["manualPending"] is False
     assert scored["awarded"] == 12
+    partial = score_question(
+        question,
+        "FAIL",
+        {
+            "test_part_a_choice": "passed",
+            "test_part_b_choice": "failed",
+            "test_part_c_choice": "passed",
+        },
+        {"grades": {}},
+    )
+    assert partial["awarded"] == 9
+    assert partial["automatedAwarded"] == 9
 
 
 def test_broken_infrastructure_is_not_a_student_status(tmp_path, monkeypatch):

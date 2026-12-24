@@ -71,6 +71,7 @@ Useful pages:
 4. Remove `raise NotImplementedError` when you write a function or a method.
 5. Write a trace or an explanation in `answer.md` when the question asks for one.
 6. Keep the line `Answer:`. Replace `Write your explanation here.`
+7. For Question 3, write three integers in `quiz_answers.py`. Do not change the given function.
 
 Print and return stay different. If the question asks for a returned value, return it.
 
@@ -89,7 +90,7 @@ exams/mock-exam-01/
   scripts/
 ```
 
-Each question folder has `README.md`, `README.he.md`, `exercise.py`, and `test_exercise.py`. A written part also has `answer.md`.
+Each question folder has `README.md`, `README.he.md`, `exercise.py`, and `test_exercise.py`. A written part also has `answer.md`. Question 3 has `quiz_answers.py`.
 
 ## Run one question
 
@@ -128,6 +129,8 @@ Statuses are `UNRESOLVED`, `PASS`, and `FAIL`. An infrastructure error is not a 
 
 Automated points are awarded only when the tests of that subpart pass. A submitted file does not receive full points by itself.
 
+Question 3 is an automated quiz. Each part receives its points only when that part's choice is correct. The public tests store the expected choices. Those choices are not hidden.
+
 ## Manual assessment
 
 Trace tables, explanations, and complexity answers need instructor review. Pytest only checks that a written answer was started.
@@ -138,7 +141,7 @@ The instructor writes points in `manual-grades.json`. Example:
 {
   "examId": "mock-exam-01",
   "grades": {
-    "q03": {"a": 5, "b": 3, "c": 2}
+    "q07": {"a": 6, "b": 5}
   }
 }
 ```

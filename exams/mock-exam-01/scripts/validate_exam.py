@@ -60,6 +60,7 @@ def main() -> int:
             if f"pytest {folder.relative_to(REPO_ROOT)}" not in text:
                 errors += fail(f"{question['id']} README does not show its pytest path")
         exercise = folder / "exercise.py"
+        quiz = folder / "quiz_answers.py"
         if exercise.is_file():
             source = exercise.read_text(encoding="utf-8")
             try:
@@ -67,7 +68,12 @@ def main() -> int:
             except SyntaxError as error:
                 errors += fail(f"{question['id']} exercise.py has invalid syntax: {error}")
             needs_code = any(part["assessment"] == "automated" for part in question["subparts"])
-            if expect_starters and needs_code and "NotImplementedError" not in source:
+            if (
+                expect_starters
+                and needs_code
+                and not quiz.is_file()
+                and "NotImplementedError" not in source
+            ):
                 errors += fail(f"{question['id']} starter does not raise NotImplementedError")
         test_path = folder / "test_exercise.py"
         if test_path.is_file():
@@ -75,6 +81,23 @@ def main() -> int:
                 compile(ast.parse(test_path.read_text(encoding="utf-8")), str(test_path), "exec")
             except SyntaxError as error:
                 errors += fail(f"{question['id']} test_exercise.py has invalid syntax: {error}")
+        if question["id"] == "q03":
+            if not quiz.is_file():
+                errors += fail("q03 is missing quiz_answers.py")
+            else:
+                quiz_source = quiz.read_text(encoding="utf-8")
+                try:
+                    compile(ast.parse(quiz_source), str(quiz), "exec")
+                except SyntaxError as error:
+                    errors += fail(f"q03 quiz_answers.py has invalid syntax: {error}")
+                if expect_starters and (
+                    '"a": None' not in quiz_source
+                    or '"b": None' not in quiz_source
+                    or '"c": None' not in quiz_source
+                ):
+                    errors += fail("q03 quiz_answers.py is missing the unanswered placeholders")
+            if (folder / "answer.md").is_file():
+                errors += fail("q03 must not keep the retired answer.md file")
         manual = any(part["assessment"] == "manual" for part in question["subparts"])
         answer = folder / "answer.md"
         if manual and not answer.is_file():
