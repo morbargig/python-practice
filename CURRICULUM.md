@@ -66,11 +66,17 @@ The original PDF tasks for this module stay planned. Their original problem text
 
 Default arguments, keyword arguments, variable-length arguments, and variable scope stay planned.
 
+## Strings — published
+
+[Strings](practices/04-data-structures/strings/README.md) reads one character, walks the characters with a loop, and builds a new string when the task asks for one. The programs print. They do not use lists. No PDF row maps to this subject.
+
+Lists, tuples, dictionaries, and sets stay planned.
+
 ## Modules still planned
 
 | ID | Module |
 | --- | --- |
-| py.m04 | [Data Structures](practices/04-data-structures/README.md) |
+| py.m04 | [Data Structures](practices/04-data-structures/README.md) — Strings published; the other subjects stay planned |
 | py.m05 | [Algorithmic Thinking](practices/05-algorithmic-thinking/README.md) |
 | py.m06 | [List Algorithms](practices/06-list-algorithms/README.md) |
 | py.m07 | [Advanced Algorithms](practices/07-advanced-algorithms/README.md) |
@@ -82,6 +88,6 @@ Default arguments, keyword arguments, variable-length arguments, and variable sc
 | py.m13 | [Professional Python](practices/13-professional-python/README.md) |
 | py.m14 | [Expert Algorithms](practices/14-expert-algorithms/README.md) |
 
-Defining Functions and Parameters and Return are published. Each remaining planned subject has a page with objectives and prerequisites. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned. No PDF row maps to Defining Functions or to Parameters and Return.
+Defining Functions, Parameters and Return, and Strings are published. Each remaining planned subject is listed on its module page and in the curriculum metadata. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned. No PDF row maps to Defining Functions, Parameters and Return, or Strings.
 
 Do not treat this course as the official exam until the instructor provides that syllabus.

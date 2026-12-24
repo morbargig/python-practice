@@ -21,7 +21,7 @@ Required subjects, in prerequisite order:
 15. [Counting Algorithms](../../practices/05-algorithmic-thinking/README.md)
 16. [Number and Digit Algorithms](../../practices/05-algorithmic-thinking/README.md)
 17. [Mathematical Algorithms](../../practices/05-algorithmic-thinking/README.md)
-18. [Strings](../../practices/04-data-structures/README.md)
+18. [Strings](../../practices/04-data-structures/strings/README.md)
 19. [Lists](../../practices/04-data-structures/README.md)
 20. [List Traversal and Neighbors](../../practices/06-list-algorithms/README.md)
 21. [Searching](../../practices/06-list-algorithms/README.md)
