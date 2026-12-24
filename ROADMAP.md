@@ -23,7 +23,7 @@ None of the published tasks is an official exam.
 
 Default Arguments. Do not start that subject until the instructor approves it. The subject status stays planned.
 
-An instructor demonstration of `return` lives in [curriculum/demonstrations/parameters-and-return](curriculum/demonstrations/parameters-and-return/README.md). It is not a lesson and it has no exercise id. The published subject is [Parameters and Return](practices/03-functions/parameters-and-return/README.md).
+An instructor demonstration of `return` lives in [curriculum/demonstrations/parameters-and-return](curriculum/demonstrations/parameters-and-return/README.md). It is not a lesson and it has no exercise id. The published subject is [Parameters and Return](practices/03-functions/02-parameters-and-return/README.md).
 
 Trace the Calls still stores `called`. A proposal to check only the printed call order is in [the demonstrations index](curriculum/demonstrations/README.md). That change is not applied.
 

@@ -274,7 +274,7 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 
 - [ ] py.m03.param.m01 Bill with a Function
 
-Study guide and notebook: [Functions](practices/03-functions/README.md). Parameters and Return: [subject page](practices/03-functions/parameters-and-return/README.md).
+Study guide and notebook: [Functions](practices/03-functions/README.md). Parameters and Return: [subject page](practices/03-functions/02-parameters-and-return/README.md).
 
 ## Not published yet
 

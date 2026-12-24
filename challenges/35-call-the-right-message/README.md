@@ -128,6 +128,6 @@ python -m pytest challenges/35-call-the-right-message
 
 A test failure shows the input, the expected output, and the output your program printed.
 
-The subject page is [Defining Functions](../../practices/03-functions/defining-functions/README.md).
+The subject page is [Defining Functions](../../practices/03-functions/01-defining-functions/README.md).
 
 The module page is [Functions](../../practices/03-functions/README.md).

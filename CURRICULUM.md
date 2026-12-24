@@ -62,7 +62,7 @@ The original PDF tasks for this module stay planned. Their original problem text
 
 [Functions](practices/03-functions/README.md) starts with Defining Functions. A function is a named block of steps. You define it, then you call it. Those programs print. They do not return a value. They do not pass a value into a function.
 
-[Parameters and Return](practices/03-functions/parameters-and-return/README.md) passes a value into a function and returns a value. Print and return stay different. Python Basics still prints.
+[Parameters and Return](practices/03-functions/02-parameters-and-return/README.md) passes a value into a function and returns a value. Print and return stay different. Python Basics still prints.
 
 Default arguments, keyword arguments, variable-length arguments, and variable scope stay planned.
 

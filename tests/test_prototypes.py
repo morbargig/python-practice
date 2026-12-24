@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 AGE = "practices/01-python-basics/01-variables/exercises/02-trace-next-year"
-CALLS = "practices/03-functions/defining-functions/exercises/05-trace-the-calls"
+CALLS = "practices/03-functions/01-defining-functions/exercises/05-trace-the-calls"
 RETURN_DEMO = "curriculum/demonstrations/parameters-and-return"
 
 

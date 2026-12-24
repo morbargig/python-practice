@@ -144,10 +144,10 @@ def main():
         errors += fail("Control Flow tests have collection errors")
 
     functions_starter = (
-        ROOT / "practices/03-functions/defining-functions/exercises/02-print-a-welcome"
+        ROOT / "practices/03-functions/01-defining-functions/exercises/02-print-a-welcome"
     )
     parameters_starter = (
-        ROOT / "practices/03-functions/parameters-and-return/exercises/02-return-a-doubled-number"
+        ROOT / "practices/03-functions/02-parameters-and-return/exercises/02-return-a-doubled-number"
     )
     try:
         run_program(functions_starter, "")

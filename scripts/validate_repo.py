@@ -59,8 +59,8 @@ CONTROL_FLOW_EXAMPLE_OUTPUT = {
     "06-basic-counters/examples.py": "6\n-1\n",
 }
 FUNCTIONS_EXAMPLE_OUTPUT = {
-    "defining-functions/examples.py": "Tea\nCup\nTea\nCup\n",
-    "parameters-and-return/examples.py": "Start\n5\n0\n",
+    "01-defining-functions/examples.py": "Tea\nCup\nTea\nCup\n",
+    "02-parameters-and-return/examples.py": "Start\n5\n0\n",
 }
 RESULT_STYLES = ("print", "return")
 ORIGINAL_STUDY_ORDER = [

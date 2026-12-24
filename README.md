@@ -78,18 +78,18 @@ python -m pytest practices/02-control-flow
 Defining Functions, after Control Flow:
 
 ```bash
-python -m pytest practices/03-functions/defining-functions challenges/35-call-the-right-message
+python -m pytest practices/03-functions/01-defining-functions challenges/35-call-the-right-message
 ```
 
 Parameters and Return, after Defining Functions:
 
 ```bash
-python -m pytest practices/03-functions/parameters-and-return
+python -m pytest practices/03-functions/02-parameters-and-return
 ```
 
 A failing test means that exercise is not finished, or the checked result does not match. A print check shows the input, the expected lines, and the printed lines. A return check shows the expected value and the returned value. The unfinished starter fails until you write the program. A passing test checks the result named on the exercise page. It does not prove speed, and it does not prove that every restriction was followed.
 
-[Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) and [Trace the Calls](practices/03-functions/defining-functions/exercises/05-trace-the-calls/README.md) also name the check, show a short hint, and name what to review. The other exercises keep the shorter message.
+[Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) and [Trace the Calls](practices/03-functions/01-defining-functions/exercises/05-trace-the-calls/README.md) also name the check, show a short hint, and name what to review. The other exercises keep the shorter message.
 
 The practice steps are in [Practice workflow](docs/practice-workflow.md). A passing test means PASS. An unfinished starter is UNRESOLVED. A submitted program that fails a required test is FAIL.
 

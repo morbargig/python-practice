@@ -1999,7 +1999,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "practices/03-functions/defining-functions",
+      "path": "practices/03-functions/01-defining-functions",
       "exercises": [
         {
           "id": "py.m03.def.p01",
@@ -2007,7 +2007,7 @@
           "activityType": "predict-output",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/01-predict-two-calls",
+          "path": "practices/03-functions/01-defining-functions/exercises/01-predict-two-calls",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2019,7 +2019,7 @@
           "activityType": "write-code",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/02-print-a-welcome",
+          "path": "practices/03-functions/01-defining-functions/exercises/02-print-a-welcome",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2031,7 +2031,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/03-call-a-function-twice",
+          "path": "practices/03-functions/01-defining-functions/exercises/03-call-a-function-twice",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2043,7 +2043,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/04-two-functions-in-order",
+          "path": "practices/03-functions/01-defining-functions/exercises/04-two-functions-in-order",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2055,7 +2055,7 @@
           "activityType": "trace-table",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/05-trace-the-calls",
+          "path": "practices/03-functions/01-defining-functions/exercises/05-trace-the-calls",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2067,7 +2067,7 @@
           "activityType": "complete-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/06-add-the-call",
+          "path": "practices/03-functions/01-defining-functions/exercises/06-add-the-call",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2079,7 +2079,7 @@
           "activityType": "debug",
           "difficulty": "Intermediate",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/07-fix-the-indented-line",
+          "path": "practices/03-functions/01-defining-functions/exercises/07-fix-the-indented-line",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2091,7 +2091,7 @@
           "activityType": "write-code",
           "difficulty": "Intermediate",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/08-read-inside-the-function",
+          "path": "practices/03-functions/01-defining-functions/exercises/08-read-inside-the-function",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2103,7 +2103,7 @@
           "activityType": "write-code",
           "difficulty": "Intermediate",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/09-one-function-calls-another",
+          "path": "practices/03-functions/01-defining-functions/exercises/09-one-function-calls-another",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2115,7 +2115,7 @@
           "activityType": "write-code",
           "difficulty": "Advanced",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/defining-functions/exercises/10-repeat-a-block",
+          "path": "practices/03-functions/01-defining-functions/exercises/10-repeat-a-block",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2127,7 +2127,7 @@
           "activityType": "explain",
           "difficulty": "Intermediate",
           "examReadiness": "lesson-check",
-          "path": "practices/03-functions/defining-functions/exercises/11-explain-define-and-call",
+          "path": "practices/03-functions/01-defining-functions/exercises/11-explain-define-and-call",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2155,7 +2155,7 @@
         "professional-python": "required",
         "expert-algorithms": "required"
       },
-      "path": "practices/03-functions/parameters-and-return",
+      "path": "practices/03-functions/02-parameters-and-return",
       "exercises": [
         {
           "id": "py.m03.param.p01",
@@ -2163,7 +2163,7 @@
           "activityType": "predict-output",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/parameters-and-return/exercises/01-predict-print-and-return",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/01-predict-print-and-return",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2175,7 +2175,7 @@
           "activityType": "write-code",
           "difficulty": "Beginner",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/parameters-and-return/exercises/02-return-a-doubled-number",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/02-return-a-doubled-number",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "return",
@@ -2187,7 +2187,7 @@
           "activityType": "write-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/parameters-and-return/exercises/03-add-two-values",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/03-add-two-values",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "return",
@@ -2199,7 +2199,7 @@
           "activityType": "trace-table",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/parameters-and-return/exercises/04-trace-a-returned-sum",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/04-trace-a-returned-sum",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2211,7 +2211,7 @@
           "activityType": "complete-code",
           "difficulty": "Easy",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/parameters-and-return/exercises/05-complete-the-return",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/05-complete-the-return",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "return",
@@ -2223,7 +2223,7 @@
           "activityType": "debug",
           "difficulty": "Intermediate",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/parameters-and-return/exercises/06-fix-print-instead-of-return",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/06-fix-print-instead-of-return",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "return",
@@ -2235,7 +2235,7 @@
           "activityType": "write-code",
           "difficulty": "Intermediate",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/parameters-and-return/exercises/07-return-a-sign-label",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/07-return-a-sign-label",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "return",
@@ -2247,7 +2247,7 @@
           "activityType": "write-code",
           "difficulty": "Intermediate",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/parameters-and-return/exercises/08-one-function-uses-another",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/08-one-function-uses-another",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "return",
@@ -2259,7 +2259,7 @@
           "activityType": "write-code",
           "difficulty": "Advanced",
           "examReadiness": "intro-practice",
-          "path": "practices/03-functions/parameters-and-return/exercises/09-read-call-and-print",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/09-read-call-and-print",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "return",
@@ -2271,7 +2271,7 @@
           "activityType": "explain",
           "difficulty": "Intermediate",
           "examReadiness": "lesson-check",
-          "path": "practices/03-functions/parameters-and-return/exercises/10-explain-print-and-return",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/10-explain-print-and-return",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "print",
@@ -2283,7 +2283,7 @@
           "activityType": "combined",
           "difficulty": "Challenge",
           "examReadiness": "lesson-check",
-          "path": "practices/03-functions/parameters-and-return/exercises/11-bill-with-a-function",
+          "path": "practices/03-functions/02-parameters-and-return/exercises/11-bill-with-a-function",
           "sourceId": null,
           "legacyLessonId": null,
           "resultStyle": "return",
@@ -2309,7 +2309,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "practices/03-functions/default-arguments",
+      "path": "practices/03-functions/03-default-arguments",
       "exercises": []
     },
     {
@@ -2330,7 +2330,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "practices/03-functions/keyword-arguments",
+      "path": "practices/03-functions/04-keyword-arguments",
       "exercises": []
     },
     {
@@ -2351,7 +2351,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "practices/03-functions/variable-arguments",
+      "path": "practices/03-functions/05-variable-arguments",
       "exercises": []
     },
     {
@@ -2372,7 +2372,7 @@
       "paths": {
         "professional-python": "required"
       },
-      "path": "practices/03-functions/variable-scope",
+      "path": "practices/03-functions/06-variable-scope",
       "exercises": []
     },
     {

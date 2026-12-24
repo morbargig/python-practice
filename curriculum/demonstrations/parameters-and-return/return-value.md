@@ -1,6 +1,6 @@
 # New Python Feature — return
 
-This page is for the instructor demonstration. The published student page is [return](../../../practices/03-functions/parameters-and-return/return-value.md). Defining Functions does not ask students to use `return`.
+This page is for the instructor demonstration. The published student page is [return](../../../practices/03-functions/02-parameters-and-return/return-value.md). Defining Functions does not ask students to use `return`.
 
 ## Feature
 

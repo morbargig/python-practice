@@ -40,7 +40,7 @@ Every subject uses these steps:
 | [matrix-diagram.md](matrix-diagram.md) | Text diagram for a later matrix lesson |
 | [new-python-feature.md](new-python-feature.md) | A Python tool the student has not used yet |
 
-The feedback prototype is [feedback-prototype.md](../feedback-prototype.md). Study notes are on Trace Age Next Year and Trace the Calls. Parameters and Return also uses a hint and a review line. The instructor demonstration of `return` is [parameters and return](../demonstrations/parameters-and-return/README.md). It is not a published lesson. The published subject is [Parameters and Return](../../practices/03-functions/parameters-and-return/README.md).
+The feedback prototype is [feedback-prototype.md](../feedback-prototype.md). Study notes are on Trace Age Next Year and Trace the Calls. Parameters and Return also uses a hint and a review line. The instructor demonstration of `return` is [parameters and return](../demonstrations/parameters-and-return/README.md). It is not a published lesson. The published subject is [Parameters and Return](../../practices/03-functions/02-parameters-and-return/README.md).
 
 ## Difficulty and exam readiness
 
