@@ -2,7 +2,7 @@
 
 Practice for two paths: algorithmic exam preparation, and professional Python development. Each subject is a small unit. A teacher can teach one subject in a session, several subjects in one session, or one subject across sessions.
 
-Python Basics, Control Flow, and Defining Functions are published. Python Basics keeps the Lesson 01 activities. Control Flow adds comparisons, conditions, and loops. Defining Functions names a block of steps and calls it. The other Functions subjects, and the later modules, are planned and are not written yet.
+Python Basics, Control Flow, Defining Functions, and Parameters and Return are published. Python Basics keeps the Lesson 01 activities. Control Flow adds comparisons, conditions, and loops. Defining Functions names a block of steps and calls it. Parameters and Return passes a value into a function and returns a value. The other Functions subjects, and the later modules, are planned and are not written yet.
 
 ## Contents
 
@@ -16,7 +16,7 @@ Python Basics, Control Flow, and Defining Functions are published. Python Basics
 | [Glossary](curriculum/glossary.md) | English and Hebrew terms |
 | [Python Basics](practices/01-python-basics/README.md) | The first published subjects |
 | [Control Flow](practices/02-control-flow/README.md) | Comparisons, conditions, and loops |
-| [Functions](practices/03-functions/README.md) | Defining Functions is published. The next subjects stay planned. |
+| [Functions](practices/03-functions/README.md) | Defining Functions and Parameters and Return are published. The next subjects stay planned. |
 | [Practices](practices/README.md) | All 14 modules |
 | [Challenges](challenges/README.md) | Combined tasks |
 | [Templates](curriculum/templates/README.md) | The pattern for a later subject |
@@ -25,7 +25,7 @@ Python Basics, Control Flow, and Defining Functions are published. Python Basics
 
 ## Who it is for
 
-Students who can open a folder and run a Python file. Python Basics uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists. Control Flow adds comparisons, conditions, and loops. It still does not use lists. Defining Functions names a block of steps and calls it. The function prints. It does not return a value, and it does not take a value in the call.
+Students who can open a folder and run a Python file. Python Basics uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists. Control Flow adds comparisons, conditions, and loops. It still does not use lists. Defining Functions names a block of steps and calls it. The function prints. It does not return a value, and it does not take a value in the call. Parameters and Return passes a value into a function and returns a value.
 
 ## How a practice works
 
@@ -78,10 +78,16 @@ python -m pytest practices/02-control-flow
 Defining Functions, after Control Flow:
 
 ```bash
-python -m pytest practices/03-functions challenges/35-call-the-right-message
+python -m pytest practices/03-functions/defining-functions challenges/35-call-the-right-message
 ```
 
-A failing test means that exercise is not finished, or the printed lines do not match. The message shows the input, the expected lines, and the printed lines. The unfinished starter fails until you write the program. A passing test checks those printed lines. It does not prove speed, and it does not prove that every restriction was followed.
+Parameters and Return, after Defining Functions:
+
+```bash
+python -m pytest practices/03-functions/parameters-and-return
+```
+
+A failing test means that exercise is not finished, or the checked result does not match. A print check shows the input, the expected lines, and the printed lines. A return check shows the expected value and the returned value. The unfinished starter fails until you write the program. A passing test checks the result named on the exercise page. It does not prove speed, and it does not prove that every restriction was followed.
 
 [Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) and [Trace the Calls](practices/03-functions/defining-functions/exercises/05-trace-the-calls/README.md) also name the check, show a short hint, and name what to review. The other exercises keep the shorter message.
 

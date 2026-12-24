@@ -6,7 +6,7 @@ Use these steps for one exercise. You do not need to know how pytest works.
 2. Study a working example on that page.
 3. Predict the result. Write the lines you expect before you run the program.
 4. Open the exercise folder.
-5. See where to edit. A beginner exercise has one `exercise.py` file. Write inside `main()`. Trace Age Next Year also shows two `STUDENT CODE` comments. Defining Functions can ask you to define a function above `main()`.
+5. See where to edit. A beginner exercise has one `exercise.py` file. Write inside `main()`. Trace Age Next Year also shows two `STUDENT CODE` comments. Defining Functions can ask you to define a function above `main()`. Parameters and Return asks you to keep the function signature named on the exercise page.
 6. Write the program. Remove `raise NotImplementedError` when the starter has that line.
 7. Run the program from the exercise folder:
 
@@ -51,6 +51,8 @@ An infrastructure error means the tests could not be collected, a required test 
 - Incorrect call sequence.
 - The program stopped with an error.
 - The program did not finish within the time limit.
+- The returned value does not match.
+- A required function is missing.
 - Modified protected code, only when a check compares the lines outside the edit region.
 
 The message names the check, the expected result, and the actual result. It adds a hint and a review line on the exercises that use study notes.
@@ -60,7 +62,7 @@ The message names the check, the expected result, and the actual result. It adds
 | Stage | What you change |
 | --- | --- |
 | Beginner | One `exercise.py` file. Write inside `main()`. Leave the entry point that calls `main()`. |
-| Intermediate | A function with a named job, when the subject teaches that. The test calls the function. Defining Functions still prints from a call. It does not return a value. |
+| Intermediate | A function with a named job, when the subject teaches that. The test calls the function. Defining Functions still prints from a call. It does not return a value. Parameters and Return returns a value. The test compares that returned value. |
 | Advanced | More than one function, when the subject asks for that. |
 
 The comment lines are visual guidance. A check can ask you to put the comment lines back. That check is a study aid. It is not a security boundary. It does not prove that every other line stayed the same.

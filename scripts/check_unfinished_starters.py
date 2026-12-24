@@ -146,6 +146,9 @@ def main():
     functions_starter = (
         ROOT / "practices/03-functions/defining-functions/exercises/02-print-a-welcome"
     )
+    parameters_starter = (
+        ROOT / "practices/03-functions/parameters-and-return/exercises/02-return-a-doubled-number"
+    )
     try:
         run_program(functions_starter, "")
     except AssertionError as error:
@@ -153,6 +156,34 @@ def main():
             errors += fail(f"Unexpected Defining Functions starter failure: {error}")
     else:
         errors += fail("The Defining Functions starter did not fail")
+
+    parameters = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "pytest",
+            str(parameters_starter),
+            "-q",
+            "--tb=line",
+        ],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    parameters_output = parameters.stdout + parameters.stderr
+    if parameters.returncode == 0:
+        print(parameters_output)
+        errors += fail("The Parameters and Return starter passed")
+    elif parameters.returncode != 1:
+        print(parameters_output)
+        errors += fail("pytest could not collect the Parameters and Return starter")
+    elif pytest_could_not_collect(parameters_output):
+        print(parameters_output)
+        errors += fail("Parameters and Return starter tests have collection errors")
+    elif "not finished" not in parameters_output:
+        print(parameters_output)
+        errors += fail("The Parameters and Return starter did not fail as unfinished")
 
     functions = subprocess.run(
         [

@@ -1,6 +1,6 @@
 # New Python Feature — return
 
-This page is for the instructor demonstration. It is not part of a published subject. Defining Functions does not ask students to use `return`.
+This page is for the instructor demonstration. The published student page is [return](../../../practices/03-functions/parameters-and-return/return-value.md). Defining Functions does not ask students to use `return`.
 
 ## Feature
 
@@ -30,7 +30,7 @@ print(result)
 
 - Defining Functions (`py.m03.defining`)
 
-Parameters and Return (`py.m03.parameters`) is the subject that will teach this tool. That subject is still planned.
+Parameters and Return (`py.m03.parameters`) is the published subject that teaches this tool.
 
 ## Common mistakes
 

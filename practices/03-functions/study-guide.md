@@ -5,13 +5,13 @@ The subject pages are the teaching units. This page keeps the same terms and the
 | Subject | Status | Page |
 | --- | --- | --- |
 | Defining Functions | implemented | [defining-functions](defining-functions/README.md) |
-| Parameters and Return | planned | Not written yet |
+| Parameters and Return | implemented | [parameters-and-return](parameters-and-return/README.md) |
 | Default Arguments | planned | Not written yet |
 | Keyword Arguments | planned | Not written yet |
 | Variable-Length Arguments | planned | Not written yet |
 | Variable Scope | planned | Not written yet |
 
-Read this page before the exercises. The exercises use only the ideas on this page. They print. They do not return a value. They do not pass a value into a function. They do not use a list.
+Read this page before the exercises. Defining Functions prints. It does not return a value. It does not pass a value into a function. Parameters and Return is the next published subject. Neither subject uses a list.
 
 ## Nine steps for every problem
 
@@ -146,4 +146,6 @@ Print writes a line on the screen. Return gives a value back from a function. Th
 
 Follow the study order on the [Functions page](README.md). Start with [Predict Two Calls](defining-functions/exercises/01-predict-two-calls/README.md).
 
-This subject does not use a list. It does not pass a value into a function. It does not return a value.
+Defining Functions does not use a list. It does not pass a value into a function. It does not return a value.
+
+The next published subject is [Parameters and Return](parameters-and-return/README.md). Read that subject page before those exercises.

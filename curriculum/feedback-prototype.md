@@ -1,6 +1,6 @@
 # Feedback prototype
 
-Trace Age Next Year (`py.l01.t01`) is the first prototype. Trace the Calls (`py.m03.def.t01`) is the second. The other published exercises keep their current tests. Do not start Parameters and Return from this note. Do not copy the new failure text into another exercise until the instructor approves it.
+Trace Age Next Year (`py.l01.t01`) is the first prototype. Trace the Calls (`py.m03.def.t01`) is the second. Parameters and Return uses a hint and a review line on its public tests. The other earlier published exercises keep their current tests. Do not copy the new failure text into another earlier exercise until the instructor approves it.
 
 ## 1. Repository audit
 
@@ -27,7 +27,7 @@ Weaknesses left for a later approval:
 - A public test does not prove that a Python Basics program avoided a loop or a list. The instructor still reviews restrictions.
 - A trace can store `18` directly. The test sees the value. It does not see whether the student wrote `age + 1`. The instructor reviews the expression.
 - `scripts/check_unfinished_starters.py` runs Python Basics and Control Flow. It does not run the Defining Functions suite. Structure validation still requires `NotImplementedError` in those starters.
-- The time limit stops a long run. It is not a security sandbox. Student code runs in a separate process with no course credentials. That is the current boundary.
+- The time limit stops a long run. It is not a security sandbox. Student code runs in a separate process with no course credentials and no GitHub token. That is the current boundary. Print checks and return checks both use that process boundary.
 - [PROGRESS.md](../PROGRESS.md) is a checklist. A checked box means the test passed. It does not record an explanation.
 
 `student/answers` still has an older Trace Age Next Year program. That program prints three labeled lines. The published test expects one printed integer and the stored names. This prototype does not change that old branch.
@@ -60,7 +60,7 @@ Use the contract the subject already teaches.
 | Defining Functions | Printed lines from a call. | `expect_output` |
 | Explain tasks | The placeholder is gone. | `expect_explanation_started` |
 
-Parameters and Return is the first subject that should check a returned value. It is not started. Later subjects can add exceptions, files, and object state when the instructor approves those subjects. Do not add those checks to an earlier exercise.
+Parameters and Return is the first subject that checks a returned value. Later subjects can add exceptions, files, and object state when the instructor approves those subjects. Do not add those checks to an earlier exercise.
 
 Five different questions stay separate:
 
@@ -161,6 +161,6 @@ Phase 2, approved in the student-experience request, adds study notes to [Trace 
 
 The published Trace the Calls contract still stores `called`. The proposal to check only the printed lines is in [the demonstrations index](demonstrations/README.md). Do not apply it without approval.
 
-Do not start Parameters and Return as a subject. The demonstration does not change that status.
+Parameters and Return is published. The demonstration is still not a student exercise.
 
 A later small batch can use the same notes on [Trace an Update](../practices/01-python-basics/01-variables/exercises/06-trace-an-update/README.md) (`py.m01.var.t01`). Stop there until the instructor asks for that batch.

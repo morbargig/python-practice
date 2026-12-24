@@ -2140,7 +2140,7 @@
       "moduleId": "py.m03",
       "slug": "parameters-and-return",
       "title": "Parameters and Return",
-      "status": "planned",
+      "status": "implemented",
       "prerequisites": [
         "py.m03.defining"
       ],
@@ -2156,7 +2156,140 @@
         "expert-algorithms": "required"
       },
       "path": "practices/03-functions/parameters-and-return",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "py.m03.param.p01",
+          "title": "Predict Print and Return",
+          "activityType": "predict-output",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/parameters-and-return/exercises/01-predict-print-and-return",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.e01",
+          "title": "Return a Doubled Number",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/parameters-and-return/exercises/02-return-a-doubled-number",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.e02",
+          "title": "Add Two Values",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/parameters-and-return/exercises/03-add-two-values",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.t01",
+          "title": "Trace a Returned Sum",
+          "activityType": "trace-table",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/parameters-and-return/exercises/04-trace-a-returned-sum",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.c01",
+          "title": "Complete the Return",
+          "activityType": "complete-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/parameters-and-return/exercises/05-complete-the-return",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.d01",
+          "title": "Fix Print Instead of Return",
+          "activityType": "debug",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/parameters-and-return/exercises/06-fix-print-instead-of-return",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.e03",
+          "title": "Return a Sign Label",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/parameters-and-return/exercises/07-return-a-sign-label",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.e04",
+          "title": "One Function Uses Another",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/parameters-and-return/exercises/08-one-function-uses-another",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.e05",
+          "title": "Read, Call, and Print",
+          "activityType": "write-code",
+          "difficulty": "Advanced",
+          "examReadiness": "intro-practice",
+          "path": "practices/03-functions/parameters-and-return/exercises/09-read-call-and-print",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.w01",
+          "title": "Explain Print and Return",
+          "activityType": "explain",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "practices/03-functions/parameters-and-return/exercises/10-explain-print-and-return",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m03.parameters"
+        },
+        {
+          "id": "py.m03.param.m01",
+          "title": "Bill with a Function",
+          "activityType": "combined",
+          "difficulty": "Challenge",
+          "examReadiness": "lesson-check",
+          "path": "practices/03-functions/parameters-and-return/exercises/11-bill-with-a-function",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m03.parameters"
+        }
+      ]
     },
     {
       "id": "py.m03.defaults",
@@ -3940,7 +4073,18 @@
       "py.m03.def.e05",
       "py.m03.def.e06",
       "py.m03.def.w01",
-      "py.m03.def.m01"
+      "py.m03.def.m01",
+      "py.m03.param.p01",
+      "py.m03.param.e01",
+      "py.m03.param.e02",
+      "py.m03.param.t01",
+      "py.m03.param.c01",
+      "py.m03.param.d01",
+      "py.m03.param.e03",
+      "py.m03.param.e04",
+      "py.m03.param.e05",
+      "py.m03.param.w01",
+      "py.m03.param.m01"
     ]
   },
   "legacyLessons": [

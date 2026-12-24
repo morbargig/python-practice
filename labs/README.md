@@ -26,4 +26,4 @@ Topics: comparisons, conditions, `for`, `while`, nested loops, counters, and acc
 
 Local notebook: [notebook.ipynb](../practices/03-functions/notebook.ipynb)
 
-Topics: defining a function and calling it. The function prints. It does not return a value.
+Topics: defining a function and calling it, then passing a value into a function and returning a value. Defining Functions prints. Parameters and Return returns a value.

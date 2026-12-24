@@ -40,7 +40,7 @@ Every subject uses these steps:
 | [matrix-diagram.md](matrix-diagram.md) | Text diagram for a later matrix lesson |
 | [new-python-feature.md](new-python-feature.md) | A Python tool the student has not used yet |
 
-The feedback prototype is [feedback-prototype.md](../feedback-prototype.md). Study notes are on Trace Age Next Year and Trace the Calls. The instructor demonstration of `return` is [parameters and return](../demonstrations/parameters-and-return/README.md). It is not a published lesson.
+The feedback prototype is [feedback-prototype.md](../feedback-prototype.md). Study notes are on Trace Age Next Year and Trace the Calls. Parameters and Return also uses a hint and a review line. The instructor demonstration of `return` is [parameters and return](../demonstrations/parameters-and-return/README.md). It is not a published lesson. The published subject is [Parameters and Return](../../practices/03-functions/parameters-and-return/README.md).
 
 ## Difficulty and exam readiness
 
@@ -56,6 +56,6 @@ Use fewer when more tasks would repeat the same idea. Do not add a task only to 
 
 ## Tests
 
-Public tests check printed output. A passing test does not prove speed, and it does not prove that every restriction was followed.
+Public tests check printed output. After Parameters and Return, a test may also compare a returned value. A passing test does not prove speed, and it does not prove that every restriction was followed.
 
-Python Basics programs print. They do not return a result. Starters raise `NotImplementedError` inside `main`. Expert is a track, not a difficulty level.
+Python Basics programs print. They do not return a result. Starters raise `NotImplementedError`. Expert is a track, not a difficulty level.

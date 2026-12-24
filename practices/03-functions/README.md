@@ -2,14 +2,14 @@
 
 Module id: `py.m03`.
 
-Status: partial. Defining Functions is implemented. The other subjects stay planned.
+Status: partial. Defining Functions and Parameters and Return are implemented. The other subjects stay planned.
 
 Teach a subject when its prerequisites are done. The module number is not the teaching order.
 
 | Subject | Status | Start |
 | --- | --- | --- |
 | Defining Functions | implemented | [defining-functions](defining-functions/README.md) |
-| Parameters and Return | planned | Not written yet |
+| Parameters and Return | implemented | [parameters-and-return](parameters-and-return/README.md) |
 | Default Arguments | planned | Not written yet |
 | Keyword Arguments | planned | Not written yet |
 | Variable-Length Arguments | planned | Not written yet |
@@ -21,7 +21,7 @@ Do these in the study order. The subject pages are the teaching units.
 
 None of these tasks is an official exam. No exam syllabus has been supplied.
 
-No PDF row maps to Defining Functions. Do not invent an original exercise for this subject.
+No PDF row maps to Defining Functions or to Parameters and Return. Do not invent an original exercise for these subjects.
 
 ## Difficulty
 
@@ -49,6 +49,17 @@ Exam readiness is separate. **Practice** means early work. **Lesson check** mean
 10. [Repeat a Block](defining-functions/exercises/10-repeat-a-block/README.md)
 11. [Explain Define and Call](defining-functions/exercises/11-explain-define-and-call/README.md)
 12. [Call the Right Message](../../challenges/35-call-the-right-message/README.md)
+13. [Predict Print and Return](parameters-and-return/exercises/01-predict-print-and-return/README.md)
+14. [Return a Doubled Number](parameters-and-return/exercises/02-return-a-doubled-number/README.md)
+15. [Add Two Values](parameters-and-return/exercises/03-add-two-values/README.md)
+16. [Trace a Returned Sum](parameters-and-return/exercises/04-trace-a-returned-sum/README.md)
+17. [Complete the Return](parameters-and-return/exercises/05-complete-the-return/README.md)
+18. [Fix Print Instead of Return](parameters-and-return/exercises/06-fix-print-instead-of-return/README.md)
+19. [Return a Sign Label](parameters-and-return/exercises/07-return-a-sign-label/README.md)
+20. [One Function Uses Another](parameters-and-return/exercises/08-one-function-uses-another/README.md)
+21. [Read, Call, and Print](parameters-and-return/exercises/09-read-call-and-print/README.md)
+22. [Explain Print and Return](parameters-and-return/exercises/10-explain-print-and-return/README.md)
+23. [Bill with a Function](parameters-and-return/exercises/11-bill-with-a-function/README.md)
 
 ## Write code
 
@@ -99,9 +110,61 @@ Pytest does not grade these words. Your instructor does.
 | --- | --- | --- |
 | py.m03.def.m01 | Challenge | [Call the Right Message](../../challenges/35-call-the-right-message/README.md) |
 
+## Parameters and Return
+
+A parameter is a name in the definition. An argument is the value in the call. Return gives a value back. Print writes a line.
+
+### Write code
+
+| ID | Difficulty | Exercise |
+| --- | --- | --- |
+| py.m03.param.e01 | Beginner | [Return a Doubled Number](parameters-and-return/exercises/02-return-a-doubled-number/README.md) |
+| py.m03.param.e02 | Easy | [Add Two Values](parameters-and-return/exercises/03-add-two-values/README.md) |
+| py.m03.param.e03 | Intermediate | [Return a Sign Label](parameters-and-return/exercises/07-return-a-sign-label/README.md) |
+| py.m03.param.e04 | Intermediate | [One Function Uses Another](parameters-and-return/exercises/08-one-function-uses-another/README.md) |
+| py.m03.param.e05 | Advanced | [Read, Call, and Print](parameters-and-return/exercises/09-read-call-and-print/README.md) |
+
+### Predict the output
+
+| ID | Difficulty | Exercise |
+| --- | --- | --- |
+| py.m03.param.p01 | Beginner | [Predict Print and Return](parameters-and-return/exercises/01-predict-print-and-return/README.md) |
+
+### Trace table
+
+| ID | Difficulty | Exercise |
+| --- | --- | --- |
+| py.m03.param.t01 | Easy | [Trace a Returned Sum](parameters-and-return/exercises/04-trace-a-returned-sum/README.md) |
+
+### Find and fix a bug
+
+| ID | Difficulty | Exercise |
+| --- | --- | --- |
+| py.m03.param.d01 | Intermediate | [Fix Print Instead of Return](parameters-and-return/exercises/06-fix-print-instead-of-return/README.md) |
+
+### Complete the code
+
+| ID | Difficulty | Exercise |
+| --- | --- | --- |
+| py.m03.param.c01 | Easy | [Complete the Return](parameters-and-return/exercises/05-complete-the-return/README.md) |
+
+### Explain the algorithm
+
+Pytest does not grade these words. Your instructor does.
+
+| ID | Difficulty | Exercise |
+| --- | --- | --- |
+| py.m03.param.w01 | Intermediate | [Explain Print and Return](parameters-and-return/exercises/10-explain-print-and-return/README.md) |
+
+### Combined challenge
+
+| ID | Difficulty | Exercise |
+| --- | --- | --- |
+| py.m03.param.m01 | Challenge | [Bill with a Function](parameters-and-return/exercises/11-bill-with-a-function/README.md) |
+
 ## Run the tests
 
-All Defining Functions tests:
+All published Functions tests:
 
 ```bash
 python -m pytest practices/03-functions
@@ -111,6 +174,12 @@ One exercise:
 
 ```bash
 python -m pytest practices/03-functions/defining-functions/exercises/02-print-a-welcome
+```
+
+Parameters and Return:
+
+```bash
+python -m pytest practices/03-functions/parameters-and-return
 ```
 
 The combined challenge:

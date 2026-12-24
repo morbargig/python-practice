@@ -37,11 +37,16 @@ _INCORRECT_TYPES = frozenset(
         "StoredTypeMismatch",
         "StepMismatch",
         "ProtectedTextMismatch",
+        "ReturnedValueMismatch",
+        "MissingFunction",
     }
 )
 # Exact course sentences. A different assertion that merely contains
 # "not finished" is not an unfinished starter.
 _UNFINISHED_SENTENCE = "The exercise is not finished. Write your program inside main()."
+_UNFINISHED_FUNCTION_SENTENCE = (
+    "The exercise is not finished. Write the function named in the exercise."
+)
 _EXPLANATION_SENTENCE = "The explanation is not written yet."
 
 
@@ -73,6 +78,8 @@ def _unresolved_failure(case: dict) -> bool:
     if name in _UNRESOLVED_TYPES:
         return True
     if name == "ProgramError" and _UNFINISHED_SENTENCE in message:
+        return True
+    if name == "ExerciseNotFinished" and _UNFINISHED_FUNCTION_SENTENCE in message:
         return True
     if name == "AssertionError" and _EXPLANATION_SENTENCE in message:
         return True
