@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import sys
 import tempfile
+import types
 from pathlib import Path
 
 from tests.support import (
@@ -574,6 +575,61 @@ def bare_object(class_name, attrs):
         "args": [],
         "attrs": attrs,
     }
+
+
+def load_quiz_answers(answer_path):
+    """Load the answers dictionary from a quiz file."""
+    path = Path(answer_path)
+    if not path.is_file():
+        raise MissingExercise(
+            "quiz_answers.py is missing. Keep the quiz answer file in the question folder."
+        )
+    try:
+        source = path.read_text(encoding="utf-8")
+        module = types.ModuleType("quiz_answers_student")
+        module.__file__ = str(path)
+        exec(compile(source, str(path), "exec"), module.__dict__)
+    except Exception as error:
+        raise ProgramError(
+            "quiz_answers.py stopped with an error.\n" + str(error)
+        ) from error
+    answers = getattr(module, "answers", None)
+    if not isinstance(answers, dict):
+        raise AssertionError(
+            "quiz_answers.py must keep a dictionary named answers."
+        )
+    return answers
+
+
+def expect_quiz_choice(answer_path, part, expected, *, hint=None, review=None):
+    """Check one multiple-choice answer. Do not print the correct choice."""
+    try:
+        answers = load_quiz_answers(answer_path)
+        if part not in answers:
+            raise ExerciseNotFinished(
+                "The quiz is not finished. "
+                f"Write an integer from 1 to 4 for part {part} in quiz_answers.py."
+            )
+        value = answers[part]
+        if value is None:
+            raise ExerciseNotFinished(
+                "The quiz is not finished. "
+                f"Write an integer from 1 to 4 for part {part} in quiz_answers.py."
+            )
+        if type(value) is not int or value < 1 or value > 4:
+            raise AssertionError(
+                f"Part {part} must be an integer from 1 to 4.\n"
+                f"Got: {value!r} ({type(value).__name__})"
+            )
+        if value != expected:
+            raise AssertionError(
+                f"Part {part} is not correct.\n"
+                f"Got: {value}"
+            )
+    except InfrastructureError:
+        raise
+    except AssertionError as error:
+        _fail(type(error), str(error), f"the choice for part {part}", hint, review)
 
 
 def expect_exam_answers_started(answer_path):

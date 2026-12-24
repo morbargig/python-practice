@@ -70,19 +70,19 @@
       "objectives": [
         "Trace an unfamiliar function",
         "Identify the purpose of the function",
-        "Explain edge cases"
+        "Decide about an edge case"
       ],
       "prerequisites": ["lists", "loops", "trace"],
       "required": [],
       "signatures": [],
       "inputContract": "The given function receives a list of integers.",
-      "outputContract": "Written trace, purpose, and explanation in answer.md.",
+      "outputContract": "Three integers from 1 to 4 in quiz_answers.py.",
       "restrictions": ["Do not change the given function"],
       "edgeCases": ["short list", "equal neighbors", "strictly decreasing list"],
       "subparts": [
-        {"id": "a", "points": 6, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
-        {"id": "b", "points": 3, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
-        {"id": "c", "points": 3, "assessment": "manual", "tests": ["test_written_answers_are_started"]}
+        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_part_a_choice"]},
+        {"id": "b", "points": 3, "assessment": "automated", "tests": ["test_part_b_choice"]},
+        {"id": "c", "points": 3, "assessment": "automated", "tests": ["test_part_c_choice"]}
       ]
     },
     {

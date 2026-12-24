@@ -6,7 +6,7 @@ They follow the algorithmic exam path: tracing, numbers, lists, matrices, and a 
 
 These exams are practice. They are not an official exam until the instructor provides the syllabus and the grading rules. Labels in the source map, including Exam Level, are not that syllabus.
 
-A public answer key will not be stored in this repository.
+Written explanations do not have a published answer key. Mock Exam 01 Question 3 is an automated quiz. Its public tests store the expected choices so they can grade correctness. Those choices are not hidden.
 
 | Exam | Status |
 | --- | --- |
