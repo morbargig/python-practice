@@ -198,6 +198,40 @@ def test_missing_helper_is_infrastructure(tmp_path, monkeypatch):
     assert "missing" in str(caught.value).lower()
 
 
+RETURNS_LIST = """\
+def first_two(numbers):
+    kept = []
+    kept.append(numbers[0])
+    kept.append(numbers[1])
+    return kept
+"""
+
+
+WRONG_LIST = """\
+def first_two(numbers):
+    return []
+"""
+
+
+def test_returned_list_passes(tmp_path):
+    folder = write_exercise(tmp_path, RETURNS_LIST)
+    expect_return(folder, "first_two", ([4, 7, 2],), [4, 7])
+    expect_return(folder, "first_two", ([8, 1],), [8, 1])
+    report = call_student_function(folder, "first_two", ([4, 7, 2],))
+    assert report["status"] == "ok"
+    assert report["type"] == "list"
+    assert report["value"] == [["int", 4], ["int", 7]]
+
+
+def test_wrong_returned_list_fails(tmp_path):
+    folder = write_exercise(tmp_path, WRONG_LIST)
+    with pytest.raises(ReturnedValueMismatch) as caught:
+        expect_return(folder, "first_two", ([4, 7, 2],), [4, 7])
+    message = str(caught.value)
+    assert "Expected: [4, 7] (list)" in message
+    assert "Got: [] (list)" in message
+
+
 def test_student_process_does_not_receive_github_token(tmp_path, monkeypatch):
     folder = write_exercise(
         tmp_path,

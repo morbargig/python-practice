@@ -48,12 +48,13 @@ Each selected question keeps the points of its part. Subparts have their own poi
 
 ## Prerequisites
 
-This paper uses strings, numbers, lists, tracing, matrices, classes, and recursion. The published course currently covers Python Basics, Control Flow, Defining Functions, Parameters and Return, and Strings. Lists, advanced matrices, object-oriented programming, and recursion are still planned. Use this paper after those later subjects have been taught.
+This paper uses strings, numbers, lists, tracing, matrices, classes, and recursion. The published course currently covers Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings, and Lists. Advanced matrices, object-oriented programming, and recursion are still planned. Use this paper after those later subjects have been taught.
 
 Useful pages:
 
 - [Parameters and Return](../../practices/03-functions/parameters-and-return/README.md)
 - [Strings](../../practices/04-data-structures/strings/README.md)
+- [Lists](../../practices/04-data-structures/lists/README.md)
 - [Data Structures](../../practices/04-data-structures/README.md)
 - [Algorithmic Thinking](../../practices/05-algorithmic-thinking/README.md)
 - [List Algorithms](../../practices/06-list-algorithms/README.md)

@@ -32,4 +32,4 @@ Topics: defining a function and calling it, then passing a value into a function
 
 Local notebook: [notebook.ipynb](../practices/04-data-structures/notebook.ipynb)
 
-Topics: strings, characters, indexes, length, walking characters, and building a new string. Lists are not in this notebook yet.
+Topics: strings, characters, indexes, length, walking characters, and building a new string. Lists, list indexes, walking a list, changing a list, and creating a new list.

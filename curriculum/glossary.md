@@ -14,7 +14,7 @@ Use these words in every subject. A new term is added here before a subject uses
 | float | מספר עשרוני | A number that can have a fraction. |
 | string | מחרוזת | Text. |
 | character | תו | One letter, digit, space, or symbol in a string. One character is a string of length 1. |
-| length | אורך | How many characters a string has. `len(text)` gives that number. |
+| length | אורך | How many characters a string has, or how many elements a list has. `len()` gives that number. |
 | concatenate | שרשור | Join two strings with `+`. |
 | bool | ערך בוליאני | True or False. It is not the text `True`. |
 | precedence | קדימות פעולות | The order of operations. `*` and `/` run before `+` and `-` unless parentheses say otherwise. |
@@ -42,6 +42,9 @@ Use these words in every subject. A new term is added here before a subject uses
 | new data | נתונים חדשים | Values you build. The original data stays as it was. |
 | bill | חשבון | The total cost. |
 | coin | מטבע | A piece used to make change. Python Basics uses coins of 10, 5, and 1. |
+| list | רשימה | An ordered collection of elements. A list can change. |
+| append | הוספה לסוף | Add one element at the end of a list. |
+| mutable | ניתן לשינוי | A value that can change in place. A list is mutable. A string is not. |
 | change the original list | לשנות את הרשימה המקורית | Write new values into the same list. |
 | create a new list | ליצור רשימה חדשה | Build another list and leave the original as it was. |
 | edge case | מקרה קצה | An allowed input at a limit, such as 0. |

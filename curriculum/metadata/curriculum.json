@@ -2549,7 +2549,7 @@
       "moduleId": "py.m04",
       "slug": "lists",
       "title": "Lists",
-      "status": "planned",
+      "status": "implemented",
       "prerequisites": [
         "py.m02.for-loops",
         "py.m02.basic-counters",
@@ -2567,7 +2567,188 @@
         "expert-algorithms": "required"
       },
       "path": "practices/04-data-structures/lists",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "py.m04.list.p01",
+          "title": "Predict an Element and an Index",
+          "activityType": "predict-output",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/01-predict-an-element-and-an-index",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.e01",
+          "title": "Print the First Element",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/02-print-the-first-element",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.e02",
+          "title": "Print the Length",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/03-print-the-length",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.t01",
+          "title": "Trace a Walk Through a List",
+          "activityType": "trace-table",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/04-trace-a-walk",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.c01",
+          "title": "Complete the Last Index",
+          "activityType": "complete-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/05-complete-the-last-index",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.d01",
+          "title": "Fix the Last Element",
+          "activityType": "debug",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/06-fix-the-last-element",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.e03",
+          "title": "Print Each Element",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/07-print-each-element",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.e04",
+          "title": "Count a Target",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/08-count-a-target",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.e05",
+          "title": "Replace an Element",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/09-replace-an-element",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.e06",
+          "title": "Add and Remove the Last Element",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/10-add-and-remove-the-last",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.w01",
+          "title": "Explain Value and Index",
+          "activityType": "explain",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "practices/04-data-structures/lists/exercises/11-explain-value-and-index",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.e07",
+          "title": "Keep Even Values",
+          "activityType": "write-code",
+          "difficulty": "Advanced",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/12-keep-even-values",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.e08",
+          "title": "Return a Count",
+          "activityType": "write-code",
+          "difficulty": "Advanced",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/13-return-a-count",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.e09",
+          "title": "Sum of Even Values",
+          "activityType": "write-code",
+          "difficulty": "Advanced",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/lists/exercises/14-sum-of-even-values",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        },
+        {
+          "id": "py.m04.list.m01",
+          "title": "List Report",
+          "activityType": "combined",
+          "difficulty": "Challenge",
+          "examReadiness": "lesson-check",
+          "path": "practices/04-data-structures/lists/exercises/15-list-report",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.lists"
+        }
+      ]
     },
     {
       "id": "py.m04.tuples",
@@ -4243,7 +4424,22 @@
       "py.m04.str.e05",
       "py.m04.str.w01",
       "py.m04.str.e06",
-      "py.m04.str.m01"
+      "py.m04.str.m01",
+      "py.m04.list.p01",
+      "py.m04.list.e01",
+      "py.m04.list.e02",
+      "py.m04.list.t01",
+      "py.m04.list.c01",
+      "py.m04.list.d01",
+      "py.m04.list.e03",
+      "py.m04.list.e04",
+      "py.m04.list.e05",
+      "py.m04.list.e06",
+      "py.m04.list.w01",
+      "py.m04.list.e07",
+      "py.m04.list.e08",
+      "py.m04.list.e09",
+      "py.m04.list.m01"
     ]
   },
   "legacyLessons": [
