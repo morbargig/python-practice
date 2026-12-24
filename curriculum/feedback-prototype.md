@@ -27,7 +27,7 @@ Weaknesses left for a later approval:
 - A public test does not prove that a Python Basics program avoided a loop or a list. The instructor still reviews restrictions.
 - A trace can store `18` directly. The test sees the value. It does not see whether the student wrote `age + 1`. The instructor reviews the expression.
 - `scripts/check_unfinished_starters.py` runs Python Basics and Control Flow. It does not run the Defining Functions suite. Structure validation still requires `NotImplementedError` in those starters.
-- The time limit stops a long run. It is not a security sandbox. Student code runs in a separate process with no course credentials. That is the current boundary.
+- The time limit stops a long run. It is not a security sandbox. Student code runs in a separate process with no course credentials and no GitHub token. That is the current boundary. Print checks and return checks both use that process boundary.
 - [PROGRESS.md](../PROGRESS.md) is a checklist. A checked box means the test passed. It does not record an explanation.
 
 `student/answers` still has an older Trace Age Next Year program. That program prints three labeled lines. The published test expects one printed integer and the stored names. This prototype does not change that old branch.

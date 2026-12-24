@@ -1,10 +1,12 @@
 # Tests
 
-Exercise tests live next to each starter, in `test_exercise.py`. The shared helper is [support.py](support.py). It runs `exercise.py` and captures the printed text. After the data-types lesson, a test can also read the names stored in `main`. After Parameters and Return, `expect_return` loads `exercise.py` and compares a returned value.
+Exercise tests live next to each starter, in `test_exercise.py`. The shared helper is [support.py](support.py). It runs `exercise.py` and captures the printed text. After the data-types lesson, a test can also read the names stored in `main`. After Parameters and Return, `expect_return` runs `exercise.py` in a separate process, calls the named function, and compares a returned value. The helper is [inspect_return.py](inspect_return.py). It writes a structured report. The parent process applies the time limit.
 
 The inspector in [inspect_main.py](inspect_main.py) watches the function object stored as `main`. It reads that frame's local names. It does not call `locals()`. A nested function that is also named `main` is ignored. Students do not call `locals()`. They print the result.
 
 A program that does not finish is stopped after a short time. The message says the program did not finish. It does not decide the cause. A crash shows the exception line. The full traceback stays available when `PY_PRACTICE_TRACEBACK=1`.
+
+Student programs run in a separate process. That process does not receive course credentials or a GitHub token. A timeout is not a sandbox. An unfinished function is UNRESOLVED. A wrong returned value, a program exception, and a timeout are FAIL. A missing report or a broken check helper is an infrastructure error, not a student status.
 
 These checks compare behavior. A restriction such as "do not use a list" stays with the instructor when the printed lines cannot show it.
 

@@ -4,9 +4,10 @@ After the data-types lesson, a check can also read the names stored in
 main. The inspector reads the frame's local names. It does not call
 locals(). Students still print the result. They do not call locals().
 
-Parameters and Return checks a returned value. The helper loads
-exercise.py and calls the named function. Students do not call the
-helper.
+Parameters and Return checks a returned value. The helper runs
+exercise.py in a separate process, calls the named function, and reads
+a structured report. Students do not call the helper. A time limit
+stops a long run. It is not a security sandbox.
 
 Optional study notes can name the check, a hint, and a page to review.
 The notes do not guess the cause.
@@ -16,7 +17,6 @@ follow, such as "do not use a list", stays with the instructor when the
 printed lines cannot show it.
 """
 
-import importlib.util
 import json
 import os
 import subprocess
@@ -25,6 +25,23 @@ import tempfile
 from pathlib import Path
 
 INSPECTOR = Path(__file__).resolve().parent / "inspect_main.py"
+RETURN_INSPECTOR = Path(__file__).resolve().parent / "inspect_return.py"
+_STUDENT_ENV_KEEP = (
+    "PATH",
+    "HOME",
+    "LANG",
+    "LC_ALL",
+    "LC_CTYPE",
+    "LC_MESSAGES",
+    "TMPDIR",
+    "TMP",
+    "TEMP",
+    "SYSTEMROOT",
+    "WINDIR",
+    "USERPROFILE",
+    "PATHEXT",
+    "COMSPEC",
+)
 
 EXPLANATION_PLACEHOLDER = "Write your explanation here."
 STUDENT_START = "# STUDENT CODE — START"
@@ -90,6 +107,10 @@ class MissingFunction(PracticeCheckError):
     """The required function is not defined."""
 
 
+class InfrastructureError(Exception):
+    """The check itself could not run. This is not a student status."""
+
+
 def _with_feedback(message, checked, hint, review):
     """Attach study notes to a failure. Do not guess the cause."""
     if checked is None and hint is None and review is None:
@@ -113,9 +134,19 @@ def _fail(error_type, message, checked=None, hint=None, review=None):
 
 
 def _student_env():
-    env = os.environ.copy()
+    """Build a small environment for student code.
+
+    Course credentials and GitHub tokens stay out of this environment.
+    A timeout still is not a sandbox.
+    """
+    env = {}
+    for key in _STUDENT_ENV_KEEP:
+        value = os.environ.get(key)
+        if value is not None:
+            env[key] = value
     env["PYTHONUNBUFFERED"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
+    env["PYTHONDONTWRITEBYTECODE"] = "1"
     return env
 
 
@@ -488,45 +519,62 @@ def expect_protected_unchanged(exercise_dir, template):
         )
 
 
-def _load_exercise_module(exercise_dir):
-    """Load exercise.py. Do not call main()."""
-    exercise_path = _exercise_path(exercise_dir)
-    module_name = "student_exercise_" + exercise_path.parent.name.replace("-", "_")
-    spec = importlib.util.spec_from_file_location(module_name, exercise_path)
-    if spec is None or spec.loader is None:
-        raise ProgramError("The check could not load exercise.py.")
-    module = importlib.util.module_from_spec(spec)
-    try:
-        spec.loader.exec_module(module)
-    except NotImplementedError:
-        raise ExerciseNotFinished(UNFINISHED_FUNCTION) from None
-    except Exception as error:
-        raise ProgramError(_stopped(f"{type(error).__name__}: {error}")) from None
-    return module
+def _unpack_returned(type_name, value):
+    if type_name == "NoneType":
+        return None
+    if type_name in {"bool", "int", "float", "str"}:
+        return value
+    return None
 
 
-def _call_student_function(module, function_name, args):
-    function = getattr(module, function_name, None)
-    if not callable(function):
-        raise MissingFunction(
-            f"Missing function.\nDefine {function_name} in exercise.py."
-        )
-    try:
-        return function(*args)
-    except NotImplementedError:
-        raise ExerciseNotFinished(UNFINISHED_FUNCTION) from None
-    except Exception as error:
-        raise ProgramError(_stopped(f"{type(error).__name__}: {error}")) from None
-
-
-def _returned_mismatch(function_name, args, expected, actual):
+def _returned_mismatch(function_name, args, expected, actual, actual_type):
     shown_args = ", ".join(repr(value) for value in args)
     return (
         "The returned value does not match.\n"
         f"Call: {function_name}({shown_args})\n"
         f"Expected: {expected!r} ({type(expected).__name__})\n"
-        f"Got: {actual!r} ({type(actual).__name__})"
+        f"Got: {actual!r} ({actual_type})"
     )
+
+
+def call_student_function(exercise_dir, function_name, args, timeout=2):
+    """Run one student function in a separate process.
+
+    Return the structured report. Raise ProgramTimeout when the time
+    limit stops the run. Raise InfrastructureError when the report
+    cannot be read.
+    """
+    exercise_path = _exercise_path(exercise_dir)
+    if not RETURN_INSPECTOR.is_file():
+        raise InfrastructureError("The return check helper is missing.")
+    with tempfile.TemporaryDirectory(prefix="py-practice-return-") as temp_name:
+        report_path = Path(temp_name) / "report.json"
+        try:
+            result = _run_student(
+                [
+                    sys.executable,
+                    str(RETURN_INSPECTOR),
+                    str(exercise_path),
+                    str(report_path),
+                    function_name,
+                    json.dumps(list(args)),
+                ],
+                "",
+                timeout,
+                exercise_path.parent,
+            )
+        except ProgramTimeout:
+            raise
+        if not report_path.is_file():
+            detail = _exception_line(result.stderr) or "The check could not read the return report."
+            raise InfrastructureError(detail)
+        try:
+            report = json.loads(report_path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as error:
+            raise InfrastructureError("The check could not read the return report.") from error
+    if not isinstance(report, dict) or "status" not in report:
+        raise InfrastructureError("The return report is missing its status.")
+    return report
 
 
 def expect_return(
@@ -535,22 +583,44 @@ def expect_return(
     args,
     expected,
     *,
+    timeout=2,
     checked=None,
     hint=None,
     review=None,
 ):
     """Call one student function and compare the returned value.
 
+    The student function runs in a separate process with a time limit.
     Several calls belong in several tests, or in one test that calls this
     helper more than once. A printed line is not the returned value.
     """
     try:
-        module = _load_exercise_module(exercise_dir)
-        actual = _call_student_function(module, function_name, args)
-        if type(actual) is not type(expected) or actual != expected:
-            raise ReturnedValueMismatch(
-                _returned_mismatch(function_name, args, expected, actual)
+        report = call_student_function(
+            exercise_dir, function_name, args, timeout=timeout
+        )
+        status = report.get("status")
+        if status == "not_finished":
+            raise ExerciseNotFinished(UNFINISHED_FUNCTION)
+        if status == "missing_function":
+            raise MissingFunction(
+                f"Missing function.\nDefine {function_name} in exercise.py."
             )
+        if status == "exception":
+            raise ProgramError(_stopped(report.get("error") or ""))
+        if status != "ok":
+            raise InfrastructureError(
+                report.get("error") or "The return check did not produce a student result."
+            )
+        actual_type = report.get("type") or "unknown"
+        actual = _unpack_returned(actual_type, report.get("value"))
+        if actual_type != type(expected).__name__ or actual != expected:
+            raise ReturnedValueMismatch(
+                _returned_mismatch(function_name, args, expected, actual, actual_type)
+            )
+    except InfrastructureError:
+        raise
+    except ProgramTimeout as error:
+        _fail(ProgramTimeout, str(error), checked, hint, review)
     except AssertionError as error:
         _fail(type(error), str(error), checked, hint, review)
 

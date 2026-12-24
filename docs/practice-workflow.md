@@ -51,6 +51,8 @@ An infrastructure error means the tests could not be collected, a required test 
 - Incorrect call sequence.
 - The program stopped with an error.
 - The program did not finish within the time limit.
+- The returned value does not match.
+- A required function is missing.
 - Modified protected code, only when a check compares the lines outside the edit region.
 
 The message names the check, the expected result, and the actual result. It adds a hint and a review line on the exercises that use study notes.
