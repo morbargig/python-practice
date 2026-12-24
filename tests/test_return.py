@@ -199,37 +199,36 @@ def test_missing_helper_is_infrastructure(tmp_path, monkeypatch):
 
 
 RETURNS_LIST = """\
-def keep_even(numbers):
+def first_two(numbers):
     kept = []
-    for number in numbers:
-        if number % 2 == 0:
-            kept.append(number)
+    kept.append(numbers[0])
+    kept.append(numbers[1])
     return kept
 """
 
 
 WRONG_LIST = """\
-def keep_even(numbers):
+def first_two(numbers):
     return []
 """
 
 
 def test_returned_list_passes(tmp_path):
     folder = write_exercise(tmp_path, RETURNS_LIST)
-    expect_return(folder, "keep_even", ([4, 7, 2],), [4, 2])
-    expect_return(folder, "keep_even", ([],), [])
-    report = call_student_function(folder, "keep_even", ([4, 7, 2],))
+    expect_return(folder, "first_two", ([4, 7, 2],), [4, 7])
+    expect_return(folder, "first_two", ([8, 1],), [8, 1])
+    report = call_student_function(folder, "first_two", ([4, 7, 2],))
     assert report["status"] == "ok"
     assert report["type"] == "list"
-    assert report["value"] == [["int", 4], ["int", 2]]
+    assert report["value"] == [["int", 4], ["int", 7]]
 
 
 def test_wrong_returned_list_fails(tmp_path):
     folder = write_exercise(tmp_path, WRONG_LIST)
     with pytest.raises(ReturnedValueMismatch) as caught:
-        expect_return(folder, "keep_even", ([4, 7, 2],), [4, 2])
+        expect_return(folder, "first_two", ([4, 7, 2],), [4, 7])
     message = str(caught.value)
-    assert "Expected: [4, 2] (list)" in message
+    assert "Expected: [4, 7] (list)" in message
     assert "Got: [] (list)" in message
 
 
