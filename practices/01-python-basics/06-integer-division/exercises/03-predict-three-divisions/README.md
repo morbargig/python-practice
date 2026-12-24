@@ -58,6 +58,7 @@ No sample output is given for this task. Compute the output by hand. The task sh
 ## Hints
 
 - `/` can leave a fraction. `//` keeps whole groups. `%` keeps what is left.
+- Equal is not part of this task.
 
 ## Starter
 
@@ -79,4 +80,4 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/03-pre
 
 A test failure shows the input, the expected output, and the output your program printed.
 
-The study guide is [study-guide.md](../../README.md).
+The study guide is [study-guide.md](../../../study-guide.md).

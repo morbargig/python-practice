@@ -116,3 +116,11 @@ The shared notebook is [notebook.ipynb](../notebook.ipynb). It uses different wo
 9. Explain the solution.
 
 Print the result. Do not return it. Do not pass a value into a function. Do not use a list.
+
+## How you test
+
+From the repository root:
+
+```bash
+python -m pytest practices/03-functions/defining-functions
+```

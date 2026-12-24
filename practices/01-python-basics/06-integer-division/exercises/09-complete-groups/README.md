@@ -17,7 +17,7 @@ The total and the group size are already read in `exercise.py`. The group size i
 
 Line 1 is the total. Line 2 is the group size. Both are whole numbers. The total is not negative. The group size is greater than 0.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads those lines. Do not call `input()` again.
 
 ## Output
 
@@ -103,4 +103,4 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/09-com
 
 A test failure shows the input, the expected output, and the output your program printed.
 
-The study guide is [study-guide.md](../../README.md).
+The study guide is [study-guide.md](../../../study-guide.md).

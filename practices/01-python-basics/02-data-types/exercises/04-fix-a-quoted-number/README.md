@@ -13,7 +13,7 @@
 
 The program should print `4`. It keeps `3` as text, then tries to add `1`.
 
-Read `buggy.py`. Write the fixed program in `exercise.py`.
+Read `buggy.py`. Write the fixed program in `exercise.py`. Keep the name `count`. Store the integer `3` in `count`. The check reads `count`.
 
 ## Input
 

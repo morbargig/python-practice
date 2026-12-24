@@ -65,7 +65,6 @@ negative 0
 - Do not add a library.
 - Use while.
 - Do not use for or range().
-- Do not use a list.
 
 ## Edge cases
 

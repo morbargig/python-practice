@@ -13,5 +13,8 @@ def test_one():
 def test_all_negative():
     expect_output(EXERCISE, '3\n-8\n-1\n-3\n', '-8\n')
 
+def test_later_smallest():
+    expect_output(EXERCISE, '3\n5\n-2\n1\n', '-2\n')
+
 def test_tie():
     expect_output(EXERCISE, '2\n7\n7\n', '7\n')

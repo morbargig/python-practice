@@ -11,9 +11,14 @@
 
 ## Task
 
-Print four lines. The lines are an integer, a float, a string, and a bool.
+Store four values. Then print them, one per line.
 
-Use `17`, `3.5`, `Ada`, and `True`.
+- `whole` is the integer `17`.
+- `price` is the float `3.5`.
+- `name` is the string `Ada`.
+- `ready` is the bool `True`.
+
+The check reads those four names.
 
 ## Input
 

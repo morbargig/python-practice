@@ -25,7 +25,7 @@ Line 2 is the second integer.
 
 Line 3 is the third integer.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads those lines. Do not call `input()` again.
 
 ## Output
 

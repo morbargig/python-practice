@@ -43,8 +43,8 @@ Return a new list of the round numbers where a recovery occurred, in order. Use 
 
 A log has `n` readings.
 
-1. What is the smallest possible length of the list returned by `recovery_rounds`? Give a log of length 4 that reaches that length.
-2. What is the largest possible length of the list returned by `recovery_rounds`? Give a log of length 4 that reaches that length.
+1. What is the smallest possible length of the list returned by `recovery_rounds`? Give a log of length 4 and a `floor` that reach that length.
+2. What is the largest possible length of the list returned by `recovery_rounds`? Give a log of length 4 and a `floor` that reach that length.
 
 Write part c in `answer.md`.
 
@@ -61,6 +61,18 @@ Write part c in `answer.md`.
 - A log with one reading returns an empty list.
 - Index `0` is not a recovery.
 - A previous score equal to `floor` is not a recovery.
+
+## Steps
+
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
 
 ## Test
 

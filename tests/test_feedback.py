@@ -20,6 +20,7 @@ from tests.support import (
 )
 
 OLD_PRINT = (
+    "Checked: the printed output.\n"
     "The printed output does not match.\n"
     "--- Input ---\n"
     "(no input)\n"

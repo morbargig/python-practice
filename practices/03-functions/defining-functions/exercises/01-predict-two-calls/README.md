@@ -61,6 +61,8 @@ Output:
 ```text
 Ding
 Dong
+Ding
+Dong
 ```
 
 ### Example 2
@@ -69,11 +71,14 @@ Input:
 
 The program reads no input.
 
-Output:
+A program that calls `show_bell` once prints:
 
 ```text
-Start
+Ding
+Dong
 ```
+
+That is not the output of this exercise.
 
 ## Restrictions
 

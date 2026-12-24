@@ -17,7 +17,7 @@ The two integers are already read in `exercise.py`. Print the first integer minu
 
 Line 1 is the first integer. Line 2 is the second integer. A value may be negative or zero.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads those lines. Do not call `input()` again.
 
 ## Output
 
@@ -101,4 +101,4 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/07-complete-
 
 A test failure shows the input, the expected output, and the output your program printed.
 
-The study guide is [study-guide.md](../../README.md).
+The study guide is [study-guide.md](../../../study-guide.md).

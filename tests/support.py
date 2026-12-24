@@ -238,6 +238,7 @@ def run_program(exercise_dir, stdin_text, timeout=2):
 def _output_mismatch(stdin_text, expected, actual):
     shown_input = stdin_text if stdin_text else "(no input)\n"
     return (
+        "Checked: the printed output.\n"
         "The printed output does not match.\n"
         "--- Input ---\n"
         f"{shown_input}"
@@ -532,6 +533,7 @@ def _unpack_returned(type_name, value):
 def _returned_mismatch(function_name, args, expected, actual, actual_type):
     shown_args = ", ".join(repr(value) for value in args)
     return (
+        "Checked: the returned value.\n"
         "The returned value does not match.\n"
         f"Call: {function_name}({shown_args})\n"
         f"Expected: {expected!r} ({type(expected).__name__})\n"
@@ -618,6 +620,63 @@ def expect_return(
         if actual_type != type(expected).__name__ or actual != expected:
             raise ReturnedValueMismatch(
                 _returned_mismatch(function_name, args, expected, actual, actual_type)
+            )
+    except InfrastructureError:
+        raise
+    except ProgramTimeout as error:
+        _fail(ProgramTimeout, str(error), checked, hint, review)
+    except AssertionError as error:
+        _fail(type(error), str(error), checked, hint, review)
+
+
+def expect_return_unchanged(
+    exercise_dir,
+    function_name,
+    args,
+    expected,
+    *,
+    preserve=0,
+    timeout=2,
+    checked=None,
+    hint=None,
+    review=None,
+):
+    """Call a function, compare the return value, and check that one argument stayed the same."""
+    original = args[preserve]
+    try:
+        report = call_student_function(
+            exercise_dir, function_name, args, timeout=timeout
+        )
+        status = report.get("status")
+        if status == "not_finished":
+            raise ExerciseNotFinished(UNFINISHED_FUNCTION)
+        if status == "missing_function":
+            raise MissingFunction(
+                f"Missing function.\nDefine {function_name} in exercise.py."
+            )
+        if status == "exception":
+            raise ProgramError(_stopped(report.get("error") or ""))
+        if status != "ok":
+            raise InfrastructureError(
+                report.get("error") or "The return check did not produce a student result."
+            )
+        actual_type = report.get("type") or "unknown"
+        actual = _unpack_returned(actual_type, report.get("value"))
+        if actual_type != type(expected).__name__ or actual != expected:
+            raise ReturnedValueMismatch(
+                _returned_mismatch(function_name, args, expected, actual, actual_type)
+            )
+        packed_args = report.get("args")
+        if not isinstance(packed_args, list) or preserve >= len(packed_args):
+            raise InfrastructureError("The return check did not report the arguments.")
+        kept_type, kept_value = packed_args[preserve]
+        kept = _unpack_returned(kept_type, kept_value)
+        if kept != original:
+            raise ReturnedValueMismatch(
+                "Checked: the original input.\n"
+                "The original input was changed.\n"
+                f"Expected: {original!r}\n"
+                f"Got: {kept!r}"
             )
     except InfrastructureError:
         raise

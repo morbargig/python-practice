@@ -51,7 +51,7 @@ The program reads no input.
 Output:
 
 ```text
-3
+6
 ```
 
 ### Example 2
@@ -60,11 +60,13 @@ Input:
 
 The program reads no input.
 
-Output:
+A program that adds 1 and then 2 prints:
 
 ```text
-5
+3
 ```
+
+That is not the output of this exercise.
 
 ## Restrictions
 
@@ -92,7 +94,7 @@ Output:
 ## Hints
 
 - Write the total after each addition.
-- 1, then 3, then 6.
+- Start at 0. Add 1, then 2, then 3.
 
 ## Starter
 

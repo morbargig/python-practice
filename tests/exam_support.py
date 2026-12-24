@@ -138,6 +138,7 @@ def expect_exam_return(exercise_dir, function_name, args, expected, *, timeout=2
         actual = unpack(report.get("result"))
         if type(actual) is not type(expected) or actual != expected:
             raise ReturnedValueMismatch(
+                "Checked: the returned value.\n"
                 "The returned value does not match.\n"
                 f"Call: {function_name}{tuple(args)!r}\n"
                 f"Expected: {expected!r} ({type(expected).__name__})\n"
@@ -163,6 +164,7 @@ def expect_exam_print(exercise_dir, function_name, args, expected_printed, *, ti
         actual = report.get("printed") or ""
         if actual != expected_printed:
             raise OutputMismatch(
+                "Checked: the printed output.\n"
                 "The printed output does not match.\n"
                 "--- Expected ---\n"
                 f"{expected_printed}"
@@ -189,6 +191,7 @@ def expect_exam_main(exercise_dir, stdin_text, expected_printed, *, timeout=2, c
         actual = report.get("printed") or ""
         if actual != expected_printed:
             raise OutputMismatch(
+                "Checked: the printed output.\n"
                 "The printed output does not match.\n"
                 "--- Input ---\n"
                 f"{stdin_text if stdin_text else '(no input)'}\n"
@@ -229,6 +232,7 @@ def expect_exam_return_unchanged(
         actual = unpack(report.get("result"))
         if type(actual) is not type(expected) or actual != expected:
             raise ReturnedValueMismatch(
+                "Checked: the returned value.\n"
                 "The returned value does not match.\n"
                 f"Call: {function_name}{tuple(args)!r}\n"
                 f"Expected: {expected!r} ({type(expected).__name__})\n"
@@ -384,6 +388,7 @@ def expect_method_print(
         actual = report.get("printed") or ""
         if actual != expected_printed:
             raise OutputMismatch(
+                "Checked: the printed output.\n"
                 "The printed output does not match.\n"
                 "--- Expected ---\n"
                 f"{expected_printed}"

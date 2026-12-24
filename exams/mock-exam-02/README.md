@@ -156,7 +156,7 @@ If a manual grade is missing, the report stays incomplete. It does not invent a 
 ## Questions
 
 1. [Ready garden tags](questions/q01/README.md)
-2. [Digit spans of neighboring numbers](questions/q02/README.md)
+2. [Positive numbers and rising pairs](questions/q02/README.md)
 3. [Trace a wave check](questions/q03/README.md)
 4. [Clinic visit minutes](questions/q04/README.md)
 5. [Score recoveries in a match log](questions/q05/README.md)

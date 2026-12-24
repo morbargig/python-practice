@@ -90,6 +90,6 @@ From the repository root:
 python -m pytest practices/02-control-flow/06-basic-counters/exercises/18-explain-the-maximum-start
 ```
 
-A test failure shows the input, the expected output, and the output your program printed.
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
 
 The subject page is [README.md](../../README.md).

@@ -49,9 +49,9 @@ The program reads no input.
 Output:
 
 ```text
-1
-2
+5
 3
+1
 ```
 
 ### Example 2
@@ -60,13 +60,15 @@ Input:
 
 The program reads no input.
 
-Output:
+A program that uses `range(1, 4)` prints:
 
 ```text
+1
 2
-4
-6
+3
 ```
+
+That is not the output of this exercise.
 
 ## Restrictions
 

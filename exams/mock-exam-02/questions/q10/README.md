@@ -65,6 +65,18 @@ Return `True` if every number in `values` is a step number. Otherwise return `Fa
 
 Write parts a and b in `answer.md`.
 
+## Steps
+
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
+
 ## Test
 
 From the repository root:

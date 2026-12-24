@@ -12,3 +12,6 @@ def test_zero_rows():
 
 def test_one_by_two():
     expect_output(EXERCISE, '1\n2\n', '**\n')
+
+def test_zero_columns():
+    expect_output(EXERCISE, '2\n0\n', '')

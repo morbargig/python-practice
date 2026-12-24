@@ -15,3 +15,6 @@ def test_seven():
 
 def test_zero():
     expect_output(EXERCISE, '0\n', '0\n')
+
+def test_three_digits():
+    expect_output(EXERCISE, '105\n', '5\n')

@@ -62,6 +62,18 @@ Print the campus of the course with the highest total minutes for `level`. Assum
 - An unknown level.
 - A course with no lessons of that level.
 
+## Steps
+
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
+
 ## Test
 
 From the repository root:

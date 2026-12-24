@@ -57,6 +57,18 @@ Change `matrix` in place. Fill every cell with an integer from `low` to `high`, 
 - Equal boundary and interior values.
 - One interior cell equal to a boundary cell.
 
+## Steps
+
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
+
 ## Test
 
 From the repository root:

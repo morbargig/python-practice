@@ -14,7 +14,7 @@
 Read N. Print the same lines as this loop.
 
 ```python
-for number in range(1, n + 1, 2):
+for number in range(1, N + 1, 2):
     print(number)
 ```
 

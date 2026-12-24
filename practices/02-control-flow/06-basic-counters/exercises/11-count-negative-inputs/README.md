@@ -11,7 +11,7 @@
 
 ## Task
 
-Read N, then read N integers. Print how many are less than zero. Zero is not negative. If N is 0, print 0.
+Read N, then read N integers. Print how many are less than zero. Zero is not negative. If N is 0, print 0. Do not store the integers in a list.
 
 ## Input
 

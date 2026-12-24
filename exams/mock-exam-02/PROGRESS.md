@@ -15,7 +15,7 @@ Select questions before grading. See [README.md](README.md).
 ## Part A — answer 3
 
 - [ ] q01 Ready garden tags
-- [ ] q02 Digit spans of neighboring numbers
+- [ ] q02 Positive numbers and rising pairs
 - [ ] q03 Trace a wave check
 - [ ] q04 Clinic visit minutes
 

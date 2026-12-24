@@ -15,3 +15,6 @@ def test_equal():
 
 def test_negatives():
     expect_output(EXERCISE, '-1\n-8\n', '-8\n')
+
+def test_equal_negatives():
+    expect_output(EXERCISE, '-5\n-5\n', '-5\n')

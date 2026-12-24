@@ -25,3 +25,4 @@ def test_print_urgent_ids():
     expect_exam_print(EXERCISE, "print_urgent_ids", (VISITS, "north", 6), "")
     expect_exam_print(EXERCISE, "print_urgent_ids", (VISITS, "south", 4), "40\n")
     expect_exam_print(EXERCISE, "print_urgent_ids", (VISITS, "east", 1), "")
+    expect_exam_print(EXERCISE, "print_urgent_ids", ([], "north", 1), "")

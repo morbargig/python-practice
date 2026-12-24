@@ -1,5 +1,6 @@
 # Exercise: py.m02.cond.c01
-# Write your program inside main.
+# The starter already reads the number.
+# Write the if branch and the else branch.
 # Print the result. Do not return it.
 
 

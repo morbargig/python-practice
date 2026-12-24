@@ -21,7 +21,7 @@ Do not change the line that stores `last_index`.
 
 Line 1 is the string. The string has at least one character.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads that line. Do not call `input()` again.
 
 ## Output
 

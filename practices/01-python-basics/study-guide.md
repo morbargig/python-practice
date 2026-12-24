@@ -225,7 +225,7 @@ The lesson uses seven kinds of work. Do them in the order on the [practice page]
 | --- | --- |
 | Write code | Write the whole program inside `main`. |
 | Predict the output | Read a short program. Print what it would print. |
-| Trace table | Print each name and each value. |
+| Trace table | Trace the steps by hand. Print the result named on the exercise page. |
 | Find and fix a bug | Read `buggy.py`. Write the fixed program. |
 | Complete the code | The input is already read. Write the missing lines. |
 | Explain the algorithm | Write a few sentences in `answer.md`. |

@@ -100,4 +100,4 @@ python -m pytest practices/01-python-basics/01-variables/exercises/01-age-next-y
 
 A test failure shows the input, the expected output, and the output your program printed.
 
-The study guide is [study-guide.md](../../README.md).
+The study guide is [study-guide.md](../../../study-guide.md).

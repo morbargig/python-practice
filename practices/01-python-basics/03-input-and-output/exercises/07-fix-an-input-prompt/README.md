@@ -19,6 +19,8 @@ Read `buggy.py`. Write the fixed program in `exercise.py`.
 
 One line. The line is the name.
 
+Call `input()` with no message inside the parentheses.
+
 ## Output
 
 Print one line. The line is the name only.

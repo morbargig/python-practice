@@ -23,7 +23,7 @@ An **adjacent even pair** is an adjacent pair in which both numbers are even.
 
 Overlapping adjacent pairs count separately. `[2, 4, 6]` has two adjacent even pairs.
 
-## Part A — 6 points
+## Part a — 6 points
 
 Write `count_even`. Keep this signature:
 
@@ -41,7 +41,7 @@ count_even([1, 3, 5])        # 0
 count_even([])               # 0
 ```
 
-## Part B — 6 points
+## Part b — 6 points
 
 Write `count_even_pairs`. Keep this signature:
 

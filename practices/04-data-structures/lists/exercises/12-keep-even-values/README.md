@@ -7,7 +7,7 @@
 | Difficulty | Advanced |
 | Exam readiness | Not an official exam. Use: Practice. |
 | Learning objective | Return a new list of the even values and leave the original list unchanged. |
-| Prerequisites | py.m04.list.e04, py.m04.list.e06 |
+| Prerequisites | py.m04.list.e04, py.m04.list.e06, py.m03.param.e05 |
 
 ## Task
 

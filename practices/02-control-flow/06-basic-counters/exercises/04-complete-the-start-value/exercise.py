@@ -5,7 +5,7 @@
 
 def main():
     limit = int(input())
-    total = None
+    # Start total at 0 before the loop. Then add 1 through limit.
     raise NotImplementedError
 
 

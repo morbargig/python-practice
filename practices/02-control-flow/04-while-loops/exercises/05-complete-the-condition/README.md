@@ -27,7 +27,7 @@ Write the condition. The starter stores `number` and then stops.
 
 Line 1 is N.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads that line. Do not call `input()` again.
 
 ## Output
 

@@ -66,7 +66,6 @@ No
 - Do not use a list.
 - Do not add a library.
 - Keep only the previous value.
-- Do not use a list.
 
 ## Edge cases
 

@@ -21,13 +21,13 @@ if number < 0:
     print("Negative")
 ```
 
-Add the other branch.
+The starter already reads `number`. Write the `if` branch and the `else` branch.
 
 ## Input
 
 Line 1 is an integer.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads that line. Do not call `input()` again.
 
 ## Output
 

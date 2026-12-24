@@ -7,7 +7,7 @@
 | Difficulty | Beginner |
 | Exam readiness | Not an official exam. Use: Practice. |
 | Learning objective | See that a new assignment replaces the old value. |
-| Prerequisites | py.l01.t01 |
+| Prerequisites | The Variables page. |
 
 ## Task
 

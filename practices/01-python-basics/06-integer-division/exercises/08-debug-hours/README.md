@@ -24,7 +24,7 @@ print("minutes", minutes)
 print("seconds", seconds)
 ```
 
-For 3723 seconds the hours, minutes, and seconds are wrong. The bug is `/` where the task needs `//`. Write a fixed program in `exercise.py`.
+For 3723 seconds the hours and the minutes are wrong, because `/` keeps a fraction. The seconds line can already be an integer. The bug is `/` where the task needs `//`. Write a fixed program in `exercise.py`.
 
 ## Input
 
@@ -117,4 +117,4 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/08-deb
 
 A test failure shows the input, the expected output, and the output your program printed.
 
-The study guide is [study-guide.md](../../README.md).
+The study guide is [study-guide.md](../../../study-guide.md).

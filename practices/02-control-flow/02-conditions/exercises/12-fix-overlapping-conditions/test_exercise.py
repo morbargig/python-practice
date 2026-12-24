@@ -16,5 +16,14 @@ def test_pass():
 def test_fail():
     expect_output(EXERCISE, '59\n', 'Fail\n')
 
+def test_zero():
+    expect_output(EXERCISE, '0\n', 'Fail\n')
+
+def test_pass_end():
+    expect_output(EXERCISE, '74\n', 'Pass\n')
+
+def test_good_end():
+    expect_output(EXERCISE, '89\n', 'Good\n')
+
 def test_hundred():
     expect_output(EXERCISE, '100\n', 'Excellent\n')

@@ -25,7 +25,7 @@ Replace `???` so the loop prints 1 through N. The starter only reads N.
 
 Line 1 is N.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads that line. Do not call `input()` again.
 
 ## Output
 

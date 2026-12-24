@@ -391,7 +391,7 @@ Checked while the Python Basics starters are unfinished:
 - Explanation files still contain the placeholder.
 - Structure, Markdown links, and Python syntax are checked by `python scripts/validate_repo.py`.
 - The working examples and the notebook demonstration cells are checked by the same workflow.
-- `python -m pytest practices/01-python-basics challenges` fails until the programs and the explanations are written.
+- `python -m pytest practices/01-python-basics` fails until the programs and the explanations are written.
 - The Repository integrity check stays green while those starters are unfinished.
 - Grade submissions runs on `student/answers`, or when an instructor starts it. It still fails an unfinished or incorrect program.
 - PASS is a passing public test. UNRESOLVED is an unfinished starter. FAIL is a submitted program that fails a required test.

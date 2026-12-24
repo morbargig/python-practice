@@ -17,7 +17,7 @@ The price and the quantity are already read in `exercise.py`. Print the cost of 
 
 Line 1 is the price. Line 2 is the quantity. Both are whole numbers and are not negative.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads those lines. Do not call `input()` again.
 
 ## Output
 
@@ -100,4 +100,4 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/08-complete-
 
 A test failure shows the input, the expected output, and the output your program printed.
 
-The study guide is [study-guide.md](../../README.md).
+The study guide is [study-guide.md](../../../study-guide.md).
