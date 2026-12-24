@@ -41,23 +41,23 @@
       "id": "q02",
       "section": "A",
       "points": 12,
-      "title": "Edge sums of neighboring numbers",
+      "title": "Even numbers and adjacent pairs",
       "path": "questions/q02",
       "objectives": [
-        "Extract the first digit and the last digit",
-        "Compare adjacent list elements",
-        "Reuse a helper function"
+        "Decide whether an integer is even",
+        "Count even values in a list",
+        "Count adjacent pairs of even numbers"
       ],
-      "prerequisites": ["integer division", "remainder", "lists", "functions"],
-      "required": ["edge_sum", "count_matching_pairs"],
-      "signatures": ["edge_sum(number)", "count_matching_pairs(numbers)"],
-      "inputContract": "edge_sum receives a positive integer. count_matching_pairs receives a list of positive integers.",
+      "prerequisites": ["remainder", "lists", "loops", "functions"],
+      "required": ["count_even", "count_even_pairs"],
+      "signatures": ["count_even(numbers)", "count_even_pairs(numbers)"],
+      "inputContract": "Both functions receive a list of integers. The list may be empty. Integers may be positive, negative, or zero.",
       "outputContract": "Both functions return an integer.",
-      "restrictions": ["Use edge_sum in count_matching_pairs", "Do not convert the number to a string", "Do not add a library"],
-      "edgeCases": ["one-digit number", "list shorter than 2", "no matching pairs"],
+      "restrictions": ["Keep the function names", "Do not add a library", "Return the result. Do not print inside these functions", "Do not change the original list"],
+      "edgeCases": ["empty list", "one number", "zero", "negative integers", "overlapping adjacent even pairs", "no adjacent even pairs"],
       "subparts": [
-        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_edge_sum"]},
-        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_count_matching_pairs"]}
+        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_count_even"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_count_even_pairs"]}
       ]
     },
     {

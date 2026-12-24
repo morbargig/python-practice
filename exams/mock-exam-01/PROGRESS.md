@@ -15,7 +15,7 @@ Select questions before grading. See [README.md](README.md).
 ## Part A — answer 3
 
 - [ ] q01 Stable shelf labels
-- [ ] q02 Edge sums of neighboring numbers
+- [ ] q02 Even numbers and adjacent pairs
 - [ ] q03 Trace a valley check
 - [ ] q04 Workshop seats
 
