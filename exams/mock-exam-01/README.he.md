@@ -175,7 +175,7 @@ python exams/mock-exam-01/scripts/grade_exam.py
 ## השאלות
 
 1. [תוויות מדף יציבות](questions/q01/README.he.md)
-2. [סכומי קצה של מספרים סמוכים](questions/q02/README.he.md)
+2. [מספרים זוגיים וזוגות סמוכים](questions/q02/README.he.md)
 3. [מעקב אחרי בדיקת עמק](questions/q03/README.he.md)
 4. [מקומות בסדנאות](questions/q04/README.he.md)
 5. [קפיצות חום ביומן מזג אוויר](questions/q05/README.he.md)

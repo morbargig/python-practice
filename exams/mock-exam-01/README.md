@@ -156,7 +156,7 @@ If a manual grade is missing, the report stays incomplete. It does not invent a 
 ## Questions
 
 1. [Stable shelf labels](questions/q01/README.md)
-2. [Edge sums of neighboring numbers](questions/q02/README.md)
+2. [Even numbers and adjacent pairs](questions/q02/README.md)
 3. [Trace a valley check](questions/q03/README.md)
 4. [Workshop seats](questions/q04/README.md)
 5. [Heat jumps in a weather log](questions/q05/README.md)
