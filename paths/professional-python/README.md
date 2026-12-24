@@ -23,7 +23,7 @@ Required subjects, in prerequisite order:
 17. [Variable-Length Arguments](../../practices/03-functions/README.md)
 18. [Variable Scope](../../practices/03-functions/README.md)
 19. [Strings](../../practices/04-data-structures/strings/README.md)
-20. [Lists](../../practices/04-data-structures/README.md)
+20. [Lists](../../practices/04-data-structures/lists/README.md)
 21. [Tuples](../../practices/04-data-structures/README.md)
 22. [Dictionaries](../../practices/04-data-structures/README.md)
 23. [Sets](../../practices/04-data-structures/README.md)

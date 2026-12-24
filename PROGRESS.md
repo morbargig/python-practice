@@ -315,13 +315,57 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 
 Study guide and notebook: [Data Structures](practices/04-data-structures/README.md). Strings: [subject page](practices/04-data-structures/strings/README.md).
 
+## Lists
+
+### Write code
+
+- [ ] py.m04.list.e01 Print the First Element
+- [ ] py.m04.list.e02 Print the Length
+- [ ] py.m04.list.e03 Print Each Element
+- [ ] py.m04.list.e04 Count a Target
+- [ ] py.m04.list.e05 Replace an Element
+- [ ] py.m04.list.e06 Add and Remove the Last Element
+- [ ] py.m04.list.e07 Keep Even Values
+- [ ] py.m04.list.e08 Return a Count
+- [ ] py.m04.list.e09 Sum of Even Values
+
+### Predict the output
+
+- [ ] py.m04.list.p01 Predict an Element and an Index
+
+### Trace table
+
+- [ ] py.m04.list.t01 Trace a Walk Through a List
+
+### Find and fix a bug
+
+- [ ] py.m04.list.d01 Fix the Last Element
+
+### Complete the code
+
+- [ ] py.m04.list.c01 Complete the Last Index
+
+### Explain the algorithm
+
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
+
+- [ ] py.m04.list.w01 Explain Value and Index
+
+### Combined challenge
+
+- [ ] py.m04.list.m01 List Report
+
+Study guide and notebook: [Data Structures](practices/04-data-structures/README.md). Lists: [subject page](practices/04-data-structures/lists/README.md).
+
 ## Not published yet
 
-Default Arguments and the rest of Functions, Lists and the rest of Data Structures, modules 05 through 14, the mock exams, and the expert track have no exercises in this repository yet.
+Default Arguments and the rest of Functions, Tuples and the rest of Data Structures, modules 05 through 14, the mock exams, and the expert track have no exercises in this repository yet.
 
 Four original PDF tasks for Python Basics stay planned: `src.logic.01`, `src.logic.02`, `src.logic.03`, and `src.logic.04`. Their original problem text is not stored in this repository.
 
 Four original PDF tasks mapped to Control Flow stay planned: `src.logic.06`, `src.logic.07`, `src.logic.08`, and `src.logic.09`. Their original problem text is not stored in this repository. `src.logic.09` sums a range, so it also waits for an accumulator.
+
+Eight original PDF tasks mapped to Lists stay planned: `src.lists.01`, `src.lists.02`, `src.lists.03`, `src.lists.04`, `src.lists.05`, `src.lists.06`, `src.logic.19`, and `src.logic.20`. Their original problem text is not stored in this repository.
 
 ## Repository status
 

@@ -6,7 +6,7 @@ Use these steps for one exercise. You do not need to know how pytest works.
 2. Study a working example on that page.
 3. Predict the result. Write the lines you expect before you run the program.
 4. Open the exercise folder.
-5. See where to edit. A beginner exercise has one `exercise.py` file. Write inside `main()`. Trace Age Next Year also shows two `STUDENT CODE` comments. Defining Functions can ask you to define a function above `main()`. Parameters and Return asks you to keep the function signature named on the exercise page. Strings writes inside `main()` and prints the result.
+5. See where to edit. A beginner exercise has one `exercise.py` file. Write inside `main()`. Trace Age Next Year also shows two `STUDENT CODE` comments. Defining Functions can ask you to define a function above `main()`. Parameters and Return asks you to keep the function signature named on the exercise page. Strings writes inside `main()` and prints the result. Lists can write inside `main()`, or keep a function signature named on the exercise page. Print and return stay different.
 6. Write the program. Remove `raise NotImplementedError` when the starter has that line.
 7. Run the program from the exercise folder:
 

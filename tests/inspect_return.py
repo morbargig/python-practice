@@ -25,6 +25,14 @@ def pack(value):
         return ["str", value]
     if value is None:
         return ["NoneType", None]
+    if isinstance(value, list):
+        packed_items = []
+        for item in value:
+            packed = pack(item)
+            if packed[0] == "other":
+                return ["other", "list"]
+            packed_items.append(packed)
+        return ["list", packed_items]
     return ["other", type(value).__name__]
 
 

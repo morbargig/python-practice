@@ -70,13 +70,17 @@ Default arguments, keyword arguments, variable-length arguments, and variable sc
 
 [Strings](practices/04-data-structures/strings/README.md) reads one character, walks the characters with a loop, and builds a new string when the task asks for one. The programs print. They do not use lists. No PDF row maps to this subject.
 
-Lists, tuples, dictionaries, and sets stay planned.
+## Lists — published
+
+[Lists](practices/04-data-structures/lists/README.md) creates a list, reads an element by index, walks the list, counts or totals values, changes the original list, and creates a new list. Some functions return a value. Print and return stay different. Lists depend on basic counters. They do not depend on Counting Algorithms. Eight PDF rows map to this subject. Those rows stay planned because their original problem text is not stored in this repository.
+
+Tuples, dictionaries, and sets stay planned.
 
 ## Modules still planned
 
 | ID | Module |
 | --- | --- |
-| py.m04 | [Data Structures](practices/04-data-structures/README.md) — Strings published; the other subjects stay planned |
+| py.m04 | [Data Structures](practices/04-data-structures/README.md) — Strings and Lists published; the other subjects stay planned |
 | py.m05 | [Algorithmic Thinking](practices/05-algorithmic-thinking/README.md) |
 | py.m06 | [List Algorithms](practices/06-list-algorithms/README.md) |
 | py.m07 | [Advanced Algorithms](practices/07-advanced-algorithms/README.md) |
@@ -88,6 +92,6 @@ Lists, tuples, dictionaries, and sets stay planned.
 | py.m13 | [Professional Python](practices/13-professional-python/README.md) |
 | py.m14 | [Expert Algorithms](practices/14-expert-algorithms/README.md) |
 
-Defining Functions, Parameters and Return, and Strings are published. Each remaining planned subject is listed on its module page and in the curriculum metadata. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned. No PDF row maps to Defining Functions, Parameters and Return, or Strings.
+Defining Functions, Parameters and Return, Strings, and Lists are published. Each remaining planned subject is listed on its module page and in the curriculum metadata. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned. Lists is published, and its mapped PDF rows are still planned. No PDF row maps to Defining Functions, Parameters and Return, or Strings.
 
 Do not treat this course as the official exam until the instructor provides that syllabus.
