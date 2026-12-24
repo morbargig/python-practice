@@ -21,7 +21,7 @@ Call `input()` with no message inside the parentheses.
 
 ## Output
 
-Print the count, then the sum.
+Print `count` and the count. Then print `sum` and the sum.
 
 Print only the result. Do not return it.
 

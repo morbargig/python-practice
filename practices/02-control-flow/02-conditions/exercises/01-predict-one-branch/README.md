@@ -53,7 +53,7 @@ The program reads no input.
 Output:
 
 ```text
-Pass
+Fail
 Done
 ```
 
@@ -63,12 +63,14 @@ Input:
 
 The program reads no input.
 
-Output:
+A program with score 60 prints:
 
 ```text
 Pass
 Done
 ```
+
+That is not the output of this exercise.
 
 ## Restrictions
 

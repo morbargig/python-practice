@@ -45,7 +45,7 @@ No sample output is given for this task. Compute the output by hand.
 
 ## Restrictions
 
-- Print both values of `score`.
+- Store both values in `score`. Print only the score after the update.
 
 ## Edge cases
 

@@ -62,6 +62,8 @@ Output:
 ```text
 1 1
 1 2
+2 1
+2 2
 ```
 
 ### Example 2
@@ -70,12 +72,14 @@ Input:
 
 The program reads no input.
 
-Output:
+A trace with one row and two columns prints:
 
 ```text
 1 1
-2 1
+1 2
 ```
+
+That is not the output of this exercise.
 
 ## Restrictions
 

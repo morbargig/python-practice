@@ -169,10 +169,18 @@ The pytest guide is [How to invoke pytest](https://docs.pytest.org/en/stable/how
 Windows PowerShell and Command Prompt use the same `python -m pytest` command:
 
 ```powershell
-python -m pytest practices/01-python-basics challenges
+python -m pytest practices/01-python-basics
 ```
 
-Run this when you want to see every published exercise. One exercise folder is enough while you are still working on that exercise.
+Run this when you want to see every published Python Basics exercise. One exercise folder is enough while you are still working on that exercise.
+
+The two Python Basics combined challenges are separate:
+
+```powershell
+python -m pytest challenges/27-combined-greeting-and-age challenges/28-combined-cost-and-change
+```
+
+Later challenges belong to later subjects. Do not run the whole `challenges` folder during Python Basics.
 
 ## 12. Read a test failure
 

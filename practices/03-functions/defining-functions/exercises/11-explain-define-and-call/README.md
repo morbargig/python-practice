@@ -43,8 +43,6 @@ Do not call `input()`.
 
 Write the explanation under `Answer:` in `answer.md`.
 
-Print only the result. Do not return it.
-
 ## Examples
 
 ### Example 1
@@ -90,7 +88,7 @@ Start
 3. Identify the expected output.
 4. Design the algorithm. An algorithm is the steps that turn the input into the output.
 5. Trace the algorithm by hand.
-6. Write the code.
+6. Write the explanation under Answer:.
 7. Test the result.
 8. Check the edge cases.
 9. Explain the solution in your own words.
@@ -108,6 +106,6 @@ From the repository root:
 python -m pytest practices/03-functions/defining-functions/exercises/11-explain-define-and-call
 ```
 
-A test failure shows the input, the expected output, and the output your program printed.
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
 
 The subject page is [README.md](../../README.md).

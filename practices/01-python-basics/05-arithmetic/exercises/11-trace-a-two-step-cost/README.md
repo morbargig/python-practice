@@ -46,7 +46,7 @@ No sample output is given for this task. Compute the output by hand.
 
 ## Restrictions
 
-- Print each value when it is stored.
+- Store `price`, `count`, and `cost`. Print only `cost`.
 
 ## Edge cases
 

@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from tests.support import expect_output, expect_return
+from tests.support import expect_output, expect_return, expect_return_unchanged
 
 EXERCISE = Path(__file__).resolve().parent
 
@@ -44,6 +44,15 @@ def test_keep_even_returns_a_new_list():
         [2, 4],
         checked=CHECKED,
         hint=HINT,
+        review=REVIEW,
+    )
+    expect_return_unchanged(
+        EXERCISE,
+        "keep_even",
+        ([4, 7, 2, 3, 8],),
+        [4, 2, 8],
+        checked="the original list after keep_even",
+        hint="Build a new list. Do not change the original list.",
         review=REVIEW,
     )
 

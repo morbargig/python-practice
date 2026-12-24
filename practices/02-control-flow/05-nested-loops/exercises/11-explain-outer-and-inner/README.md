@@ -91,6 +91,6 @@ From the repository root:
 python -m pytest practices/02-control-flow/05-nested-loops/exercises/11-explain-outer-and-inner
 ```
 
-A test failure shows the input, the expected output, and the output your program printed.
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
 
 The subject page is [README.md](../../README.md).

@@ -175,7 +175,7 @@ python exams/mock-exam-02/scripts/grade_exam.py
 ## השאלות
 
 1. [תוויות גינה מוכנות](questions/q01/README.he.md)
-2. [טווחי ספרות של מספרים סמוכים](questions/q02/README.he.md)
+2. [מספרים חיוביים וזוגות עולים](questions/q02/README.he.md)
 3. [מעקב אחרי בדיקת גל](questions/q03/README.he.md)
 4. [דקות ביקור במרפאה](questions/q04/README.he.md)
 5. [התאוששות ניקוד ביומן משחק](questions/q05/README.he.md)

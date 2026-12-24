@@ -1,4 +1,4 @@
-# Question 2. Digit spans of neighboring numbers
+# Question 2. Positive numbers and rising pairs
 
 This is unofficial practice material. It is not an official Mahat examination.
 
@@ -7,66 +7,99 @@ This is unofficial practice material. It is not an official Mahat examination.
 | Question | 2 |
 | Section | A |
 | Points | 12 |
-| Learning objectives | Extract every digit of a positive integer. Compare adjacent list elements. Reuse a helper. |
-| Prerequisites | Integer division, remainder, lists, and functions |
+| Learning objectives | Decide whether an integer is positive. Count positive values in a list. Count adjacent pairs in which the second number is greater than the first. |
+| Prerequisites | Comparisons, lists, loops, and functions |
 | Assessment | Automated |
 
-The **digit span** of a positive integer is its largest digit minus its smallest digit.
+A **positive** number is an integer greater than 0. Zero is not positive. A negative number is not positive.
 
-Examples:
+Examples of positive numbers: `1`, `4`, `20`.
 
-- The digit span of `452` is `3`, because `5 - 2 = 3`.
-- The digit span of `19` is `8`.
-- The digit span of `7` is `0`.
-- The digit span of `100` is `1`.
+Examples of numbers that are not positive: `0`, `-3`, `-8`.
 
-A **same-span pair** is two adjacent numbers in a list that have the same digit span.
+An **adjacent pair** is two numbers that sit next to each other in a list. In `[1, 3, 2]`, the adjacent pairs are `1` and `3`, then `3` and `2`.
 
-In `[452, 173, 808, 19, 91]` the digit spans are `3, 6, 8, 8, 8`. There are two same-span pairs.
+A **rising pair** is an adjacent pair in which the second number is greater than the first. Greater than does not include equality.
+
+Overlapping adjacent pairs count separately. `[1, 3, 5]` has two rising pairs.
 
 ## Part a — 6 points
 
-Write `digit_span`. Keep this signature:
+Write `count_positive`. Keep this signature:
 
 ```python
-def digit_span(number):
+def count_positive(numbers):
 ```
 
-`number` is a positive integer. Return its digit span.
+`numbers` is a list of integers. Return how many numbers in the list are positive.
+
+Examples:
+
+```python
+count_positive([3, -1, 0, 4, 2])  # 3
+count_positive([-2, 0, -5])       # 0
+count_positive([])               # 0
+```
 
 ## Part b — 6 points
 
-Write `count_same_span`. Keep this signature:
+Write `count_rising_pairs`. Keep this signature:
 
 ```python
-def count_same_span(numbers):
+def count_rising_pairs(numbers):
 ```
 
-`numbers` is a list of positive integers. Return how many same-span pairs the list contains. Use `digit_span`.
+`numbers` is a list of integers. Return how many adjacent pairs are rising pairs.
+
+Examples:
+
+```python
+count_rising_pairs([1, 3, 2, 4, 5])  # 3
+count_rising_pairs([5, 4, 3])        # 0
+count_rising_pairs([2, 2, 3])        # 1
+count_rising_pairs([])               # 0
+```
+
+Worked example for `[1, 3, 2, 4, 5]`:
+
+- `1` and `3`: `3` is greater than `1`. Count 1.
+- `3` and `2`: `2` is not greater than `3`. Do not count.
+- `2` and `4`: `4` is greater than `2`. Count 2.
+- `4` and `5`: `5` is greater than `4`. Count 3.
+
+The function returns `3`.
+
+`count_positive` counts positive numbers. `count_rising_pairs` counts rising pairs. You do not have to call `count_positive` from `count_rising_pairs`.
 
 ## Input
 
-A positive integer, or a list of positive integers.
+Both functions receive a list of integers. The list may be empty. The integers may be positive, negative, or zero.
 
 ## Output
 
-Both functions return an integer.
+Both functions return an integer. They do not print the result.
 
-`count_same_span([452, 173, 808, 19, 91])` returns `2`.
+`return` gives a value back from the function. `print` writes text on the screen. These two functions must return the count. They must not print it.
+
+`count_positive([3, -1, 0, 4, 2])` returns `3`.
+
+`count_rising_pairs([1, 3, 5])` returns `2`.
 
 ## Restrictions
 
-- Keep the function names.
-- Use `digit_span` in `count_same_span`.
-- Do not convert the number to a string.
+- Keep the function names `count_positive` and `count_rising_pairs`.
 - Do not add a library.
 - Return the result. Do not print inside these functions.
+- Do not change the original list.
 
 ## Edge cases
 
-- A one-digit number has digit span 0.
-- A list with fewer than two numbers has 0 same-span pairs.
-- An empty list has 0 same-span pairs.
+- An empty list has 0 positive numbers and 0 rising pairs.
+- A list with one number has 0 rising pairs.
+- Zero is not positive.
+- A negative number is not positive.
+- Two equal neighbors are not a rising pair.
+- Overlapping rising pairs count separately.
 
 ## Steps
 

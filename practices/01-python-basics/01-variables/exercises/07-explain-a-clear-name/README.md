@@ -62,6 +62,6 @@ From the repository root:
 python -m pytest practices/01-python-basics/01-variables/exercises/07-explain-a-clear-name
 ```
 
-A test failure shows the input, the expected output, and the output your program printed.
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
 
 The subject page is [README.md](../../README.md).

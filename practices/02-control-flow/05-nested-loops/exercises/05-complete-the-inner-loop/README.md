@@ -27,11 +27,11 @@ Write the inner loop. The starter only reads the two numbers.
 
 Line 1 is the number of rows. Line 2 is the number of columns.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads those lines. Do not call `input()` again.
 
 ## Output
 
-Print the rows of stars, or no lines.
+Print the rows of stars. If either number is less than 1, print no lines.
 
 Print only the result. Do not return it.
 
@@ -76,7 +76,8 @@ Print no lines.
 ## Edge cases
 
 - The inner loop runs once per column.
-- Zero columns prints no stars.
+- Zero columns prints no lines.
+- Zero rows prints no lines.
 
 ## Steps
 

@@ -14,6 +14,7 @@ from tests.support import (
     ReturnedValueMismatch,
     call_student_function,
     expect_return,
+    expect_return_unchanged,
 )
 
 
@@ -230,6 +231,35 @@ def test_wrong_returned_list_fails(tmp_path):
     message = str(caught.value)
     assert "Expected: [4, 7] (list)" in message
     assert "Got: [] (list)" in message
+
+
+def test_changed_list_argument_fails_unchanged_check(tmp_path):
+    folder = write_exercise(
+        tmp_path,
+        """\
+def keep_even(numbers):
+    numbers.append(0)
+    return [value for value in numbers if value % 2 == 0]
+""",
+    )
+    with pytest.raises(ReturnedValueMismatch) as caught:
+        expect_return_unchanged(folder, "keep_even", ([4, 7, 2],), [4, 2, 0])
+    assert "The original input was changed." in str(caught.value)
+
+
+def test_unchanged_list_argument_passes(tmp_path):
+    folder = write_exercise(
+        tmp_path,
+        """\
+def keep_even(numbers):
+    result = []
+    for value in numbers:
+        if value % 2 == 0:
+            result.append(value)
+    return result
+""",
+    )
+    expect_return_unchanged(folder, "keep_even", ([4, 7, 2],), [4, 2])
 
 
 def test_student_process_does_not_receive_github_token(tmp_path, monkeypatch):

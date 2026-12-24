@@ -53,7 +53,7 @@ The program reads no input.
 Output:
 
 ```text
-Fail
+Pass
 ```
 
 ### Example 2
@@ -62,15 +62,18 @@ Input:
 
 The program reads no input.
 
-Output:
+A score of 40 prints:
 
 ```text
-Pass
+Fail
 ```
+
+That is not the output of this exercise.
 
 ## Restrictions
 
-- Print the trace. Do not print only the final word.
+- Print `label`. Do not print the score.
+- Store `score` and `label`. The check reads both names.
 - Do not use a list.
 
 ## Edge cases

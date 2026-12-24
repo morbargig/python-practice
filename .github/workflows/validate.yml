@@ -38,6 +38,9 @@ jobs:
       - name: Validate structure, links, and examples
         run: python scripts/validate_repo.py
 
+      - name: Validate student-readiness structure
+        run: python scripts/validate_student_readiness.py
+
       - name: Validate mock exam structure
         run: |
           python exams/mock-exam-01/scripts/validate_exam.py

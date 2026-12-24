@@ -48,7 +48,7 @@ Output:
 
 ```text
 A different explanation, to show the form only:
-The value 2 is an integer. The value 3 is an integer. Add gives 5. print writes 5.
+The value 9 is an integer. The value 1 is an integer. Add gives 10. print writes 10.
 ```
 
 ## Restrictions
@@ -90,6 +90,6 @@ From the repository root:
 python -m pytest practices/01-python-basics/04-type-conversion/exercises/03-explain-text-and-number
 ```
 
-A test failure shows the input, the expected output, and the output your program printed.
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
 
-The study guide is [study-guide.md](../../README.md).
+The study guide is [study-guide.md](../../../study-guide.md).

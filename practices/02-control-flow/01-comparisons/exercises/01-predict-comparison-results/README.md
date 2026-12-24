@@ -53,6 +53,11 @@ The program reads no input.
 Output:
 
 ```text
+False
+True
+True
+True
+False
 True
 ```
 
@@ -62,12 +67,13 @@ Input:
 
 The program reads no input.
 
-Output:
+A program that only prints `5 > 2` prints:
 
 ```text
 True
-False
 ```
+
+That is not the output of this exercise.
 
 ## Restrictions
 

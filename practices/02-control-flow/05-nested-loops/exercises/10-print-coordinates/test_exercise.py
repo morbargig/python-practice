@@ -15,3 +15,6 @@ def test_zero_rows():
 
 def test_three_by_one():
     expect_output(EXERCISE, '3\n1\n', '1 1\n2 1\n3 1\n')
+
+def test_zero_columns():
+    expect_output(EXERCISE, '3\n0\n', '')

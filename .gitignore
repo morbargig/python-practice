@@ -4,7 +4,8 @@ __pycache__/
 *.pyc
 .DS_Store
 .ipynb_checkpoints/
-reports/
+reports/*
+!reports/student-readiness-audit.md
 
 # Local scratch from before this course. It is not a lesson.
 /test.py

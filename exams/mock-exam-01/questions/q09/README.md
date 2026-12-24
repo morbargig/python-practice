@@ -42,6 +42,18 @@ This is unofficial practice material. It is not an official Mahat examination.
 - An exhibit with no visitors.
 - Exactly half of the visitors younger than 12.
 
+## Steps
+
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
+
 ## Test
 
 From the repository root:

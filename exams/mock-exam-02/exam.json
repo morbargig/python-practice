@@ -41,23 +41,23 @@
       "id": "q02",
       "section": "A",
       "points": 12,
-      "title": "Digit spans of neighboring numbers",
+      "title": "Positive numbers and rising pairs",
       "path": "questions/q02",
       "objectives": [
-        "Extract every digit of a positive integer",
-        "Compare adjacent list elements",
-        "Reuse a helper function"
+        "Decide whether an integer is positive",
+        "Count positive values in a list",
+        "Count adjacent pairs in which the second number is greater than the first"
       ],
-      "prerequisites": ["integer division", "remainder", "lists", "functions"],
-      "required": ["digit_span", "count_same_span"],
-      "signatures": ["digit_span(number)", "count_same_span(numbers)"],
-      "inputContract": "digit_span receives a positive integer. count_same_span receives a list of positive integers.",
+      "prerequisites": ["comparisons", "lists", "loops", "functions"],
+      "required": ["count_positive", "count_rising_pairs"],
+      "signatures": ["count_positive(numbers)", "count_rising_pairs(numbers)"],
+      "inputContract": "Both functions receive a list of integers. The list may be empty. Integers may be positive, negative, or zero.",
       "outputContract": "Both functions return an integer.",
-      "restrictions": ["Use digit_span in count_same_span", "Do not convert the number to a string", "Do not add a library"],
-      "edgeCases": ["one-digit number", "list shorter than 2", "no matching pairs"],
+      "restrictions": ["Keep the function names", "Do not add a library", "Return the result. Do not print inside these functions", "Do not change the original list"],
+      "edgeCases": ["empty list", "one number", "zero", "negative integers", "equal neighbors", "overlapping rising pairs"],
       "subparts": [
-        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_digit_span"]},
-        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_count_same_span"]}
+        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_count_positive"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_count_rising_pairs"]}
       ]
     },
     {

@@ -111,7 +111,7 @@ The practice steps are in [Practice workflow](docs/practice-workflow.md). A pass
 
 Three workflows have different jobs.
 
-**Repository integrity** is [validate.yml](.github/workflows/validate.yml). It runs on this branch and on pull requests. It checks syntax, metadata, exercise ids, structure, links, the test helpers, the notebook demonstrations, the unfinished starters, and the mock-exam structure. An unfinished starter is valid. A green check does not grade your solution.
+**Repository integrity** is [validate.yml](.github/workflows/validate.yml). It runs on this branch and on pull requests. It checks syntax, metadata, exercise ids, structure, links, the test helpers, the notebook demonstrations, the unfinished starters, the mock-exam structure, and the student-readiness checks. An unfinished starter is valid. A green check does not grade your solution. A green check also does not prove that a page is easy to understand. New exercise changes use the [student-readiness checklist](docs/student-readiness-checklist.md).
 
 **Grade submissions** is [exercise-tests.yml](.github/workflows/exercise-tests.yml). It runs on the `student/answers` branch, on a pull request into that branch, or when an instructor starts the workflow on a selected branch. It does not run on the teaching branch. A starter fails there until the program is written. A wrong printed line fails. Each subject is one check. Open the **Progress report** artifact for the total, passed, failed, and unresolved exercises, and the completion percentage.
 

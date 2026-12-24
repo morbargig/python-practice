@@ -87,6 +87,12 @@ The helper checks, from the repository root:
 python -m pytest tests -q
 ```
 
+Python Basics students run:
+
+```bash
+python -m pytest practices/01-python-basics
+```
+
 A green helper check means the course tools work. It does not grade your exercises.
 
 ## Your own fork or Git branch
@@ -124,3 +130,5 @@ The progress report lists each exercise. It keeps the exercise ids. Each exercis
 The report shows the total, the passed exercises, the failed exercises, and the unresolved exercises. Completion is PASS divided by the total when every exercise has a student status. An infrastructure error leaves the completion percentage out.
 
 Repository integrity checks the course files. It runs while starters are unfinished. The instructor grades the selected submission with Grade submissions.
+
+Before a new exercise, challenge, or mock-exam question is published, complete the [student-readiness checklist](student-readiness-checklist.md). GitHub Actions can catch missing files and broken links. A person still has to read the page as a student.

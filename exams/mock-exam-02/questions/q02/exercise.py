@@ -1,20 +1,20 @@
-# Question 2. Digit spans of neighboring numbers.
-# Write digit_span and count_same_span.
-# count_same_span must use digit_span.
+# Question 2. Positive numbers and rising pairs.
+# Write count_positive and count_rising_pairs.
+# Both functions return a count. They do not print the result.
 # Remove raise NotImplementedError when you write each function.
 
 
-def digit_span(number):
+def count_positive(numbers):
     raise NotImplementedError
 
 
-def count_same_span(numbers):
+def count_rising_pairs(numbers):
     raise NotImplementedError
 
 
 def main():
-    print(digit_span(452))
-    print(count_same_span([452, 173, 808, 19, 91]))
+    print(count_positive([3, -1, 0, 4, 2]))
+    print(count_rising_pairs([1, 3, 2, 4, 5]))
 
 
 if __name__ == "__main__":

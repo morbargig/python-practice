@@ -81,6 +81,8 @@ STOP
 - A tag of length 2 is not ready.
 - A tag that starts with a digit is not ready.
 - A tag that contains a space is not ready.
+- One letter then a digit is ready only when the length is at least 3.
+- A last character that is not a digit is not ready.
 
 ## Steps
 

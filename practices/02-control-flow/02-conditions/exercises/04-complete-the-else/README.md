@@ -27,7 +27,7 @@ Add the other branch.
 
 Line 1 is an integer.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads that line. Do not call `input()` again.
 
 ## Output
 

@@ -27,7 +27,7 @@ Write `is_heat_jump`. Keep this signature:
 def is_heat_jump(log, k, limit):
 ```
 
-Return `True` if index `k` is a heat jump. Otherwise return `False`.
+Return `True` if index `k` is a heat jump. Otherwise return `False`. If `k` is outside the log, return `False`.
 
 ## Part b — 6 points
 
@@ -43,8 +43,8 @@ Return a new list of the day numbers where a heat jump occurred, in order. Use `
 
 A log has `n` readings.
 
-1. What is the smallest possible length of the list returned by `heat_jump_days`? Give a log of length 4 that reaches that length.
-2. What is the largest possible length of the list returned by `heat_jump_days`? Give a log of length 4 that reaches that length.
+1. What is the smallest possible length of the list returned by `heat_jump_days`? Give a log of length 4 and a `limit` that reach that length.
+2. What is the largest possible length of the list returned by `heat_jump_days`? Give a log of length 4 and a `limit` that reach that length.
 
 Write part c in `answer.md`.
 
@@ -60,6 +60,20 @@ Write part c in `answer.md`.
 - A log with one reading returns an empty list.
 - Index `0` is not a heat jump.
 - Equal temperatures are not a heat jump.
+- A rise equal to `limit` is not a heat jump.
+- An index outside the log is not a heat jump.
+
+## Steps
+
+1. Read the problem.
+2. Identify the input.
+3. Identify the expected output.
+4. Design the algorithm.
+5. Trace the algorithm by hand.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
 
 ## Test
 

@@ -24,7 +24,7 @@ right = int(input())
 
 Line 1 is the first integer. Line 2 is the second integer.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads those lines. Do not call `input()` again.
 
 ## Output
 

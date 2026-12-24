@@ -68,11 +68,20 @@ def main():
         else:
             result = function(*args)
             packed = pack(result)
+            packed_args = []
+            args_ok = True
+            for item in args:
+                packed_item = pack(item)
+                if packed_item[0] == "other":
+                    args_ok = False
+                    break
+                packed_args.append(packed_item)
             payload = {
                 "status": "ok",
                 "error": None,
                 "type": packed[0],
                 "value": packed[1],
+                "args": packed_args if args_ok else None,
             }
     except NotImplementedError:
         payload = {

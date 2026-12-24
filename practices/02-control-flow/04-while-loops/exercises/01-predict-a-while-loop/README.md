@@ -52,6 +52,8 @@ The program reads no input.
 Output:
 
 ```text
+3
+2
 1
 Go
 ```
@@ -62,11 +64,14 @@ Input:
 
 The program reads no input.
 
-Output:
+A program that starts at 1 prints:
 
 ```text
+1
 Go
 ```
+
+That is not the output of this exercise.
 
 ## Restrictions
 

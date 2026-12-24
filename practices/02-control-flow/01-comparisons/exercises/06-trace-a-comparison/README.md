@@ -54,8 +54,8 @@ The program reads no input.
 Output:
 
 ```text
-True
 False
+True
 ```
 
 ### Example 2
@@ -64,16 +64,19 @@ Input:
 
 The program reads no input.
 
-Output:
+When `left` is 3 and `right` is 1, a program prints:
 
 ```text
-False
+True
 False
 ```
 
+That is not the output of this exercise.
+
 ## Restrictions
 
-- Print the trace. Do not print only the final Boolean.
+- Print `is_greater`, then `is_equal`. Do not print only one Boolean.
+- Store the names named in the task. The check reads those names.
 - Do not use a list.
 
 ## Edge cases

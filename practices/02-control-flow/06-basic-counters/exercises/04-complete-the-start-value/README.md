@@ -13,11 +13,18 @@
 
 Read N. Print the sum of the integers from 1 through N. If N is less than 1, print 0. Start the accumulator at 0. Do not use `sum()`.
 
+```python
+limit = int(input())
+# Start total at 0 before the loop. Then add 1 through limit.
+```
+
+Complete the program. The starter already reads `limit`.
+
 ## Input
 
 Line 1 is N.
 
-Call `input()` with no message inside the parentheses.
+`exercise.py` already reads that line. Do not call `input()` again.
 
 ## Output
 

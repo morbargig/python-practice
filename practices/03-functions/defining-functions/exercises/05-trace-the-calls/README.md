@@ -139,7 +139,7 @@ Open `exercise.py` in this folder.
 
 Leave the last lines that call `main()`.
 
-The two places are visual guidance. This exercise does not use the student-region check, because the function definitions sit above `main`.
+This exercise does not use the student-region check, because the function definitions sit above `main`.
 
 ## Starter
 

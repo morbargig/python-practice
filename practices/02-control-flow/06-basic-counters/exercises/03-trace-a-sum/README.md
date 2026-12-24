@@ -46,7 +46,7 @@ The program reads no input.
 Output:
 
 ```text
-3
+6
 ```
 
 ## Restrictions

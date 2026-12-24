@@ -7,7 +7,7 @@
 | Difficulty | Intermediate |
 | Exam readiness | Not an official exam. Use: Practice. |
 | Learning objective | Count how many times one letter appears in a string. |
-| Prerequisites | py.m04.str.e03 |
+| Prerequisites | py.m04.str.e03, py.m02.cnt.e01 |
 
 ## Task
 
