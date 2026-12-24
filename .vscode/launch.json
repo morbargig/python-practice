@@ -18,6 +18,50 @@
       "console": "integratedTerminal",
       "cwd": "${workspaceFolder}",
       "justMyCode": true
+    },
+    {
+      "name": "Pytest: Closest Test",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/.vscode/run_closest_pytest.py",
+      "args": ["${file}"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true,
+      "purpose": ["debug-test"]
+    },
+    {
+      "name": "Pytest: Current File",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["${file}"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true,
+      "purpose": ["debug-test"]
+    },
+    {
+      "name": "Pytest: Current Folder",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["${fileDirname}"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true,
+      "purpose": ["debug-test"]
+    },
+    {
+      "name": "Pytest: Choose File or Folder",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": ["${workspaceFolder}/${input:pytestPath}"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true,
+      "purpose": ["debug-test"]
     }
   ],
   "inputs": [
@@ -26,6 +70,12 @@
       "type": "promptString",
       "description": "Python file to run (relative to workspace)",
       "default": "practices/01-python-basics/examples.py"
+    },
+    {
+      "id": "pytestPath",
+      "type": "promptString",
+      "description": "Test file or folder (relative to workspace)",
+      "default": "practices/01-python-basics/03-input-and-output/exercises/01-print-a-message"
     }
   ]
 }
