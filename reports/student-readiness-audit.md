@@ -8,12 +8,22 @@ GitHub Actions cannot prove that prose is understandable. Each row below was rea
 
 ## Coverage
 
+This review uses four coverage labels.
+
+- Fully inspected: the README, starter, tests, and prerequisites were read.
+- Functionally tested: a correct temporary program passed, and a plausible wrong program failed. Temporary programs stayed outside the repository.
+- Documentation-only: the page was read, and pytest only checks that a written placeholder is gone.
+- Unverified: the item was not reviewed.
+
+Counts:
+
 - Total published exercises, challenges, and exam questions: 206
-- Total reviewed: 206
-- Total tested with a correct temporary implementation: 206
-- Total tested with an incorrect temporary implementation: 193 coding or mixed coding questions
-- Written-only tasks: 13 explain exercises and 4 written exam questions. Pytest only checks that the placeholder is gone. The traces were checked by running the given functions.
-- README files fixed: 107
+- Fully inspected: 206
+- Functionally tested coding or mixed coding questions: 193
+- Functionally tested quiz: Mock Exam 01 Question 3. Every choice 1 to 4 was tried for each part.
+- Documentation-only written tasks: 13 explain exercises and 3 written-only exam questions. Mixed exam questions with a written part were also traced by running the given functions.
+- Unverified published items: 0
+- README files fixed: 108
 - Test files fixed: 12
 - Metadata files fixed: 1
 - Unresolved P0 issues: 0
@@ -24,9 +34,14 @@ Stand-in results:
 
 - Unfinished coding starters: UNRESOLVED
 - Unfinished explain and written-exam placeholders: FAIL, because those checks ask the student to replace the placeholder
-- Correct stand-ins: PASS for all 206 items
+- Unfinished Mock Exam 01 Question 3 choices: UNRESOLVED
+- Correct coding stand-ins: PASS for all 193 coding or mixed coding questions
 - Incorrect coding stand-ins: FAIL
+- Correct Question 3 choices: PASS
+- Incorrect Question 3 choices: FAIL
 - Incorrect stand-ins cannot grade written explanations
+
+Mock Exam 01 Question 3 is now an automated quiz. The earlier written-trace review of that question is no longer the current page.
 
 ## Inventory
 
@@ -220,7 +235,7 @@ Stand-in results:
 | `challenges/35-call-the-right-message` | Challenge | OK | OK | py.m03.def.w01 | Challenge | Ready | None |
 | `exams/mock-exam-01/questions/q01` | Python Mock Exam 01 / Stable shelf labels | Fixed | OK | strings, functions, loops, input | Exam practice | Ready | Hebrew page now includes the missing English sections or the nine steps. |
 | `exams/mock-exam-01/questions/q02` | Python Mock Exam 01 / Even numbers and adjacent pairs | Fixed | OK | remainder, lists, loops, functions | Exam practice | Ready | Part labels now match the rest of the paper. Question already used even numbers and adjacent pairs. |
-| `exams/mock-exam-01/questions/q03` | Python Mock Exam 01 / Trace a valley check | Fixed | OK | lists, loops, trace | Exam practice | Ready | Hebrew page now includes the missing English sections or the nine steps. |
+| `exams/mock-exam-01/questions/q03` | Python Mock Exam 01 / Trace a valley check | Fixed | Fixed | lists, loops, trace | Exam practice | Ready | Question 3 is now an automated quiz in `quiz_answers.py`. Every choice was checked. |
 | `exams/mock-exam-01/questions/q04` | Python Mock Exam 01 / Workshop seats | Fixed | OK | classes, lists, functions | Exam practice | Ready | Hebrew page now includes the missing English sections or the nine steps. |
 | `exams/mock-exam-01/questions/q05` | Python Mock Exam 01 / Heat jumps in a weather log | Fixed | Fixed | lists, functions, comparisons | Exam practice | Ready | Part c now asks for a log and a limit. Out-of-range k is documented and tested. |
 | `exams/mock-exam-01/questions/q06` | Python Mock Exam 01 / Bike rental stations | Fixed | OK | classes, constructors, lists | Exam practice | Ready | Hebrew page now includes the missing English sections or the nine steps. |
@@ -256,6 +271,14 @@ Stand-in results:
 - Severity: P0
 - Fix applied: Restrictions now name price, count, and cost, and print only cost.
 - Verification: The page and test now ask for one printed product.
+
+### P1 — `practices/02-control-flow/02-conditions/exercises/04-complete-the-else/`
+
+- Problem: The unfinished starter printed `Negative` for a negative input, then stopped with `NotImplementedError`.
+- Evidence: The starter kept the `if` branch and raised after it. The negative test expects only `Negative`.
+- Severity: P1
+- Fix applied: The starter now reads the number and raises `NotImplementedError`. The page tells the student to write both branches.
+- Verification: The unfinished starter no longer prints a result.
 
 ### P1 — `docs/getting-started.md`
 
@@ -369,6 +392,8 @@ Stand-in results:
 - Some loop tests check `N = 0` and do not also send a negative `N`.
 - Exam framework helper tests still use dummy names such as `digit_span` and `edge_sum`. Those names are not student questions.
 - An unfinished explanation currently reports FAIL, not UNRESOLVED. Pytest still does not grade the words.
+- Mock Exam 01 Question 3 public tests store the expected choices. The question page says those choices are not hidden.
+- After the merge with `main`, Mock Exam 01 Question 3 is the automated quiz from the later exam change.
 - Recursion and "no loop" rules on the last exam questions stay with instructor review.
 - A return check compares the returned value. Extra printed text from a return function is not always a public failure.
 - This review read every published page. It cannot prove that every future student will find every sentence easy.
@@ -378,7 +403,7 @@ Stand-in results:
 These commands were run after the fixes:
 
 - `python -m pytest tests -q` — 55 passed
-- `python -m pytest exams/mock-exam-01/tests -q` — 23 passed
+- `python -m pytest exams/mock-exam-01/tests -q` — 24 passed
 - `python -m pytest exams/mock-exam-02/tests -q` — 24 passed
 - `python exams/mock-exam-01/scripts/validate_exam.py` — passed
 - `python exams/mock-exam-02/scripts/validate_exam.py` — passed

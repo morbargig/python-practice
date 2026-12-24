@@ -21,7 +21,7 @@ if number < 0:
     print("Negative")
 ```
 
-Add the other branch.
+The starter already reads `number`. Write the `if` branch and the `else` branch.
 
 ## Input
 

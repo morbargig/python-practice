@@ -28,9 +28,9 @@ Do not put a completed solution or an answer key in this repository.
 
 ## Starter consistency
 
-- [ ] The starter file name is `exercise.py`, or `answer.md` for a written task.
+- [ ] The starter file name is `exercise.py`, `answer.md` for a written task, or `quiz_answers.py` for a quiz.
 - [ ] Function names and parameter names match the exercise page.
-- [ ] The unfinished starter raises `NotImplementedError`, or the explanation still has the placeholder.
+- [ ] The unfinished starter raises `NotImplementedError`, the explanation still has the placeholder, or the quiz choices are still `None`.
 - [ ] The starter does not contain a solution.
 
 ## Test consistency
@@ -39,7 +39,8 @@ Do not put a completed solution or an answer key in this repository.
 - [ ] The tests do not require an extra print, return, or name that the page does not ask for.
 - [ ] A correct program can pass.
 - [ ] A plausible wrong program fails.
-- [ ] The unfinished starter stays UNRESOLVED.
+- [ ] An unfinished coding starter stays UNRESOLVED.
+- [ ] An unfinished explanation or written exam answer is not graded as correct.
 
 ## Appropriate difficulty
 
@@ -69,7 +70,7 @@ Do not put a completed solution or an answer key in this repository.
 
 - [ ] A failure shows what was checked, the expected result, and the actual result.
 - [ ] The hint does not give the full algorithm.
-- [ ] An unfinished starter is UNRESOLVED.
+- [ ] An unfinished coding starter is UNRESOLVED.
 - [ ] An infrastructure error is not reported as a student FAIL.
 
 ## No solution leakage

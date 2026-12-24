@@ -1,13 +1,11 @@
 # Exercise: py.m02.cond.c01
-# The if branch is already written.
-# Add the else branch.
+# The starter already reads the number.
+# Write the if branch and the else branch.
 # Print the result. Do not return it.
 
 
 def main():
     number = int(input())
-    if number < 0:
-        print("Negative")
     raise NotImplementedError
 
 

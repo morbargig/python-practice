@@ -241,6 +241,24 @@ def check_exam(errors, exam_dir):
         for test_name in mapped_tests:
             if test_source and f"def {test_name}(" not in test_source:
                 fail(errors, f"{exam_id} {qid} maps missing test {test_name}")
+        quiz = folder / "quiz_answers.py"
+        if exam_id == "mock-exam-01" and qid == "q03":
+            if not quiz.is_file():
+                fail(errors, "mock-exam-01 q03 is missing quiz_answers.py")
+            else:
+                quiz_source = quiz.read_text(encoding="utf-8")
+                if (
+                    '"a": None' not in quiz_source
+                    or '"b": None' not in quiz_source
+                    or '"c": None' not in quiz_source
+                ):
+                    fail(errors, "mock-exam-01 q03 quiz_answers.py is missing the unanswered placeholders")
+            if (folder / "answer.md").is_file():
+                fail(errors, "mock-exam-01 q03 must not keep the retired answer.md file")
+            if "quiz_answers.py" not in readme_q:
+                fail(errors, "mock-exam-01 q03 README does not tell the student to use quiz_answers.py")
+            if hebrew_q and "quiz_answers.py" not in hebrew_q:
+                fail(errors, "mock-exam-01 q03 Hebrew README does not tell the student to use quiz_answers.py")
         for required in question.get("required") or []:
             token = required.split("(")[0]
             simple = token.split(".")[-1]
