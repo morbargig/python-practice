@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Grade the selected mock-exam questions and write Markdown and JSON reports.
 
-Only selected questions contribute to the official mock-exam score.
+Only selected questions contribute to the unofficial practice-exam score.
 Unselected questions are not failed or unresolved submissions.
 A final grade is omitted while instructor review is pending.
 """

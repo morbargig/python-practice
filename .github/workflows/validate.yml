@@ -3,7 +3,8 @@ name: Repository integrity
 # Runs on the teaching branch and on pull requests.
 # An unfinished starter is valid when it follows the repository contract.
 # This workflow does not grade a student submission.
-# Grading is .github/workflows/exercise-tests.yml.
+# Practice grading is .github/workflows/exercise-tests.yml.
+# Mock-exam grading is .github/workflows/exam-grade.yml.
 
 on:
   push:

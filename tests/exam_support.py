@@ -42,6 +42,13 @@ def unpack(packed):
     if type_name in {"list", "tuple"}:
         items = [unpack(item) for item in value]
         return items if type_name == "list" else tuple(items)
+    if type_name == "object":
+        if not isinstance(value, list) or len(value) != 2:
+            raise InfrastructureError("The exam report stored an object the check cannot read.")
+        class_name, attrs = value
+        unpacked = {key: unpack(item) for key, item in attrs.items()}
+        unpacked["__class__"] = class_name
+        return unpacked
     return value
 
 
@@ -246,6 +253,7 @@ def expect_method_return(
     *,
     attrs=None,
     read_attrs=None,
+    expected_attrs=None,
     timeout=2,
     checked=None,
     hint=None,
@@ -262,7 +270,7 @@ def expect_method_return(
                 "attrs": attrs or {},
                 "method": method_name,
                 "args": list(args),
-                "read_attrs": list(read_attrs or []),
+                "read_attrs": _read_attr_names(read_attrs, expected_attrs),
             },
             timeout=timeout,
         )
@@ -275,6 +283,7 @@ def expect_method_return(
                 f"Expected: {expected!r} ({type(expected).__name__})\n"
                 f"Got: {actual!r} ({type(actual).__name__})"
             )
+        _assert_expected_attrs(report, expected_attrs)
         return report
     except InfrastructureError:
         raise
@@ -323,6 +332,103 @@ def expect_method_print(
                 "--- Got ---\n"
                 f"{actual}"
             )
+    except InfrastructureError:
+        raise
+    except ProgramTimeout as error:
+        _fail(ProgramTimeout, str(error), checked, hint, review)
+    except AssertionError as error:
+        _fail(type(error), str(error), checked, hint, review)
+
+
+def visitor_record(full_name, age):
+    return {"__class__": "Visitor", "full_name": full_name, "age": age}
+
+
+def _read_attr_names(read_attrs, expected_attrs):
+    names = list(read_attrs or [])
+    for name in expected_attrs or {}:
+        if name not in names:
+            names.append(name)
+    return names
+
+
+def _assert_expected_attrs(report, expected_attrs):
+    if not expected_attrs:
+        return
+    stored = report.get("attrs") or {}
+    for name, expected in expected_attrs.items():
+        packed = stored.get(name)
+        if packed == ["missing", None] or packed is None:
+            raise ReturnedValueMismatch(f"Missing attribute.\nThe object should store {name}.")
+        actual = unpack(packed)
+        if name == "visitors":
+            if not _same_visitors(actual, expected):
+                raise ReturnedValueMismatch(
+                    "The stored visitors do not match.\n"
+                    f"Expected: {expected!r}\n"
+                    f"Got: {actual!r}"
+                )
+            continue
+        if type(actual) is not type(expected) or actual != expected:
+            raise ReturnedValueMismatch(
+                "The stored value does not match.\n"
+                f"{name} should be {expected!r} ({type(expected).__name__}), "
+                f"got {actual!r} ({type(actual).__name__})."
+            )
+
+
+def _same_visitors(actual, expected):
+    if not isinstance(actual, list) or len(actual) != len(expected):
+        return False
+    for got, want in zip(actual, expected):
+        if not isinstance(got, dict):
+            return False
+        if got.get("__class__") not in {None, "Visitor", want.get("__class__", "Visitor")}:
+            return False
+        if got.get("full_name") != want.get("full_name") or got.get("age") != want.get("age"):
+            return False
+    return True
+
+
+def expect_methods(
+    exercise_dir,
+    class_name,
+    construct_args,
+    calls,
+    expected_results,
+    *,
+    attrs=None,
+    expected_attrs=None,
+    timeout=2,
+    checked=None,
+    hint=None,
+    review=None,
+):
+    """Call several methods on one object and compare results and stored state."""
+    try:
+        report = run_exam_command(
+            exercise_dir,
+            {
+                "op": "methods",
+                "class": class_name,
+                "construct_args": list(construct_args),
+                "attrs": attrs or {},
+                "calls": list(calls),
+                "read_attrs": list((expected_attrs or {}).keys()),
+            },
+            timeout=timeout,
+        )
+        _raise_status(report)
+        packed_results = report.get("results") or []
+        actual_results = [unpack(item) for item in packed_results]
+        if actual_results != list(expected_results):
+            raise ReturnedValueMismatch(
+                "The returned values do not match.\n"
+                f"Expected: {list(expected_results)!r}\n"
+                f"Got: {actual_results!r}"
+            )
+        _assert_expected_attrs(report, expected_attrs)
+        return report
     except InfrastructureError:
         raise
     except ProgramTimeout as error:

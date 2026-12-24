@@ -5,7 +5,9 @@ from tests.exam_support import (
     expect_construct_attrs,
     expect_method_print,
     expect_method_return,
+    expect_methods,
     visitor,
+    visitor_record,
 )
 
 EXERCISE = Path(__file__).resolve().parent
@@ -25,7 +27,7 @@ def test_exhibit_methods():
         "add_visitor",
         (visitor("Noa", 8),),
         True,
-        read_attrs=["visitors"],
+        expected_attrs={"visitors": [visitor_record("Noa", 8)]},
     )
     expect_method_return(
         EXERCISE,
@@ -34,6 +36,7 @@ def test_exhibit_methods():
         "add_visitor",
         (visitor("Noa", 6),),
         True,
+        expected_attrs={"visitors": [visitor_record("Noa", 6)]},
     )
     expect_method_return(
         EXERCISE,
@@ -42,6 +45,40 @@ def test_exhibit_methods():
         "add_visitor",
         (visitor("Noa", 5),),
         False,
+        expected_attrs={"visitors": []},
+    )
+    expect_methods(
+        EXERCISE,
+        "Exhibit",
+        ("Maps", 6, 2),
+        [
+            {"method": "add_visitor", "args": [visitor("Noa", 8)]},
+            {"method": "add_visitor", "args": [visitor("Amit", 11)]},
+        ],
+        [True, True],
+        expected_attrs={
+            "visitors": [visitor_record("Noa", 8), visitor_record("Amit", 11)]
+        },
+    )
+    expect_method_return(
+        EXERCISE,
+        "Exhibit",
+        ("Maps", 6, 1),
+        "add_visitor",
+        (visitor("Amit", 11),),
+        False,
+        attrs={"visitors": [visitor("Noa", 8)]},
+        expected_attrs={"visitors": [visitor_record("Noa", 8)]},
+    )
+    expect_method_return(
+        EXERCISE,
+        "Exhibit",
+        ("Maps", 6, 2),
+        "add_visitor",
+        (visitor("Dana", 4),),
+        False,
+        attrs={"visitors": [visitor("Noa", 8)]},
+        expected_attrs={"visitors": [visitor_record("Noa", 8)]},
     )
     expect_method_return(
         EXERCISE,
@@ -81,14 +118,32 @@ def test_exhibit_methods():
         False,
         attrs={"visitors": not_family},
     )
+    half = [
+        visitor("Noa", 8),
+        visitor("Gal", 40),
+    ]
     expect_method_return(
         EXERCISE,
         "Exhibit",
-        ("Maps", 6, 1),
-        "add_visitor",
-        (visitor("Amit", 11),),
+        ("Maps", 6, 10),
+        "is_family_exhibit",
+        (),
         False,
-        attrs={"visitors": [visitor("Noa", 8)]},
+        attrs={"visitors": half},
+    )
+    age_twelve = [
+        visitor("Amit", 12),
+        visitor("Dana", 11),
+        visitor("Noa", 8),
+    ]
+    expect_method_return(
+        EXERCISE,
+        "Exhibit",
+        ("Maps", 6, 10),
+        "is_family_exhibit",
+        (),
+        True,
+        attrs={"visitors": age_twelve},
     )
 
 

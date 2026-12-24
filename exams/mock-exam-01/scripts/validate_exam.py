@@ -84,6 +84,18 @@ def main() -> int:
         hebrew = folder / "README.he.md"
         if not hebrew.is_file():
             errors += fail(f"{question['id']} is missing README.he.md")
+        if question["id"] == "q08" and test_path.is_file():
+            test_text = test_path.read_text(encoding="utf-8")
+            if "def _layered" in test_text or "def _is_boundary" in test_text:
+                errors += fail("q08 public tests must not publish a complete layered checker")
+        if question["id"] == "q10" and exercise.is_file():
+            source = exercise.read_text(encoding="utf-8")
+            if "is_falling(9521)" in source or "first_falling([12, 41, 21, 9])" in source:
+                errors += fail("q10 starter must not print the written trace results")
+            if test_path.is_file():
+                test_text = test_path.read_text(encoding="utf-8")
+                if "9521" in test_text or "9551" in test_text:
+                    errors += fail("q10 public tests must not reuse the written trace numbers")
     if not (questions_dir / "q10").is_dir():
         errors += fail("q10 is missing")
     selection = json.loads((EXAM_ROOT / "selection.json").read_text(encoding="utf-8"))

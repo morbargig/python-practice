@@ -30,6 +30,9 @@ from tests.exam_support import (  # noqa: E402
     expect_exam_main,
     expect_exam_mutate,
     expect_exam_return,
+    expect_method_return,
+    visitor,
+    visitor_record,
 )
 from tests.support import (  # noqa: E402
     ExerciseNotFinished,
@@ -240,6 +243,76 @@ def test_mixed_failures_are_fail_not_unresolved(tmp_path):
     )
     cases, returncode, _captured = collect_results(folder, cwd=ROOT)
     assert classify(cases, returncode) == "FAIL"
+
+
+VISITOR_AND_EXHIBIT = '''
+class Visitor:
+    def __init__(self, full_name, age):
+        self.full_name = full_name
+        self.age = age
+
+
+class Exhibit:
+    def __init__(self, title, min_age, capacity):
+        self.title = title
+        self.min_age = min_age
+        self.capacity = capacity
+        self.visitors = []
+'''
+
+
+def test_add_visitor_that_only_returns_true_fails(tmp_path):
+    folder = write_exercise(
+        tmp_path,
+        VISITOR_AND_EXHIBIT
+        + "    def add_visitor(self, visitor):\n"
+        + "        return True\n",
+    )
+    with pytest.raises(ReturnedValueMismatch):
+        expect_method_return(
+            folder,
+            "Exhibit",
+            ("Maps", 6, 2),
+            "add_visitor",
+            (visitor("Noa", 8),),
+            True,
+            expected_attrs={"visitors": [visitor_record("Noa", 8)]},
+        )
+
+
+def test_add_visitor_that_stores_a_rejected_visitor_fails(tmp_path):
+    folder = write_exercise(
+        tmp_path,
+        VISITOR_AND_EXHIBIT
+        + "    def add_visitor(self, visitor):\n"
+        + "        self.visitors.append(visitor)\n"
+        + "        return False\n",
+    )
+    with pytest.raises(ReturnedValueMismatch):
+        expect_method_return(
+            folder,
+            "Exhibit",
+            ("Maps", 6, 1),
+            "add_visitor",
+            (visitor("Noa", 5),),
+            False,
+            expected_attrs={"visitors": []},
+        )
+
+
+def test_q10_starter_does_not_print_written_trace_results():
+    source = (EXAM / "questions" / "q10" / "exercise.py").read_text(encoding="utf-8")
+    assert "is_falling(9521)" not in source
+    assert "first_falling([12, 41, 21, 9])" not in source
+    tests = (EXAM / "questions" / "q10" / "test_exercise.py").read_text(encoding="utf-8")
+    assert "9521" not in tests
+    assert "9551" not in tests
+
+
+def test_q08_public_tests_do_not_publish_a_layered_checker():
+    text = (EXAM / "questions" / "q08" / "test_exercise.py").read_text(encoding="utf-8")
+    assert "def _layered" not in text
+    assert "def _is_boundary" not in text
 
 
 def test_documentation_links_exist():

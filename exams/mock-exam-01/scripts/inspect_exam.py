@@ -29,6 +29,13 @@ def pack(value):
         return ["list", [pack(item) for item in value]]
     if isinstance(value, tuple):
         return ["tuple", [pack(item) for item in value]]
+    if hasattr(value, "__dict__"):
+        public = {
+            key: pack(item)
+            for key, item in vars(value).items()
+            if not str(key).startswith("_")
+        }
+        return ["object", [type(value).__name__, public]]
     return ["other", type(value).__name__]
 
 
@@ -138,6 +145,36 @@ def run_command(namespace, command):
             "attrs": public_attrs(obj, command.get("read_attrs", [])),
         }
         return payload
+    if op == "methods":
+        class_name = command["class"]
+        cls = namespace.get(class_name)
+        if cls is None:
+            return {"status": "missing_function", "error": f"Define {class_name} in exercise.py."}
+        construct_args = [revive(item, namespace) for item in command.get("construct_args", [])]
+        obj = cls(*construct_args)
+        for key, item in command.get("attrs", {}).items():
+            setattr(obj, key, revive(item, namespace))
+        results = []
+        printed_parts = []
+        for call in command.get("calls", []):
+            method = getattr(obj, call["method"], None)
+            if not callable(method):
+                return {
+                    "status": "missing_function",
+                    "error": f"Define {call['method']} on {class_name}.",
+                }
+            args = [revive(item, namespace) for item in call.get("args", [])]
+            buffer = io.StringIO()
+            with contextlib.redirect_stdout(buffer):
+                result = method(*args)
+            results.append(pack(result))
+            printed_parts.append(buffer.getvalue())
+        return {
+            "status": "ok",
+            "results": results,
+            "printed": "".join(printed_parts),
+            "attrs": public_attrs(obj, command.get("read_attrs", [])),
+        }
     if op == "main":
         main = namespace.get("main")
         if not callable(main):

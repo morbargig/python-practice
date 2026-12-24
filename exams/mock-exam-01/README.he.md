@@ -52,11 +52,12 @@ python exams/mock-exam-01/scripts/select_questions.py --part-a 1 2 4 --part-b 5 
 
 ## 7. ידע קודם נדרש
 
-המבחן משתמש במחרוזות, במספרים, ברשימות, במעקב, במטריצות, במחלקות וברקורסיה. במאגר פורסמו עד כה יסודות פייתון, בקרת זרימה, הגדרת פונקציות, ופרמטרים והחזרה. הנושאים המאוחרים במסלול המבחן עדיין מתוכננים. כדאי לגשת למבחן אחרי שהנושאים האלה נלמדו.
+המבחן משתמש במחרוזות, במספרים, ברשימות, במעקב, במטריצות, במחלקות וברקורסיה. במאגר פורסמו עד כה יסודות פייתון, בקרת זרימה, הגדרת פונקציות, פרמטרים והחזרה, ומחרוזות. רשימות, מטריצות מתקדמות, תכנות מונחה עצמים ורקורסיה עדיין מתוכננים. כדאי לגשת למבחן רק אחרי שהנושאים המאוחרים האלה נלמדו.
 
 עמודים שימושיים:
 
 - [Parameters and Return](../../practices/03-functions/parameters-and-return/README.md)
+- [Strings](../../practices/04-data-structures/strings/README.md)
 - [Data Structures](../../practices/04-data-structures/README.md)
 - [Algorithmic Thinking](../../practices/05-algorithmic-thinking/README.md)
 - [List Algorithms](../../practices/06-list-algorithms/README.md)
@@ -160,6 +161,7 @@ python exams/mock-exam-01/scripts/grade_exam.py
 - [יסודות פייתון](../../practices/01-python-basics/README.md)
 - [בקרת זרימה](../../practices/02-control-flow/README.md)
 - [פונקציות](../../practices/03-functions/README.md)
+- [מחרוזות](../../practices/04-data-structures/strings/README.md)
 - [מבני נתונים](../../practices/04-data-structures/README.md)
 - [חשיבה אלגוריתמית](../../practices/05-algorithmic-thinking/README.md)
 - [אלגוריתמים על רשימות](../../practices/06-list-algorithms/README.md)

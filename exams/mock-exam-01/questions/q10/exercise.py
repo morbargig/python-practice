@@ -33,9 +33,7 @@ def all_falling(values):
 
 
 def main():
-    print(is_falling(9521))
-    print(first_falling([12, 41, 21, 9]))
-    print(all_falling([21, 31, 10]))
+    print(all_falling([31, 20]))
 
 
 if __name__ == "__main__":

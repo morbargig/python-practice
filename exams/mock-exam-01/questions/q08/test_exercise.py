@@ -5,24 +5,6 @@ from tests.exam_support import expect_exam_answers_started, expect_exam_mutate, 
 EXERCISE = Path(__file__).resolve().parent
 
 
-def _is_boundary(row, col, rows, cols):
-    return row == 0 or col == 0 or row == rows - 1 or col == cols - 1
-
-
-def _layered(matrix):
-    rows = len(matrix)
-    cols = len(matrix[0])
-    boundary = []
-    interior = []
-    for row in range(rows):
-        for col in range(cols):
-            if _is_boundary(row, col, rows, cols):
-                boundary.append(matrix[row][col])
-            else:
-                interior.append(matrix[row][col])
-    return min(interior) >= max(boundary)
-
-
 def test_is_layered():
     good = [
         [1, 2, 1],
@@ -48,6 +30,18 @@ def test_is_layered():
         [1, 1, 1],
     ]
     expect_exam_return(EXERCISE, "is_layered", (corner_high,), False)
+    side_high = [
+        [1, 7, 1],
+        [1, 6, 1],
+        [1, 1, 1],
+    ]
+    expect_exam_return(EXERCISE, "is_layered", (side_high,), False)
+    wide_good = [
+        [2, 2, 2, 2],
+        [2, 4, 5, 2],
+        [2, 2, 2, 2],
+    ]
+    expect_exam_return(EXERCISE, "is_layered", (wide_good,), True)
 
 
 def test_fill_layered():
@@ -58,10 +52,52 @@ def test_fill_layered():
     ]
     filled = expect_exam_mutate(EXERCISE, "fill_layered", (matrix, 2, 7))
     assert filled is not None
+    assert filled != matrix
     for row in filled:
+        assert len(row) == 4
         for value in row:
             assert 2 <= value <= 7
-    assert _layered(filled)
+    # Check this one 3 by 4 result. Do not rebuild a general checker here.
+    assert filled[1][1] >= filled[0][0]
+    assert filled[1][1] >= filled[0][1]
+    assert filled[1][1] >= filled[0][2]
+    assert filled[1][1] >= filled[0][3]
+    assert filled[1][1] >= filled[1][0]
+    assert filled[1][1] >= filled[1][3]
+    assert filled[1][1] >= filled[2][0]
+    assert filled[1][1] >= filled[2][1]
+    assert filled[1][1] >= filled[2][2]
+    assert filled[1][1] >= filled[2][3]
+    assert filled[1][2] >= filled[0][0]
+    assert filled[1][2] >= filled[0][1]
+    assert filled[1][2] >= filled[0][2]
+    assert filled[1][2] >= filled[0][3]
+    assert filled[1][2] >= filled[1][0]
+    assert filled[1][2] >= filled[1][3]
+    assert filled[1][2] >= filled[2][0]
+    assert filled[1][2] >= filled[2][1]
+    assert filled[1][2] >= filled[2][2]
+    assert filled[1][2] >= filled[2][3]
+
+    square = [
+        [1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1],
+    ]
+    filled_square = expect_exam_mutate(EXERCISE, "fill_layered", (square, 3, 5))
+    assert filled_square is not None
+    for row in filled_square:
+        assert len(row) == 3
+        for value in row:
+            assert 3 <= value <= 5
+    assert filled_square[1][1] >= filled_square[0][0]
+    assert filled_square[1][1] >= filled_square[0][1]
+    assert filled_square[1][1] >= filled_square[0][2]
+    assert filled_square[1][1] >= filled_square[1][0]
+    assert filled_square[1][1] >= filled_square[1][2]
+    assert filled_square[1][1] >= filled_square[2][0]
+    assert filled_square[1][1] >= filled_square[2][1]
+    assert filled_square[1][1] >= filled_square[2][2]
 
 
 def test_written_answers_are_started():
