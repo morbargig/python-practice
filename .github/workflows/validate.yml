@@ -32,10 +32,16 @@ jobs:
         run: python -m pytest tests -q
 
       - name: Check Python syntax
-        run: python -m compileall -q practices challenges curriculum labs scripts tests paths
+        run: python -m compileall -q practices challenges curriculum labs scripts tests paths exams
 
       - name: Validate structure, links, and examples
         run: python scripts/validate_repo.py
+
+      - name: Validate mock exam structure
+        run: python exams/mock-exam-01/scripts/validate_exam.py
+
+      - name: Test the mock exam framework
+        run: python -m pytest exams/mock-exam-01/tests -q
 
       - name: Run notebook demonstrations
         run: python scripts/run_notebook_demos.py

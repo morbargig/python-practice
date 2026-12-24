@@ -19,6 +19,7 @@ Python Basics, Control Flow, Defining Functions, and Parameters and Return are p
 | [Functions](practices/03-functions/README.md) | Defining Functions and Parameters and Return are published. The next subjects stay planned. |
 | [Practices](practices/README.md) | All 14 modules |
 | [Challenges](challenges/README.md) | Combined tasks |
+| [Mock exams](exams/README.md) | Unofficial practice papers |
 | [Templates](curriculum/templates/README.md) | The pattern for a later subject |
 | [Notebook](labs/README.md) | Google Colab |
 | [Dev container](.devcontainer/README.md) | Python 3.12 inside VS Code or Codespaces |
@@ -95,11 +96,13 @@ The practice steps are in [Practice workflow](docs/practice-workflow.md). A pass
 
 ## GitHub Actions
 
-Two workflows have different jobs.
+Three workflows have different jobs.
 
-**Repository integrity** is [validate.yml](.github/workflows/validate.yml). It runs on this branch and on pull requests. It checks syntax, metadata, exercise ids, structure, links, the test helpers, the notebook demonstrations, and the unfinished starters. An unfinished starter is valid. A green check does not grade your solution.
+**Repository integrity** is [validate.yml](.github/workflows/validate.yml). It runs on this branch and on pull requests. It checks syntax, metadata, exercise ids, structure, links, the test helpers, the notebook demonstrations, the unfinished starters, and the mock-exam structure. An unfinished starter is valid. A green check does not grade your solution.
 
 **Grade submissions** is [exercise-tests.yml](.github/workflows/exercise-tests.yml). It runs on the `student/answers` branch, on a pull request into that branch, or when an instructor starts the workflow on a selected branch. It does not run on the teaching branch. A starter fails there until the program is written. A wrong printed line fails. Each subject is one check. Open the **Progress report** artifact for the total, passed, failed, and unresolved exercises, and the completion percentage.
+
+**Grade mock exam** is [exam-grade.yml](.github/workflows/exam-grade.yml). It runs on the `student/answers` branch, on a pull request into that branch, or when an instructor starts the workflow. It does not run on the teaching branch. It grades only the selected mock-exam questions. It does not require every practice exercise to pass.
 
 Run the same grade on a submission checkout:
 
@@ -126,7 +129,7 @@ curriculum/     Metadata, glossary, templates
 docs/           Getting started and the practice workflow
 .devcontainer/  Python environment for VS Code and Codespaces
 challenges/     Combined tasks
-exams/          Mock exams, not written yet
+exams/          Mock exams. Mock Exam 01 is unofficial practice.
 labs/           Old Colab entry
 tests/          Shared test helper
 ```

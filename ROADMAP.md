@@ -5,7 +5,8 @@ The subject order is the prerequisite order in [curriculum/metadata/curriculum.j
 | Status | What |
 | --- | --- |
 | Published | Python Basics, Control Flow, Defining Functions, and Parameters and Return |
-| Planned pages only | The rest of Functions, modules 04 through 14, the five mock exams |
+| Planned pages only | The rest of Functions, modules 04 through 14, mock exams 02 through 05 |
+| Unofficial practice | [Mock Exam 01](exams/mock-exam-01/README.md) |
 
 ## Published now
 
@@ -39,4 +40,4 @@ Recursion, stacks, queues, backtracking, dynamic programming, and graphs. Expert
 
 ## Exams
 
-Five mock exams are planned. They are not published. They are not an official exam until the instructor supplies the syllabus.
+Five mock exams are planned. [Mock Exam 01](exams/mock-exam-01/README.md) is unofficial practice. It is not an official exam until the instructor supplies the syllabus. Mock exams 02 through 05 are not written yet.
