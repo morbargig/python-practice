@@ -50,7 +50,7 @@
       "id": "py.m04",
       "slug": "04-data-structures",
       "title": "Data Structures",
-      "status": "planned",
+      "status": "partial",
       "path": "practices/04-data-structures"
     },
     {
@@ -2380,7 +2380,7 @@
       "moduleId": "py.m04",
       "slug": "strings",
       "title": "Strings",
-      "status": "planned",
+      "status": "implemented",
       "prerequisites": [
         "py.m02.for-loops",
         "py.m01.type-conversion"
@@ -2397,7 +2397,152 @@
         "expert-algorithms": "required"
       },
       "path": "practices/04-data-structures/strings",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "py.m04.str.p01",
+          "title": "Predict a Character and an Index",
+          "activityType": "predict-output",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/01-predict-a-character-and-an-index",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.e01",
+          "title": "Print the First Character",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/02-print-the-first-character",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.e02",
+          "title": "Print the Length",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/03-print-the-length",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.t01",
+          "title": "Trace a Walk Through a Word",
+          "activityType": "trace-table",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/04-trace-a-walk",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.c01",
+          "title": "Complete the Last Index",
+          "activityType": "complete-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/05-complete-the-last-index",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.d01",
+          "title": "Fix the Last Character",
+          "activityType": "debug",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/06-fix-the-last-character",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.e03",
+          "title": "Print Each Character",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/07-print-each-character",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.e04",
+          "title": "Count a Letter",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/08-count-a-letter",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.e05",
+          "title": "Build a New String Without Spaces",
+          "activityType": "write-code",
+          "difficulty": "Advanced",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/09-build-without-spaces",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.w01",
+          "title": "Explain Index and Character",
+          "activityType": "explain",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "practices/04-data-structures/strings/exercises/10-explain-index-and-character",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.e06",
+          "title": "Reverse a Word",
+          "activityType": "write-code",
+          "difficulty": "Advanced",
+          "examReadiness": "intro-practice",
+          "path": "practices/04-data-structures/strings/exercises/11-reverse-a-word",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        },
+        {
+          "id": "py.m04.str.m01",
+          "title": "Word Report",
+          "activityType": "combined",
+          "difficulty": "Challenge",
+          "examReadiness": "lesson-check",
+          "path": "practices/04-data-structures/strings/exercises/12-word-report",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m04.strings"
+        }
+      ]
     },
     {
       "id": "py.m04.lists",
@@ -4085,6 +4230,20 @@
       "py.m03.param.e05",
       "py.m03.param.w01",
       "py.m03.param.m01"
+    ],
+    "py.m04": [
+      "py.m04.str.p01",
+      "py.m04.str.e01",
+      "py.m04.str.e02",
+      "py.m04.str.t01",
+      "py.m04.str.c01",
+      "py.m04.str.d01",
+      "py.m04.str.e03",
+      "py.m04.str.e04",
+      "py.m04.str.e05",
+      "py.m04.str.w01",
+      "py.m04.str.e06",
+      "py.m04.str.m01"
     ]
   },
   "legacyLessons": [

@@ -27,3 +27,9 @@ Topics: comparisons, conditions, `for`, `while`, nested loops, counters, and acc
 Local notebook: [notebook.ipynb](../practices/03-functions/notebook.ipynb)
 
 Topics: defining a function and calling it, then passing a value into a function and returning a value. Defining Functions prints. Parameters and Return returns a value.
+
+## Data Structures
+
+Local notebook: [notebook.ipynb](../practices/04-data-structures/notebook.ipynb)
+
+Topics: strings, characters, indexes, length, walking characters, and building a new string. Lists are not in this notebook yet.

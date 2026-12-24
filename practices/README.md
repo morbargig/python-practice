@@ -1,6 +1,6 @@
 # Practices
 
-Each folder is one module. Python Basics and Control Flow are complete. Functions has Defining Functions and Parameters and Return. A planned subject is listed on its module page and in the curriculum metadata.
+Each folder is one module. Python Basics and Control Flow are complete. Functions has Defining Functions and Parameters and Return. Data Structures has Strings. A planned subject is listed on its module page and in the curriculum metadata.
 
 The recommended order follows prerequisites. It does not follow the module number alone. Lists are in module 04 and depend on basic counters in module 02, not on the counting algorithms in module 05.
 
@@ -9,7 +9,7 @@ The recommended order follows prerequisites. It does not follow the module numbe
 | [Python Basics](01-python-basics/README.md) | implemented |
 | [Control Flow](02-control-flow/README.md) | implemented |
 | [Functions](03-functions/README.md) | partial |
-| [Data Structures](04-data-structures/README.md) | planned |
+| [Data Structures](04-data-structures/README.md) | partial |
 | [Algorithmic Thinking](05-algorithmic-thinking/README.md) | planned |
 | [List Algorithms](06-list-algorithms/README.md) | planned |
 | [Advanced Algorithms](07-advanced-algorithms/README.md) | planned |
