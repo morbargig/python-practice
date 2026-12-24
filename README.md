@@ -115,7 +115,7 @@ Three workflows have different jobs.
 
 **Grade submissions** is [exercise-tests.yml](.github/workflows/exercise-tests.yml). It runs on the `student/answers` branch, on a pull request into that branch, or when an instructor starts the workflow on a selected branch. It does not run on the teaching branch. A starter fails there until the program is written. A wrong printed line fails. Each subject is one check. Open the **Progress report** artifact for the total, passed, failed, and unresolved exercises, and the completion percentage.
 
-**Grade mock exam** is [exam-grade.yml](.github/workflows/exam-grade.yml). It runs on the `student/answers` branch, on a pull request into that branch, or when an instructor starts the workflow. It does not run on the teaching branch. It grades only the selected mock-exam questions. It does not require every practice exercise to pass.
+**Grade mock exam** is [exam-grade.yml](.github/workflows/exam-grade.yml). It runs on the `student/answers` branch, on a pull request into that branch, or when an instructor starts the workflow. It does not run on the teaching branch. It grades only the selected mock-exam questions of each exam that has a complete selection. It does not require every practice exercise to pass.
 
 Run the same grade on a submission checkout:
 
@@ -142,7 +142,7 @@ curriculum/     Metadata, glossary, templates
 docs/           Getting started and the practice workflow
 .devcontainer/  Python environment for VS Code and Codespaces
 challenges/     Combined tasks
-exams/          Mock exams. Mock Exam 01 is unofficial practice.
+exams/          Mock exams. Mock Exam 01 and Mock Exam 02 are unofficial practice.
 labs/           Old Colab entry
 tests/          Shared test helper
 ```
