@@ -60,7 +60,9 @@ CONTROL_FLOW_EXAMPLE_OUTPUT = {
 }
 FUNCTIONS_EXAMPLE_OUTPUT = {
     "defining-functions/examples.py": "Tea\nCup\nTea\nCup\n",
+    "parameters-and-return/examples.py": "Start\n5\n0\n",
 }
+RESULT_STYLES = ("print", "return")
 ORIGINAL_STUDY_ORDER = [
     "py.l01.e01", "py.l01.p01", "py.l01.e02", "py.l01.e03", "py.l01.p02", "py.l01.w01",
     "py.l01.d01", "py.l01.e04", "py.l01.t01", "py.l01.m01", "py.l01.c01", "py.l01.e05",
@@ -268,7 +270,10 @@ def check_published_exercises(metadata):
             errors += fail(f"{exercise['id']} has unknown exam readiness")
         if exercise["sourceId"] is not None and not isinstance(exercise["sourceId"], str):
             errors += fail(f"{exercise['id']} has an invalid source id")
-        if exercise["resultStyle"] != "print":
+        if exercise["resultStyle"] not in RESULT_STYLES:
+            errors += fail(f"{exercise['id']} has unknown result style {exercise['resultStyle']}")
+        prints_only = exercise["id"].startswith(("py.l01", "py.m01", "py.m02", "py.m03.def"))
+        if prints_only and exercise["resultStyle"] != "print":
             errors += fail(f"{exercise['id']} must print")
         if exercise["id"].startswith("py.l01"):
             if exercise["legacyLessonId"] != "py.l01":

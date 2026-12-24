@@ -6,7 +6,7 @@ These pages are for the instructor. They are not published lessons. They are not
 | --- | --- |
 | [Parameters and Return](parameters-and-return/README.md) | A parameter, a returned value, and the difference between `print` and `return` |
 
-Parameters and Return stays planned. Do not assign this folder as homework.
+The published subject is [Parameters and Return](../../practices/03-functions/parameters-and-return/README.md). Do not assign this demonstration folder as homework.
 
 ## Trace the Calls contract
 

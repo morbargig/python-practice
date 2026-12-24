@@ -1,7 +1,7 @@
 """Instructor demonstration for a parameter and a returned value.
 
 This is not a student exercise and not a solution to a published task.
-Parameters and Return stays planned.
+The published subject is practices/03-functions/parameters-and-return/.
 """
 
 

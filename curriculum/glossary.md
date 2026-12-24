@@ -71,3 +71,5 @@ Use these words in every subject. A new term is added here before a subject uses
 | function | פונקציה | A named block of steps. |
 | define | הגדרה | Write a function with `def`. Defining it does not run the steps. |
 | call | קריאה | Run a function. Write its name and parentheses. |
+| parameter | פרמטר | A name in the function definition. The call stores an argument in that name. |
+| argument | ארגומנט | A value passed into a function call. |

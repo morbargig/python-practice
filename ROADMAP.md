@@ -4,7 +4,7 @@ The subject order is the prerequisite order in [curriculum/metadata/curriculum.j
 
 | Status | What |
 | --- | --- |
-| Published | Python Basics, Control Flow, and Defining Functions |
+| Published | Python Basics, Control Flow, Defining Functions, and Parameters and Return |
 | Planned pages only | The rest of Functions, modules 04 through 14, the five mock exams |
 
 ## Published now
@@ -15,13 +15,15 @@ Control Flow teaches comparisons, conditions, counted loops, sentinel loops, nes
 
 Defining Functions teaches a named block of steps and a call. The function prints. It does not return a value, and it does not take a value in the call. No PDF row maps to this subject.
 
+Parameters and Return teaches a parameter, an argument, and a returned value. Print and return stay different. Public tests call the function and compare the returned value. No PDF row maps to this subject.
+
 None of the published tasks is an official exam.
 
 ## Next, after instructor approval
 
-Parameters and Return. Do not start that subject until the instructor approves it. The subject status stays planned.
+Default Arguments. Do not start that subject until the instructor approves it. The subject status stays planned.
 
-An instructor demonstration of `return` lives in [curriculum/demonstrations/parameters-and-return](curriculum/demonstrations/parameters-and-return/README.md). It is not a lesson and it has no exercise id.
+An instructor demonstration of `return` lives in [curriculum/demonstrations/parameters-and-return](curriculum/demonstrations/parameters-and-return/README.md). It is not a lesson and it has no exercise id. The published subject is [Parameters and Return](practices/03-functions/parameters-and-return/README.md).
 
 Trace the Calls still stores `called`. A proposal to check only the printed call order is in [the demonstrations index](curriculum/demonstrations/README.md). That change is not applied.
 

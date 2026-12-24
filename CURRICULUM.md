@@ -58,11 +58,13 @@ Exam readiness on a published task is Practice or Lesson check. Neither label is
 
 The original PDF tasks for this module stay planned. Their original problem text is not stored in this repository.
 
-## Functions — Defining Functions published
+## Functions — Defining Functions and Parameters and Return published
 
-[Functions](practices/03-functions/README.md) starts with Defining Functions. A function is a named block of steps. You define it, then you call it. The programs print. They do not return a value. They do not pass a value into a function.
+[Functions](practices/03-functions/README.md) starts with Defining Functions. A function is a named block of steps. You define it, then you call it. Those programs print. They do not return a value. They do not pass a value into a function.
 
-Parameters and Return, default arguments, keyword arguments, variable-length arguments, and variable scope stay planned.
+[Parameters and Return](practices/03-functions/parameters-and-return/README.md) passes a value into a function and returns a value. Print and return stay different. Python Basics still prints.
+
+Default arguments, keyword arguments, variable-length arguments, and variable scope stay planned.
 
 ## Modules still planned
 
@@ -80,6 +82,6 @@ Parameters and Return, default arguments, keyword arguments, variable-length arg
 | py.m13 | [Professional Python](practices/13-professional-python/README.md) |
 | py.m14 | [Expert Algorithms](practices/14-expert-algorithms/README.md) |
 
-Defining Functions is published. Each remaining planned subject has a page with objectives and prerequisites. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned. No PDF row maps to Defining Functions.
+Defining Functions and Parameters and Return are published. Each remaining planned subject has a page with objectives and prerequisites. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned. No PDF row maps to Defining Functions or to Parameters and Return.
 
 Do not treat this course as the official exam until the instructor provides that syllabus.

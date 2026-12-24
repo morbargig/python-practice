@@ -1,6 +1,6 @@
 # Tests
 
-Exercise tests live next to each starter, in `test_exercise.py`. The shared helper is [support.py](support.py). It runs `exercise.py` and captures the printed text. After the data-types lesson, a test can also read the names stored in `main`.
+Exercise tests live next to each starter, in `test_exercise.py`. The shared helper is [support.py](support.py). It runs `exercise.py` and captures the printed text. After the data-types lesson, a test can also read the names stored in `main`. After Parameters and Return, `expect_return` loads `exercise.py` and compares a returned value.
 
 The inspector in [inspect_main.py](inspect_main.py) watches the function object stored as `main`. It reads that frame's local names. It does not call `locals()`. A nested function that is also named `main` is ignored. Students do not call `locals()`. They print the result.
 
@@ -19,13 +19,13 @@ Install pytest from [requirements.txt](../requirements.txt) first. Steps are in 
 
 GitHub integrity runs the helper tests and confirms that unfinished starters still fail. A green integrity check does not grade your solution. Grade submissions runs on `student/answers`, or when an instructor starts it. An unfinished starter is UNRESOLVED. A wrong program is FAIL. A collection failure is an infrastructure error, not a student status.
 
-A wrong answer shows the input, the expected lines, and the printed lines. A passing test checks those lines. It does not prove speed, and it does not prove that a forbidden tool was avoided.
+A wrong print answer shows the input, the expected lines, and the printed lines. A wrong return answer shows the expected value and the returned value. A passing test checks the result named on the exercise page. It does not prove speed, and it does not prove that a forbidden tool was avoided.
 
 ## Study notes on one exercise
 
 `expect_output` and `expect_program` accept three optional notes: `checked`, `hint`, and `review`. When a test passes them, a failure names the check, shows the expected result and the actual result, then shows the hint and the review line. The notes do not guess the cause.
 
-Trace Age Next Year and Trace the Calls pass those notes. The other exercises keep the shorter message.
+Trace Age Next Year and Trace the Calls pass those notes. Parameters and Return tests also pass those notes. The other earlier exercises keep the shorter message.
 
 `expect_student_region` checks the two edit comments and the `main()` call in Trace Age Next Year. The check is visual guidance plus a marker check. It is not a security boundary. It does not compare the other lines. A change outside the comments can still pass.
 
@@ -38,7 +38,7 @@ A failure can name one of these results: output mismatch, incorrect type, wrong 
 | Stage | Shape |
 | --- | --- |
 | Beginner | One `exercise.py`. The entry point calls `main()`. Trace Age Next Year marks the edit region. |
-| Intermediate | A separate function file and a test file, when a later subject teaches a returned value. The instructor demonstration uses that shape. It is not a published exercise. |
+| Intermediate | A function with a named signature in `exercise.py`. Parameters and Return uses that shape. The test calls the function. |
 | Advanced | More than one function when the subject asks for them. Trace the Calls asks for two functions above `main`. |
 
 Run the helper tests from the repository root:

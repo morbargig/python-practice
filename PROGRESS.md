@@ -238,11 +238,47 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 
 - [ ] py.m03.def.m01 Call the Right Message
 
-Study guide and notebook: [Functions](practices/03-functions/README.md).
+### Parameters and Return
+
+#### Write code
+
+- [ ] py.m03.param.e01 Return a Doubled Number
+- [ ] py.m03.param.e02 Add Two Values
+- [ ] py.m03.param.e03 Return a Sign Label
+- [ ] py.m03.param.e04 One Function Uses Another
+- [ ] py.m03.param.e05 Read, Call, and Print
+
+#### Predict the output
+
+- [ ] py.m03.param.p01 Predict Print and Return
+
+#### Trace table
+
+- [ ] py.m03.param.t01 Trace a Returned Sum
+
+#### Find and fix a bug
+
+- [ ] py.m03.param.d01 Fix Print Instead of Return
+
+#### Complete the code
+
+- [ ] py.m03.param.c01 Complete the Return
+
+#### Explain the algorithm
+
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
+
+- [ ] py.m03.param.w01 Explain Print and Return
+
+#### Combined challenge
+
+- [ ] py.m03.param.m01 Bill with a Function
+
+Study guide and notebook: [Functions](practices/03-functions/README.md). Parameters and Return: [subject page](practices/03-functions/parameters-and-return/README.md).
 
 ## Not published yet
 
-The rest of Functions, modules 04 through 14, the mock exams, and the expert track have subject pages only. Their exercises are not in this repository yet.
+Default Arguments and the rest of Functions, modules 04 through 14, the mock exams, and the expert track have subject pages only. Their exercises are not in this repository yet.
 
 Four original PDF tasks for Python Basics stay planned: `src.logic.01`, `src.logic.02`, `src.logic.03`, and `src.logic.04`. Their original problem text is not stored in this repository.
 

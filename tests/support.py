@@ -1,8 +1,12 @@
-"""Run one practice program and compare what it prints.
+"""Run one practice program and compare what it prints or returns.
 
 After the data-types lesson, a check can also read the names stored in
 main. The inspector reads the frame's local names. It does not call
 locals(). Students still print the result. They do not call locals().
+
+Parameters and Return checks a returned value. The helper loads
+exercise.py and calls the named function. Students do not call the
+helper.
 
 Optional study notes can name the check, a hint, and a page to review.
 The notes do not guess the cause.
@@ -12,6 +16,7 @@ follow, such as "do not use a list", stays with the instructor when the
 printed lines cannot show it.
 """
 
+import importlib.util
 import json
 import os
 import subprocess
@@ -25,6 +30,9 @@ EXPLANATION_PLACEHOLDER = "Write your explanation here."
 STUDENT_START = "# STUDENT CODE — START"
 STUDENT_END = "# STUDENT CODE — END"
 UNFINISHED = "The exercise is not finished. Write your program inside main()."
+UNFINISHED_FUNCTION = (
+    "The exercise is not finished. Write the function named in the exercise."
+)
 MISSING_FILE = (
     "exercise.py is missing. Open the exercise folder and keep the file name exercise.py."
 )
@@ -72,6 +80,14 @@ class StepMismatch(PracticeCheckError):
 
 class ProtectedTextMismatch(PracticeCheckError):
     """Lines outside the student region differ from the template."""
+
+
+class ReturnedValueMismatch(PracticeCheckError):
+    """The function returned a different value."""
+
+
+class MissingFunction(PracticeCheckError):
+    """The required function is not defined."""
 
 
 def _with_feedback(message, checked, hint, review):
@@ -470,6 +486,73 @@ def expect_protected_unchanged(exercise_dir, template):
             "Hint: Put back the lines above and below the student region.\n"
             "Review: The exercise page names the lines you may edit.\n"
         )
+
+
+def _load_exercise_module(exercise_dir):
+    """Load exercise.py. Do not call main()."""
+    exercise_path = _exercise_path(exercise_dir)
+    module_name = "student_exercise_" + exercise_path.parent.name.replace("-", "_")
+    spec = importlib.util.spec_from_file_location(module_name, exercise_path)
+    if spec is None or spec.loader is None:
+        raise ProgramError("The check could not load exercise.py.")
+    module = importlib.util.module_from_spec(spec)
+    try:
+        spec.loader.exec_module(module)
+    except NotImplementedError:
+        raise ExerciseNotFinished(UNFINISHED_FUNCTION) from None
+    except Exception as error:
+        raise ProgramError(_stopped(f"{type(error).__name__}: {error}")) from None
+    return module
+
+
+def _call_student_function(module, function_name, args):
+    function = getattr(module, function_name, None)
+    if not callable(function):
+        raise MissingFunction(
+            f"Missing function.\nDefine {function_name} in exercise.py."
+        )
+    try:
+        return function(*args)
+    except NotImplementedError:
+        raise ExerciseNotFinished(UNFINISHED_FUNCTION) from None
+    except Exception as error:
+        raise ProgramError(_stopped(f"{type(error).__name__}: {error}")) from None
+
+
+def _returned_mismatch(function_name, args, expected, actual):
+    shown_args = ", ".join(repr(value) for value in args)
+    return (
+        "The returned value does not match.\n"
+        f"Call: {function_name}({shown_args})\n"
+        f"Expected: {expected!r} ({type(expected).__name__})\n"
+        f"Got: {actual!r} ({type(actual).__name__})"
+    )
+
+
+def expect_return(
+    exercise_dir,
+    function_name,
+    args,
+    expected,
+    *,
+    checked=None,
+    hint=None,
+    review=None,
+):
+    """Call one student function and compare the returned value.
+
+    Several calls belong in several tests, or in one test that calls this
+    helper more than once. A printed line is not the returned value.
+    """
+    try:
+        module = _load_exercise_module(exercise_dir)
+        actual = _call_student_function(module, function_name, args)
+        if type(actual) is not type(expected) or actual != expected:
+            raise ReturnedValueMismatch(
+                _returned_mismatch(function_name, args, expected, actual)
+            )
+    except AssertionError as error:
+        _fail(type(error), str(error), checked, hint, review)
 
 
 def expect_explanation_started(answer_path):

@@ -17,7 +17,7 @@ Required subjects, in prerequisite order:
 11. [Nested Loops](../../practices/02-control-flow/05-nested-loops/README.md)
 12. [Basic Counters and Accumulators](../../practices/02-control-flow/06-basic-counters/README.md)
 13. [Defining Functions](../../practices/03-functions/defining-functions/README.md)
-14. [Parameters and Return](../../practices/03-functions/README.md)
+14. [Parameters and Return](../../practices/03-functions/parameters-and-return/README.md)
 15. [Default Arguments](../../practices/03-functions/README.md)
 16. [Keyword Arguments](../../practices/03-functions/README.md)
 17. [Variable-Length Arguments](../../practices/03-functions/README.md)

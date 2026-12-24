@@ -1,6 +1,6 @@
 # Practices
 
-Each folder is one module. Python Basics and Control Flow are complete. Functions has Defining Functions. A planned subject is listed on its module page and in the curriculum metadata.
+Each folder is one module. Python Basics and Control Flow are complete. Functions has Defining Functions and Parameters and Return. A planned subject is listed on its module page and in the curriculum metadata.
 
 The recommended order follows prerequisites. It does not follow the module number alone. Lists are in module 04 and depend on basic counters in module 02, not on the counting algorithms in module 05.
 

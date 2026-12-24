@@ -50,7 +50,8 @@ Subject ids and exercise ids stay stable when the teaching order changes.
 ## Tests and CI
 
 - Public tests check printed output. After data types, a test may also check the names and values stored in `main`. Students do not call `locals()` as the answer.
-- Trace Age Next Year and Trace the Calls use a hint and a review line. Trace Age Next Year also checks the edit region. Leave the other exercises on the current messages until the instructor approves the next one.
+- After Parameters and Return, a public test may call a function and compare the returned value. Python Basics, Control Flow, and Defining Functions still print.
+- Trace Age Next Year and Trace the Calls use a hint and a review line. Trace Age Next Year also checks the edit region. Parameters and Return tests may use a hint and a review line. Leave the other earlier exercises on the current messages until the instructor approves the next one.
 - The edit-region check is a study aid. It is not a security boundary. It does not prove the other lines stayed the same. The optional protected-line comparison stays off beginner exercises.
 - `python scripts/validate_repo.py` must pass while starters are unfinished.
 - GitHub validation does not grade student answers.
