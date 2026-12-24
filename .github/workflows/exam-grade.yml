@@ -4,6 +4,7 @@ name: Grade mock exam
 # It does not run on the teaching branch.
 # It does not require every practice exercise to pass.
 # Unselected questions are not graded as failed submissions.
+# Each exam writes its own report files.
 
 on:
   push:
@@ -27,6 +28,11 @@ on:
       - "pytest.ini"
       - ".github/workflows/exam-grade.yml"
   workflow_dispatch:
+    inputs:
+      exam_id:
+        description: Optional exam folder, such as mock-exam-02. Leave empty to grade every exam with a complete selection.
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -48,14 +54,23 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Grade selected questions
-        run: python exams/mock-exam-01/scripts/grade_exam.py
+        env:
+          EXAM_ID: ${{ github.event.inputs.exam_id }}
+        run: |
+          if [ -n "${EXAM_ID}" ]; then
+            python scripts/grade_selected_exams.py "${EXAM_ID}"
+          else
+            python scripts/grade_selected_exams.py
+          fi
 
-      - name: Upload exam report
+      - name: Upload exam reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: mock-exam-01-report
+          name: mock-exam-reports
           path: |
             reports/mock-exam-01-report.md
             reports/mock-exam-01-report.json
+            reports/mock-exam-02-report.md
+            reports/mock-exam-02-report.json
           if-no-files-found: ignore

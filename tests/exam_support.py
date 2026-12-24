@@ -31,6 +31,18 @@ from tests.support import (
 INSPECTOR = Path(__file__).resolve().parents[1] / "exams" / "mock-exam-01" / "scripts" / "inspect_exam.py"
 
 
+def inspector_for(exercise_dir):
+    """Use the inspector that belongs to this exam folder.
+
+    Framework tests can still replace INSPECTOR. A missing helper is an
+    infrastructure error, not a student status.
+    """
+    folder = Path(exercise_dir).resolve()
+    if folder.parent.name == "questions":
+        return folder.parent.parent / "scripts" / "inspect_exam.py"
+    return INSPECTOR
+
+
 def unpack(packed):
     if not isinstance(packed, list) or len(packed) != 2:
         raise InfrastructureError("The exam report stored a value the check cannot read.")
@@ -59,7 +71,8 @@ def run_exam_command(exercise_dir, command, timeout=2):
         raise MissingExercise(
             "exercise.py is missing. Open the question folder and keep the file name exercise.py."
         )
-    if not INSPECTOR.is_file():
+    inspector = inspector_for(exercise_dir)
+    if not inspector.is_file():
         raise InfrastructureError("The exam check helper is missing.")
     with tempfile.TemporaryDirectory(prefix="py-exam-") as temp_name:
         temp = Path(temp_name)
@@ -70,7 +83,7 @@ def run_exam_command(exercise_dir, command, timeout=2):
             result = _run_student(
                 [
                     sys.executable,
-                    str(INSPECTOR),
+                    str(inspector),
                     str(exercise_path),
                     str(report_path),
                     str(command_path),
@@ -182,6 +195,50 @@ def expect_exam_main(exercise_dir, stdin_text, expected_printed, *, timeout=2, c
                 f"{expected_printed}"
                 "--- Got ---\n"
                 f"{actual}"
+            )
+    except InfrastructureError:
+        raise
+    except ProgramTimeout as error:
+        _fail(ProgramTimeout, str(error), checked, hint, review)
+    except AssertionError as error:
+        _fail(type(error), str(error), checked, hint, review)
+
+
+def expect_exam_return_unchanged(
+    exercise_dir,
+    function_name,
+    args,
+    expected,
+    *,
+    preserve=0,
+    timeout=2,
+    checked=None,
+    hint=None,
+    review=None,
+):
+    """Call a function, compare the return value, and check that one argument stayed the same."""
+    original = args[preserve]
+    try:
+        report = run_exam_command(
+            exercise_dir,
+            {"op": "call_mutate", "name": function_name, "args": list(args), "mutate": preserve},
+            timeout=timeout,
+        )
+        _raise_status(report)
+        actual = unpack(report.get("result"))
+        if type(actual) is not type(expected) or actual != expected:
+            raise ReturnedValueMismatch(
+                "The returned value does not match.\n"
+                f"Call: {function_name}{tuple(args)!r}\n"
+                f"Expected: {expected!r} ({type(expected).__name__})\n"
+                f"Got: {actual!r} ({type(actual).__name__})"
+            )
+        kept = unpack(report.get("mutated"))
+        if kept != original:
+            raise ReturnedValueMismatch(
+                "The original input was changed.\n"
+                f"Expected: {original!r}\n"
+                f"Got: {kept!r}"
             )
     except InfrastructureError:
         raise
@@ -344,6 +401,10 @@ def visitor_record(full_name, age):
     return {"__class__": "Visitor", "full_name": full_name, "age": age}
 
 
+def passenger_record(full_name, ticket):
+    return {"__class__": "Passenger", "full_name": full_name, "ticket": ticket}
+
+
 def _read_attr_names(read_attrs, expected_attrs):
     names = list(read_attrs or [])
     for name in expected_attrs or {}:
@@ -361,10 +422,10 @@ def _assert_expected_attrs(report, expected_attrs):
         if packed == ["missing", None] or packed is None:
             raise ReturnedValueMismatch(f"Missing attribute.\nThe object should store {name}.")
         actual = unpack(packed)
-        if name == "visitors":
-            if not _same_visitors(actual, expected):
+        if name in {"visitors", "passengers"}:
+            if not _same_named_objects(actual, expected):
                 raise ReturnedValueMismatch(
-                    "The stored visitors do not match.\n"
+                    "The stored objects do not match.\n"
                     f"Expected: {expected!r}\n"
                     f"Got: {actual!r}"
                 )
@@ -377,17 +438,25 @@ def _assert_expected_attrs(report, expected_attrs):
             )
 
 
-def _same_visitors(actual, expected):
+def _same_named_objects(actual, expected):
     if not isinstance(actual, list) or len(actual) != len(expected):
         return False
     for got, want in zip(actual, expected):
-        if not isinstance(got, dict):
+        if not isinstance(got, dict) or not isinstance(want, dict):
             return False
-        if got.get("__class__") not in {None, "Visitor", want.get("__class__", "Visitor")}:
+        want_class = want.get("__class__")
+        if got.get("__class__") not in {None, want_class}:
             return False
-        if got.get("full_name") != want.get("full_name") or got.get("age") != want.get("age"):
-            return False
+        for key, value in want.items():
+            if key == "__class__":
+                continue
+            if got.get(key) != value:
+                return False
     return True
+
+
+def _same_visitors(actual, expected):
+    return _same_named_objects(actual, expected)
 
 
 def expect_methods(
@@ -463,6 +532,36 @@ def visitor(full_name, age):
         "class": "Visitor",
         "construct": True,
         "args": [full_name, age],
+        "attrs": {},
+    }
+
+
+def visit(visit_id, clinic, minutes, priority):
+    return {
+        "__type__": "object",
+        "class": "Visit",
+        "construct": True,
+        "args": [visit_id, clinic, minutes, priority],
+        "attrs": {},
+    }
+
+
+def lesson(student, minutes, level):
+    return {
+        "__type__": "object",
+        "class": "Lesson",
+        "construct": True,
+        "args": [student, minutes, level],
+        "attrs": {},
+    }
+
+
+def passenger(full_name, ticket):
+    return {
+        "__type__": "object",
+        "class": "Passenger",
+        "construct": True,
+        "args": [full_name, ticket],
         "attrs": {},
     }
 

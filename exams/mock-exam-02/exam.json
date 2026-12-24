@@ -1,0 +1,277 @@
+{
+  "id": "mock-exam-02",
+  "title": "Python Mock Exam 02",
+  "titleHe": "מבחן תרגול בפייתון 02",
+  "official": false,
+  "unofficialNotice": "This is unofficial practice material. It is not an official Mahat examination.",
+  "durationMinutes": 270,
+  "totalPoints": 100,
+  "selection": {
+    "partA": {"questions": [1, 2, 3, 4], "choose": 3, "pointsEach": 12, "partPoints": 36},
+    "partB": {"questions": [5, 6, 7], "choose": 2, "pointsEach": 15, "partPoints": 30},
+    "partC": {"questions": [8, 9, 10], "choose": 2, "pointsEach": 17, "partPoints": 34}
+  },
+  "questions": [
+    {
+      "number": 1,
+      "id": "q01",
+      "section": "A",
+      "points": 12,
+      "title": "Ready garden tags",
+      "path": "questions/q01",
+      "objectives": [
+        "Analyze characters in a string",
+        "Write a helper function",
+        "Process several input lines until a sentinel"
+      ],
+      "prerequisites": ["strings", "functions", "loops", "input"],
+      "required": ["is_ready_tag", "main"],
+      "signatures": ["is_ready_tag(text)", "main()"],
+      "inputContract": "is_ready_tag receives one string. main reads tags until STOP.",
+      "outputContract": "is_ready_tag returns True or False. main prints one integer.",
+      "restrictions": ["Do not use a dictionary", "Do not use a set", "Do not add a library"],
+      "edgeCases": ["empty string", "length 2", "starts with a digit", "contains a space", "one letter then a digit"],
+      "subparts": [
+        {"id": "a", "points": 8, "assessment": "automated", "tests": ["test_ready_tag_helper"]},
+        {"id": "b", "points": 4, "assessment": "automated", "tests": ["test_main_counts_ready_tags"]}
+      ]
+    },
+    {
+      "number": 2,
+      "id": "q02",
+      "section": "A",
+      "points": 12,
+      "title": "Digit spans of neighboring numbers",
+      "path": "questions/q02",
+      "objectives": [
+        "Extract every digit of a positive integer",
+        "Compare adjacent list elements",
+        "Reuse a helper function"
+      ],
+      "prerequisites": ["integer division", "remainder", "lists", "functions"],
+      "required": ["digit_span", "count_same_span"],
+      "signatures": ["digit_span(number)", "count_same_span(numbers)"],
+      "inputContract": "digit_span receives a positive integer. count_same_span receives a list of positive integers.",
+      "outputContract": "Both functions return an integer.",
+      "restrictions": ["Use digit_span in count_same_span", "Do not convert the number to a string", "Do not add a library"],
+      "edgeCases": ["one-digit number", "list shorter than 2", "no matching pairs"],
+      "subparts": [
+        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_digit_span"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_count_same_span"]}
+      ]
+    },
+    {
+      "number": 3,
+      "id": "q03",
+      "section": "A",
+      "points": 12,
+      "title": "Trace a wave check",
+      "path": "questions/q03",
+      "objectives": [
+        "Trace an unfamiliar function",
+        "Identify the purpose of the function",
+        "Explain edge cases"
+      ],
+      "prerequisites": ["lists", "loops", "trace"],
+      "required": [],
+      "signatures": [],
+      "inputContract": "The given function receives a list of integers.",
+      "outputContract": "Written trace, purpose, and explanation in answer.md.",
+      "restrictions": ["Do not change the given function"],
+      "edgeCases": ["short list", "equal neighbors", "strictly increasing list"],
+      "subparts": [
+        {"id": "a", "points": 6, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "b", "points": 3, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "c", "points": 3, "assessment": "manual", "tests": ["test_written_answers_are_started"]}
+      ]
+    },
+    {
+      "number": 4,
+      "id": "q04",
+      "section": "A",
+      "points": 12,
+      "title": "Clinic visit minutes",
+      "path": "questions/q04",
+      "objectives": [
+        "Read attributes of objects",
+        "Filter a list of objects",
+        "Add matching values"
+      ],
+      "prerequisites": ["classes", "lists", "functions"],
+      "required": ["total_minutes", "print_urgent_ids"],
+      "signatures": ["total_minutes(visits, clinic)", "print_urgent_ids(visits, clinic, min_priority)"],
+      "inputContract": "A list of Visit objects, a clinic string, and a minimum priority.",
+      "outputContract": "total_minutes returns an integer. print_urgent_ids prints matching visit ids.",
+      "restrictions": ["Do not change the Visit class", "Keep the original list order when printing"],
+      "edgeCases": ["no matching clinic", "priority equal to the minimum", "empty list"],
+      "subparts": [
+        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_total_minutes"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_print_urgent_ids"]}
+      ]
+    },
+    {
+      "number": 5,
+      "id": "q05",
+      "section": "B",
+      "points": 15,
+      "title": "Score recoveries in a match log",
+      "path": "questions/q05",
+      "objectives": [
+        "Traverse record-like list values",
+        "Write a helper that inspects one index",
+        "Create a new result list"
+      ],
+      "prerequisites": ["lists", "functions", "comparisons"],
+      "required": ["is_recovery", "recovery_rounds"],
+      "signatures": ["is_recovery(log, k, floor)", "recovery_rounds(log, floor)"],
+      "inputContract": "log is a list of [round, score] pairs. k is an index. floor is a number.",
+      "outputContract": "is_recovery returns True or False. recovery_rounds returns a new list of round numbers.",
+      "restrictions": ["Do not change the original log", "Use is_recovery in recovery_rounds"],
+      "edgeCases": ["one reading", "index 0", "score equal to the floor", "previous score equal to the floor"],
+      "subparts": [
+        {"id": "a", "points": 5, "assessment": "automated", "tests": ["test_is_recovery"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_recovery_rounds"]},
+        {"id": "c", "points": 4, "assessment": "manual", "tests": ["test_written_answers_are_started"]}
+      ]
+    },
+    {
+      "number": 6,
+      "id": "q06",
+      "section": "B",
+      "points": 15,
+      "title": "Language course lessons",
+      "path": "questions/q06",
+      "objectives": [
+        "Write a constructor with validation",
+        "Add an instance method that aggregates values",
+        "Find one campus from several courses"
+      ],
+      "prerequisites": ["classes", "constructors", "lists"],
+      "required": ["Lesson.__init__", "Course.minutes_for_level", "print_busiest_campus"],
+      "signatures": [
+        "Lesson.__init__(self, student, minutes, level)",
+        "Course.minutes_for_level(self, level)",
+        "print_busiest_campus(courses, level)"
+      ],
+      "inputContract": "Constructor values, a level, and a list of Course objects.",
+      "outputContract": "Validated attributes, an integer total, and one printed campus.",
+      "restrictions": ["Keep the given class names and attribute names", "Each campus appears at most once"],
+      "edgeCases": ["minutes not greater than 0", "unknown level", "no lessons of that level"],
+      "subparts": [
+        {"id": "a", "points": 3, "assessment": "automated", "tests": ["test_lesson_constructor"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_minutes_for_level"]},
+        {"id": "c", "points": 6, "assessment": "automated", "tests": ["test_print_busiest_campus"]}
+      ]
+    },
+    {
+      "number": 7,
+      "id": "q07",
+      "section": "B",
+      "points": 15,
+      "title": "Trace a shifted match score",
+      "path": "questions/q07",
+      "objectives": [
+        "Trace string indexing",
+        "Explain a matching pattern",
+        "Reason about a changed condition"
+      ],
+      "prerequisites": ["strings", "lists", "trace"],
+      "required": [],
+      "signatures": [],
+      "inputContract": "The given functions receive strings and a list of strings.",
+      "outputContract": "Written trace, purpose, and examples in answer.md.",
+      "restrictions": ["Do not change the given functions"],
+      "edgeCases": ["strings of different length", "score 0", "one-word list"],
+      "subparts": [
+        {"id": "a", "points": 8, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "b", "points": 7, "assessment": "manual", "tests": ["test_written_answers_are_started"]}
+      ]
+    },
+    {
+      "number": 8,
+      "id": "q08",
+      "section": "C",
+      "points": 17,
+      "title": "Framed matrices",
+      "path": "questions/q08",
+      "objectives": [
+        "Visit boundary cells and interior cells",
+        "Explain time complexity",
+        "Fill a matrix so a condition holds"
+      ],
+      "prerequisites": ["matrices", "nested loops", "complexity"],
+      "required": ["is_framed", "fill_framed"],
+      "signatures": ["is_framed(matrix)", "fill_framed(matrix, low, high)"],
+      "inputContract": "A matrix with at least 3 rows and 3 columns. Integers low and high.",
+      "outputContract": "is_framed returns True or False. fill_framed changes the matrix in place.",
+      "restrictions": ["Assume at least 3 rows and 3 columns", "fill_framed must guarantee the framed condition", "Values must stay between low and high inclusive"],
+      "edgeCases": ["3 by 3 matrix", "equal boundary and interior values", "one interior cell equal to a boundary cell"],
+      "subparts": [
+        {"id": "a", "points": 8, "assessment": "automated", "tests": ["test_is_framed"]},
+        {"id": "b", "points": 3, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "c", "points": 6, "assessment": "automated", "tests": ["test_fill_framed"]}
+      ]
+    },
+    {
+      "number": 9,
+      "id": "q09",
+      "section": "C",
+      "points": 17,
+      "title": "Ferry cabins",
+      "path": "questions/q09",
+      "objectives": [
+        "Connect several classes",
+        "Validate object state before a change",
+        "Collect names with instance methods"
+      ],
+      "prerequisites": ["classes", "lists", "methods"],
+      "required": [
+        "Cabin.__init__",
+        "Cabin.add_passenger",
+        "Cabin.is_night_cabin",
+        "Ferry.print_full_cabins",
+        "Ferry.night_cabin_codes"
+      ],
+      "signatures": [
+        "Cabin.__init__(self, code, capacity)",
+        "Cabin.add_passenger(self, passenger)",
+        "Cabin.is_night_cabin(self)",
+        "Ferry.print_full_cabins(self)",
+        "Ferry.night_cabin_codes(self)"
+      ],
+      "inputContract": "Cabin fields, Passenger objects, and a Ferry that stores cabins.",
+      "outputContract": "Boolean results, printed codes, and a new list of codes.",
+      "restrictions": ["Keep the given class names", "Do not change Passenger"],
+      "edgeCases": ["full cabin", "unknown ticket", "no passengers", "exactly half senior tickets"],
+      "subparts": [
+        {"id": "a", "points": 9, "assessment": "automated", "tests": ["test_cabin_methods"]},
+        {"id": "b", "points": 8, "assessment": "automated", "tests": ["test_ferry_methods"]}
+      ]
+    },
+    {
+      "number": 10,
+      "id": "q10",
+      "section": "C",
+      "points": 17,
+      "title": "Step numbers by recursion",
+      "path": "questions/q10",
+      "objectives": [
+        "Trace recursive number analysis",
+        "Trace recursive list processing",
+        "Write a recursive function"
+      ],
+      "prerequisites": ["recursion", "integer division", "lists"],
+      "required": ["all_step"],
+      "signatures": ["all_step(values)"],
+      "inputContract": "A list of positive integers.",
+      "outputContract": "all_step returns True or False.",
+      "restrictions": ["Use recursion", "Do not use a loop in all_step", "Do not convert a number to a string"],
+      "edgeCases": ["empty list", "one-digit number", "two-digit step number"],
+      "subparts": [
+        {"id": "a", "points": 6, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "b", "points": 6, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "c", "points": 5, "assessment": "automated", "tests": ["test_all_step"]}
+      ]
+    }
+  ]
+}
