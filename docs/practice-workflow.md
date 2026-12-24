@@ -14,7 +14,7 @@ Use these steps for one exercise. You do not need to know how pytest works.
 python exercise.py
 ```
 
-8. Run the tests from the repository root. The exercise page shows the command. It looks like this:
+8. Run the tests. In Visual Studio Code or Cursor, open `exercise.py`, choose **Pytest: Closest Test** in **Run and Debug**, and click the green play button. You can also run the tests from the repository root. The exercise page shows the command. It looks like this:
 
 ```bash
 python -m pytest practices/01-python-basics/01-variables/exercises/02-trace-next-year

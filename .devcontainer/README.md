@@ -15,7 +15,7 @@ The local install steps stay in [Getting started](../docs/getting-started.md). I
 | Python 3.12 | The language. The image is `mcr.microsoft.com/devcontainers/python:3.12-bookworm`. |
 | Virtual environment | `/home/vscode/.venv` inside the container. It is not the `.venv` folder in the repository. |
 | pytest | Installed from `requirements.txt` into that virtual environment. |
-| Python extension | So you can run and debug `exercise.py`. |
+| Python extension | So you can run and debug `exercise.py`, and run **Pytest: Closest Test** from **Run and Debug**. |
 
 The virtual environment lives in the container home directory. A `.venv` you already created on your computer stays there. Do not commit `.venv`.
 

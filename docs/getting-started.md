@@ -82,12 +82,12 @@ The GitHub guide is [Cloning a repository](https://docs.github.com/en/repositori
 
 ## 6. Open the folder
 
-### VS Code
+### VS Code or Cursor
 
-1. Install [Visual Studio Code](https://code.visualstudio.com/).
-2. Install the Python extension when VS Code asks for it.
+1. Install [Visual Studio Code](https://code.visualstudio.com/) or Cursor.
+2. Install the Python extension when the editor asks for it. Also install the Python Debugger extension if it is missing.
 3. Choose **File**, then **Open Folder**, and open `python-practice`.
-4. Choose the interpreter inside `.venv` after you create it in the next step.
+4. Choose the interpreter inside `.venv` after you create it in the next step. A debug run can also create `.venv` if it is missing.
 
 The VS Code guide is [Getting Started with Python in VS Code](https://code.visualstudio.com/docs/python/python-tutorial).
 
@@ -148,7 +148,16 @@ You should see `NotImplementedError`. That means the starter is still empty. Wri
 
 ## 10. Run one test
 
-Run these commands from the repository root after you activate `.venv`.
+In Visual Studio Code or Cursor:
+
+1. Open `exercise.py` for that exercise.
+2. Open **Run and Debug**.
+3. Choose **Pytest: Closest Test**.
+4. Click the green play button to start debug mode, or use **Run Without Debugging**.
+
+The launch settings are in `.vscode/launch.json`. The first run creates `.venv` if it is missing. To stop on a line in debug mode, add a breakpoint, then start debug mode again. To step through `exercise.py`, choose **Python: Current File** and start debug mode.
+
+You can also run these commands from the repository root after you activate `.venv`.
 
 Windows PowerShell and Command Prompt:
 
