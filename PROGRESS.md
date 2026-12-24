@@ -276,9 +276,48 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 
 Study guide and notebook: [Functions](practices/03-functions/README.md). Parameters and Return: [subject page](practices/03-functions/parameters-and-return/README.md).
 
+## Strings
+
+### Write code
+
+- [ ] py.m04.str.e01 Print the First Character
+- [ ] py.m04.str.e02 Print the Length
+- [ ] py.m04.str.e03 Print Each Character
+- [ ] py.m04.str.e04 Count a Letter
+- [ ] py.m04.str.e05 Build a New String Without Spaces
+- [ ] py.m04.str.e06 Reverse a Word
+
+### Predict the output
+
+- [ ] py.m04.str.p01 Predict a Character and an Index
+
+### Trace table
+
+- [ ] py.m04.str.t01 Trace a Walk Through a Word
+
+### Find and fix a bug
+
+- [ ] py.m04.str.d01 Fix the Last Character
+
+### Complete the code
+
+- [ ] py.m04.str.c01 Complete the Last Index
+
+### Explain the algorithm
+
+Pytest only checks that the placeholder is gone. Your instructor reads the words.
+
+- [ ] py.m04.str.w01 Explain Index and Character
+
+### Combined challenge
+
+- [ ] py.m04.str.m01 Word Report
+
+Study guide and notebook: [Data Structures](practices/04-data-structures/README.md). Strings: [subject page](practices/04-data-structures/strings/README.md).
+
 ## Not published yet
 
-Default Arguments and the rest of Functions, modules 04 through 14, the mock exams, and the expert track have subject pages only. Their exercises are not in this repository yet.
+Default Arguments and the rest of Functions, Lists and the rest of Data Structures, modules 05 through 14, the mock exams, and the expert track have no exercises in this repository yet.
 
 Four original PDF tasks for Python Basics stay planned: `src.logic.01`, `src.logic.02`, `src.logic.03`, and `src.logic.04`. Their original problem text is not stored in this repository.
 

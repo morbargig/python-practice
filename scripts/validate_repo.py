@@ -62,6 +62,9 @@ FUNCTIONS_EXAMPLE_OUTPUT = {
     "defining-functions/examples.py": "Tea\nCup\nTea\nCup\n",
     "parameters-and-return/examples.py": "Start\n5\n0\n",
 }
+DATA_STRUCTURES_EXAMPLE_OUTPUT = {
+    "strings/examples.py": "c\n4\ne\ncode\n",
+}
 RESULT_STYLES = ("print", "return")
 ORIGINAL_STUDY_ORDER = [
     "py.l01.e01", "py.l01.p01", "py.l01.e02", "py.l01.e03", "py.l01.p02", "py.l01.w01",
@@ -439,6 +442,16 @@ def check_examples():
         )
         if result.returncode != 0 or result.stdout != expected:
             errors += fail(f"functions {relative} output changed")
+    structures = ROOT / "practices/04-data-structures"
+    for relative, expected in DATA_STRUCTURES_EXAMPLE_OUTPUT.items():
+        result = subprocess.run(
+            [sys.executable, str(structures / relative)],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0 or result.stdout != expected:
+            errors += fail(f"data structures {relative} output changed")
     return errors
 
 

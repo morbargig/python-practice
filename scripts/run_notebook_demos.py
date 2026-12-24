@@ -10,6 +10,7 @@ NOTEBOOKS = (
     ROOT / "practices/01-python-basics/notebook.ipynb",
     ROOT / "practices/02-control-flow/notebook.ipynb",
     ROOT / "practices/03-functions/notebook.ipynb",
+    ROOT / "practices/04-data-structures/notebook.ipynb",
 )
 
 

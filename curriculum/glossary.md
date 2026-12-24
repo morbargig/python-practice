@@ -13,6 +13,9 @@ Use these words in every subject. A new term is added here before a subject uses
 | integer | מספר שלם | A whole number, including 0 and negative numbers. |
 | float | מספר עשרוני | A number that can have a fraction. |
 | string | מחרוזת | Text. |
+| character | תו | One letter, digit, space, or symbol in a string. One character is a string of length 1. |
+| length | אורך | How many characters a string has. `len(text)` gives that number. |
+| concatenate | שרשור | Join two strings with `+`. |
 | bool | ערך בוליאני | True or False. It is not the text `True`. |
 | precedence | קדימות פעולות | The order of operations. `*` and `/` run before `+` and `-` unless parentheses say otherwise. |
 | parentheses | סוגריים | Marks which operation runs first. |
@@ -25,7 +28,7 @@ Use these words in every subject. A new term is added here before a subject uses
 | remainder | שארית | The `%` operation. It keeps what is left. |
 | greater than | גדול מ- | Use `>`. Equal is not included. |
 | greater than or equal to | גדול מ- או שווה ל- | Use `>=`. |
-| index | אינדקס | The position number of an element. The first index is 0. |
+| index | אינדקס | The position number of a character or an element. The first index is 0. |
 | element | איבר | One value in a list. |
 | position | מיקום | Where an element sits. |
 | consecutive | רצוף | In order, with nothing missing between them. The numbers 4, 5, and 6 are consecutive. |

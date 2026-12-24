@@ -210,6 +210,41 @@ def main():
     elif pytest_could_not_collect(functions_output):
         print(functions_output)
         errors += fail("Defining Functions tests have collection errors")
+    strings_starter = (
+        ROOT / "practices/04-data-structures/strings/exercises/02-print-the-first-character"
+    )
+    try:
+        run_program(strings_starter, "code\n")
+    except AssertionError as error:
+        if "not finished" not in str(error):
+            errors += fail(f"Unexpected Strings starter failure: {error}")
+    else:
+        errors += fail("The Strings starter did not fail")
+
+    strings = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "pytest",
+            "practices/04-data-structures",
+            "-q",
+            "--tb=line",
+        ],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    strings_output = strings.stdout + strings.stderr
+    if strings.returncode == 0:
+        print(strings_output)
+        errors += fail("Unfinished Strings exercises passed")
+    elif strings.returncode != 1:
+        print(strings_output)
+        errors += fail("pytest could not collect the Strings tests")
+    elif pytest_could_not_collect(strings_output):
+        print(strings_output)
+        errors += fail("Strings tests have collection errors")
     exam_question = ROOT / "exams/mock-exam-01/questions/q01"
     if exam_question.is_dir():
         exam = subprocess.run(
