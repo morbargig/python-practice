@@ -524,6 +524,8 @@ def _unpack_returned(type_name, value):
         return None
     if type_name in {"bool", "int", "float", "str"}:
         return value
+    if type_name == "list":
+        return [_unpack_returned(item_type, item_value) for item_type, item_value in value]
     return None
 
 

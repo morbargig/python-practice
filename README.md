@@ -2,7 +2,7 @@
 
 Practice for two paths: algorithmic exam preparation, and professional Python development. Each subject is a small unit. A teacher can teach one subject in a session, several subjects in one session, or one subject across sessions.
 
-Python Basics, Control Flow, Defining Functions, Parameters and Return, and Strings are published. Python Basics keeps the Lesson 01 activities. Control Flow adds comparisons, conditions, and loops. Defining Functions names a block of steps and calls it. Parameters and Return passes a value into a function and returns a value. Strings reads a character, walks the characters, and builds a new string. The other Functions subjects, and the later modules, are planned and are not written yet.
+Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings, and Lists are published. Python Basics keeps the Lesson 01 activities. Control Flow adds comparisons, conditions, and loops. Defining Functions names a block of steps and calls it. Parameters and Return passes a value into a function and returns a value. Strings reads a character, walks the characters, and builds a new string. Lists stores elements, reads an element by index, and walks the list. The other Functions subjects, and the later modules, are planned and are not written yet.
 
 ## Contents
 
@@ -17,7 +17,7 @@ Python Basics, Control Flow, Defining Functions, Parameters and Return, and Stri
 | [Python Basics](practices/01-python-basics/README.md) | The first published subjects |
 | [Control Flow](practices/02-control-flow/README.md) | Comparisons, conditions, and loops |
 | [Functions](practices/03-functions/README.md) | Defining Functions and Parameters and Return are published. The next subjects stay planned. |
-| [Data Structures](practices/04-data-structures/README.md) | Strings is published. Lists and the other subjects stay planned. |
+| [Data Structures](practices/04-data-structures/README.md) | Strings and Lists are published. Tuples, dictionaries, and sets stay planned. |
 | [Practices](practices/README.md) | All 14 modules |
 | [Challenges](challenges/README.md) | Combined tasks |
 | [Templates](curriculum/templates/README.md) | The pattern for a later subject |
@@ -26,7 +26,7 @@ Python Basics, Control Flow, Defining Functions, Parameters and Return, and Stri
 
 ## Who it is for
 
-Students who can open a folder and run a Python file. Python Basics uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists. Control Flow adds comparisons, conditions, and loops. It still does not use lists. Defining Functions names a block of steps and calls it. The function prints. It does not return a value, and it does not take a value in the call. Parameters and Return passes a value into a function and returns a value. Strings reads one character, walks the characters, and builds a new string. Strings programs print.
+Students who can open a folder and run a Python file. Python Basics uses variables, `input()`, `print()`, and arithmetic. It does not use loops or lists. Control Flow adds comparisons, conditions, and loops. It still does not use lists. Defining Functions names a block of steps and calls it. The function prints. It does not return a value, and it does not take a value in the call. Parameters and Return passes a value into a function and returns a value. Strings reads one character, walks the characters, and builds a new string. Strings programs print. Lists stores elements in order. A Lists function can return a value. Print and return stay different.
 
 ## How a practice works
 
@@ -92,6 +92,12 @@ Strings, after For Loops and Type Conversion:
 
 ```bash
 python -m pytest practices/04-data-structures/strings
+```
+
+Lists, after For Loops, Basic Counters and Accumulators, and Parameters and Return:
+
+```bash
+python -m pytest practices/04-data-structures/lists
 ```
 
 A failing test means that exercise is not finished, or the checked result does not match. A print check shows the input, the expected lines, and the printed lines. A return check shows the expected value and the returned value. The unfinished starter fails until you write the program. A passing test checks the result named on the exercise page. It does not prove speed, and it does not prove that every restriction was followed.

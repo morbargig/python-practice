@@ -221,6 +221,17 @@ def main():
     else:
         errors += fail("The Strings starter did not fail")
 
+    lists_starter = (
+        ROOT / "practices/04-data-structures/lists/exercises/02-print-the-first-element"
+    )
+    try:
+        run_program(lists_starter, "4\n7\n2\n")
+    except AssertionError as error:
+        if "not finished" not in str(error):
+            errors += fail(f"Unexpected Lists starter failure: {error}")
+    else:
+        errors += fail("The Lists starter did not fail")
+
     strings = subprocess.run(
         [
             sys.executable,
@@ -238,13 +249,13 @@ def main():
     strings_output = strings.stdout + strings.stderr
     if strings.returncode == 0:
         print(strings_output)
-        errors += fail("Unfinished Strings exercises passed")
+        errors += fail("Unfinished Data Structures exercises passed")
     elif strings.returncode != 1:
         print(strings_output)
-        errors += fail("pytest could not collect the Strings tests")
+        errors += fail("pytest could not collect the Data Structures tests")
     elif pytest_could_not_collect(strings_output):
         print(strings_output)
-        errors += fail("Strings tests have collection errors")
+        errors += fail("Data Structures tests have collection errors")
     if errors:
         return 1
     print("Unfinished starters fail as expected")

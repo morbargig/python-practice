@@ -64,6 +64,7 @@ FUNCTIONS_EXAMPLE_OUTPUT = {
 }
 DATA_STRUCTURES_EXAMPLE_OUTPUT = {
     "strings/examples.py": "c\n4\ne\ncode\n",
+    "lists/examples.py": "5\n3\n8\n4\n2\n4\n",
 }
 RESULT_STYLES = ("print", "return")
 ORIGINAL_STUDY_ORDER = [
