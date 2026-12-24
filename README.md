@@ -57,7 +57,28 @@ Visual Studio Code and GitHub Codespaces can open the [dev container](.devcontai
 
 ## Run the tests
 
-Run these commands from the repository root after you activate `.venv`. On Windows PowerShell and Command Prompt, use `python -m pytest`.
+Visual Studio Code and Cursor can run the test from the debug buttons. The launch settings are in [`.vscode/launch.json`](.vscode/launch.json).
+
+1. Open the repository folder.
+2. Open `exercise.py` for the exercise you are working on.
+3. Open **Run and Debug**.
+4. Choose **Pytest: Closest Test**.
+5. Click the green play button to start debug mode. To run the test without stopping on breakpoints, use **Run Without Debugging**.
+
+The first run creates `.venv` if it is missing, and installs pytest. The result appears in the terminal. An unfinished starter fails until you write the program.
+
+To stop on a line, click to the left of the line number. That mark is a breakpoint. Start debug mode again. Use the debug buttons to continue or to step to the next line. To step through `exercise.py` itself, open that file, choose **Python: Current File**, and start debug mode.
+
+Other launch choices:
+
+| Choice | What it runs |
+| --- | --- |
+| **Pytest: Closest Test** | The test file for the open exercise, challenge, or exam question |
+| **Pytest: Current Folder** | Every test in the open file's folder |
+| **Pytest: Choose File or Folder** | A path you type, such as `practices/01-python-basics` |
+| **Python: Current File** | The open Python file, such as `exercise.py` |
+
+You can also run these commands from the repository root after you activate `.venv`. On Windows PowerShell and Command Prompt, use `python -m pytest`.
 
 One exercise:
 
