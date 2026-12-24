@@ -3,7 +3,8 @@ name: Repository integrity
 # Runs on the teaching branch and on pull requests.
 # An unfinished starter is valid when it follows the repository contract.
 # This workflow does not grade a student submission.
-# Grading is .github/workflows/exercise-tests.yml.
+# Practice grading is .github/workflows/exercise-tests.yml.
+# Mock-exam grading is .github/workflows/exam-grade.yml.
 
 on:
   push:
@@ -32,10 +33,16 @@ jobs:
         run: python -m pytest tests -q
 
       - name: Check Python syntax
-        run: python -m compileall -q practices challenges curriculum labs scripts tests paths
+        run: python -m compileall -q practices challenges curriculum labs scripts tests paths exams
 
       - name: Validate structure, links, and examples
         run: python scripts/validate_repo.py
+
+      - name: Validate mock exam structure
+        run: python exams/mock-exam-01/scripts/validate_exam.py
+
+      - name: Test the mock exam framework
+        run: python -m pytest exams/mock-exam-01/tests -q
 
       - name: Run notebook demonstrations
         run: python scripts/run_notebook_demos.py

@@ -5,7 +5,8 @@ The subject order is the prerequisite order in [curriculum/metadata/curriculum.j
 | Status | What |
 | --- | --- |
 | Published | Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings, and Lists |
-| Planned pages only | The rest of Functions, the rest of Data Structures, modules 05 through 14, the five mock exams |
+| Planned pages only | The rest of Functions, the rest of Data Structures, modules 05 through 14, mock exams 02 through 05 |
+| Unofficial practice | [Mock Exam 01](exams/mock-exam-01/README.md) |
 
 ## Published now
 
@@ -25,7 +26,7 @@ None of the published tasks is an official exam.
 
 ## Next, after instructor approval
 
-Default Arguments stays planned. Tuples stays planned. Do not start the next subject until the instructor approves Lists.
+Default Arguments stays planned. Tuples stays planned. Do not start the next subject until the instructor approves it.
 
 An instructor demonstration of `return` lives in [curriculum/demonstrations/parameters-and-return](curriculum/demonstrations/parameters-and-return/README.md). It is not a lesson and it has no exercise id. The published subject is [Parameters and Return](practices/03-functions/parameters-and-return/README.md).
 
@@ -43,4 +44,4 @@ Recursion, stacks, queues, backtracking, dynamic programming, and graphs. Expert
 
 ## Exams
 
-Five mock exams are planned. They are not published. They are not an official exam until the instructor supplies the syllabus.
+Five mock exams are planned. [Mock Exam 01](exams/mock-exam-01/README.md) is unofficial practice. It is not an official exam until the instructor supplies the syllabus. Mock exams 02 through 05 are not written yet.

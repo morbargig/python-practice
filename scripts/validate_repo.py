@@ -503,6 +503,20 @@ def check_compat():
     pytest_ini = (ROOT / "pytest.ini").read_text(encoding="utf-8")
     if "--import-mode=importlib" not in pytest_ini or "practices" not in pytest_ini:
         errors += fail("pytest.ini must collect practices with importlib")
+    exam_validator = ROOT / "exams" / "mock-exam-01" / "scripts" / "validate_exam.py"
+    if exam_validator.is_file():
+        result = subprocess.run(
+            [sys.executable, str(exam_validator)],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0:
+            errors += fail("mock exam validation failed")
+            if result.stdout:
+                print(result.stdout, end="")
+            if result.stderr:
+                print(result.stderr, end="")
     return errors
 
 

@@ -1,0 +1,61 @@
+name: Grade mock exam
+
+# Grades selected mock-exam questions on a submission checkout.
+# It does not run on the teaching branch.
+# It does not require every practice exercise to pass.
+# Unselected questions are not graded as failed submissions.
+
+on:
+  push:
+    branches:
+      - student/answers
+    paths:
+      - "exams/**"
+      - "tests/**"
+      - "scripts/**"
+      - "requirements.txt"
+      - "pytest.ini"
+      - ".github/workflows/exam-grade.yml"
+  pull_request:
+    branches:
+      - student/answers
+    paths:
+      - "exams/**"
+      - "tests/**"
+      - "scripts/**"
+      - "requirements.txt"
+      - "pytest.ini"
+      - ".github/workflows/exam-grade.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  grade_exam:
+    name: Selected exam questions
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Grade selected questions
+        run: python exams/mock-exam-01/scripts/grade_exam.py
+
+      - name: Upload exam report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mock-exam-01-report
+          path: |
+            reports/mock-exam-01-report.md
+            reports/mock-exam-01-report.json
+          if-no-files-found: ignore

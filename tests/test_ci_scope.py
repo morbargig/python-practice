@@ -25,3 +25,13 @@ def test_grading_workflow_does_not_run_on_every_branch():
     assert "workflow_dispatch:" in text
     assert 'branches: ["**"]' not in text
     assert "does not run on the teaching branch" in text
+
+
+def test_exam_grading_workflow_is_separate_and_read_only():
+    text = _workflow("exam-grade.yml")
+    assert "name: Grade mock exam" in text
+    assert "student/answers" in text
+    assert "permissions:" in text
+    assert "contents: read" in text
+    assert "does not run on the teaching branch" in text
+    assert "every practice exercise" in text

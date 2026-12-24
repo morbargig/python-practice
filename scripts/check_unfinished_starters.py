@@ -256,6 +256,35 @@ def main():
     elif pytest_could_not_collect(strings_output):
         print(strings_output)
         errors += fail("Data Structures tests have collection errors")
+    exam_question = ROOT / "exams/mock-exam-01/questions/q01"
+    if exam_question.is_dir():
+        exam = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "pytest",
+                str(exam_question),
+                "-q",
+                "--tb=line",
+            ],
+            cwd=ROOT,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        exam_output = exam.stdout + exam.stderr
+        if exam.returncode == 0:
+            print(exam_output)
+            errors += fail("The mock exam starter passed")
+        elif exam.returncode != 1:
+            print(exam_output)
+            errors += fail("pytest could not collect the mock exam starter")
+        elif pytest_could_not_collect(exam_output):
+            print(exam_output)
+            errors += fail("Mock exam starter tests have collection errors")
+        elif "not finished" not in exam_output:
+            print(exam_output)
+            errors += fail("The mock exam starter did not fail as unfinished")
     if errors:
         return 1
     print("Unfinished starters fail as expected")

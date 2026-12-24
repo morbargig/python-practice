@@ -1,0 +1,277 @@
+{
+  "id": "mock-exam-01",
+  "title": "Python Mock Exam 01",
+  "titleHe": "מבחן תרגול בפייתון 01",
+  "official": false,
+  "unofficialNotice": "This is unofficial practice material. It is not an official Mahat examination.",
+  "durationMinutes": 270,
+  "totalPoints": 100,
+  "selection": {
+    "partA": {"questions": [1, 2, 3, 4], "choose": 3, "pointsEach": 12, "partPoints": 36},
+    "partB": {"questions": [5, 6, 7], "choose": 2, "pointsEach": 15, "partPoints": 30},
+    "partC": {"questions": [8, 9, 10], "choose": 2, "pointsEach": 17, "partPoints": 34}
+  },
+  "questions": [
+    {
+      "number": 1,
+      "id": "q01",
+      "section": "A",
+      "points": 12,
+      "title": "Stable shelf labels",
+      "path": "questions/q01",
+      "objectives": [
+        "Analyze characters in a string",
+        "Write a helper function",
+        "Process several input lines until a sentinel"
+      ],
+      "prerequisites": ["strings", "functions", "loops", "input"],
+      "required": ["is_stable_label", "main"],
+      "signatures": ["is_stable_label(text)", "main()"],
+      "inputContract": "is_stable_label receives one string. main reads labels until END.",
+      "outputContract": "is_stable_label returns True or False. main prints one integer.",
+      "restrictions": ["Do not use a dictionary", "Do not use a set", "Do not add a library"],
+      "edgeCases": ["empty string", "one character", "two equal characters", "three equal characters", "case difference"],
+      "subparts": [
+        {"id": "a", "points": 8, "assessment": "automated", "tests": ["test_stable_label_helper"]},
+        {"id": "b", "points": 4, "assessment": "automated", "tests": ["test_main_counts_stable_labels"]}
+      ]
+    },
+    {
+      "number": 2,
+      "id": "q02",
+      "section": "A",
+      "points": 12,
+      "title": "Edge sums of neighboring numbers",
+      "path": "questions/q02",
+      "objectives": [
+        "Extract the first digit and the last digit",
+        "Compare adjacent list elements",
+        "Reuse a helper function"
+      ],
+      "prerequisites": ["integer division", "remainder", "lists", "functions"],
+      "required": ["edge_sum", "count_matching_pairs"],
+      "signatures": ["edge_sum(number)", "count_matching_pairs(numbers)"],
+      "inputContract": "edge_sum receives a positive integer. count_matching_pairs receives a list of positive integers.",
+      "outputContract": "Both functions return an integer.",
+      "restrictions": ["Use edge_sum in count_matching_pairs", "Do not convert the number to a string", "Do not add a library"],
+      "edgeCases": ["one-digit number", "list shorter than 2", "no matching pairs"],
+      "subparts": [
+        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_edge_sum"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_count_matching_pairs"]}
+      ]
+    },
+    {
+      "number": 3,
+      "id": "q03",
+      "section": "A",
+      "points": 12,
+      "title": "Trace a valley check",
+      "path": "questions/q03",
+      "objectives": [
+        "Trace an unfamiliar function",
+        "Identify the purpose of the function",
+        "Explain edge cases"
+      ],
+      "prerequisites": ["lists", "loops", "trace"],
+      "required": [],
+      "signatures": [],
+      "inputContract": "The given function receives a list of integers.",
+      "outputContract": "Written trace, purpose, and explanation in answer.md.",
+      "restrictions": ["Do not change the given function"],
+      "edgeCases": ["short list", "equal neighbors", "strictly decreasing list"],
+      "subparts": [
+        {"id": "a", "points": 6, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "b", "points": 3, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "c", "points": 3, "assessment": "manual", "tests": ["test_written_answers_are_started"]}
+      ]
+    },
+    {
+      "number": 4,
+      "id": "q04",
+      "section": "A",
+      "points": 12,
+      "title": "Workshop seats",
+      "path": "questions/q04",
+      "objectives": [
+        "Read attributes of objects",
+        "Filter a list of objects",
+        "Add matching values"
+      ],
+      "prerequisites": ["classes", "lists", "functions"],
+      "required": ["total_taken", "print_open_codes"],
+      "signatures": ["total_taken(workshops, topic)", "print_open_codes(workshops, topic, group_size)"],
+      "inputContract": "A list of Workshop objects, a topic string, and a group size.",
+      "outputContract": "total_taken returns an integer. print_open_codes prints matching codes.",
+      "restrictions": ["Do not change the Workshop class", "Keep the original list order when printing"],
+      "edgeCases": ["no matching topic", "full workshop", "group size equal to free seats"],
+      "subparts": [
+        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_total_taken"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_print_open_codes"]}
+      ]
+    },
+    {
+      "number": 5,
+      "id": "q05",
+      "section": "B",
+      "points": 15,
+      "title": "Heat jumps in a weather log",
+      "path": "questions/q05",
+      "objectives": [
+        "Traverse record-like list values",
+        "Write a helper that inspects one index",
+        "Create a new result list"
+      ],
+      "prerequisites": ["lists", "functions", "comparisons"],
+      "required": ["is_heat_jump", "heat_jump_days"],
+      "signatures": ["is_heat_jump(log, k, limit)", "heat_jump_days(log, limit)"],
+      "inputContract": "log is a list of [day, temperature] pairs. k is an index. limit is a number.",
+      "outputContract": "is_heat_jump returns True or False. heat_jump_days returns a new list of day numbers.",
+      "restrictions": ["Do not change the original log", "Use is_heat_jump in heat_jump_days"],
+      "edgeCases": ["one reading", "index 0", "equal temperatures", "jump equal to the limit"],
+      "subparts": [
+        {"id": "a", "points": 5, "assessment": "automated", "tests": ["test_is_heat_jump"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_heat_jump_days"]},
+        {"id": "c", "points": 4, "assessment": "manual", "tests": ["test_written_answers_are_started"]}
+      ]
+    },
+    {
+      "number": 6,
+      "id": "q06",
+      "section": "B",
+      "points": 15,
+      "title": "Bike rental stations",
+      "path": "questions/q06",
+      "objectives": [
+        "Write a constructor with validation",
+        "Add an instance method that aggregates values",
+        "Find one district from several stations"
+      ],
+      "prerequisites": ["classes", "constructors", "lists"],
+      "required": ["Rental.__init__", "Station.hours_for_kind", "print_busiest_district"],
+      "signatures": [
+        "Rental.__init__(self, rider, hours, bike_kind)",
+        "Station.hours_for_kind(self, kind)",
+        "print_busiest_district(stations, kind)"
+      ],
+      "inputContract": "Constructor values, a bike kind, and a list of Station objects.",
+      "outputContract": "Validated attributes, a float total, and one printed district.",
+      "restrictions": ["Keep the given class names and attribute names", "Each district appears at most once"],
+      "edgeCases": ["hours not greater than 0", "unknown bike kind", "no rentals of that kind"],
+      "subparts": [
+        {"id": "a", "points": 3, "assessment": "automated", "tests": ["test_rental_constructor"]},
+        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_hours_for_kind"]},
+        {"id": "c", "points": 6, "assessment": "automated", "tests": ["test_print_busiest_district"]}
+      ]
+    },
+    {
+      "number": 7,
+      "id": "q07",
+      "section": "B",
+      "points": 15,
+      "title": "Trace a reverse window score",
+      "path": "questions/q07",
+      "objectives": [
+        "Trace string indexing",
+        "Explain a matching pattern",
+        "Reason about a changed condition"
+      ],
+      "prerequisites": ["strings", "lists", "trace"],
+      "required": [],
+      "signatures": [],
+      "inputContract": "The given functions receive strings and a list of strings.",
+      "outputContract": "Written trace, purpose, and examples in answer.md.",
+      "restrictions": ["Do not change the given functions"],
+      "edgeCases": ["strings of different length", "score 0", "one-word list"],
+      "subparts": [
+        {"id": "a", "points": 8, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "b", "points": 7, "assessment": "manual", "tests": ["test_written_answers_are_started"]}
+      ]
+    },
+    {
+      "number": 8,
+      "id": "q08",
+      "section": "C",
+      "points": 17,
+      "title": "Layered matrices",
+      "path": "questions/q08",
+      "objectives": [
+        "Visit boundary cells and interior cells",
+        "Explain time complexity",
+        "Fill a matrix so a condition holds"
+      ],
+      "prerequisites": ["matrices", "nested loops", "complexity"],
+      "required": ["is_layered", "fill_layered"],
+      "signatures": ["is_layered(matrix)", "fill_layered(matrix, low, high)"],
+      "inputContract": "A matrix with at least 3 rows and 3 columns. Integers low and high.",
+      "outputContract": "is_layered returns True or False. fill_layered changes the matrix in place.",
+      "restrictions": ["Assume at least 3 rows and 3 columns", "fill_layered must guarantee the layered condition", "Values must stay between low and high inclusive"],
+      "edgeCases": ["3 by 3 matrix", "equal boundary and interior values", "one interior cell smaller than a boundary cell"],
+      "subparts": [
+        {"id": "a", "points": 8, "assessment": "automated", "tests": ["test_is_layered"]},
+        {"id": "b", "points": 3, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "c", "points": 6, "assessment": "automated", "tests": ["test_fill_layered"]}
+      ]
+    },
+    {
+      "number": 9,
+      "id": "q09",
+      "section": "C",
+      "points": 17,
+      "title": "Museum exhibits",
+      "path": "questions/q09",
+      "objectives": [
+        "Connect several classes",
+        "Validate object state before a change",
+        "Collect names with instance methods"
+      ],
+      "prerequisites": ["classes", "lists", "methods"],
+      "required": [
+        "Exhibit.__init__",
+        "Exhibit.add_visitor",
+        "Exhibit.is_family_exhibit",
+        "Museum.print_sold_out",
+        "Museum.family_exhibit_titles"
+      ],
+      "signatures": [
+        "Exhibit.__init__(self, title, min_age, capacity)",
+        "Exhibit.add_visitor(self, visitor)",
+        "Exhibit.is_family_exhibit(self)",
+        "Museum.print_sold_out(self)",
+        "Museum.family_exhibit_titles(self)"
+      ],
+      "inputContract": "Exhibit fields, Visitor objects, and a Museum that stores exhibits.",
+      "outputContract": "Boolean results, printed titles, and a new list of titles.",
+      "restrictions": ["Keep the given class names", "Do not change Visitor"],
+      "edgeCases": ["full exhibit", "age equal to min_age", "no visitors", "exactly half under 12"],
+      "subparts": [
+        {"id": "a", "points": 9, "assessment": "automated", "tests": ["test_exhibit_methods"]},
+        {"id": "b", "points": 8, "assessment": "automated", "tests": ["test_museum_methods"]}
+      ]
+    },
+    {
+      "number": 10,
+      "id": "q10",
+      "section": "C",
+      "points": 17,
+      "title": "Falling numbers by recursion",
+      "path": "questions/q10",
+      "objectives": [
+        "Trace recursive number analysis",
+        "Trace recursive list processing",
+        "Write a recursive function"
+      ],
+      "prerequisites": ["recursion", "integer division", "lists"],
+      "required": ["all_falling"],
+      "signatures": ["all_falling(values)"],
+      "inputContract": "A list of positive integers.",
+      "outputContract": "all_falling returns True or False.",
+      "restrictions": ["Use recursion", "Do not use a loop in all_falling", "Do not convert a number to a string"],
+      "edgeCases": ["empty list", "one-digit number", "two-digit falling number"],
+      "subparts": [
+        {"id": "a", "points": 6, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "b", "points": 6, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
+        {"id": "c", "points": 5, "assessment": "automated", "tests": ["test_all_falling"]}
+      ]
+    }
+  ]
+}
