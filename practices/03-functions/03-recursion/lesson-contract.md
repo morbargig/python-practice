@@ -240,7 +240,7 @@ Teach these slides in this order. Do not add a different example.
 
 The paste-ready slide text is in [gamma-handoff.md](gamma-handoff.md).
 
-## 10. Six exercises
+## 10. Exercises
 
 | Order | Title | Path |
 | --- | --- | --- |
@@ -252,6 +252,8 @@ The paste-ready slide text is in [gamma-handoff.md](gamma-handoff.md).
 | 6 | Count Target Occurrences | [exercises/06-count-target-occurrences](exercises/06-count-target-occurrences/README.md) |
 
 Exercise 5 uses `sum_list(values, index=0)`.
+
+After those six writing exercises, the subject continues with reading, tracing, and exam-style practice. The full list is on [README.md](README.md). The new exercises are original. They are not verified past-examination questions.
 
 ## 11. Original MAHAT-style quiz
 

@@ -60,7 +60,8 @@ Correct temporary implementations passed. Incorrect temporary implementations fa
 - Module `py.m14` is `planned`.
 - Recursion is `implemented`.
 - Stacks, queues, backtracking, dynamic programming, and graphs stay `planned`.
-- Study order is `py.m14.rec.e01` through `py.m14.rec.e06`.
+- Study order starts at `py.m14.rec.e01` and continues through the reading, tracing, and exam-style exercises on the subject page.
+- The later exercises keep the same subject id, `py.m14.recursion`.
 - The old folder `practices/14-expert-algorithms/recursion/` is not kept.
 
 ## Deviations

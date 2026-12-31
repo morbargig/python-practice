@@ -90,7 +90,7 @@ A loop can do these first tasks too. Recursion uses the call stack. For these fi
 
 After the six GitHub exercises, an original MAHAT 97103-style quiz asks students to trace mystery of 246, trace a helper, trace a list walk with an index, and write a recursive function. That quiz is unofficial. It is not a verified past examination. This podcast does not give the rising-pair quiz answers.
 
-Homework: Recursive Countdown, Sum to N, Factorial, Count List Elements, Sum List Elements, and Count Target Occurrences.
+Homework after the first six exercises: Recursive Countdown, Sum to N, Factorial, Count List Elements, Sum List Elements, and Count Target Occurrences. Later GitHub exercises ask the student to predict, trace, and explain recursive code.
 
 Hebrew: רקורסיה היא פונקציה שקוראת לעצמה. מקרה הבסיס עוצר את הקריאות.
 

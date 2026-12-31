@@ -397,7 +397,7 @@ A checklist of the six GitHub exercises, in order.
 
 Speaker notes:
 
-Homework is the six exercises, then the study-guide traces. Run pytest on one exercise folder at a time.
+Homework starts with the six writing exercises. After that, the subject page lists the reading and tracing exercises. Run pytest on one exercise folder at a time.
 
 Related GitHub resource:
 

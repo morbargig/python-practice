@@ -11,6 +11,9 @@ Read this page before the exercises. The locked examples are also on [lesson-con
 - Trace factorial in a table.
 - Walk a list with recursion and an index.
 - Trace `mystery(246)` and return the digit sum.
+- Predict printed lines and returned values.
+- Trace call order and return order.
+- Explain what an unfamiliar recursive function does.
 
 ## Nine steps for every problem
 
@@ -102,6 +105,42 @@ In these first exercises, each call does a small fixed amount of work, and the i
 - A list function forgets `index == len(values)`.
 - `mystery` uses `/` instead of `//`, or never stops at 0.
 
-## After the six exercises
+## Reading and tracing
 
-The six exercises are beginner and intermediate practice. Optional exam-style tracing is on [exam-style practice](exam-style-practice.md). That page is unofficial. This repository does not store a verified past examination paper.
+After you can write a short recursive function, read code that you did not write.
+
+A print before the recursive call happens on the way down. A print after the recursive call happens on the way back.
+
+```python
+def show_down(n):
+    if n == 0:
+        print("stop")
+        return
+    print(n)
+    show_down(n - 1)
+```
+
+`show_down(2)` prints `2`, then `1`, then `stop`.
+
+```python
+def show_up(n):
+    if n == 0:
+        print("stop")
+        return
+    show_up(n - 1)
+    print(n)
+```
+
+`show_up(2)` prints `stop`, then `1`, then `2`.
+
+Call order is the order the calls start. Return order is the order the calls finish. For a single chain of calls, the base case returns first.
+
+`n == 0` and `n <= 0` are different stops. If `n` can be negative, `n == 0` does not stop at `-1`.
+
+A helper can carry an extra parameter, such as an index or a running total. Trace that extra parameter on every call.
+
+These study examples are not the graded exercises. The graded reading exercises are on the [subject page](README.md).
+
+## After the writing exercises
+
+The first six exercises write recursive functions. The later exercises read, trace, and explain recursive code. Optional extra tracing is on [exam-style practice](exam-style-practice.md). That page is unofficial. This repository does not store a verified past examination paper.

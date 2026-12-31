@@ -78,7 +78,7 @@ Tuples, dictionaries, and sets stay planned.
 
 ## Recursion — published
 
-[Recursion](practices/03-functions/03-recursion/README.md) writes a function that calls itself, writes the base case, traces a small input, returns a value, and walks a list with an index. Recursion lives in Functions. The subject id stays `py.m14.recursion`. Recursion still needs Lists. Expert is the track name. It is not a difficulty level. No PDF row maps to this subject.
+[Recursion](practices/03-functions/03-recursion/README.md) writes a function that calls itself, writes the base case, traces a small input, returns a value, and walks a list with an index. Later exercises predict, trace, and explain unfamiliar recursive code. Recursion lives in Functions. The subject id stays `py.m14.recursion`. Recursion still needs Lists. Expert is the track name. It is not a difficulty level. No PDF row maps to this subject.
 
 ## Modules still planned
 

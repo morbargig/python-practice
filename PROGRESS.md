@@ -368,6 +368,56 @@ Study guide and notebook: [Data Structures](practices/04-data-structures/README.
 - [ ] py.m14.rec.e05 Sum List Elements
 - [ ] py.m14.rec.e06 Count Target Occurrences
 
+### Predict the output
+
+- [ ] py.m14.rec.p01 Predict Print Before the Call
+- [ ] py.m14.rec.p02 Predict Print After the Call
+- [ ] py.m14.rec.p03 Predict Print Before and After
+- [ ] py.m14.rec.p04 Predict a Different Stopping Sum
+- [ ] py.m14.rec.p05 Predict Digit Printing
+- [ ] py.m14.rec.p06 Predict Conditional Recursion
+- [ ] py.m14.rec.p07 Predict a List Walk Print
+- [ ] py.m14.rec.p08 Predict Two Function Calls
+- [ ] py.m14.rec.p09 Identify the Base Case
+- [ ] py.m14.rec.p10 Identify the Changing Argument
+- [ ] py.m14.rec.p11 Determine When Recursion Stops
+- [ ] py.m14.rec.p12 Compare Two Recursive Functions
+
+### Trace table
+
+- [ ] py.m14.rec.t01 Trace Recursive Calls
+- [ ] py.m14.rec.t02 Trace Returned Values
+- [ ] py.m14.rec.t03 Trace an Index Walk
+- [ ] py.m14.rec.t04 Trace Two Cooperating Functions
+
+### Explain
+
+Pytest checks the structured printed lines. Pytest only checks that the placeholder is gone. Your instructor reads the words.
+
+- [ ] py.m14.rec.w01 Explain a Number Function
+- [ ] py.m14.rec.w02 Explain a Digit Function
+- [ ] py.m14.rec.w03 Explain a List Function
+- [ ] py.m14.rec.w04 Explain a Boolean List Function
+- [ ] py.m14.rec.w05 Explain a List Walk Function
+- [ ] py.m14.rec.w06 Explain a Helper Function
+
+### Find and fix a bug
+
+- [ ] py.m14.rec.d01 Debug a Countdown
+- [ ] py.m14.rec.d02 Debug a Returned Sum
+- [ ] py.m14.rec.d03 Debug a List Total
+- [ ] py.m14.rec.d04 Debug a Zero Count
+
+### Complete the code
+
+- [ ] py.m14.rec.c01 Complete the Base Case
+- [ ] py.m14.rec.c02 Complete the Recursive Step
+- [ ] py.m14.rec.c03 Fix the Helper Count
+
+### Write from a trace
+
+- [ ] py.m14.rec.e07 Write from a Trace
+
 Study guide: [Recursion](practices/03-functions/03-recursion/README.md).
 
 ## Mock Exam 01

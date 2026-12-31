@@ -2,7 +2,7 @@
 
 Practice for two paths: algorithmic exam preparation, and professional Python development. Each subject is a small unit. A teacher can teach one subject in a session, several subjects in one session, or one subject across sessions.
 
-Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings, Lists, and Recursion are published. Python Basics keeps the Lesson 01 activities. Control Flow adds comparisons, conditions, and loops. Defining Functions names a block of steps and calls it. Parameters and Return passes a value into a function and returns a value. Strings reads a character, walks the characters, and builds a new string. Lists stores elements, reads an element by index, and walks the list. Recursion writes a function that calls itself. The other Functions subjects, the rest of Data Structures, modules 05 through 13, and Expert Algorithms are planned and are not written yet.
+Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings, Lists, and Recursion are published. Python Basics keeps the Lesson 01 activities. Control Flow adds comparisons, conditions, and loops. Defining Functions names a block of steps and calls it. Parameters and Return passes a value into a function and returns a value. Strings reads a character, walks the characters, and builds a new string. Lists stores elements, reads an element by index, and walks the list. Recursion writes a function that calls itself, then reads and traces recursive code. The other Functions subjects, the rest of Data Structures, modules 05 through 13, and the other Expert Algorithms subjects are planned and are not written yet.
 
 ## Contents
 
