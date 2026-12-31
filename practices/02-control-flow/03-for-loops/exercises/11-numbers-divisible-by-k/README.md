@@ -1,7 +1,10 @@
 # Numbers Divisible by K
 
+Control Flow · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.e07` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -85,10 +88,15 @@ Print no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Visit every integer from 1 through N.
 - Print it only when the remainder is 0.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/11-numbers-div
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Multiplication Table](../10-multiplication-table/README.md) · Next: [Loop and Condition](../12-loop-and-condition/README.md)

@@ -1,7 +1,10 @@
 # Fix Overlapping Conditions
 
+Control Flow · Find and fix a bug · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Intermediate |
@@ -86,10 +89,15 @@ Fail
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Separate `if` tests can all be True.
 - `elif` runs only when the earlier test is False.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -110,3 +118,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/12-fix-overla
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Divisible by Both](../11-divisible-by-both/README.md) · Next: [Triangle Check](../13-triangle-check/README.md)

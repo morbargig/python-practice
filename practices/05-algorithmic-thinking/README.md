@@ -1,5 +1,7 @@
 # Algorithmic Thinking
 
+Algorithmic Thinking · planned
+
 Module id: `py.m05`.
 
 Status: planned. No exercises are published in this module.

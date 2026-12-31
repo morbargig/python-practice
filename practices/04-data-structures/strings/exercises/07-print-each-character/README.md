@@ -1,7 +1,10 @@
 # Print Each Character
 
+Data Structures · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.e03` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -96,14 +99,19 @@ No lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - A `for` loop can visit each character.
 - An empty string has no characters to print.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -130,3 +138,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - An empty string prints a blank line.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix the Last Character](../06-fix-the-last-character/README.md) · Next: [Count a Letter](../08-count-a-letter/README.md)

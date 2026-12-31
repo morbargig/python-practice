@@ -1,7 +1,10 @@
 # Call a Function Twice
 
+Functions · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Defining Functions |
 | Exercise ID | `py.m03.def.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -70,10 +73,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Call the function on one line.
 - Call it again on the next line.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -94,3 +102,7 @@ python -m pytest practices/03-functions/01-defining-functions/exercises/03-call-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print a Welcome](../02-print-a-welcome/README.md) · Next: [Two Functions in Order](../04-two-functions-in-order/README.md)

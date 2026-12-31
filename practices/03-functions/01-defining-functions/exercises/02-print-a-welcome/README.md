@@ -1,7 +1,10 @@
 # Print a Welcome
 
+Functions · Write code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Defining Functions |
 | Exercise ID | `py.m03.def.e01` |
 | Activity | Write code |
 | Difficulty | Beginner |
@@ -69,10 +72,15 @@ Welcome
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `def` names the function.
 - The call needs parentheses.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -93,3 +101,7 @@ python -m pytest practices/03-functions/01-defining-functions/exercises/02-print
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Two Calls](../01-predict-two-calls/README.md) · Next: [Call a Function Twice](../03-call-a-function-twice/README.md)

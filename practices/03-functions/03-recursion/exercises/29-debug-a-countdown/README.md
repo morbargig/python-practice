@@ -1,7 +1,10 @@
 # Debug a Countdown
 
+Functions · Find and fix a bug · Easy
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Easy |
@@ -102,8 +105,13 @@ The program prints no line.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Trace `down(3)` by hand.
 - The corrected function still prints.
+
+</details>
 
 ## Buggy program
 
@@ -119,7 +127,7 @@ A run can stop with an error, or it can finish with a wrong result. Read the tas
 
 Edit `exercise.py`. Write the corrected function and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -150,3 +158,7 @@ These public tests store the expected lines so they can check the result. A pers
 - Print and return are treated as the same step.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Compare Two Recursive Functions](../28-compare-two-recursive-functions/README.md) · Next: [Debug a Returned Sum](../30-debug-a-returned-sum/README.md)

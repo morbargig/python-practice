@@ -1,6 +1,6 @@
 # Recursive Countdown
 
-Recursion · Write code · Beginner
+Functions · Write code · Beginner
 
 | | |
 | --- | --- |
@@ -148,4 +148,4 @@ The subject page is [README.md](../../README.md).
 
 ---
 
-Previous: Start of Recursion · Next: [Sum to N](../02-recursive-sum-to-n/README.md)
+Previous: Start · Next: [Sum to N](../02-recursive-sum-to-n/README.md)

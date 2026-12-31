@@ -1,7 +1,10 @@
 # Explain a Number Function
 
+Functions · Explain the algorithm · Easy
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.w01` |
 | Activity | Explain the algorithm |
 | Difficulty | Easy |
@@ -140,3 +143,7 @@ Pytest checks the structured printed lines and the quiz answers.
 These public tests store the expected lines and choices so they can check the result. A person who reads the test file can see those values. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace Two Cooperating Functions](../18-trace-two-cooperating-functions/README.md) · Next: [Explain a Digit Function](../20-explain-a-digit-function/README.md)

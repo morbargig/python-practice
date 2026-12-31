@@ -1,7 +1,10 @@
 # Factorial
 
+Functions · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.e03` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -95,15 +98,20 @@ The returned value is `1`. `main` prints `1`.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The base case returns 1 when `n` is 0.
 - The recursive case returns `n * factorial(n - 1)`.
 - `main` prints the returned value.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `factorial` and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -132,3 +140,7 @@ A passing test checks the returned value and the printed line. It does not prove
 - The program imports a library instead of writing the recursive steps.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Sum to N](../02-recursive-sum-to-n/README.md) · Next: [Count List Elements](../04-count-list-items/README.md)

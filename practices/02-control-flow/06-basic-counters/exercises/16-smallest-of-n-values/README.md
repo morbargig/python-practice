@@ -1,7 +1,10 @@
 # Smallest of N Values
 
+Control Flow · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.e11` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -85,10 +88,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Use `<` to replace the stored value.
 - Do not start at 0 when the values are positive.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/16-smalle
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Largest of N Values](../15-largest-of-n-values/README.md) · Next: [Statistics Until Zero](../17-statistics-until-zero/README.md)

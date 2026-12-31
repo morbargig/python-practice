@@ -1,7 +1,10 @@
 # Print the Length
 
+Data Structures · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -86,15 +89,20 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start with an empty list.
 - Add each integer with `append`.
 - `len(numbers)` is how many elements the list has.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -121,3 +129,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - An empty list is treated as missing.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print the First Element](../02-print-the-first-element/README.md) · Next: [Trace a Walk Through a List](../04-trace-a-walk/README.md)

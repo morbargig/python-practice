@@ -1,7 +1,10 @@
 # 16 — Trace Age Next Year
 
+Python Basics · Trace table · Beginner
+
 | | |
 | --- | --- |
+| Subject | Variables |
 | Exercise ID | `py.l01.t01` |
 | Activity | Trace table |
 | Difficulty | Beginner |
@@ -72,7 +75,12 @@ No sample output is given for this task. Compute the output by hand. The task sh
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write one line each time a variable gets a value.
+
+</details>
 
 ## Where you write
 
@@ -87,7 +95,7 @@ Leave the other lines as they are. The comments show the edit region. They are a
 
 Remove `raise NotImplementedError` and write your lines in its place.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -141,3 +149,7 @@ Pytest does not read these answers. Write them for your instructor.
 2. Why is the printed number different from the first stored value?
 
 Read [Variables](../../README.md) before you try again. The module study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [Keep Two Values](../05-keep-two-values/README.md) · Next: [Trace an Update](../06-trace-an-update/README.md)

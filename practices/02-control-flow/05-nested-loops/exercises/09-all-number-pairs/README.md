@@ -1,7 +1,10 @@
 # All Number Pairs
 
+Control Flow · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Nested Loops |
 | Exercise ID | `py.m02.nest.e06` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -84,10 +87,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Use one loop for a.
 - Use another loop for b.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -108,3 +116,7 @@ python -m pytest practices/02-control-flow/05-nested-loops/exercises/09-all-numb
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Multiplication Grid](../08-multiplication-grid/README.md) · Next: [Print Coordinates](../10-print-coordinates/README.md)

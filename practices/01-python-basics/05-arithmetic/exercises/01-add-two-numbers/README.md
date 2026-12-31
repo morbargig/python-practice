@@ -1,7 +1,10 @@
 # 03 — Add Two Numbers
 
+Python Basics · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Arithmetic Operators |
 | Exercise ID | `py.l01.e03` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -82,10 +85,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - input() gives you a string. int() turns that string into an integer.
 - The string "8" plus the string "3" is "83". The integer 8 plus the integer 3 is 11.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -106,3 +114,7 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/01-add-two-n
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [Fix an Input Prompt](../../../03-input-and-output/exercises/07-fix-an-input-prompt/README.md) · Next: [12 — Predict Text and a Number](../../../04-type-conversion/exercises/01-predict-text-and-number/README.md)

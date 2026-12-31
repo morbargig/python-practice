@@ -1,5 +1,7 @@
 # Question 8. Framed matrices
 
+Mock Exam 02 · Section C · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -114,3 +116,7 @@ Choose `T` or `F`.
 Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
 
 This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
+
+---
+
+Previous: [Question 7. Trace a shifted match score](../q07/README.md) · Next: [Question 9. Ferry cabins](../q09/README.md)

@@ -1,5 +1,7 @@
 # Advanced Algorithms
 
+Advanced Algorithms · planned
+
 Module id: `py.m07`.
 
 Status: planned. No exercises are published in this module.

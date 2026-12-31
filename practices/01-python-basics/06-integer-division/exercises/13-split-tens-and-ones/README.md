@@ -1,7 +1,10 @@
 # Split Tens and Ones
 
+Python Basics · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.m01.id.e02` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -79,7 +82,7 @@ ones 7
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -100,3 +103,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/13-spl
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Two Digits](../12-predict-two-digits/README.md) · Next: [17 — Trace 5000 Seconds](../06-trace-5000-seconds/README.md)

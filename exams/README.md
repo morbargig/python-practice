@@ -1,5 +1,7 @@
 # Mock exams
 
+Unofficial practice papers. These pages are not an official exam.
+
 Five mock exams are planned. Mock Exam 01, Mock Exam 02, and Mock Exam 03 are written as unofficial practice.
 
 They follow the algorithmic exam path: tracing, numbers, lists, matrices, and a combined paper.

@@ -1,7 +1,10 @@
 # Predict a Different Stopping Sum
 
+Functions · Predict the output · Easy
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p04` |
 | Activity | Predict the output |
 | Difficulty | Easy |
@@ -80,8 +83,13 @@ Compute the lines by hand. This page does not show the output of the program in 
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The recursive call uses `n - 2`.
 - The printed line is the returned value.
+
+</details>
 
 ## Where you write
 
@@ -89,7 +97,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -120,3 +128,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The returned value is not printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Print Before and After](../09-predict-print-before-and-after/README.md) · Next: [Predict Digit Printing](../11-predict-digit-printing/README.md)

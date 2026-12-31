@@ -1,7 +1,10 @@
 # Count a Letter
 
+Data Structures · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.e04` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -105,14 +108,19 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start the counter before the loop.
 - Add `1` when the current character equals the letter.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -139,3 +147,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - The matching characters are printed instead of the count.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print Each Character](../07-print-each-character/README.md) · Next: [Build a New String Without Spaces](../09-build-without-spaces/README.md)

@@ -1,5 +1,7 @@
 # Question 1. Open parcel codes
 
+Mock Exam 03 · Section A · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -74,3 +76,7 @@ python -m pytest exams/mock-exam-03/questions/q01
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: Start · Next: [Question 2. Even digit sums](../q02/README.md)

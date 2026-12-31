@@ -1,5 +1,7 @@
 # Question 3. Trace a valley check
 
+Mock Exam 01 · Section A · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -136,3 +138,7 @@ If a test fails, change the choice in `answers.json` and run the same command ag
 This is unofficial self-practice. The public tests must store the expected choices to check correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: [Question 2. Even numbers and adjacent pairs](../q02/README.md) · Next: [Question 4. Workshop seats](../q04/README.md)

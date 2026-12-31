@@ -1,7 +1,10 @@
 # Add and Remove the Last Element
 
+Data Structures · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.e06` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -112,14 +115,19 @@ after remove
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `append` adds one element at the end.
 - `pop()` removes the last element.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -146,3 +154,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - A new list is built and the original list is left unchanged.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Replace an Element](../09-replace-an-element/README.md) · Next: [Explain Value and Index](../11-explain-value-and-index/README.md)

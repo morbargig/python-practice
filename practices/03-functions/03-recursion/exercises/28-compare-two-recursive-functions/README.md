@@ -1,7 +1,10 @@
 # Compare Two Recursive Functions
 
+Functions · Predict the output · Advanced
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p12` |
 | Activity | Predict the output |
 | Difficulty | Advanced |
@@ -101,14 +104,19 @@ Compute the structured lines by hand. This page does not show those lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the values each function adds.
 - `n - 2` and `n - 1` do not visit the same numbers.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the structured print lines inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -137,3 +145,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The two functions are treated as the same for every input.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Determine When Recursion Stops](../27-determine-when-recursion-stops/README.md) · Next: [Debug a Countdown](../29-debug-a-countdown/README.md)

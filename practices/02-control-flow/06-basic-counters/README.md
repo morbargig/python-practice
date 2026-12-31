@@ -1,5 +1,7 @@
 # Basic Counters and Accumulators
 
+Basic Counters and Accumulators · implemented
+
 Subject id: `py.m02.basic-counters`.
 
 Status: implemented.

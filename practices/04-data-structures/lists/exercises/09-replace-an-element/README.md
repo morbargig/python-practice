@@ -1,7 +1,10 @@
 # Replace an Element
 
+Data Structures · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.e05` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -103,14 +106,19 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `numbers[index] = value` writes a new value into the same list.
 - Print each element after the change.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -137,3 +145,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - The old element is still printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Count a Target](../08-count-a-target/README.md) · Next: [Add and Remove the Last Element](../10-add-and-remove-the-last/README.md)

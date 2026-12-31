@@ -1,7 +1,10 @@
 # Print the Last Digit
 
+Python Basics · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.m01.id.e01` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -77,7 +80,7 @@ Output:
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -98,3 +101,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/11-pri
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [24 — Complete Groups and Leftover](../09-complete-groups/README.md) · Next: [Predict Two Digits](../12-predict-two-digits/README.md)

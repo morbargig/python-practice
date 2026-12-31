@@ -1,7 +1,10 @@
 # Fix the Stop Value
 
+Control Flow · Find and fix a bug · Easy
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Easy |
@@ -86,10 +89,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Look at the second value passed to `range`.
 - N has to be a visited value.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -110,3 +118,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/06-fix-the-sto
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Complete a Range](../05-complete-a-range/README.md) · Next: [Print Even Numbers](../07-print-even-numbers/README.md)

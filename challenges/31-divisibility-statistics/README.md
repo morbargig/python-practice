@@ -1,7 +1,10 @@
 # Divisibility Statistics
 
+Combined challenges · Combined challenge · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Combined challenge |
 | Exercise ID | `py.m02.m03` |
 | Activity | Combined challenge |
 | Difficulty | Intermediate |
@@ -88,10 +91,15 @@ sum 0
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Use one counter and one total.
 - Add the integer only when the remainder is 0.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -112,3 +120,7 @@ python -m pytest challenges/31-divisibility-statistics
 A test failure shows the input, the expected output, and the output your program printed.
 
 The module page is [Control Flow](../../practices/02-control-flow/README.md).
+
+---
+
+Previous: [Positive and Negative Numbers](../30-positive-and-negative-numbers/README.md) · Next: [Increasing Input](../32-increasing-input/README.md)

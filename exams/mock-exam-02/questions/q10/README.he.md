@@ -89,6 +89,10 @@ python -m pytest exams/mock-exam-02/questions/q10
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: [שאלה 9. תאים במעבורת](../q09/README.he.md) · הבא: אין
+
 </div>
 
 ## Quiz
@@ -161,3 +165,4 @@ Choose exactly one option.
 Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
 
 This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
+

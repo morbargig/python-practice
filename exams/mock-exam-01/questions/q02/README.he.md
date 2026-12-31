@@ -125,4 +125,9 @@ python -m pytest exams/mock-exam-01/questions/q02
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: [שאלה 1. תוויות מדף יציבות](../q01/README.he.md) · הבא: [שאלה 3. מעקב אחרי בדיקת עמק](../q03/README.he.md)
+
 </div>
+

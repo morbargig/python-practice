@@ -1,7 +1,10 @@
 # Predict Print Before the Call
 
+Functions · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p01` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -81,8 +84,13 @@ A program that only calls `show(0)` prints `end`. That is not this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the printed line from the first call first.
 - The base case prints `end` and does not call again.
+
+</details>
 
 ## Where you write
 
@@ -90,7 +98,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -121,3 +129,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The shown program is copied into `exercise.py`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Count Target Occurrences](../06-count-target-occurrences/README.md) · Next: [Predict Print After the Call](../08-predict-print-after-the-call/README.md)

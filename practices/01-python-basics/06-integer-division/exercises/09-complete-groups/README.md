@@ -1,7 +1,10 @@
 # 24 — Complete Groups and Leftover
 
+Python Basics · Complete the code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.l01.c03` |
 | Activity | Complete the code |
 | Difficulty | Intermediate |
@@ -81,9 +84,14 @@ leftover 0
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The first printed line uses //. The second printed line uses %.
 
-## Starter
+</details>
+
+## How to submit
 
 `exercise.py` already reads the input. Replace `raise NotImplementedError` with the missing lines.
 
@@ -104,3 +112,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/09-com
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [13 — Predict Three Divisions](../03-predict-three-divisions/README.md) · Next: [Print the Last Digit](../11-print-the-last-digit/README.md)

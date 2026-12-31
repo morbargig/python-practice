@@ -1,7 +1,10 @@
 # Fix an Input Prompt
 
+Python Basics · Find and fix a bug · Easy
+
 | | |
 | --- | --- |
+| Subject | Input and Output |
 | Exercise ID | `py.m01.io.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Easy |
@@ -67,7 +70,7 @@ The broken program is in `buggy.py`.
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -88,3 +91,7 @@ python -m pytest practices/01-python-basics/03-input-and-output/exercises/07-fix
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Read Two Lines](../06-read-two-lines/README.md) · Next: [03 — Add Two Numbers](../../../05-arithmetic/exercises/01-add-two-numbers/README.md)

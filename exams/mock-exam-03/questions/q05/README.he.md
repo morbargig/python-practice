@@ -13,6 +13,10 @@
 
 English page: [README.md](README.md)
 
+---
+
+הקודם: [שאלה 4. ימי השאלה בספרייה](../q04/README.he.md) · הבא: [שאלה 6. הקלטות באולפן](../q06/README.he.md)
+
 </div>
 
 ## Quiz
@@ -74,3 +78,4 @@ Choose exactly one option.
 Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
 
 This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
+

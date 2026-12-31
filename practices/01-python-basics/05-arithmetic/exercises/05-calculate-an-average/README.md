@@ -1,7 +1,10 @@
 # 09 — Calculate an Average
 
+Python Basics · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Arithmetic Operators |
 | Exercise ID | `py.l01.e09` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -87,11 +90,16 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Add the three numbers first.
 - Then divide by 3 with /.
 - / gives a float. A float can have a fraction.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -112,3 +120,7 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/05-calculate
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [21 — Fix the Time Split](../../../06-integer-division/exercises/08-debug-hours/README.md) · Next: [15 — Predict the Coin Lines](../../../06-integer-division/exercises/05-predict-change/README.md)

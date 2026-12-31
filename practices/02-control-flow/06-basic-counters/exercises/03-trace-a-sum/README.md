@@ -1,7 +1,10 @@
 # Trace a Sum
 
+Control Flow · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -74,10 +77,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Add one value at a time.
 - Do not skip the start value.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -98,3 +106,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/03-trace-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print with a Counter](../02-print-with-a-counter/README.md) · Next: [Complete the Start Value](../04-complete-the-start-value/README.md)

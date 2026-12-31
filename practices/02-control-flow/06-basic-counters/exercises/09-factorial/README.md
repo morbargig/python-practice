@@ -1,7 +1,10 @@
 # Factorial
 
+Control Flow · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.e06` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -82,10 +85,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start the product at 1.
 - An empty multiplication still leaves 1.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -106,3 +114,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/09-factor
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Sum of Even Numbers](../08-sum-of-even-numbers/README.md) · Next: [Count Positive Inputs](../10-count-positive-inputs/README.md)

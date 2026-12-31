@@ -9,4 +9,9 @@
 
 English page: [README.md](README.md)
 
+---
+
+הקודם: [שאלה 5. ירידות קור ביומן מזג אוויר](../q05/README.he.md) · הבא: [שאלה 7. מעקב אחרי ציון זוג הפוך](../q07/README.he.md)
+
 </div>
+

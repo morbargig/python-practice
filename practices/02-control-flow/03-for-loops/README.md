@@ -1,5 +1,7 @@
 # For Loops
 
+For Loops · implemented
+
 Subject id: `py.m02.for-loops`.
 
 Status: implemented.

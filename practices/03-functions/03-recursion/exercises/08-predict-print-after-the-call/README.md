@@ -1,7 +1,10 @@
 # Predict Print After the Call
 
+Functions · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p02` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -81,8 +84,13 @@ A program that only calls `show(0)` prints `end`. That is not this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The first call waits until the later call returns.
 - The base case prints first.
+
+</details>
 
 ## Where you write
 
@@ -90,7 +98,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -121,3 +129,7 @@ These public tests store the expected lines so they can check the result. A pers
 - Print and return are treated as the same step.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Print Before the Call](../07-predict-print-before-the-call/README.md) · Next: [Predict Print Before and After](../09-predict-print-before-and-after/README.md)

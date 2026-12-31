@@ -1,7 +1,10 @@
 # Predict Two Function Calls
 
+Functions · Predict the output · Advanced
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p08` |
 | Activity | Predict the output |
 | Difficulty | Advanced |
@@ -89,9 +92,14 @@ Compute the lines by hand. This page does not show the output of the program in 
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `first` prints, then calls `second`.
 - `second` prints, then may call `first`.
 - A `back` line waits until the later call returns.
+
+</details>
 
 ## Where you write
 
@@ -99,7 +107,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -130,3 +138,7 @@ These public tests store the expected lines so they can check the result. A pers
 - Only the `first` lines are printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict a List Walk Print](../13-predict-a-list-walk-print/README.md) · Next: [Trace Recursive Calls](../15-trace-recursive-calls/README.md)

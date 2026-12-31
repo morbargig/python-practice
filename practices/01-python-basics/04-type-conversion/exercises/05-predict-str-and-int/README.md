@@ -1,7 +1,10 @@
 # Predict str and int
 
+Python Basics · Predict the output · Easy
+
 | | |
 | --- | --- |
+| Subject | Type Conversion |
 | Exercise ID | `py.m01.tc.p01` |
 | Activity | Predict the output |
 | Difficulty | Easy |
@@ -55,7 +58,7 @@ No sample output is given for this task. Compute the output by hand.
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -76,3 +79,7 @@ python -m pytest practices/01-python-basics/04-type-conversion/exercises/05-pred
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [12 — Predict Text and a Number](../01-predict-text-and-number/README.md) · Next: [25 — Explain 83 and 11](../03-explain-text-and-number/README.md)

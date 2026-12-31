@@ -1,7 +1,10 @@
 # Fix the Last Character
 
+Data Structures · Find and fix a bug · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Intermediate |
@@ -81,14 +84,19 @@ a
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Read the index used in `buggy.py`.
 - The last index is one less than the length.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the fixed program inside `main()`. Leave `buggy.py` as the broken example.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -115,3 +123,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - The whole string is printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Complete the Last Index](../05-complete-the-last-index/README.md) · Next: [Print Each Character](../07-print-each-character/README.md)

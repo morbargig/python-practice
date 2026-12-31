@@ -11,4 +11,9 @@
 
 English page: [README.md](README.md)
 
+---
+
+הקודם: [שאלה 3. מעקב אחרי בדיקת רכס](../q03/README.he.md) · הבא: [שאלה 5. ירידות קור ביומן מזג אוויר](../q05/README.he.md)
+
 </div>
+

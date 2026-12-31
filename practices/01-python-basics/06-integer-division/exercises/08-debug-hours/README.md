@@ -1,7 +1,10 @@
 # 21 — Fix the Time Split
 
+Python Basics · Find and fix a bug · Advanced
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.l01.d03` |
 | Activity | Find and fix a bug |
 | Difficulty | Advanced |
@@ -95,7 +98,12 @@ seconds 40
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Look at `/` and `//`. Whole groups need `//`.
+
+</details>
 
 ## Buggy program
 
@@ -118,3 +126,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/08-deb
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [07 — Convert Seconds to Hours, Minutes and Seconds](../01-seconds-to-hours/README.md) · Next: [09 — Calculate an Average](../../../05-arithmetic/exercises/05-calculate-an-average/README.md)

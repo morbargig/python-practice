@@ -13,4 +13,9 @@
 
 English page: [README.md](README.md)
 
+---
+
+הקודם: [שאלה 1. קודי חבילה פתוחים](../q01/README.he.md) · הבא: [שאלה 3. מעקב אחרי בדיקת רכס](../q03/README.he.md)
+
 </div>
+

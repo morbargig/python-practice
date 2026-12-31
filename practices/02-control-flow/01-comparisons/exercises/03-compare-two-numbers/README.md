@@ -1,7 +1,10 @@
 # Compare Two Numbers
 
+Control Flow · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Comparisons |
 | Exercise ID | `py.m02.cmp.e01` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -82,10 +85,15 @@ False
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Use `>`.
 - Equal values make `>` False.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -106,3 +114,7 @@ python -m pytest practices/02-control-flow/01-comparisons/exercises/03-compare-t
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Check Zero](../02-check-zero/README.md) · Next: [Check Equal Values](../04-check-equal-values/README.md)

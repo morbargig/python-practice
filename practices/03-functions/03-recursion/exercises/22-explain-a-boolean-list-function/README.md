@@ -1,7 +1,10 @@
 # Explain a Boolean List Function
 
+Functions · Explain the algorithm · Advanced
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.w04` |
 | Activity | Explain the algorithm |
 | Difficulty | Advanced |
@@ -140,3 +143,7 @@ Pytest checks the structured printed lines and the quiz answers.
 These public tests store the expected lines and choices so they can check the result. A person who reads the test file can see those values. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Explain a List Function](../21-explain-a-list-function/README.md) · Next: [Explain a List Walk Function](../23-explain-a-list-walk-function/README.md)

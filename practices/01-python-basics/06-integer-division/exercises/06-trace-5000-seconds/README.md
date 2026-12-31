@@ -1,7 +1,10 @@
 # 17 — Trace 5000 Seconds
 
+Python Basics · Trace table · Advanced
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.l01.t02` |
 | Activity | Trace table |
 | Difficulty | Advanced |
@@ -70,9 +73,14 @@ No sample output is given for 5000 seconds. Compute that output by hand. The for
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Do not start the minutes from 5000. Start them from the leftover.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -93,3 +101,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/06-tra
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [Split Tens and Ones](../13-split-tens-and-ones/README.md) · Next: [14 — Predict 125 Seconds](../04-predict-125-seconds/README.md)

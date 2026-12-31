@@ -106,4 +106,4 @@ The study guide is [study-guide.md](../../../study-guide.md).
 
 ---
 
-Previous: Start of Python Basics · Next: [Print Four Types](../../../02-data-types/exercises/01-print-four-types/README.md)
+Previous: Start · Next: [Print Four Types](../../../02-data-types/exercises/01-print-four-types/README.md)

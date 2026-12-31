@@ -1,7 +1,10 @@
 # Read a Decimal
 
+Python Basics · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Type Conversion |
 | Exercise ID | `py.m01.tc.e01` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -78,7 +81,7 @@ Output:
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -99,3 +102,7 @@ python -m pytest practices/01-python-basics/04-type-conversion/exercises/04-read
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [19 — Fix a Joined Sum](../02-debug-joined-text/README.md) · Next: [Fix a Decimal Conversion](../06-fix-a-decimal/README.md)

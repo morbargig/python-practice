@@ -1,5 +1,7 @@
 # Question 6. Language course lessons
 
+Mock Exam 02 · Section B · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -83,3 +85,7 @@ python -m pytest exams/mock-exam-02/questions/q06
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: [Question 5. Score recoveries in a match log](../q05/README.md) · Next: [Question 7. Trace a shifted match score](../q07/README.md)

@@ -1,7 +1,10 @@
 # Trace an Index Walk
 
+Functions · Trace table · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.t03` |
 | Activity | Trace table |
 | Difficulty | Intermediate |
@@ -100,9 +103,14 @@ Compute the lines by hand. This page does not show the output of the program in 
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The first call uses index 0.
 - The base case is `index == len(values)`.
 - Write the returned value of each call in return order.
+
+</details>
 
 ## Where you write
 
@@ -110,7 +118,7 @@ Edit `exercise.py`. Write the labeled trace lines inside `main()`. Leave the las
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -141,3 +149,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The base-case element is written as a list value.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace Returned Values](../16-trace-returned-values/README.md) · Next: [Trace Two Cooperating Functions](../18-trace-two-cooperating-functions/README.md)

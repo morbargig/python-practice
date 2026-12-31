@@ -1,7 +1,10 @@
 # Fix a Quoted Number
 
+Python Basics · Find and fix a bug · Easy
+
 | | |
 | --- | --- |
+| Subject | Data Types |
 | Exercise ID | `py.m01.dt.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Easy |
@@ -67,7 +70,7 @@ The broken program is in `buggy.py`. The quotes make `3` text. Text plus a numbe
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -88,3 +91,7 @@ python -m pytest practices/01-python-basics/02-data-types/exercises/04-fix-a-quo
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict a Value and Its Text](../02-predict-value-and-text/README.md) · Next: [11 — Predict Two Printed Lines](../../../03-input-and-output/exercises/03-predict-two-lines/README.md)

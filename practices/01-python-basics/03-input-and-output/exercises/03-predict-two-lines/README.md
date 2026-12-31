@@ -1,7 +1,10 @@
 # 11 — Predict Two Printed Lines
 
+Python Basics · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Input and Output |
 | Exercise ID | `py.l01.p01` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -57,9 +60,14 @@ No sample output is given for this task. Compute the output by hand. The task sh
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The first print writes text. The second print writes a number.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -80,3 +88,7 @@ python -m pytest practices/01-python-basics/03-input-and-output/exercises/03-pre
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [Fix a Quoted Number](../../../02-data-types/exercises/04-fix-a-quoted-number/README.md) · Next: [Predict a New Value](../../../01-variables/exercises/03-predict-a-new-value/README.md)

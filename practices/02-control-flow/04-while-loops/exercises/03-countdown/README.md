@@ -1,7 +1,10 @@
 # Countdown
 
+Control Flow · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | While Loops |
 | Exercise ID | `py.m02.while.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -83,11 +86,16 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start at N.
 - Subtract 1 on every pass.
 - Stop when the value is less than 1.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -108,3 +116,7 @@ python -m pytest practices/02-control-flow/04-while-loops/exercises/03-countdown
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Count Up](../02-count-up/README.md) · Next: [Trace the Counter](../04-trace-the-counter/README.md)

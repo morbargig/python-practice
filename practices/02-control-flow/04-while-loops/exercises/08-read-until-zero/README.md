@@ -1,7 +1,10 @@
 # Read Until Zero
 
+Control Flow · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | While Loops |
 | Exercise ID | `py.m02.while.e04` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -83,10 +86,15 @@ Print no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Read a new integer on every pass.
 - Test it before you print it.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -107,3 +115,7 @@ python -m pytest practices/02-control-flow/04-while-loops/exercises/08-read-unti
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix an Infinite Loop](../07-fix-an-infinite-loop/README.md) · Next: [Read Until Valid](../09-read-until-valid/README.md)

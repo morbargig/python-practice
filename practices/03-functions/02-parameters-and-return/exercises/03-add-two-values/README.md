@@ -1,7 +1,10 @@
 # Add Two Values
 
+Functions · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -84,8 +87,13 @@ Printed line:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Use both parameters.
 - Return the sum. Do not print it inside `add`.
+
+</details>
 
 ## Where you write
 
@@ -93,7 +101,7 @@ Edit `exercise.py`. Write the body of `add`. Leave `main` as it is. Leave the la
 
 Do not rename `add`, `left`, or `right`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -120,3 +128,7 @@ A test failure names the check, the expected value, the returned value, a hint, 
 - The function always returns `5`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Return a Doubled Number](../02-return-a-doubled-number/README.md) · Next: [Trace a Returned Sum](../04-trace-a-returned-sum/README.md)

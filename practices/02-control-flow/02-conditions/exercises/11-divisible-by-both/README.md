@@ -1,7 +1,10 @@
 # Divisible by Both
 
+Control Flow · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e08` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -85,10 +88,15 @@ No
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `n % a == 0` means a divides n.
 - Both remainder tests must be True.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/11-divisible-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Grade Classification](../10-grade-classification/README.md) · Next: [Fix Overlapping Conditions](../12-fix-overlapping-conditions/README.md)

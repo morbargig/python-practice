@@ -1,5 +1,7 @@
 # Combined challenges
 
+Combined tasks that use more than one subject.
+
 A combined challenge uses more than one subject. It is not a new subject.
 
 | ID | Challenge | Subjects |

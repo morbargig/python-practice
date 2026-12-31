@@ -1,7 +1,10 @@
 # Bill with a Function
 
+Functions · Combined challenge · Challenge
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.m01` |
 | Activity | Combined challenge |
 | Difficulty | Challenge |
@@ -114,14 +117,19 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Convert each input line with `int()`.
 - Pass the price first and the quantity second.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `bill` and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -148,3 +156,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - A quantity of 0 is treated as a missing value.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Explain Print and Return](../10-explain-print-and-return/README.md) · Next: End

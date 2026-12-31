@@ -1,7 +1,10 @@
 # Trace the Counter
 
+Control Flow · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | While Loops |
 | Exercise ID | `py.m02.while.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -82,10 +85,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The print uses the value before the update.
 - The next line stores the new value.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -106,3 +114,7 @@ python -m pytest practices/02-control-flow/04-while-loops/exercises/04-trace-the
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Countdown](../03-countdown/README.md) · Next: [Complete the Condition](../05-complete-the-condition/README.md)

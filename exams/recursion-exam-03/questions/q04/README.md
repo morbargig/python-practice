@@ -1,5 +1,7 @@
 # Question 4. Write a recursive all-values check
 
+Recursion Exam 03 · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 It is a topic-specific recursion exam. It is not a complete 97103 paper.
 
@@ -66,3 +68,7 @@ python -m pytest exams/recursion-exam-03/questions/q04
 A passing test checks the public cases named in the test file. It does not prove that every restriction was followed.
 
 The unfinished starter fails until you write the program.
+
+---
+
+Previous: [Question 3. Reverse a range with two indexes](../q03/README.md) · Next: End

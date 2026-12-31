@@ -1,7 +1,10 @@
 # Add the Call
 
+Functions · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Defining Functions |
 | Exercise ID | `py.m03.def.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -71,10 +74,15 @@ Set
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The call is the function name and parentheses.
 - Put the call where `main` raises `NotImplementedError`.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -95,3 +103,7 @@ python -m pytest practices/03-functions/01-defining-functions/exercises/06-add-t
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace the Calls](../05-trace-the-calls/README.md) · Next: [Fix the Indented Line](../07-fix-the-indented-line/README.md)

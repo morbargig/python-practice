@@ -1,5 +1,7 @@
 # Professional Python
 
+Professional Python · planned
+
 Module id: `py.m13`.
 
 Status: planned. No exercises are published in this module.

@@ -1,5 +1,7 @@
 # Practical Python
 
+Practical Python · planned
+
 Module id: `py.m12`.
 
 Status: planned. No exercises are published in this module.

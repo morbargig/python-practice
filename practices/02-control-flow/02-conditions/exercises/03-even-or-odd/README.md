@@ -1,7 +1,10 @@
 # Even or Odd
 
+Control Flow · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -82,10 +85,15 @@ Odd
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `number % 2` is 0 for an even integer.
 - Zero divided by 2 leaves remainder 0.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -106,3 +114,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/03-even-or-od
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Positive, Negative, or Zero](../02-positive-negative-or-zero/README.md) · Next: [Complete the Else](../04-complete-the-else/README.md)

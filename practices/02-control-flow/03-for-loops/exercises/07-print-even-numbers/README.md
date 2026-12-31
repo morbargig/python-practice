@@ -1,7 +1,10 @@
 # Print Even Numbers
 
+Control Flow · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.e03` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -84,11 +87,16 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start at 2.
 - Step by 2.
 - Stop after N.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/07-print-even-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix the Stop Value](../06-fix-the-stop-value/README.md) · Next: [Print Odd Numbers](../08-print-odd-numbers/README.md)

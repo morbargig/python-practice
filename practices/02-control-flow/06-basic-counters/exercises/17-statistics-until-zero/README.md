@@ -1,7 +1,10 @@
 # Statistics Until Zero
 
+Control Flow · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.e12` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -100,10 +103,15 @@ largest none
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Read the first integer before the loop, or test it at the start of the loop.
 - Update the ends only when a real value arrives.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -124,3 +132,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/17-statis
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Smallest of N Values](../16-smallest-of-n-values/README.md) · Next: [Explain the Maximum Start](../18-explain-the-maximum-start/README.md)

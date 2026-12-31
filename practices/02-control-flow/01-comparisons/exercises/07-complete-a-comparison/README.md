@@ -1,7 +1,10 @@
 # Complete a Comparison
 
+Control Flow · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Comparisons |
 | Exercise ID | `py.m02.cmp.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -89,10 +92,15 @@ False
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `>=` includes the equal case.
 - `>` does not.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -113,3 +121,7 @@ python -m pytest practices/02-control-flow/01-comparisons/exercises/07-complete-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace a Comparison](../06-trace-a-comparison/README.md) · Next: [Fix a Comparison](../08-fix-a-comparison/README.md)

@@ -1,7 +1,10 @@
 # Convert a Counted Loop
 
+Control Flow · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | While Loops |
 | Exercise ID | `py.m02.while.e07` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -91,11 +94,16 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start at 1.
 - Add 2 after each print.
 - Stop when the value is greater than N.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -116,3 +124,7 @@ python -m pytest practices/02-control-flow/04-while-loops/exercises/11-convert-a
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Repeat Until the Target](../10-repeat-until-target/README.md) · Next: [Compare For and While](../12-compare-for-and-while/README.md)

@@ -1,7 +1,10 @@
 # Read Inside the Function
 
+Functions · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Defining Functions |
 | Exercise ID | `py.m03.def.e04` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -84,10 +87,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `int(input())` reads one whole number.
 - Multiply by 2, then print.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -108,3 +116,7 @@ python -m pytest practices/03-functions/01-defining-functions/exercises/08-read-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix the Indented Line](../07-fix-the-indented-line/README.md) · Next: [One Function Calls Another](../09-one-function-calls-another/README.md)

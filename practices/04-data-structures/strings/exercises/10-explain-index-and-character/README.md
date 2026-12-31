@@ -1,7 +1,10 @@
 # Explain Index and Character
 
+Data Structures · Explain the algorithm · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.w01` |
 | Activity | Explain the algorithm |
 | Difficulty | Intermediate |
@@ -130,3 +133,7 @@ A correct set of answers passes. A wrong answer fails. An unfinished answer fail
 This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Build a New String Without Spaces](../09-build-without-spaces/README.md) · Next: [Reverse a Word](../11-reverse-a-word/README.md)

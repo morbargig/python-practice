@@ -1,7 +1,10 @@
 # Trace a Comparison
 
+Control Flow · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Comparisons |
 | Exercise ID | `py.m02.cmp.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -98,11 +101,16 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write a line when `left` is stored.
 - Then write a line when `right` is stored.
 - Then write each Boolean.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -123,3 +131,7 @@ python -m pytest practices/02-control-flow/01-comparisons/exercises/06-trace-a-c
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Check a Positive Number](../05-check-a-positive-number/README.md) · Next: [Complete a Comparison](../07-complete-a-comparison/README.md)

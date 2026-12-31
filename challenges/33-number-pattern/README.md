@@ -1,7 +1,10 @@
 # Number Pattern
 
+Combined challenges · Combined challenge · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Combined challenge |
 | Exercise ID | `py.m02.m05` |
 | Activity | Combined challenge |
 | Difficulty | Intermediate |
@@ -95,10 +98,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The outer loop chooses how many items are in the row.
 - Test the inner value with the remainder.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -119,3 +127,7 @@ python -m pytest challenges/33-number-pattern
 A test failure shows the input, the expected output, and the output your program printed.
 
 The module page is [Control Flow](../../practices/02-control-flow/README.md).
+
+---
+
+Previous: [Increasing Input](../32-increasing-input/README.md) · Next: [Combined Loop Challenge](../34-combined-loop-challenge/README.md)

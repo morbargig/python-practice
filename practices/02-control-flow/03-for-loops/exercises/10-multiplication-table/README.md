@@ -1,7 +1,10 @@
 # Multiplication Table
 
+Control Flow · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.e06` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -101,10 +104,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The row number runs from 1 to 10.
 - The product is the row number times N.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -125,3 +133,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/10-multiplicat
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print Multiples](../09-print-multiples/README.md) · Next: [Numbers Divisible by K](../11-numbers-divisible-by-k/README.md)

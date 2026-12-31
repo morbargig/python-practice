@@ -1,7 +1,10 @@
 # 14 — Predict 125 Seconds
 
+Python Basics · Predict the output · Advanced
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.l01.p04` |
 | Activity | Predict the output |
 | Difficulty | Advanced |
@@ -62,9 +65,14 @@ No sample output is given for this task. Compute the output by hand. The task sh
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the leftover after the hours step before you find the minutes.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -85,3 +93,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/04-pre
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [17 — Trace 5000 Seconds](../06-trace-5000-seconds/README.md) · Next: [07 — Convert Seconds to Hours, Minutes and Seconds](../01-seconds-to-hours/README.md)

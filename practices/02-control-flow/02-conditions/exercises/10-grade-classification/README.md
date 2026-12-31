@@ -1,7 +1,10 @@
 # Grade Classification
 
+Control Flow · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e07` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -89,10 +92,15 @@ Excellent
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Test the highest band first.
 - A later `elif` runs only when the earlier tests are False.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -113,3 +121,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/10-grade-clas
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Largest of Three](../09-largest-of-three/README.md) · Next: [Divisible by Both](../11-divisible-by-both/README.md)

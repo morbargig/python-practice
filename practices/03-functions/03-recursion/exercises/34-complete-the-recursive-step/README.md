@@ -1,7 +1,10 @@
 # Complete the Recursive Step
 
+Functions · Complete the code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.c02` |
 | Activity | Complete the code |
 | Difficulty | Intermediate |
@@ -84,14 +87,19 @@ Printed line:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Each recursive call should add one more 3.
 - The next call uses a smaller n.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Replace `raise NotImplementedError` with the recursive return. Keep the base case.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -122,3 +130,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The next call uses the same n.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Complete the Base Case](../33-complete-the-base-case/README.md) · Next: [Fix the Helper Count](../35-fix-the-helper-count/README.md)

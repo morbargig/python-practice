@@ -1,5 +1,7 @@
 # Python Mock Exam 01
 
+Unofficial practice · Automated grading
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 Hebrew guide: [README.he.md](README.he.md)

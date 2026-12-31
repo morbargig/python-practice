@@ -1,5 +1,7 @@
 # Question 4. Library loan days
 
+Mock Exam 03 · Section A · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -60,3 +62,7 @@ python -m pytest exams/mock-exam-03/questions/q04
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: [Question 3. Trace a ridge check](../q03/README.md) · Next: [Question 5. Cold drops in a weather log](../q05/README.md)

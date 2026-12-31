@@ -1,7 +1,10 @@
 # 20 — Fix an Item Cost
 
+Python Basics · Find and fix a bug · Easy
+
 | | |
 | --- | --- |
+| Subject | Arithmetic Operators |
 | Exercise ID | `py.l01.d02` |
 | Activity | Find and fix a bug |
 | Difficulty | Easy |
@@ -87,7 +90,12 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Convert both lines before you multiply.
+
+</details>
 
 ## Buggy program
 
@@ -110,3 +118,7 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/06-debug-ite
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [23 — Complete One Item Cost](../08-complete-one-item/README.md) · Next: [Predict Precedence](../09-predict-precedence/README.md)

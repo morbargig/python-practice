@@ -1,7 +1,10 @@
 # Fix the Indented Line
 
+Functions · Find and fix a bug · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Defining Functions |
 | Exercise ID | `py.m03.def.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Intermediate |
@@ -71,10 +74,15 @@ Go
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Indent the line that should wait for the call.
 - A line at the left margin is not part of the function.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -95,3 +103,7 @@ python -m pytest practices/03-functions/01-defining-functions/exercises/07-fix-t
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Add the Call](../06-add-the-call/README.md) · Next: [Read Inside the Function](../08-read-inside-the-function/README.md)

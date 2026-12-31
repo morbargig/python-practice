@@ -1,7 +1,10 @@
 # Predict a Range
 
+Control Flow · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.p01` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -94,10 +97,15 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start at 5.
 - Subtract 2 until the next value would pass the stop.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -118,3 +126,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/01-predict-a-r
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: Start · Next: [Print 1 to N](../02-print-1-to-n/README.md)

@@ -1,7 +1,10 @@
 # Read Until Valid
 
+Control Flow · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | While Loops |
 | Exercise ID | `py.m02.while.e05` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -83,10 +86,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Keep reading while the value is outside the range.
 - Then print the value that ended the loop.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -107,3 +115,7 @@ python -m pytest practices/02-control-flow/04-while-loops/exercises/09-read-unti
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Read Until Zero](../08-read-until-zero/README.md) · Next: [Repeat Until the Target](../10-repeat-until-target/README.md)

@@ -1,7 +1,10 @@
 # Positive, Negative, or Zero
 
+Control Flow · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e01` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -80,10 +83,15 @@ Negative
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Use `elif` for the second test.
 - The last case can be `else`.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -104,3 +112,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/02-positive-n
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict One Branch](../01-predict-one-branch/README.md) · Next: [Even or Odd](../03-even-or-odd/README.md)

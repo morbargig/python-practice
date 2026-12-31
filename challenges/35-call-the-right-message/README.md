@@ -1,7 +1,10 @@
 # Call the Right Message
 
+Combined challenges · Combined challenge · Challenge
+
 | | |
 | --- | --- |
+| Subject | Combined challenge |
 | Exercise ID | `py.m03.def.m01` |
 | Activity | Combined challenge |
 | Difficulty | Challenge |
@@ -104,11 +107,16 @@ Start
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the four functions before `main`.
 - The condition belongs inside `print_answer`.
 - The loop that counts the calls belongs in `main`.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -131,3 +139,7 @@ A test failure shows the input, the expected output, and the output your program
 The subject page is [Defining Functions](../../practices/03-functions/01-defining-functions/README.md).
 
 The module page is [Functions](../../practices/03-functions/README.md).
+
+---
+
+Previous: [Combined Loop Challenge](../34-combined-loop-challenge/README.md) · Next: [Expert Algorithms](../../practices/14-expert-algorithms/README.md)

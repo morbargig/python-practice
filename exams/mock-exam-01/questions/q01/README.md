@@ -113,4 +113,4 @@ The Hebrew page is [README.he.md](README.he.md).
 
 ---
 
-Previous: Start of Mock Exam 01 · Next: [Even numbers and adjacent pairs](../q02/README.md)
+Previous: Start · Next: [Question 2. Even numbers and adjacent pairs](../q02/README.md)

@@ -1,7 +1,10 @@
 # Trace a Two-Step Cost
 
+Python Basics · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Arithmetic Operators |
 | Exercise ID | `py.m01.ar.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -64,7 +67,7 @@ No sample output is given for this task. Compute the output by hand.
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -85,3 +88,7 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/11-trace-a-t
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Add Then Multiply](../10-add-then-multiply/README.md) · Next: [08 — Calculate a Shopping Bill](../04-shopping-bill/README.md)

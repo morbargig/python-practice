@@ -1,5 +1,7 @@
 # Data Structures
 
+Data Structures · partial
+
 Module id: `py.m04`.
 
 Status: partial. Strings and Lists are implemented. The other subjects stay planned.

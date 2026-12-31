@@ -1,7 +1,10 @@
 # Trace a Loop
 
+Control Flow · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -81,11 +84,16 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start the variable at 1.
 - Add 1 for each new pass.
 - Stop before 4.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -106,3 +114,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/04-trace-a-loo
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print N to 1](../03-print-n-to-1/README.md) · Next: [Complete a Range](../05-complete-a-range/README.md)

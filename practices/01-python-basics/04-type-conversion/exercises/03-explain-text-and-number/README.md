@@ -1,7 +1,10 @@
 # 25 — Explain 83 and 11
 
+Python Basics · Explain the algorithm · Easy
+
 | | |
 | --- | --- |
+| Subject | Type Conversion |
 | Exercise ID | `py.l01.w01` |
 | Activity | Explain the algorithm |
 | Difficulty | Easy |
@@ -142,3 +145,7 @@ A correct set of answers passes. A wrong answer fails. An unfinished answer fail
 This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict str and int](../05-predict-str-and-int/README.md) · Next: [19 — Fix a Joined Sum](../02-debug-joined-text/README.md)

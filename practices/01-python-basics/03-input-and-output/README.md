@@ -1,5 +1,7 @@
 # Input and Output
 
+Input and Output · implemented
+
 Subject id: `py.m01.input-output`.
 
 Status: implemented.

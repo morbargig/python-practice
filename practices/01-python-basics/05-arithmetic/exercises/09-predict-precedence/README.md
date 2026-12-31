@@ -1,7 +1,10 @@
 # Predict Precedence
 
+Python Basics · Predict the output · Easy
+
 | | |
 | --- | --- |
+| Subject | Arithmetic Operators |
 | Exercise ID | `py.m01.ar.p01` |
 | Activity | Predict the output |
 | Difficulty | Easy |
@@ -54,7 +57,7 @@ No sample output is given for this task. Compute the output by hand.
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -75,3 +78,7 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/09-predict-p
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [20 — Fix an Item Cost](../06-debug-item-cost/README.md) · Next: [Add Then Multiply](../10-add-then-multiply/README.md)

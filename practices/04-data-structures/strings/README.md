@@ -1,5 +1,7 @@
 # Strings
 
+Strings · implemented
+
 Subject id: `py.m04.strings`.
 
 Status: implemented.

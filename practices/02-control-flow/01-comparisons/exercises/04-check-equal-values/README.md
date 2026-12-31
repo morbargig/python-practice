@@ -1,7 +1,10 @@
 # Check Equal Values
 
+Control Flow · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Comparisons |
 | Exercise ID | `py.m02.cmp.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -82,10 +85,15 @@ False
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Use `==`.
 - One `=` stores a value. It does not compare.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -106,3 +114,7 @@ python -m pytest practices/02-control-flow/01-comparisons/exercises/04-check-equ
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Compare Two Numbers](../03-compare-two-numbers/README.md) · Next: [Check a Positive Number](../05-check-a-positive-number/README.md)

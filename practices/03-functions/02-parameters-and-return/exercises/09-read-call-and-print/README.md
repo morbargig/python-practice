@@ -1,7 +1,10 @@
 # Read, Call, and Print
 
+Functions · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.e05` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -109,14 +112,19 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Convert each input line with `int()`.
 - Store the returned value, then print it.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `add` and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -143,3 +151,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - The two input lines are used in the wrong order. For this sum the order does not change the result, but the call should still match the two lines.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [One Function Uses Another](../08-one-function-uses-another/README.md) · Next: [Explain Print and Return](../10-explain-print-and-return/README.md)

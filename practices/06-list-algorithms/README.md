@@ -1,5 +1,7 @@
 # List Algorithms
 
+List Algorithms · planned
+
 Module id: `py.m06`.
 
 Status: planned. No exercises are published in this module.

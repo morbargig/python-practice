@@ -1,7 +1,10 @@
 # Trace the Calls
 
+Functions · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Defining Functions |
 | Exercise ID | `py.m03.def.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -126,8 +129,13 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Store `called` before the call.
 - The function prints the letter. `main` stores the name.
+
+</details>
 
 ## Where you write
 
@@ -141,7 +149,7 @@ Leave the last lines that call `main()`.
 
 This exercise does not use the student-region check, because the function definitions sit above `main`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -194,3 +202,7 @@ Pytest does not read these answers. Write them for your instructor.
 2. Which call prints the second line?
 
 Read [Defining Functions](../../README.md) before you try again. The module page is [Functions](../../../README.md).
+
+---
+
+Previous: [Two Functions in Order](../04-two-functions-in-order/README.md) · Next: [Add the Call](../06-add-the-call/README.md)

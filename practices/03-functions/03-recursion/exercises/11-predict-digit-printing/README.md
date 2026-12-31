@@ -1,7 +1,10 @@
 # Predict Digit Printing
 
+Functions · Predict the output · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p05` |
 | Activity | Predict the output |
 | Difficulty | Intermediate |
@@ -82,8 +85,13 @@ Compute the lines by hand. This page does not show the output of the program in 
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `n % 10` is the last digit.
 - `n // 10` drops the last digit.
+
+</details>
 
 ## Where you write
 
@@ -91,7 +99,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -122,3 +130,7 @@ These public tests store the expected lines so they can check the result. A pers
 - `/` is used instead of `//`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict a Different Stopping Sum](../10-predict-a-different-stopping-sum/README.md) · Next: [Predict Conditional Recursion](../12-predict-conditional-recursion/README.md)

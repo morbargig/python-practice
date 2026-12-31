@@ -1,7 +1,10 @@
 # Predict Comparison Results
 
+Control Flow · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Comparisons |
 | Exercise ID | `py.m02.cmp.p01` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -99,10 +102,15 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write one Boolean on each line.
 - `==` is a comparison. `=` stores a value.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -123,3 +131,7 @@ python -m pytest practices/02-control-flow/01-comparisons/exercises/01-predict-c
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: Start · Next: [Check Zero](../02-check-zero/README.md)

@@ -1,5 +1,7 @@
 # SUBJECT TITLE
 
+SUBJECT TITLE · implemented
+
 ## Objectives
 
 - OBJECTIVE

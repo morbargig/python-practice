@@ -1,7 +1,10 @@
 # Complete the Start Value
 
+Control Flow · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -88,10 +91,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Give `total` the value 0 before any addition.
 - Add each integer once.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -112,3 +120,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/04-comple
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace a Sum](../03-trace-a-sum/README.md) · Next: [Sum from 1 to N](../05-sum-from-1-to-n/README.md)

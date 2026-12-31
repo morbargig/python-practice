@@ -1,7 +1,10 @@
 # Predict a Value and Its Text
 
+Python Basics · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Data Types |
 | Exercise ID | `py.m01.dt.p01` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -58,7 +61,7 @@ No sample output is given for this task. Compute the output by hand.
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -79,3 +82,7 @@ python -m pytest practices/01-python-basics/02-data-types/exercises/02-predict-v
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print Four Types](../01-print-four-types/README.md) · Next: [Fix a Quoted Number](../04-fix-a-quoted-number/README.md)

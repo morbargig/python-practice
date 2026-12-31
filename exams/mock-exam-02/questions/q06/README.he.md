@@ -86,4 +86,9 @@ python -m pytest exams/mock-exam-02/questions/q06
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: [שאלה 5. התאוששות ניקוד ביומן משחק](../q05/README.he.md) · הבא: [שאלה 7. מעקב אחרי ציון התאמה מוסט](../q07/README.he.md)
+
 </div>
+

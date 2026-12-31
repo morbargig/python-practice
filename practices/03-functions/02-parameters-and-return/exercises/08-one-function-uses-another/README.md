@@ -1,7 +1,10 @@
 # One Function Uses Another
 
+Functions · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.e04` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -88,14 +91,19 @@ Printed line:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write `square` first.
 - `sum_of_squares` can store each returned square, then return the sum.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the bodies of `square` and `sum_of_squares`. Leave `main` as it is.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -122,3 +130,7 @@ A test failure names the check, the expected value, the returned value, a hint, 
 - A function prints the result and returns `None`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Return a Sign Label](../07-return-a-sign-label/README.md) · Next: [Read, Call, and Print](../09-read-call-and-print/README.md)

@@ -1,7 +1,10 @@
 # 02 — Read and Print a Name
 
+Python Basics · Write code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Input and Output |
 | Exercise ID | `py.l01.e02` |
 | Activity | Write code |
 | Difficulty | Beginner |
@@ -80,10 +83,15 @@ Hello, Noa
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - input() gives you a string.
 - Print `Hello,` and the name in one print. The comma between those two values adds one space.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -104,3 +112,7 @@ python -m pytest practices/01-python-basics/03-input-and-output/exercises/02-rea
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [Predict a New Value](../../../01-variables/exercises/03-predict-a-new-value/README.md) · Next: [Print Two Values](../04-print-two-values/README.md)

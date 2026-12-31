@@ -1,5 +1,7 @@
 # Object-Oriented Programming
 
+Object-Oriented Programming · planned
+
 Module id: `py.m10`.
 
 Status: planned. No exercises are published in this module.

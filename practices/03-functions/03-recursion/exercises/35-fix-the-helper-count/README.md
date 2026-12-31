@@ -1,7 +1,10 @@
 # Fix the Helper Count
 
+Functions · Complete the code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.c03` |
 | Activity | Complete the code |
 | Difficulty | Intermediate |
@@ -92,14 +95,19 @@ An empty list returns `0`. `start([-1, -2])` returns `2`.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Stop when the index equals the length.
 - Add 1 only when the current element is less than 0.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `helper`. Keep `start` and `main`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -130,3 +138,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The index never grows.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Complete the Recursive Step](../34-complete-the-recursive-step/README.md) · Next: [Write from a Trace](../36-write-from-a-trace/README.md)

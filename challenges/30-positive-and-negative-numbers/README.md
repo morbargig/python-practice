@@ -1,7 +1,10 @@
 # Positive and Negative Numbers
 
+Combined challenges · Combined challenge · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Combined challenge |
 | Exercise ID | `py.m02.m02` |
 | Activity | Combined challenge |
 | Difficulty | Intermediate |
@@ -85,10 +88,15 @@ negative 0
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Keep two counters.
 - Test greater than zero and less than zero separately.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest challenges/30-positive-and-negative-numbers
 A test failure shows the input, the expected output, and the output your program printed.
 
 The module page is [Control Flow](../../practices/02-control-flow/README.md).
+
+---
+
+Previous: [Number Statistics](../29-number-statistics/README.md) · Next: [Divisibility Statistics](../31-divisibility-statistics/README.md)

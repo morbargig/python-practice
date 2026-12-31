@@ -1,5 +1,7 @@
 # Lists
 
+Lists · implemented
+
 Subject id: `py.m04.lists`.
 
 Status: implemented.

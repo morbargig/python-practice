@@ -1,8 +1,11 @@
 # NN — TITLE
 
+Combined challenges · Combined challenge · LEVEL
+
 | | |
 | --- | --- |
 | Exercise ID | `ID` |
+| Subject | Combined challenge |
 | Activity | Combined challenge |
 | Difficulty | LEVEL |
 | Exam readiness | Not an official exam. Use: Practice or Lesson check. |
@@ -31,3 +34,15 @@ Give one example and one edge case, such as zero.
 ## Steps
 
 Include the nine steps.
+
+## Test
+
+From the repository root:
+
+```bash
+python -m pytest challenges/FOLDER
+```
+
+---
+
+Previous: PREVIOUS TITLE · Next: NEXT TITLE

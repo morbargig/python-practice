@@ -1,7 +1,10 @@
 # Print N to 1
 
+Control Flow · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -84,10 +87,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Use a step of -1.
 - Stop before 0 so that 1 is still printed.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -108,3 +116,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/03-print-n-to-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print 1 to N](../02-print-1-to-n/README.md) · Next: [Trace a Loop](../04-trace-a-loop/README.md)

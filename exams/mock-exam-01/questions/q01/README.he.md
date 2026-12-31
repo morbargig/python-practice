@@ -98,4 +98,9 @@ python -m pytest exams/mock-exam-01/questions/q01
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: אין · הבא: [שאלה 2. מספרים זוגיים וזוגות סמוכים](../q02/README.he.md)
+
 </div>
+

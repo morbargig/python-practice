@@ -1,7 +1,10 @@
 # Largest of N Values
 
+Control Flow · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.e10` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -86,10 +89,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Read the first integer before the loop.
 - The loop reads the other N - 1 integers.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -110,3 +118,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/15-larges
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix the Maximum Start](../14-fix-the-maximum-start/README.md) · Next: [Smallest of N Values](../16-smallest-of-n-values/README.md)

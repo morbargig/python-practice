@@ -1,5 +1,7 @@
 # Arithmetic Operators
 
+Arithmetic Operators · implemented
+
 Subject id: `py.m01.arithmetic`.
 
 Status: implemented.

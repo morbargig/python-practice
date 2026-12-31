@@ -1,7 +1,10 @@
 # 18 — Trace Change of 54
 
+Python Basics · Trace table · Challenge
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.l01.t03` |
 | Activity | Trace table |
 | Difficulty | Challenge |
@@ -69,9 +72,14 @@ No sample output is given for price 46 and payment 100. Compute that output by h
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Change is payment minus price. Then use // and %.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -92,3 +100,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/07-tra
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [15 — Predict the Coin Lines](../05-predict-change/README.md) · Next: [26 — Explain the Largest Coin](../10-explain-largest-coin/README.md)

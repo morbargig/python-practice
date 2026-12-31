@@ -1,7 +1,10 @@
 # Trace Four Names
 
+Python Basics · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Data Types |
 | Exercise ID | `py.m01.dt.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -70,7 +73,7 @@ No sample output is given for this task. Compute the output by hand.
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -91,3 +94,7 @@ python -m pytest practices/01-python-basics/02-data-types/exercises/03-trace-fou
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace an Update](../../../01-variables/exercises/06-trace-an-update/README.md) · Next: [Explain a Clear Name](../../../01-variables/exercises/07-explain-a-clear-name/README.md)

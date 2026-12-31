@@ -1,7 +1,10 @@
 # List Report
 
+Data Structures · Combined challenge · Challenge
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.m01` |
 | Activity | Combined challenge |
 | Difficulty | Challenge |
@@ -122,15 +125,20 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Print the length first.
 - The last index is `len(numbers) - 1`.
 - Compute the average after you have the total of all values.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -157,3 +165,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - The last element uses `len(numbers)` as the index.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Sum of Even Values](../14-sum-of-even-values/README.md) · Next: End

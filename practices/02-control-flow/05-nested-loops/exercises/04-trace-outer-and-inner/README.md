@@ -1,7 +1,10 @@
 # Trace Outer and Inner
 
+Control Flow · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Nested Loops |
 | Exercise ID | `py.m02.nest.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -106,10 +109,15 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the row before its columns.
 - Reset the column for the next row.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -130,3 +138,7 @@ python -m pytest practices/02-control-flow/05-nested-loops/exercises/04-trace-ou
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Square of Numbers](../03-square-of-numbers/README.md) · Next: [Complete the Inner Loop](../05-complete-the-inner-loop/README.md)

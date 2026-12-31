@@ -1,7 +1,10 @@
 # Print 1 to N
 
+Control Flow · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.e01` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -85,10 +88,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `range` stops before the stop value.
 - Use `N + 1` when N must be printed.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/02-print-1-to-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict a Range](../01-predict-a-range/README.md) · Next: [Print N to 1](../03-print-n-to-1/README.md)

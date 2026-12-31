@@ -141,4 +141,9 @@ python -m pytest exams/mock-exam-01/questions/q03
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: [שאלה 2. מספרים זוגיים וזוגות סמוכים](../q02/README.he.md) · הבא: [שאלה 4. מקומות בסדנאות](../q04/README.he.md)
+
 </div>
+

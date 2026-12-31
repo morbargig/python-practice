@@ -1,7 +1,10 @@
 # 26 — Explain the Largest Coin
 
+Python Basics · Explain the algorithm · Advanced
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.l01.w02` |
 | Activity | Explain the algorithm |
 | Difficulty | Advanced |
@@ -126,3 +129,7 @@ A correct set of answers passes. A wrong answer fails. An unfinished answer fail
 This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [18 — Trace Change of 54](../07-trace-change/README.md) · Next: [10 — Calculate Change Using Coins](../02-change-in-coins/README.md)

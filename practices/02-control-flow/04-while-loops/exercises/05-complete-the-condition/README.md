@@ -1,7 +1,10 @@
 # Complete the Condition
 
+Control Flow · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | While Loops |
 | Exercise ID | `py.m02.while.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -91,10 +94,15 @@ Print no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Compare `number` with N.
 - Update `number` inside the loop or it never ends.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -115,3 +123,7 @@ python -m pytest practices/02-control-flow/04-while-loops/exercises/05-complete-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace the Counter](../04-trace-the-counter/README.md) · Next: [Multiples Until a Limit](../06-multiples-until-a-limit/README.md)

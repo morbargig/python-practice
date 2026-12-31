@@ -1,5 +1,7 @@
 # While Loops
 
+While Loops · implemented
+
 Subject id: `py.m02.while-loops`.
 
 Status: implemented.

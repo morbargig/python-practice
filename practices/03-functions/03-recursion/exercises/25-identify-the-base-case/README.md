@@ -1,7 +1,10 @@
 # Identify the Base Case
 
+Functions · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p09` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -93,14 +96,19 @@ Compute the structured lines by hand. This page does not show those lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The base case is the condition that returns without a recursive call.
 - Trace climb(4) down to climb(1).
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the structured print lines inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -129,3 +137,7 @@ These public tests store the expected lines so they can check the result. A pers
 - Only the choice is printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Explain a Helper Function](../24-explain-a-helper-function/README.md) · Next: [Identify the Changing Argument](../26-identify-the-changing-argument/README.md)

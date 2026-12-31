@@ -1,7 +1,10 @@
 # Print Four Types
 
+Python Basics · Write code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Data Types |
 | Exercise ID | `py.m01.dt.e01` |
 | Activity | Write code |
 | Difficulty | Beginner |
@@ -80,7 +83,7 @@ True
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -101,3 +104,7 @@ python -m pytest practices/01-python-basics/02-data-types/exercises/01-print-fou
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [01 — Print a Message](../../../03-input-and-output/exercises/01-print-a-message/README.md) · Next: [Predict a Value and Its Text](../02-predict-value-and-text/README.md)

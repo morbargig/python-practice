@@ -1,7 +1,10 @@
 # Explain Value and Index
 
+Data Structures · Explain the algorithm · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.w01` |
 | Activity | Explain the algorithm |
 | Difficulty | Intermediate |
@@ -130,3 +133,7 @@ A correct set of answers passes. A wrong answer fails. An unfinished answer fail
 This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Add and Remove the Last Element](../10-add-and-remove-the-last/README.md) · Next: [Keep Even Values](../12-keep-even-values/README.md)

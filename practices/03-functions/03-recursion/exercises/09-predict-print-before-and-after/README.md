@@ -1,7 +1,10 @@
 # Predict Print Before and After
 
+Functions · Predict the output · Easy
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p03` |
 | Activity | Predict the output |
 | Difficulty | Easy |
@@ -82,8 +85,13 @@ A program that only calls `show(1)` prints `mid`. That is not this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the `in` line before the next call.
 - Write the `out` line after the next call returns.
+
+</details>
 
 ## Where you write
 
@@ -91,7 +99,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -122,3 +130,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The base case is treated as `n == 0`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Print After the Call](../08-predict-print-after-the-call/README.md) · Next: [Predict a Different Stopping Sum](../10-predict-a-different-stopping-sum/README.md)

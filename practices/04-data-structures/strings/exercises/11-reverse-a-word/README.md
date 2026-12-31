@@ -1,7 +1,10 @@
 # Reverse a Word
 
+Data Structures · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.e06` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -96,15 +99,20 @@ An empty line.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The last index is `len(word) - 1`.
 - Walk from the last index down to `0`.
 - Add each character to the new string.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -131,3 +139,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - The characters are printed on separate lines.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Explain Index and Character](../10-explain-index-and-character/README.md) · Next: [Word Report](../12-word-report/README.md)

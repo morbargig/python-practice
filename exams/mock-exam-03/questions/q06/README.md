@@ -1,5 +1,7 @@
 # Question 6. Studio recording sessions
 
+Mock Exam 03 · Section B · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -73,3 +75,7 @@ python -m pytest exams/mock-exam-03/questions/q06
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: [Question 5. Cold drops in a weather log](../q05/README.md) · Next: [Question 7. Trace a reverse pair score](../q07/README.md)

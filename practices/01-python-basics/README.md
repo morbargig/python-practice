@@ -1,5 +1,7 @@
 # Python Basics
 
+Python Basics · implemented
+
 These subjects came from Lesson 01. A teacher can teach one subject in a session, several subjects in one session, or one subject across sessions. The subject ids stay the same when the order changes.
 
 | Subject | Start |
