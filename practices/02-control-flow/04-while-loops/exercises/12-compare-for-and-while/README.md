@@ -11,16 +11,44 @@
 
 ## Task
 
-Explain one job for `for` and one job for `while`.
+Job 1: print the integers 1 through 5. Job 2: read integers until the user enters 0.
 
-Use these two jobs.
+This is a quiz. Choose answers. Do not write a program.
 
-1. Print the integers 1 through 5.
-2. Read integers until the user enters 0.
+## Quiz
 
-Say which loop fits each job, and why.
+### q1
 
-Write the explanation in `answer.md`. Replace `Write your explanation here.` Pytest does not grade the words.
+Which loop fits printing the integers 1 through 5?
+
+- `A`: `for`, because the count is known before the loop starts
+- `B`: `while`, because the program must wait for a sentinel
+- `C`: Neither loop can print those integers
+- `D`: `while`, because 5 is a sentinel
+
+Choose exactly one option.
+
+### q2
+
+Which loop fits reading integers until the user enters 0?
+
+- `A`: `for`, because the number of inputs is known in advance
+- `B`: `while`, because the stop depends on a sentinel condition
+- `C`: `for`, because 0 is the start value of range
+- `D`: Neither loop can read input
+
+Choose exactly one option.
+
+### q3
+
+What is the sentinel in the second job?
+
+- `A`: 0, the value that stops the input
+- `B`: 1, the first printed integer
+- `C`: 5, the last printed integer
+- `D`: There is no sentinel
+
+Choose exactly one option.
 
 ## Input
 
@@ -30,7 +58,7 @@ Do not call `input()`.
 
 ## Output
 
-Write the explanation under `Answer:` in `answer.md`.
+Save the choices in `answers.json`.
 
 ## Examples
 
@@ -38,52 +66,46 @@ Write the explanation under `Answer:` in `answer.md`.
 
 Input:
 
-The program reads no input.
+```text
+(no input)
+```
 
 Output:
 
 ```text
-1 through 5 has a known count
+1 through 5 has a known count. Stop at 0 is a sentinel.
 ```
-
-### Example 2
-
-Input:
-
-The program reads no input.
-
-Output:
-
-```text
-Stop at 0 is a sentinel
-```
-
-## Restrictions
-
-- Use short sentences.
-- Use the words condition and sentinel.
 
 ## Edge cases
 
-- A known count can use for.
-- A sentinel can use while.
+- Read every question before you choose.
+- An unfinished `answers.json` still has `null` values.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
-4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+3. Identify the output.
+4. Design the algorithm.
 5. Trace the algorithm by hand.
-6. Write the explanation under Answer: in `answer.md`.
+6. Write the code.
 7. Test the result.
 8. Check the edge cases.
-9. Explain the solution in your own words.
+9. Explain the solution.
 
-## Hints
+## How to answer
 
-- Say what you know before the loop starts.
-- Say what you must update in a while loop.
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
+
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -93,6 +115,14 @@ From the repository root:
 python -m pytest practices/02-control-flow/04-while-loops/exercises/12-compare-for-and-while
 ```
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+On Windows you can also use:
+
+```bash
+python3 -m pytest practices/02-control-flow/04-while-loops/exercises/12-compare-for-and-while
+```
+
+A correct set of answers passes. A wrong answer fails. An unfinished answer fails.
+
+This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).

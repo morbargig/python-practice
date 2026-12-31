@@ -1,6 +1,6 @@
 # Question 2. Search a list by recursion.
 # The function first_above is given. Do not change it.
-# Write the trace in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def first_above(values, limit, index=0):
@@ -12,7 +12,7 @@ def first_above(values, limit, index=0):
 
 
 def main():
-    print("Write the trace in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

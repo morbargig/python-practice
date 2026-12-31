@@ -1,0 +1,37 @@
+{
+  "id": "py.m14.rec.w03",
+  "title": "Explain a List Function",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "Why can `scan` return before it reaches the end of the list?",
+      "options": {
+        "A": "It returns the current index as soon as `values[index]` equals `target`",
+        "B": "It always returns after the first element",
+        "C": "It returns -1 when it finds the target",
+        "D": "It stops only when the list is empty"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "What does `scan` return when `target` is missing?",
+      "options": {
+        "A": "0",
+        "B": "-1",
+        "C": "True",
+        "D": "The last index"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "true-false",
+      "prompt": "`scan` returns the last index where `target` appears.",
+      "options": {
+        "T": "True",
+        "F": "False"
+      }
+    }
+  ]
+}

@@ -9,7 +9,7 @@ It is a topic-specific recursion exam. It is not a complete 97103 paper.
 | Identifier | `recursion-exam-02-q04` |
 | Difficulty | Intermediate |
 | Points | 12 |
-| Assessment | Manual |
+| Assessment | Automated |
 
 Assume `n` is an integer greater than or equal to 0.
 
@@ -42,7 +42,7 @@ What does `count_big_digits(n)` do in general? Refer to the case `n == 0`.
 
 Write code in `exercise.py` when the question asks for a function. Keep the given names. Remove `raise NotImplementedError` when you write a function.
 
-Write a trace or an explanation in `answer.md` when the question asks for one. Keep the line `Answer:`. Replace `Write your explanation here.`
+Choose the quiz answers in `answers.json` when the question has a quiz. Leave a value as `null` until you choose.
 
 Print and return stay different. If the question asks for a returned value, return it.
 
@@ -54,6 +54,66 @@ From the repository root:
 python -m pytest exams/recursion-exam-02/questions/q04
 ```
 
-A passing test checks that `answer.md` was started. It does not grade a written trace. The instructor grades written work.
+A passing test grades the quiz answers. Pytest grades the choices.
 
-The unfinished starter fails until you replace the placeholder in `answer.md`.
+The unfinished starter fails until you replace the placeholder in `answers.json`.
+
+## Quiz
+
+### a
+
+What does count_big_digits(17605) return?
+
+- `A`: 1
+- `B`: 2
+- `C`: 3
+- `D`: 5
+
+Choose exactly one option.
+
+### b1
+
+What does count_big_digits(0) return?
+
+- `A`: 0
+- `B`: 1
+- `C`: 5
+- `D`: True
+
+Choose exactly one option.
+
+### b2
+
+What does count_big_digits(9) return?
+
+- `A`: 0
+- `B`: 1
+- `C`: 9
+- `D`: False
+
+Choose exactly one option.
+
+### c
+
+What does count_big_digits(n) do in general?
+
+- `A`: It returns how many digits of n are greater than 5. For n == 0 it returns 0.
+- `B`: It returns how many digits of n are greater than or equal to 5.
+- `C`: It returns n itself.
+- `D`: It returns 1 for every n, including 0.
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

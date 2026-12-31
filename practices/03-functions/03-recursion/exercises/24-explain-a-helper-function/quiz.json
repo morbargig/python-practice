@@ -1,0 +1,39 @@
+{
+  "id": "py.m14.rec.w06",
+  "title": "Explain a Helper Function",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "What is the role of `total`?",
+      "options": {
+        "A": "It keeps the sum of the even digits seen so far",
+        "B": "It counts how many recursive calls have run",
+        "C": "It stores the last digit only",
+        "D": "It stores `n` itself"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "Why does `start` pass 0 as the first total?",
+      "options": {
+        "A": "The sum starts at 0 before any even digit is added",
+        "B": "0 means the number has no digits",
+        "C": "The helper returns False when the total is 0",
+        "D": "0 is the first even digit of every number"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "What does `start(n)` return in general?",
+      "options": {
+        "A": "How many even digits `n` has",
+        "B": "The sum of the even digits of `n`",
+        "C": "The sum of all digits of `n`",
+        "D": "True when every digit is even"
+      }
+    }
+  ]
+}

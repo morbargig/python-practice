@@ -62,7 +62,7 @@ There are always three lines in that exercise. The student does not read a count
 
 The practice page has a study order. It starts with one printed line and a name. Then it adds integers, a prediction of 83 and 11, a bug where two strings are joined, age next year, and a short trace. Later it adds area, minutes, one item cost, a two-item bill, groups and leftover, the time split, the average, and coins. The last combined task finds a cost and then the coins for the change.
 
-Prediction tasks ask the student to print the output of a shown program. Trace tasks ask for every name and every value. Debug tasks show a broken program in `buggy.py`. Completion tasks already read the input. Explanation tasks are sentences in `answer.md`. Pytest does not grade those sentences.
+Prediction tasks ask the student to print the output of a shown program. Trace tasks ask for every name and every value. Debug tasks show a broken program in `buggy.py`. Completion tasks already read the input. Explanation tasks are quizzes. The student saves choices in `answers.json`. Pytest grades those choices.
 
 Each coding exercise adds one idea or joins two ideas that were already practiced. None of them asks for a list, a condition, or a loop.
 

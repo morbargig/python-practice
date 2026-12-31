@@ -228,7 +228,7 @@ The lesson uses seven kinds of work. Do them in the order on the [practice page]
 | Trace table | Trace the steps by hand. Print the result named on the exercise page. |
 | Find and fix a bug | Read `buggy.py`. Write the fixed program. |
 | Complete the code | The input is already read. Write the missing lines. |
-| Explain the algorithm | Write a few sentences in `answer.md`. |
+| Explain the algorithm | Choose the quiz answers in `answers.json`. |
 | Combined challenge | Use two earlier ideas in one program. |
 
 ## What this lesson does not use

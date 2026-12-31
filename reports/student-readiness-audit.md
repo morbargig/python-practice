@@ -39,7 +39,7 @@ Stand-in results:
 - Incorrect coding stand-ins: FAIL
 - Correct Question 3 choices: PASS
 - Incorrect Question 3 choices: FAIL
-- Incorrect stand-ins cannot grade written explanations
+- Incorrect quiz choices fail
 
 Mock Exam 01 Question 3 is now an automated quiz. The earlier written-trace review of that question is no longer the current page.
 
@@ -235,7 +235,7 @@ Mock Exam 01 Question 3 is now an automated quiz. The earlier written-trace revi
 | `challenges/35-call-the-right-message` | Challenge | OK | OK | py.m03.def.w01 | Challenge | Ready | None |
 | `exams/mock-exam-01/questions/q01` | Python Mock Exam 01 / Stable shelf labels | Fixed | OK | strings, functions, loops, input | Exam practice | Ready | Hebrew page now includes the missing English sections or the nine steps. |
 | `exams/mock-exam-01/questions/q02` | Python Mock Exam 01 / Even numbers and adjacent pairs | Fixed | OK | remainder, lists, loops, functions | Exam practice | Ready | Part labels now match the rest of the paper. Question already used even numbers and adjacent pairs. |
-| `exams/mock-exam-01/questions/q03` | Python Mock Exam 01 / Trace a valley check | Fixed | Fixed | lists, loops, trace | Exam practice | Ready | Question 3 is now an automated quiz in `quiz_answers.py`. Every choice was checked. |
+| `exams/mock-exam-01/questions/q03` | Python Mock Exam 01 / Trace a valley check | Fixed | Fixed | lists, loops, trace | Exam practice | Ready | Question 3 is an automated quiz in `answers.json`. Every choice was checked. |
 | `exams/mock-exam-01/questions/q04` | Python Mock Exam 01 / Workshop seats | Fixed | OK | classes, lists, functions | Exam practice | Ready | Hebrew page now includes the missing English sections or the nine steps. |
 | `exams/mock-exam-01/questions/q05` | Python Mock Exam 01 / Heat jumps in a weather log | Fixed | Fixed | lists, functions, comparisons | Exam practice | Ready | Part c now asks for a log and a limit. Out-of-range k is documented and tested. |
 | `exams/mock-exam-01/questions/q06` | Python Mock Exam 01 / Bike rental stations | Fixed | OK | classes, constructors, lists | Exam practice | Ready | Hebrew page now includes the missing English sections or the nine steps. |

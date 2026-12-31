@@ -11,7 +11,7 @@
 | נקודות | 17 |
 | מטרות למידה | לבקר בתאי גבול ובתאים פנימיים. להסביר סיבוכיות זמן. למלא מטריצה כך שתנאי יתקיים. |
 | ידע קודם | מטריצות, לולאות מקוננות וסיבוכיות |
-| בדיקה | אוטומטית וידנית |
+| בדיקה | אוטומטית |
 
 למטריצה יש לפחות 3 שורות ו-3 עמודות.
 
@@ -33,7 +33,7 @@ def is_layered(matrix):
 
 ## סעיף ב — 3 נקודות
 
-מה סיבוכיות זמן הריצה של `is_layered`? הסבירו. כתבו את התשובה ב-`answer.md`.
+מה סיבוכיות זמן הריצה של `is_layered`? הסבירו. בוחרים את תשובת השאלון ב-`answers.json`. משאירים ערך `null` עד שבוחרים.
 
 ## סעיף ג — 6 נקודות
 
@@ -80,3 +80,39 @@ python -m pytest exams/mock-exam-01/questions/q08
 העמוד באנגלית: [README.md](README.md).
 
 </div>
+
+## Quiz
+
+### b1
+
+What is the time complexity of is_layered for a matrix with r rows and c columns?
+
+- `A`: O(r * c), because each cell can be visited
+- `B`: O(r + c), because only the boundary is visited
+- `C`: O(1), because the function checks one interior cell
+- `D`: O(r * c * c), because every interior cell is compared with every other interior cell
+
+Choose exactly one option.
+
+### b2
+
+A correct is_layered check may need to visit every boundary cell and every interior cell.
+
+- `T`: True
+- `F`: False
+
+Choose `T` or `F`.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

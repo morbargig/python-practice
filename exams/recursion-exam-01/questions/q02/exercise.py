@@ -1,6 +1,6 @@
 # Question 2. Trace a positive count.
 # The function count_positive_from is given. Do not change it.
-# Write the trace in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def count_positive_from(values, index):
@@ -12,7 +12,7 @@ def count_positive_from(values, index):
 
 
 def main():
-    print("Write the trace in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

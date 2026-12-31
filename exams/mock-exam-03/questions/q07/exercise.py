@@ -1,6 +1,6 @@
 # Question 7. Trace a reverse pair score.
 # The functions reverse_score and chain_ok are given. Do not change them.
-# Write the answers in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def reverse_score(left, right):
@@ -21,7 +21,7 @@ def chain_ok(words):
 
 
 def main():
-    print("Write the answers in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

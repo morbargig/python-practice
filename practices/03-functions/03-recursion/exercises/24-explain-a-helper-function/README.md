@@ -5,13 +5,13 @@
 | Exercise ID | `py.m14.rec.w06` |
 | Activity | Explain the algorithm |
 | Difficulty | Challenge |
-| Exam readiness | Not an official exam. Use: Lesson check. |
-| Learning objective | Explain a wrapper and a recursive helper that carry a running total. |
+| Exam readiness | Not an official exam. Use: Practice. |
+| Learning objective | Explain the role of a helper total in a recursive digit walk. |
 | Prerequisites | py.m14.rec.w05 |
 
 ## Task
 
-Read this function. Do not change it. The name does not tell you the purpose.
+Read this function. Do not change it.
 
 ```python
 def start(n):
@@ -27,33 +27,44 @@ def helper(n, total):
     return helper(n // 10, total)
 ```
 
-The domain is an integer `n` greater than or equal to 0.
-
-Choose one purpose of `start`. Exactly one choice is correct.
-
-1. It returns how many even digits `n` has.
-2. It returns the sum of the even digits of `n`.
-3. It returns the sum of all digits of `n`.
-4. It returns `True` when every digit is even.
-
-Then trace these calls:
-
-- `start(246)`
-- `start(135)`
-- `start(0)`
-
-Print four lines, in this form:
-
-```text
-choice NUMBER
-first VALUE
-second VALUE
-zero VALUE
-```
-
-Then explain, in `answer.md`, the role of `total` and why `start` passes 0 as the first total.
+Print the structured lines named on this page. Then answer the quiz.
 
 Print and return stay different. A returned value is not printed unless you print it.
+
+## Quiz
+
+### q1
+
+What is the role of `total`?
+
+- `A`: It keeps the sum of the even digits seen so far
+- `B`: It counts how many recursive calls have run
+- `C`: It stores the last digit only
+- `D`: It stores `n` itself
+
+Choose exactly one option.
+
+### q2
+
+Why does `start` pass 0 as the first total?
+
+- `A`: The sum starts at 0 before any even digit is added
+- `B`: 0 means the number has no digits
+- `C`: The helper returns False when the total is 0
+- `D`: 0 is the first even digit of every number
+
+Choose exactly one option.
+
+### q3
+
+What does `start(n)` return in general?
+
+- `A`: How many even digits `n` has
+- `B`: The sum of the even digits of `n`
+- `C`: The sum of all digits of `n`
+- `D`: True when every digit is even
+
+Choose exactly one option.
 
 ## Input
 
@@ -63,9 +74,7 @@ Do not call `input()`.
 
 ## Output
 
-Print the four structured lines. Write the explanation in `answer.md`.
-
-Write the explanation under `Answer:` in `answer.md`.
+Print the structured lines from `exercise.py`. Save the quiz choices in `answers.json`.
 
 ## Examples
 
@@ -79,49 +88,45 @@ Output:
 
 Compute the structured lines by hand. This page does not show those lines.
 
-### Example 2 — a different call
-
-Trace `start(7)` by hand. That call is not the structured answer.
-
 ## Restrictions
 
 - Work by hand before you run the shown function.
 - Keep the structured labels named on this page.
 - Do not add a library.
-- Do not use a dictionary, a set, or a tuple.
 
 ## Edge cases
 
-- The domain includes 0.
-- Read the helper base case.
-- Read both helper branches.
+- Read the base case before you trace a call.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
-4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+3. Identify the output.
+4. Design the algorithm.
 5. Trace the algorithm by hand.
 6. Write the code.
 7. Test the result.
 8. Check the edge cases.
-9. Explain the solution in your own words.
-
-## Hints
-
-- Follow `total` on each helper call.
-- Trace each listed call by hand.
+9. Explain the solution.
 
 ## Where you write
 
 Edit `exercise.py`. Write the structured print lines inside `main()`. Leave the last lines that call `main()`.
 
-Edit `answer.md`. Keep the line `Answer:`. Replace the placeholder sentence.
+## How to answer
 
-## Starter
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
 
-The unfinished function raises `NotImplementedError`. The explanation still has the placeholder.
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
+
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -131,16 +136,14 @@ From the repository root:
 python -m pytest practices/03-functions/03-recursion/exercises/24-explain-a-helper-function
 ```
 
-A test failure names the check, the expected result, the actual result, a hint, and a page to review.
+On Windows you can also use:
 
-Pytest checks the structured printed lines. Pytest only checks that the explanation placeholder is gone. Your instructor reads the words.
+```bash
+python3 -m pytest practices/03-functions/03-recursion/exercises/24-explain-a-helper-function
+```
 
-These public tests store the expected lines so they can check the result. A person who reads the test file can see those lines. They are not hidden.
+Pytest checks the structured printed lines and the quiz answers.
 
-## Common mistakes
-
-- The choice number is missing.
-- A traced value is missing.
-- The explanation placeholder is still in answer.md.
+These public tests store the expected lines and choices so they can check the result. A person who reads the test file can see those values. They are not hidden.
 
 The subject page is [README.md](../../README.md).

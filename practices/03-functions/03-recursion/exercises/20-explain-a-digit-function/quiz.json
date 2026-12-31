@@ -1,0 +1,39 @@
+{
+  "id": "py.m14.rec.w02",
+  "title": "Explain a Digit Function",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "What is the role of `last`?",
+      "options": {
+        "A": "It is the last digit of the current `n`",
+        "B": "It is the largest digit found so far in the rest of the number",
+        "C": "It is the number of digits",
+        "D": "It is `n // 10`"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "What is the role of `rest`?",
+      "options": {
+        "A": "It is the last digit of `n`",
+        "B": "It is the largest digit in the remaining digits of `n`",
+        "C": "It is always 0",
+        "D": "It counts how many digits are greater than 0"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "What does `check(n)` return in general?",
+      "options": {
+        "A": "The last digit of `n`",
+        "B": "The first digit of `n`",
+        "C": "The largest digit of `n`",
+        "D": "How many digits of `n` are greater than 0"
+      }
+    }
+  ]
+}

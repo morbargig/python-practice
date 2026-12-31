@@ -11,7 +11,7 @@
 | נקודות | 17 |
 | מטרות למידה | לבקר בתאי גבול ובתאים פנימיים. להסביר סיבוכיות זמן. למלא מטריצה כך שתנאי יתקיים. |
 | ידע קודם | מטריצות, לולאות מקוננות וסיבוכיות |
-| בדיקה | אוטומטית וידנית |
+| בדיקה | אוטומטית |
 
 למטריצה יש לפחות 3 שורות ו-3 עמודות.
 
@@ -35,7 +35,7 @@ def is_framed(matrix):
 
 ## סעיף ב — 3 נקודות
 
-מה סיבוכיות זמן הריצה של `is_framed`? הסבירו. כתבו את התשובה ב-`answer.md`.
+מה סיבוכיות זמן הריצה של `is_framed`? הסבירו. בוחרים את תשובת השאלון ב-`answers.json`. משאירים ערך `null` עד שבוחרים.
 
 ## סעיף ג — 6 נקודות
 
@@ -82,3 +82,39 @@ python -m pytest exams/mock-exam-02/questions/q08
 העמוד באנגלית: [README.md](README.md).
 
 </div>
+
+## Quiz
+
+### b1
+
+What is the time complexity of is_framed for a matrix with r rows and c columns?
+
+- `A`: O(r * c), because each cell can be visited
+- `B`: O(1), because one comparison is enough
+- `C`: O(r + c), because only one row is visited
+- `D`: O(r * r * c), because every boundary cell is compared with every other boundary cell only
+
+Choose exactly one option.
+
+### b2
+
+A framed check must compare boundary values with interior values.
+
+- `T`: True
+- `F`: False
+
+Choose `T` or `F`.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

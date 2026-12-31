@@ -11,7 +11,7 @@
 | נקודות | 15 |
 | מטרות למידה | לעבור על ערכים דמויי רשומה. לכתוב פונקציית עזר לאינדקס אחד. ליצור רשימת תוצאה חדשה. |
 | ידע קודם | רשימות, פונקציות והשוואות |
-| בדיקה | אוטומטית וידנית |
+| בדיקה | אוטומטית |
 
 יומן משחק הוא רשימת קריאות. כל קריאה היא רשימה `[round, score]`.
 
@@ -48,7 +48,7 @@ def recovery_rounds(log, floor):
 1. מה האורך הקטן ביותר האפשרי של הרשימה ש-`recovery_rounds` מחזירה? תנו יומן באורך 4 וערך `floor` שמגיעים לאורך הזה.
 2. מה האורך הגדול ביותר האפשרי של הרשימה ש-`recovery_rounds` מחזירה? תנו יומן באורך 4 וערך `floor` שמגיעים לאורך הזה.
 
-כתבו את סעיף ג ב-`answer.md`.
+בוחרים את תשובות השאלון לסעיף ג ב-`answers.json`. משאירים ערך `null` עד שבוחרים.
 
 ## הגבלות
 
@@ -87,3 +87,63 @@ python -m pytest exams/mock-exam-02/questions/q05
 העמוד באנגלית: [README.md](README.md).
 
 </div>
+
+## Quiz
+
+### c1
+
+What is the smallest possible length of the list returned by recovery_rounds?
+
+- `A`: 0
+- `B`: 1
+- `C`: n
+- `D`: n - 1
+
+Choose exactly one option.
+
+### c2
+
+Which log of length 4 and floor reach that smallest length?
+
+- `A`: [[1, 50], [2, 50], [3, 50], [4, 50]] with floor 50
+- `B`: [[1, 40], [2, 50], [3, 40], [4, 50]] with floor 50
+- `C`: [[1, 10], [2, 60], [3, 10], [4, 60]] with floor 50
+- `D`: [[1, 49], [2, 50], [3, 51], [4, 52]] with floor 50
+
+Choose exactly one option.
+
+### c3
+
+What is the largest possible length of the list returned by recovery_rounds for a log of length 4?
+
+- `A`: 4
+- `B`: 3
+- `C`: 2
+- `D`: 1
+
+Choose exactly one option.
+
+### c4
+
+Which log of length 4 and floor reach that largest length?
+
+- `A`: [[1, 40], [2, 50], [3, 40], [4, 50]] with floor 50
+- `B`: [[1, 50], [2, 50], [3, 50], [4, 50]] with floor 50
+- `C`: [[1, 60], [2, 70], [3, 80], [4, 90]] with floor 50
+- `D`: [[1, 40], [2, 41], [3, 42], [4, 43]] with floor 50
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

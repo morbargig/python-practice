@@ -1,0 +1,26 @@
+{
+  "id": "mock-exam-03-q08",
+  "title": "Rim matrices",
+  "questions": [
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "What is the time complexity of is_rim for a matrix with r rows and c columns?",
+      "options": {
+        "A": "O(r * c), because each cell can be visited",
+        "B": "O(1), because one comparison is enough",
+        "C": "O(r + c), because only the first row is visited",
+        "D": "O(2), because a matrix has two kinds of cells"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "true-false",
+      "prompt": "A rim check must compare boundary values with interior values.",
+      "options": {
+        "T": "True",
+        "F": "False"
+      }
+    }
+  ]
+}

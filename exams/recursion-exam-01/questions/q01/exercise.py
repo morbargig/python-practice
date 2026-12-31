@@ -1,6 +1,6 @@
 # Question 1. Trace a digit product.
 # The function digit_product is given. Do not change it.
-# Write the trace in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def digit_product(n):
@@ -10,7 +10,7 @@ def digit_product(n):
 
 
 def main():
-    print("Write the trace in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

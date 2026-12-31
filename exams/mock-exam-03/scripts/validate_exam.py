@@ -24,7 +24,6 @@ REQUIRED_ROOT = (
     "exam.json",
     "PROGRESS.md",
     "selection.json",
-    "manual-grades.json",
 )
 QUESTION_FILES = ("README.md", "exercise.py", "test_exercise.py")
 
@@ -66,7 +65,7 @@ def main() -> int:
                 compile(ast.parse(source), str(exercise), "exec")
             except SyntaxError as error:
                 errors += fail(f"{question['id']} exercise.py has invalid syntax: {error}")
-            needs_code = any(part["assessment"] == "automated" for part in question["subparts"])
+            needs_code = bool(question.get("required"))
             if expect_starters and needs_code and "NotImplementedError" not in source:
                 errors += fail(f"{question['id']} starter does not raise NotImplementedError")
         test_path = folder / "test_exercise.py"
@@ -75,12 +74,26 @@ def main() -> int:
                 compile(ast.parse(test_path.read_text(encoding="utf-8")), str(test_path), "exec")
             except SyntaxError as error:
                 errors += fail(f"{question['id']} test_exercise.py has invalid syntax: {error}")
-        manual = any(part["assessment"] == "manual" for part in question["subparts"])
-        answer = folder / "answer.md"
-        if manual and not answer.is_file():
-            errors += fail(f"{question['id']} is missing answer.md")
-        elif manual and expect_starters and "Write your explanation here." not in answer.read_text(encoding="utf-8"):
-            errors += fail(f"{question['id']} answer.md is missing the placeholder")
+        needs_quiz = any(
+            name.startswith("test_quiz_") or name.endswith("_choice")
+            for part in question["subparts"]
+            for name in part.get("tests") or []
+        )
+        if needs_quiz:
+            if not (folder / "quiz.json").is_file():
+                errors += fail(f"{question['id']} is missing quiz.json")
+            answers = folder / "answers.json"
+            if not answers.is_file():
+                errors += fail(f"{question['id']} is missing answers.json")
+            elif expect_starters and "null" not in answers.read_text(encoding="utf-8"):
+                errors += fail(f"{question['id']} answers.json is missing the unanswered placeholders")
+            readme_text = (folder / "README.md").read_text(encoding="utf-8") if (folder / "README.md").is_file() else ""
+            if "answers.json" not in readme_text:
+                errors += fail(f"{question['id']} README does not tell the student to use answers.json")
+        if (folder / "answer.md").is_file():
+            errors += fail(f"{question['id']} still has the retired answer.md file")
+        if any(part["assessment"] == "manual" for part in question["subparts"]):
+            errors += fail(f"{question['id']} still has a manual subpart")
         hebrew = folder / "README.he.md"
         if not hebrew.is_file():
             errors += fail(f"{question['id']} is missing README.he.md")

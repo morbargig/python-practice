@@ -5,13 +5,13 @@
 | Exercise ID | `py.m14.rec.w02` |
 | Activity | Explain the algorithm |
 | Difficulty | Intermediate |
-| Exam readiness | Not an official exam. Use: Lesson check. |
-| Learning objective | Identify what a recursive digit function returns. |
+| Exam readiness | Not an official exam. Use: Practice. |
+| Learning objective | Identify the role of helper values in a recursive digit walk. |
 | Prerequisites | py.m14.rec.w01 |
 
 ## Task
 
-Read this function. Do not change it. The name does not tell you the purpose.
+Read this function. Do not change it.
 
 ```python
 def check(n):
@@ -24,28 +24,44 @@ def check(n):
     return rest
 ```
 
-The domain is an integer `n` greater than or equal to 0.
-
-Choose one purpose. Exactly one choice is correct.
-
-1. It returns the last digit of `n`.
-2. It returns the first digit of `n`.
-3. It returns the largest digit of `n`.
-4. It returns how many digits of `n` are greater than 0.
-
-Then trace `check(274)` and `check(90)`.
-
-Print three lines, in this form:
-
-```text
-choice NUMBER
-check 274 VALUE
-check 90 VALUE
-```
-
-Then explain, in `answer.md`, the role of `last` and the role of `rest`.
+Print the structured lines named on this page. Then answer the quiz.
 
 Print and return stay different. A returned value is not printed unless you print it.
+
+## Quiz
+
+### q1
+
+What is the role of `last`?
+
+- `A`: It is the last digit of the current `n`
+- `B`: It is the largest digit found so far in the rest of the number
+- `C`: It is the number of digits
+- `D`: It is `n // 10`
+
+Choose exactly one option.
+
+### q2
+
+What is the role of `rest`?
+
+- `A`: It is the last digit of `n`
+- `B`: It is the largest digit in the remaining digits of `n`
+- `C`: It is always 0
+- `D`: It counts how many digits are greater than 0
+
+Choose exactly one option.
+
+### q3
+
+What does `check(n)` return in general?
+
+- `A`: The last digit of `n`
+- `B`: The first digit of `n`
+- `C`: The largest digit of `n`
+- `D`: How many digits of `n` are greater than 0
+
+Choose exactly one option.
 
 ## Input
 
@@ -55,9 +71,7 @@ Do not call `input()`.
 
 ## Output
 
-Print the three structured lines. Write the explanation in `answer.md`.
-
-Write the explanation under `Answer:` in `answer.md`.
+Print the structured lines from `exercise.py`. Save the quiz choices in `answers.json`.
 
 ## Examples
 
@@ -71,49 +85,45 @@ Output:
 
 Compute the structured lines by hand. This page does not show those lines.
 
-### Example 2 — a different call
-
-Trace `check(41)` by hand. That call is not the structured answer.
-
 ## Restrictions
 
 - Work by hand before you run the shown function.
 - Keep the structured labels named on this page.
 - Do not add a library.
-- Do not use a dictionary, a set, or a tuple.
 
 ## Edge cases
 
-- A one-digit number uses the base case.
-- Read what `90 % 10` and `90 // 10` produce.
-- Greater than does not include equal.
+- Read the base case before you trace a call.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
-4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+3. Identify the output.
+4. Design the algorithm.
 5. Trace the algorithm by hand.
 6. Write the code.
 7. Test the result.
 8. Check the edge cases.
-9. Explain the solution in your own words.
-
-## Hints
-
-- Read what `last` and `rest` store.
-- Trace `check(274)` by hand.
+9. Explain the solution.
 
 ## Where you write
 
 Edit `exercise.py`. Write the structured print lines inside `main()`. Leave the last lines that call `main()`.
 
-Edit `answer.md`. Keep the line `Answer:`. Replace the placeholder sentence.
+## How to answer
 
-## Starter
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
 
-The unfinished function raises `NotImplementedError`. The explanation still has the placeholder.
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
+
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -123,16 +133,14 @@ From the repository root:
 python -m pytest practices/03-functions/03-recursion/exercises/20-explain-a-digit-function
 ```
 
-A test failure names the check, the expected result, the actual result, a hint, and a page to review.
+On Windows you can also use:
 
-Pytest checks the structured printed lines. Pytest only checks that the explanation placeholder is gone. Your instructor reads the words.
+```bash
+python3 -m pytest practices/03-functions/03-recursion/exercises/20-explain-a-digit-function
+```
 
-These public tests store the expected lines so they can check the result. A person who reads the test file can see those lines. They are not hidden.
+Pytest checks the structured printed lines and the quiz answers.
 
-## Common mistakes
-
-- The choice number is missing.
-- A traced value is missing.
-- The explanation placeholder is still in answer.md.
+These public tests store the expected lines and choices so they can check the result. A person who reads the test file can see those values. They are not hidden.
 
 The subject page is [README.md](../../README.md).

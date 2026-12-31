@@ -1,6 +1,6 @@
 # Question 1. Trace odd digits with a helper.
 # The functions odd_digits_from and all_odd_digits are given. Do not change them.
-# Write the trace in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def odd_digits_from(n):
@@ -20,7 +20,7 @@ def all_odd_digits(n):
 
 
 def main():
-    print("Write the trace in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

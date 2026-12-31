@@ -1,0 +1,72 @@
+{
+  "id": "mock-exam-02-q07",
+  "title": "Trace a shifted match score",
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single-choice",
+      "prompt": "What is the returned value of shift_score(\"stone\", \"tone\")?",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "single-choice",
+      "prompt": "On the first pass of that call, which two characters are compared?",
+      "options": {
+        "A": "t and t",
+        "B": "s and t",
+        "C": "e and e",
+        "D": "o and o"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "single-choice",
+      "prompt": "Which pair of different strings has shift_score 3?",
+      "options": {
+        "A": "\"tone\" and \"ones\"",
+        "B": "\"stone\" and \"tone\"",
+        "C": "\"ab\" and \"cd\"",
+        "D": "\"aaa\" and \"bbb\""
+      }
+    },
+    {
+      "id": "a4",
+      "type": "single-choice",
+      "prompt": "What does shift_score do in general?",
+      "options": {
+        "A": "It counts positions where left[index + 1] equals right[index].",
+        "B": "It counts equal characters at the same index.",
+        "C": "It returns True when right is a suffix of left.",
+        "D": "It returns the length of left."
+      }
+    },
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "What is the returned value of relay_ok([\"stone\", \"tone\", \"ones\", \"nest\"])?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "4",
+        "D": "2"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "single-choice",
+      "prompt": "The condition changes to shift_score(...) != 2. Which list of four words makes the changed relay_ok return True?",
+      "options": {
+        "A": "[\"abcd\", \"xxxx\", \"abcd\", \"xxxx\"]",
+        "B": "[\"stone\", \"tone\", \"ones\", \"nest\"]",
+        "C": "[\"abcd\", \"bcxx\", \"xxxx\", \"abcd\"]",
+        "D": "[\"tone\", \"onxx\", \"xxxx\", \"tone\"]"
+      }
+    }
+  ]
+}

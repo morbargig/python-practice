@@ -1,0 +1,59 @@
+{
+  "id": "mock-exam-02-q03",
+  "title": "Trace a wave check",
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single-choice",
+      "prompt": "The list is values = [4, 7, 3, 8, 2, 6]. What does is_wave(values) return?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "6",
+        "D": "None"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "single-choice",
+      "prompt": "At the start of that call, after the length check, what is up?",
+      "options": {
+        "A": "True, because 7 > 4",
+        "B": "False, because 7 > 4",
+        "C": "True, because 4 > 7",
+        "D": "False, because the list length is 6"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "true-false",
+      "prompt": "A different order of the same numbers can make is_wave return a different value.",
+      "options": {
+        "T": "True",
+        "F": "False"
+      }
+    },
+    {
+      "id": "b",
+      "type": "single-choice",
+      "prompt": "What does is_wave do in general?",
+      "options": {
+        "A": "It returns True when the list has at least 3 values and neighboring comparisons strictly alternate up and down, starting from the first pair.",
+        "B": "It returns True when the list is sorted.",
+        "C": "It returns True when every value is greater than the previous value.",
+        "D": "It returns True when the first value is smaller than the last value."
+      }
+    },
+    {
+      "id": "c",
+      "type": "single-choice",
+      "prompt": "A student claims: if is_wave returns True, then the first value is always smaller than the last value. Which statement is correct?",
+      "options": {
+        "A": "The claim is false. [6, 8, 2, 7, 3, 4] returns True, and 6 is not smaller than 4.",
+        "B": "The claim is true for every True result.",
+        "C": "The claim is false because is_wave never returns True.",
+        "D": "The claim is true only for lists of length 3."
+      }
+    }
+  ]
+}

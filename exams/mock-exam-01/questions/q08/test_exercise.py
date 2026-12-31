@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from tests.exam_support import expect_exam_answers_started, expect_exam_mutate, expect_exam_return
+from tests.exam_support import expect_quiz_question, expect_exam_mutate, expect_exam_return
 
 EXERCISE = Path(__file__).resolve().parent
 
@@ -99,6 +99,23 @@ def test_fill_layered():
     assert filled_square[1][1] >= filled_square[2][1]
     assert filled_square[1][1] >= filled_square[2][2]
 
+# Public tests must store the expected choices to grade this unofficial quiz.
+# A reader of this file can see those choices. They are not hidden.
 
-def test_written_answers_are_started():
-    expect_exam_answers_started(EXERCISE / "answer.md")
+def test_quiz_b1():
+    expect_quiz_question(
+        EXERCISE,
+        'b1',
+        'A',
+        hint="Trace the given code. Then choose one answer.",
+        review="The failure names the question. It does not print the correct choice.",
+    )
+
+def test_quiz_b2():
+    expect_quiz_question(
+        EXERCISE,
+        'b2',
+        'T',
+        hint="Trace the given code. Then choose one answer.",
+        review="The failure names the question. It does not print the correct choice.",
+    )

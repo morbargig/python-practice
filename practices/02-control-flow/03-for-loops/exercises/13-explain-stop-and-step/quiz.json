@@ -1,0 +1,39 @@
+{
+  "id": "py.m02.for.w01",
+  "title": "Explain Stop and Step",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "Which values does `range(1, 4)` visit?",
+      "options": {
+        "A": "1, 2, 3, 4",
+        "B": "1, 2, 3",
+        "C": "0, 1, 2, 3",
+        "D": "4 only"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "Why is 4 not visited by `range(1, 4)`?",
+      "options": {
+        "A": "The stop value is not included",
+        "B": "4 is less than the start value",
+        "C": "range never visits odd numbers",
+        "D": "The start value is not included"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "What does the step do in `range(2, 7, 2)`?",
+      "options": {
+        "A": "It adds 2 after each value, so the loop visits 2, 4, and 6",
+        "B": "It stops at 2",
+        "C": "It visits every integer from 2 to 7, including 7",
+        "D": "It starts at 7 and counts down"
+      }
+    }
+  ]
+}

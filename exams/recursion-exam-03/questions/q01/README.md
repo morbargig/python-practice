@@ -9,7 +9,7 @@ It is a topic-specific recursion exam. It is not a complete 97103 paper.
 | Identifier | `recursion-exam-03-q01` |
 | Difficulty | Advanced |
 | Points | 20 |
-| Assessment | Manual |
+| Assessment | Automated |
 
 A positive integer is a **wide-gap number** when it has at least two digits and every pair of neighboring digits differs by 2 or more.
 
@@ -53,7 +53,7 @@ What does `is_wide_gap(num)` do in general? Refer to a one-digit number and to a
 
 Write code in `exercise.py` when the question asks for a function. Keep the given names. Remove `raise NotImplementedError` when you write a function.
 
-Write a trace or an explanation in `answer.md` when the question asks for one. Keep the line `Answer:`. Replace `Write your explanation here.`
+Choose the quiz answers in `answers.json` when the question has a quiz. Leave a value as `null` until you choose.
 
 Print and return stay different. If the question asks for a returned value, return it.
 
@@ -65,6 +65,66 @@ From the repository root:
 python -m pytest exams/recursion-exam-03/questions/q01
 ```
 
-A passing test checks that `answer.md` was started. It does not grade a written trace. The instructor grades written work.
+A passing test grades the quiz answers. Pytest grades the choices.
 
-The unfinished starter fails until you replace the placeholder in `answer.md`.
+The unfinished starter fails until you replace the placeholder in `answers.json`.
+
+## Quiz
+
+### a
+
+What does is_wide_gap(135) return?
+
+- `A`: True
+- `B`: False
+- `C`: 135
+- `D`: 3
+
+Choose exactly one option.
+
+### b1
+
+What does is_wide_gap(131) return?
+
+- `A`: True
+- `B`: False
+- `C`: 131
+- `D`: 1
+
+Choose exactly one option.
+
+### b2
+
+What does is_wide_gap(12) return?
+
+- `A`: True
+- `B`: False
+- `C`: 12
+- `D`: 2
+
+Choose exactly one option.
+
+### c
+
+What does is_wide_gap(num) do in general?
+
+- `A`: It returns False for a one-digit number. For a number with two or more digits, it returns True only when every pair of neighboring digits differs by 2 or more.
+- `B`: It returns True for every one-digit number.
+- `C`: It returns True when neighboring digits differ by 1.
+- `D`: It returns the largest digit.
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

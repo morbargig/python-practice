@@ -9,7 +9,7 @@ This is unofficial practice material. It is not an official Mahat examination.
 | Points | 15 |
 | Learning objectives | Trace string indexing. Explain a matching pattern. Reason about a changed condition. |
 | Prerequisites | Strings, lists, and tracing |
-| Assessment | Manual |
+| Assessment | Automated |
 
 The functions below are given. Do not change them.
 
@@ -42,7 +42,7 @@ def chain_ok(words):
 1. Trace `chain_ok(["lamp", "palm", "map", "pam"])` and write the returned value.
 2. The condition changes to `reverse_score(words[index], words[index + 1]) != 2`. Give a list of four words for which the changed `chain_ok` returns `True`.
 
-Write the answers in `answer.md`.
+Choose the quiz answers in `answers.json`. Leave a value as `null` until you choose.
 
 
 ## Steps
@@ -66,3 +66,85 @@ python -m pytest exams/mock-exam-03/questions/q07
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+## Quiz
+
+### a1
+
+What is the returned value of reverse_score("lamp", "palm")?
+
+- `A`: 0
+- `B`: 1
+- `C`: 2
+- `D`: 4
+
+Choose exactly one option.
+
+### a2
+
+On the first pass of that call, which two characters are compared?
+
+- `A`: l and m
+- `B`: l and p
+- `C`: p and p
+- `D`: a and a
+
+Choose exactly one option.
+
+### a3
+
+Which pair of different strings has reverse_score 3?
+
+- `A`: "abc" and "cba"
+- `B`: "lamp" and "palm"
+- `C`: "ab" and "xx"
+- `D`: "code" and "code"
+
+Choose exactly one option.
+
+### a4
+
+What does reverse_score do in general?
+
+- `A`: It counts positions where left[index] equals the character at the matching reverse index of right.
+- `B`: It counts equal characters at the same index.
+- `C`: It returns True when the strings are equal.
+- `D`: It returns the length of right.
+
+Choose exactly one option.
+
+### b1
+
+What is the returned value of chain_ok(["lamp", "palm", "map", "pam"])?
+
+- `A`: True
+- `B`: False
+- `C`: 1
+- `D`: 2
+
+Choose exactly one option.
+
+### b2
+
+The condition changes to reverse_score(...) != 2. Which list of four words makes the changed chain_ok return True?
+
+- `A`: ["ab", "xx", "cd", "yy"]
+- `B`: ["abc", "cba", "abc", "cba"]
+- `C`: ["lamp", "palm", "map", "pam"]
+- `D`: ["aa", "aa", "aa", "aa"]
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

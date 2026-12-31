@@ -2,7 +2,7 @@
 
 Student statuses stay UNRESOLVED, PASS, and FAIL.
 An infrastructure error is not a student status.
-Manual points stay pending until an instructor writes them.
+Every subpart is graded automatically.
 """
 
 from __future__ import annotations
@@ -76,8 +76,8 @@ def validate_exam_metadata(exam: dict) -> list[str]:
         if subtotal != question.get("points"):
             errors.append(f"question {number} subparts must add to {question.get('points')}")
         for part in question.get("subparts") or []:
-            if part.get("assessment") not in {"automated", "manual"}:
-                errors.append(f"question {number} subpart {part.get('id')} has unknown assessment")
+            if part.get("assessment") != "automated":
+                errors.append(f"question {number} subpart {part.get('id')} must use automated assessment")
     return errors
 
 
@@ -122,19 +122,19 @@ def clamp_points(awarded: float, available: float) -> float:
     return awarded
 
 
-def score_question(question: dict, status: str | None, test_outcomes: dict[str, str], manual_grades: dict) -> dict:
+def score_question(question: dict, status: str | None, test_outcomes: dict[str, str], manual_grades: dict | None = None) -> dict:
     """Score one selected question.
 
-    Automated subpart points are awarded only when every named test passed.
-    Manual subpart points come only from instructor grades.
+    Coding subparts award full points only when every named test passed.
+    A proportional quiz subpart awards points for each passed quiz test.
+    Unanswered or wrong quiz tests receive zero points for that item.
     """
     automated_available = 0
-    manual_available = 0
-    automated_awarded = 0
-    manual_awarded = 0
-    manual_pending = False
+    automated_awarded = 0.0
+    quiz_correct = 0
+    quiz_incorrect = 0
+    quiz_unanswered = 0
     subparts = []
-    question_manual = (manual_grades.get("grades") or {}).get(question["id"]) or {}
     for part in question["subparts"]:
         record = {
             "id": part["id"],
@@ -143,25 +143,28 @@ def score_question(question: dict, status: str | None, test_outcomes: dict[str, 
             "awarded": 0,
             "pending": False,
         }
-        if part["assessment"] == "automated":
-            automated_available += part["points"]
-            names = part.get("tests") or []
-            outcomes = [test_outcomes.get(name) for name in names]
-            if names and all(outcome == "passed" for outcome in outcomes):
-                record["awarded"] = part["points"]
-                automated_awarded += part["points"]
-        else:
-            manual_available += part["points"]
-            raw = question_manual.get(part["id"])
-            if raw is None:
-                record["pending"] = True
-                manual_pending = True
-            else:
-                awarded = clamp_points(float(raw), part["points"])
-                record["awarded"] = awarded
-                manual_awarded += awarded
+        automated_available += part["points"]
+        names = part.get("tests") or []
+        outcomes = [test_outcomes.get(name) for name in names]
+        passed = sum(outcome == "passed" for outcome in outcomes)
+        if part.get("scoring") == "proportional" and names:
+            awarded = part["points"] * passed / len(names)
+            record["awarded"] = awarded
+            automated_awarded += awarded
+            quiz_correct += passed
+            quiz_incorrect += sum(outcome == "failed" for outcome in outcomes)
+            quiz_unanswered += sum(outcome not in {"passed", "failed"} for outcome in outcomes)
+        elif names and all(outcome == "passed" for outcome in outcomes):
+            record["awarded"] = part["points"]
+            automated_awarded += part["points"]
+            if any(name.startswith("test_quiz_") or name.endswith("_choice") for name in names):
+                quiz_correct += len(names)
+        elif any(name.startswith("test_quiz_") or name.endswith("_choice") for name in names):
+            quiz_incorrect += sum(outcome == "failed" for outcome in outcomes)
+            quiz_unanswered += sum(outcome not in {"passed", "failed"} for outcome in outcomes)
+            quiz_correct += passed
         subparts.append(record)
-    awarded = clamp_points(automated_awarded + manual_awarded, question["points"])
+    awarded = clamp_points(automated_awarded, question["points"])
     return {
         "number": question["number"],
         "id": question["id"],
@@ -170,11 +173,14 @@ def score_question(question: dict, status: str | None, test_outcomes: dict[str, 
         "status": status,
         "points": question["points"],
         "automatedAvailable": automated_available,
-        "manualAvailable": manual_available,
+        "manualAvailable": 0,
         "automatedAwarded": automated_awarded,
-        "manualAwarded": None if manual_pending else manual_awarded,
-        "awarded": None if manual_pending else awarded,
+        "manualAwarded": 0,
+        "awarded": awarded,
         "provisionalAutomated": automated_awarded,
-        "manualPending": manual_pending,
+        "manualPending": False,
+        "quizCorrect": quiz_correct,
+        "quizIncorrect": quiz_incorrect,
+        "quizUnanswered": quiz_unanswered,
         "subparts": subparts,
     }

@@ -1,0 +1,39 @@
+{
+  "id": "py.m02.nest.w01",
+  "title": "Explain Outer and Inner",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "Which loop changes the row?",
+      "options": {
+        "A": "The outer loop",
+        "B": "The inner loop",
+        "C": "Both loops change the row on every pass",
+        "D": "Neither loop changes the row"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "Which loop adds the stars in one row?",
+      "options": {
+        "A": "The outer loop",
+        "B": "The inner loop",
+        "C": "The outer loop adds all stars before any row starts",
+        "D": "Stars are added only after both loops finish"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "How many stars are printed in total for 2 rows and 3 stars?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "6"
+      }
+    }
+  ]
+}

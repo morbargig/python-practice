@@ -7,9 +7,37 @@
   "durationMinutes": 270,
   "totalPoints": 100,
   "selection": {
-    "partA": {"questions": [1, 2, 3, 4], "choose": 3, "pointsEach": 12, "partPoints": 36},
-    "partB": {"questions": [5, 6, 7], "choose": 2, "pointsEach": 15, "partPoints": 30},
-    "partC": {"questions": [8, 9, 10], "choose": 2, "pointsEach": 17, "partPoints": 34}
+    "partA": {
+      "questions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "choose": 3,
+      "pointsEach": 12,
+      "partPoints": 36
+    },
+    "partB": {
+      "questions": [
+        5,
+        6,
+        7
+      ],
+      "choose": 2,
+      "pointsEach": 15,
+      "partPoints": 30
+    },
+    "partC": {
+      "questions": [
+        8,
+        9,
+        10
+      ],
+      "choose": 2,
+      "pointsEach": 17,
+      "partPoints": 34
+    }
   },
   "questions": [
     {
@@ -24,16 +52,51 @@
         "Write a helper function",
         "Process several input lines until a sentinel"
       ],
-      "prerequisites": ["strings", "functions", "loops", "input"],
-      "required": ["is_stable_label", "main"],
-      "signatures": ["is_stable_label(text)", "main()"],
+      "prerequisites": [
+        "strings",
+        "functions",
+        "loops",
+        "input"
+      ],
+      "required": [
+        "is_stable_label",
+        "main"
+      ],
+      "signatures": [
+        "is_stable_label(text)",
+        "main()"
+      ],
       "inputContract": "is_stable_label receives one string. main reads labels until END.",
       "outputContract": "is_stable_label returns True or False. main prints one integer.",
-      "restrictions": ["Do not use a dictionary", "Do not use a set", "Do not add a library"],
-      "edgeCases": ["empty string", "one character", "two equal characters", "three equal characters", "case difference"],
+      "restrictions": [
+        "Do not use a dictionary",
+        "Do not use a set",
+        "Do not add a library"
+      ],
+      "edgeCases": [
+        "empty string",
+        "one character",
+        "two equal characters",
+        "three equal characters",
+        "case difference"
+      ],
       "subparts": [
-        {"id": "a", "points": 8, "assessment": "automated", "tests": ["test_stable_label_helper"]},
-        {"id": "b", "points": 4, "assessment": "automated", "tests": ["test_main_counts_stable_labels"]}
+        {
+          "id": "a",
+          "points": 8,
+          "assessment": "automated",
+          "tests": [
+            "test_stable_label_helper"
+          ]
+        },
+        {
+          "id": "b",
+          "points": 4,
+          "assessment": "automated",
+          "tests": [
+            "test_main_counts_stable_labels"
+          ]
+        }
       ]
     },
     {
@@ -48,16 +111,53 @@
         "Count even values in a list",
         "Count adjacent pairs of even numbers"
       ],
-      "prerequisites": ["remainder", "lists", "loops", "functions"],
-      "required": ["count_even", "count_even_pairs"],
-      "signatures": ["count_even(numbers)", "count_even_pairs(numbers)"],
+      "prerequisites": [
+        "remainder",
+        "lists",
+        "loops",
+        "functions"
+      ],
+      "required": [
+        "count_even",
+        "count_even_pairs"
+      ],
+      "signatures": [
+        "count_even(numbers)",
+        "count_even_pairs(numbers)"
+      ],
       "inputContract": "Both functions receive a list of integers. The list may be empty. Integers may be positive, negative, or zero.",
       "outputContract": "Both functions return an integer.",
-      "restrictions": ["Keep the function names", "Do not add a library", "Return the result. Do not print inside these functions", "Do not change the original list"],
-      "edgeCases": ["empty list", "one number", "zero", "negative integers", "overlapping adjacent even pairs", "no adjacent even pairs"],
+      "restrictions": [
+        "Keep the function names",
+        "Do not add a library",
+        "Return the result. Do not print inside these functions",
+        "Do not change the original list"
+      ],
+      "edgeCases": [
+        "empty list",
+        "one number",
+        "zero",
+        "negative integers",
+        "overlapping adjacent even pairs",
+        "no adjacent even pairs"
+      ],
       "subparts": [
-        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_count_even"]},
-        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_count_even_pairs"]}
+        {
+          "id": "a",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_count_even"
+          ]
+        },
+        {
+          "id": "b",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_count_even_pairs"
+          ]
+        }
       ]
     },
     {
@@ -72,17 +172,48 @@
         "Identify the purpose of the function",
         "Decide about an edge case"
       ],
-      "prerequisites": ["lists", "loops", "trace"],
+      "prerequisites": [
+        "lists",
+        "loops",
+        "trace"
+      ],
       "required": [],
       "signatures": [],
       "inputContract": "The given function receives a list of integers.",
-      "outputContract": "Three integers from 1 to 4 in quiz_answers.py.",
-      "restrictions": ["Do not change the given function"],
-      "edgeCases": ["short list", "equal neighbors", "strictly decreasing list"],
+      "outputContract": "Choices in answers.json.",
+      "restrictions": [
+        "Do not change the given function"
+      ],
+      "edgeCases": [
+        "short list",
+        "equal neighbors",
+        "strictly decreasing list"
+      ],
       "subparts": [
-        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_part_a_choice"]},
-        {"id": "b", "points": 3, "assessment": "automated", "tests": ["test_part_b_choice"]},
-        {"id": "c", "points": 3, "assessment": "automated", "tests": ["test_part_c_choice"]}
+        {
+          "id": "a",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_part_a_choice"
+          ]
+        },
+        {
+          "id": "b",
+          "points": 3,
+          "assessment": "automated",
+          "tests": [
+            "test_part_b_choice"
+          ]
+        },
+        {
+          "id": "c",
+          "points": 3,
+          "assessment": "automated",
+          "tests": [
+            "test_part_c_choice"
+          ]
+        }
       ]
     },
     {
@@ -97,16 +228,47 @@
         "Filter a list of objects",
         "Add matching values"
       ],
-      "prerequisites": ["classes", "lists", "functions"],
-      "required": ["total_taken", "print_open_codes"],
-      "signatures": ["total_taken(workshops, topic)", "print_open_codes(workshops, topic, group_size)"],
+      "prerequisites": [
+        "classes",
+        "lists",
+        "functions"
+      ],
+      "required": [
+        "total_taken",
+        "print_open_codes"
+      ],
+      "signatures": [
+        "total_taken(workshops, topic)",
+        "print_open_codes(workshops, topic, group_size)"
+      ],
       "inputContract": "A list of Workshop objects, a topic string, and a group size.",
       "outputContract": "total_taken returns an integer. print_open_codes prints matching codes.",
-      "restrictions": ["Do not change the Workshop class", "Keep the original list order when printing"],
-      "edgeCases": ["no matching topic", "full workshop", "group size equal to free seats"],
+      "restrictions": [
+        "Do not change the Workshop class",
+        "Keep the original list order when printing"
+      ],
+      "edgeCases": [
+        "no matching topic",
+        "full workshop",
+        "group size equal to free seats"
+      ],
       "subparts": [
-        {"id": "a", "points": 6, "assessment": "automated", "tests": ["test_total_taken"]},
-        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_print_open_codes"]}
+        {
+          "id": "a",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_total_taken"
+          ]
+        },
+        {
+          "id": "b",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_print_open_codes"
+          ]
+        }
       ]
     },
     {
@@ -121,17 +283,60 @@
         "Write a helper that inspects one index",
         "Create a new result list"
       ],
-      "prerequisites": ["lists", "functions", "comparisons"],
-      "required": ["is_heat_jump", "heat_jump_days"],
-      "signatures": ["is_heat_jump(log, k, limit)", "heat_jump_days(log, limit)"],
+      "prerequisites": [
+        "lists",
+        "functions",
+        "comparisons"
+      ],
+      "required": [
+        "is_heat_jump",
+        "heat_jump_days"
+      ],
+      "signatures": [
+        "is_heat_jump(log, k, limit)",
+        "heat_jump_days(log, limit)"
+      ],
       "inputContract": "log is a list of [day, temperature] pairs. k is an index. limit is a number.",
       "outputContract": "is_heat_jump returns True or False. heat_jump_days returns a new list of day numbers.",
-      "restrictions": ["Do not change the original log", "Use is_heat_jump in heat_jump_days"],
-      "edgeCases": ["one reading", "index 0", "equal temperatures", "jump equal to the limit"],
+      "restrictions": [
+        "Do not change the original log",
+        "Use is_heat_jump in heat_jump_days"
+      ],
+      "edgeCases": [
+        "one reading",
+        "index 0",
+        "equal temperatures",
+        "jump equal to the limit"
+      ],
       "subparts": [
-        {"id": "a", "points": 5, "assessment": "automated", "tests": ["test_is_heat_jump"]},
-        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_heat_jump_days"]},
-        {"id": "c", "points": 4, "assessment": "manual", "tests": ["test_written_answers_are_started"]}
+        {
+          "id": "a",
+          "points": 5,
+          "assessment": "automated",
+          "tests": [
+            "test_is_heat_jump"
+          ]
+        },
+        {
+          "id": "b",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_heat_jump_days"
+          ]
+        },
+        {
+          "id": "c",
+          "points": 4,
+          "assessment": "automated",
+          "tests": [
+            "test_quiz_c1",
+            "test_quiz_c2",
+            "test_quiz_c3",
+            "test_quiz_c4"
+          ],
+          "scoring": "proportional"
+        }
       ]
     },
     {
@@ -146,8 +351,16 @@
         "Add an instance method that aggregates values",
         "Find one district from several stations"
       ],
-      "prerequisites": ["classes", "constructors", "lists"],
-      "required": ["Rental.__init__", "Station.hours_for_kind", "print_busiest_district"],
+      "prerequisites": [
+        "classes",
+        "constructors",
+        "lists"
+      ],
+      "required": [
+        "Rental.__init__",
+        "Station.hours_for_kind",
+        "print_busiest_district"
+      ],
       "signatures": [
         "Rental.__init__(self, rider, hours, bike_kind)",
         "Station.hours_for_kind(self, kind)",
@@ -155,12 +368,40 @@
       ],
       "inputContract": "Constructor values, a bike kind, and a list of Station objects.",
       "outputContract": "Validated attributes, a float total, and one printed district.",
-      "restrictions": ["Keep the given class names and attribute names", "Each district appears at most once"],
-      "edgeCases": ["hours not greater than 0", "unknown bike kind", "no rentals of that kind"],
+      "restrictions": [
+        "Keep the given class names and attribute names",
+        "Each district appears at most once"
+      ],
+      "edgeCases": [
+        "hours not greater than 0",
+        "unknown bike kind",
+        "no rentals of that kind"
+      ],
       "subparts": [
-        {"id": "a", "points": 3, "assessment": "automated", "tests": ["test_rental_constructor"]},
-        {"id": "b", "points": 6, "assessment": "automated", "tests": ["test_hours_for_kind"]},
-        {"id": "c", "points": 6, "assessment": "automated", "tests": ["test_print_busiest_district"]}
+        {
+          "id": "a",
+          "points": 3,
+          "assessment": "automated",
+          "tests": [
+            "test_rental_constructor"
+          ]
+        },
+        {
+          "id": "b",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_hours_for_kind"
+          ]
+        },
+        {
+          "id": "c",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_print_busiest_district"
+          ]
+        }
       ]
     },
     {
@@ -175,16 +416,46 @@
         "Explain a matching pattern",
         "Reason about a changed condition"
       ],
-      "prerequisites": ["strings", "lists", "trace"],
+      "prerequisites": [
+        "strings",
+        "lists",
+        "trace"
+      ],
       "required": [],
       "signatures": [],
       "inputContract": "The given functions receive strings and a list of strings.",
-      "outputContract": "Written trace, purpose, and examples in answer.md.",
-      "restrictions": ["Do not change the given functions"],
-      "edgeCases": ["strings of different length", "score 0", "one-word list"],
+      "outputContract": "Quiz choices in answers.json.",
+      "restrictions": [
+        "Do not change the given functions"
+      ],
+      "edgeCases": [
+        "strings of different length",
+        "score 0",
+        "one-word list"
+      ],
       "subparts": [
-        {"id": "a", "points": 8, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
-        {"id": "b", "points": 7, "assessment": "manual", "tests": ["test_written_answers_are_started"]}
+        {
+          "id": "a",
+          "points": 8,
+          "assessment": "automated",
+          "tests": [
+            "test_quiz_a1",
+            "test_quiz_a2",
+            "test_quiz_a3",
+            "test_quiz_a4"
+          ],
+          "scoring": "proportional"
+        },
+        {
+          "id": "b",
+          "points": 7,
+          "assessment": "automated",
+          "tests": [
+            "test_quiz_b1",
+            "test_quiz_b2"
+          ],
+          "scoring": "proportional"
+        }
       ]
     },
     {
@@ -199,17 +470,58 @@
         "Explain time complexity",
         "Fill a matrix so a condition holds"
       ],
-      "prerequisites": ["matrices", "nested loops", "complexity"],
-      "required": ["is_layered", "fill_layered"],
-      "signatures": ["is_layered(matrix)", "fill_layered(matrix, low, high)"],
+      "prerequisites": [
+        "matrices",
+        "nested loops",
+        "complexity"
+      ],
+      "required": [
+        "is_layered",
+        "fill_layered"
+      ],
+      "signatures": [
+        "is_layered(matrix)",
+        "fill_layered(matrix, low, high)"
+      ],
       "inputContract": "A matrix with at least 3 rows and 3 columns. Integers low and high.",
       "outputContract": "is_layered returns True or False. fill_layered changes the matrix in place.",
-      "restrictions": ["Assume at least 3 rows and 3 columns", "fill_layered must guarantee the layered condition", "Values must stay between low and high inclusive"],
-      "edgeCases": ["3 by 3 matrix", "equal boundary and interior values", "one interior cell smaller than a boundary cell"],
+      "restrictions": [
+        "Assume at least 3 rows and 3 columns",
+        "fill_layered must guarantee the layered condition",
+        "Values must stay between low and high inclusive"
+      ],
+      "edgeCases": [
+        "3 by 3 matrix",
+        "equal boundary and interior values",
+        "one interior cell smaller than a boundary cell"
+      ],
       "subparts": [
-        {"id": "a", "points": 8, "assessment": "automated", "tests": ["test_is_layered"]},
-        {"id": "b", "points": 3, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
-        {"id": "c", "points": 6, "assessment": "automated", "tests": ["test_fill_layered"]}
+        {
+          "id": "a",
+          "points": 8,
+          "assessment": "automated",
+          "tests": [
+            "test_is_layered"
+          ]
+        },
+        {
+          "id": "b",
+          "points": 3,
+          "assessment": "automated",
+          "tests": [
+            "test_quiz_b1",
+            "test_quiz_b2"
+          ],
+          "scoring": "proportional"
+        },
+        {
+          "id": "c",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_fill_layered"
+          ]
+        }
       ]
     },
     {
@@ -224,7 +536,11 @@
         "Validate object state before a change",
         "Collect names with instance methods"
       ],
-      "prerequisites": ["classes", "lists", "methods"],
+      "prerequisites": [
+        "classes",
+        "lists",
+        "methods"
+      ],
       "required": [
         "Exhibit.__init__",
         "Exhibit.add_visitor",
@@ -241,11 +557,33 @@
       ],
       "inputContract": "Exhibit fields, Visitor objects, and a Museum that stores exhibits.",
       "outputContract": "Boolean results, printed titles, and a new list of titles.",
-      "restrictions": ["Keep the given class names", "Do not change Visitor"],
-      "edgeCases": ["full exhibit", "age equal to min_age", "no visitors", "exactly half under 12"],
+      "restrictions": [
+        "Keep the given class names",
+        "Do not change Visitor"
+      ],
+      "edgeCases": [
+        "full exhibit",
+        "age equal to min_age",
+        "no visitors",
+        "exactly half under 12"
+      ],
       "subparts": [
-        {"id": "a", "points": 9, "assessment": "automated", "tests": ["test_exhibit_methods"]},
-        {"id": "b", "points": 8, "assessment": "automated", "tests": ["test_museum_methods"]}
+        {
+          "id": "a",
+          "points": 9,
+          "assessment": "automated",
+          "tests": [
+            "test_exhibit_methods"
+          ]
+        },
+        {
+          "id": "b",
+          "points": 8,
+          "assessment": "automated",
+          "tests": [
+            "test_museum_methods"
+          ]
+        }
       ]
     },
     {
@@ -260,17 +598,59 @@
         "Trace recursive list processing",
         "Write a recursive function"
       ],
-      "prerequisites": ["recursion", "integer division", "lists"],
-      "required": ["all_falling"],
-      "signatures": ["all_falling(values)"],
+      "prerequisites": [
+        "recursion",
+        "integer division",
+        "lists"
+      ],
+      "required": [
+        "all_falling"
+      ],
+      "signatures": [
+        "all_falling(values)"
+      ],
       "inputContract": "A list of positive integers.",
       "outputContract": "all_falling returns True or False.",
-      "restrictions": ["Use recursion", "Do not use a loop in all_falling", "Do not convert a number to a string"],
-      "edgeCases": ["empty list", "one-digit number", "two-digit falling number"],
+      "restrictions": [
+        "Use recursion",
+        "Do not use a loop in all_falling",
+        "Do not convert a number to a string"
+      ],
+      "edgeCases": [
+        "empty list",
+        "one-digit number",
+        "two-digit falling number"
+      ],
       "subparts": [
-        {"id": "a", "points": 6, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
-        {"id": "b", "points": 6, "assessment": "manual", "tests": ["test_written_answers_are_started"]},
-        {"id": "c", "points": 5, "assessment": "automated", "tests": ["test_all_falling"]}
+        {
+          "id": "a",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_quiz_a1",
+            "test_quiz_a2",
+            "test_quiz_a3"
+          ],
+          "scoring": "proportional"
+        },
+        {
+          "id": "b",
+          "points": 6,
+          "assessment": "automated",
+          "tests": [
+            "test_quiz_b1",
+            "test_quiz_b2"
+          ],
+          "scoring": "proportional"
+        },
+        {
+          "id": "c",
+          "points": 5,
+          "assessment": "automated",
+          "tests": [
+            "test_all_falling"
+          ]
+        }
       ]
     }
   ]

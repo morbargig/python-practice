@@ -1,7 +1,7 @@
 {
   "id": "mock-exam-03",
   "title": "Python Mock Exam 03",
-  "titleHe": "\u05de\u05d1\u05d7\u05df \u05ea\u05e8\u05d2\u05d5\u05dc \u05d1\u05e4\u05d9\u05d9\u05ea\u05d5\u05df 03",
+  "titleHe": "מבחן תרגול בפייתון 03",
   "official": false,
   "unofficialNotice": "This is unofficial practice material. It is not an official Mahat examination.",
   "durationMinutes": 270,
@@ -178,7 +178,7 @@
       "required": [],
       "signatures": [],
       "inputContract": "The given function receives a list of integers.",
-      "outputContract": "Written trace, purpose, and claim decision in answer.md.",
+      "outputContract": "Quiz choices in answers.json.",
       "restrictions": [
         "Do not change the given function"
       ],
@@ -191,25 +191,28 @@
         {
           "id": "a",
           "points": 6,
-          "assessment": "manual",
+          "assessment": "automated",
           "tests": [
-            "test_written_answers_are_started"
-          ]
+            "test_quiz_a1",
+            "test_quiz_a2",
+            "test_quiz_a3"
+          ],
+          "scoring": "proportional"
         },
         {
           "id": "b",
           "points": 3,
-          "assessment": "manual",
+          "assessment": "automated",
           "tests": [
-            "test_written_answers_are_started"
+            "test_quiz_b"
           ]
         },
         {
           "id": "c",
           "points": 3,
-          "assessment": "manual",
+          "assessment": "automated",
           "tests": [
-            "test_written_answers_are_started"
+            "test_quiz_c"
           ]
         }
       ]
@@ -326,10 +329,14 @@
         {
           "id": "c",
           "points": 4,
-          "assessment": "manual",
+          "assessment": "automated",
           "tests": [
-            "test_written_answers_are_started"
-          ]
+            "test_quiz_c1",
+            "test_quiz_c2",
+            "test_quiz_c3",
+            "test_quiz_c4"
+          ],
+          "scoring": "proportional"
         }
       ]
     },
@@ -417,7 +424,7 @@
       "required": [],
       "signatures": [],
       "inputContract": "The given functions receive strings and a list of strings.",
-      "outputContract": "Written trace, purpose, and examples in answer.md.",
+      "outputContract": "Quiz choices in answers.json.",
       "restrictions": [
         "Do not change the given functions"
       ],
@@ -430,18 +437,24 @@
         {
           "id": "a",
           "points": 8,
-          "assessment": "manual",
+          "assessment": "automated",
           "tests": [
-            "test_written_answers_are_started"
-          ]
+            "test_quiz_a1",
+            "test_quiz_a2",
+            "test_quiz_a3",
+            "test_quiz_a4"
+          ],
+          "scoring": "proportional"
         },
         {
           "id": "b",
           "points": 7,
-          "assessment": "manual",
+          "assessment": "automated",
           "tests": [
-            "test_written_answers_are_started"
-          ]
+            "test_quiz_b1",
+            "test_quiz_b2"
+          ],
+          "scoring": "proportional"
         }
       ]
     },
@@ -494,10 +507,12 @@
         {
           "id": "b",
           "points": 3,
-          "assessment": "manual",
+          "assessment": "automated",
           "tests": [
-            "test_written_answers_are_started"
-          ]
+            "test_quiz_b1",
+            "test_quiz_b2"
+          ],
+          "scoring": "proportional"
         },
         {
           "id": "c",
@@ -610,18 +625,23 @@
         {
           "id": "a",
           "points": 6,
-          "assessment": "manual",
+          "assessment": "automated",
           "tests": [
-            "test_written_answers_are_started"
-          ]
+            "test_quiz_a1",
+            "test_quiz_a2",
+            "test_quiz_a3"
+          ],
+          "scoring": "proportional"
         },
         {
           "id": "b",
           "points": 6,
-          "assessment": "manual",
+          "assessment": "automated",
           "tests": [
-            "test_written_answers_are_started"
-          ]
+            "test_quiz_b1",
+            "test_quiz_b2"
+          ],
+          "scoring": "proportional"
         },
         {
           "id": "c",

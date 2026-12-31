@@ -13,9 +13,42 @@
 
 The change is 16. The rule is: use as many coins of 10 as possible, then as many coins of 5 as possible, then coins of 1.
 
-Explain why you do not start with coins of 5. State the coin counts for the rule. Then state the coin counts if coins of 5 come first.
+This is a quiz. Choose answers. Do not write a program.
 
-Write the explanation in `answer.md`, under the line `Answer:`. Do not write a program.
+## Quiz
+
+### q1
+
+Using the rule, how many coins of 10, 5, and 1 make change for 16?
+
+- `A`: 0 coins of 10, 3 coins of 5, and 1 coin of 1
+- `B`: 1 coin of 10, 1 coin of 5, and 1 coin of 1
+- `C`: 1 coin of 10, 0 coins of 5, and 6 coins of 1
+- `D`: 0 coins of 10, 2 coins of 5, and 6 coins of 1
+
+Choose exactly one option.
+
+### q2
+
+If coins of 5 come first, how many coins of 5, then 10, then 1 make change for 16?
+
+- `A`: 1 coin of 5, 1 coin of 10, and 1 coin of 1
+- `B`: 3 coins of 5, 0 coins of 10, and 1 coin of 1
+- `C`: 2 coins of 5, 0 coins of 10, and 6 coins of 1
+- `D`: 0 coins of 5, 1 coin of 10, and 6 coins of 1
+
+Choose exactly one option.
+
+### q3
+
+Why does the rule start with coins of 10?
+
+- `A`: Starting with the largest coin uses fewer coins for this change
+- `B`: A coin of 10 cannot be used when the change is 16
+- `C`: Coins of 5 always make fewer coins than coins of 10
+- `D`: The rule starts with 10 because 16 is a multiple of 5
+
+Choose exactly one option.
 
 ## Input
 
@@ -25,9 +58,7 @@ Do not call `input()`.
 
 ## Output
 
-A short written explanation. Pytest does not grade the words.
-
-Do not return a value. This activity has no program.
+Save the choices in `answers.json`.
 
 ## Examples
 
@@ -42,38 +73,39 @@ Input:
 Output:
 
 ```text
-Name the rule. Then give the counts for that rule. Then give the counts for the other order.
+Use the change 16, not the worked example of 43.
 ```
-
-## Restrictions
-
-- Use the change 16, not the worked example of 43.
 
 ## Edge cases
 
-- 16 is greater than 10 and is not a multiple of 5.
+- Read every question before you choose.
+- An unfinished `answers.json` still has `null` values.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
-4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+3. Identify the output.
+4. Design the algorithm.
 5. Trace the algorithm by hand.
-6. Write the explanation under Answer: in `answer.md`.
-7. Read the explanation again.
-8. Check the edge cases named in the task.
-9. Explain the solution in your own words.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
 
-## Hints
+## How to answer
 
-- Compute both orders by hand before you write.
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
 
-## Your answer
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
 
-Write in `answer.md` under `Answer:`. Replace the line `Write your explanation here.`
-
-Pytest does not grade the words. It only checks that the placeholder is gone. Your instructor reads the explanation.
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -83,6 +115,14 @@ From the repository root:
 python -m pytest practices/01-python-basics/06-integer-division/exercises/10-explain-largest-coin
 ```
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+On Windows you can also use:
 
-The study guide is [study-guide.md](../../../study-guide.md).
+```bash
+python3 -m pytest practices/01-python-basics/06-integer-division/exercises/10-explain-largest-coin
+```
+
+A correct set of answers passes. A wrong answer fails. An unfinished answer fails.
+
+This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
+
+The subject page is [README.md](../../README.md).

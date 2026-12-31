@@ -11,7 +11,7 @@
 | נקודות | 15 |
 | מטרות למידה | לעקוב אחרי אינדקס במחרוזת. להסביר תבנית התאמה. לנמק שינוי בתנאי. |
 | ידע קודם | מחרוזות, רשימות ומעקב |
-| בדיקה | ידנית |
+| בדיקה | אוטומטית |
 
 הפונקציות הבאות נתונות. אין לשנות אותן.
 
@@ -44,7 +44,7 @@ def relay_ok(words):
 1. עקבו אחרי `relay_ok(["stone", "tone", "ones", "nest"])` וכתבו את הערך המוחזר.
 2. התנאי משתנה ל-`shift_score(words[index], words[index + 1]) != 2`. תנו רשימה של ארבע מילים שעבורה `relay_ok` המעודכנת מחזירה `True`.
 
-כתבו את התשובות ב-`answer.md`.
+בוחרים את תשובות השאלון ב-`answers.json`. משאירים ערך `null` עד שבוחרים.
 
 ## צעדים
 
@@ -69,3 +69,85 @@ python -m pytest exams/mock-exam-02/questions/q07
 העמוד באנגלית: [README.md](README.md).
 
 </div>
+
+## Quiz
+
+### a1
+
+What is the returned value of shift_score("stone", "tone")?
+
+- `A`: 0
+- `B`: 2
+- `C`: 3
+- `D`: 4
+
+Choose exactly one option.
+
+### a2
+
+On the first pass of that call, which two characters are compared?
+
+- `A`: t and t
+- `B`: s and t
+- `C`: e and e
+- `D`: o and o
+
+Choose exactly one option.
+
+### a3
+
+Which pair of different strings has shift_score 3?
+
+- `A`: "tone" and "ones"
+- `B`: "stone" and "tone"
+- `C`: "ab" and "cd"
+- `D`: "aaa" and "bbb"
+
+Choose exactly one option.
+
+### a4
+
+What does shift_score do in general?
+
+- `A`: It counts positions where left[index + 1] equals right[index].
+- `B`: It counts equal characters at the same index.
+- `C`: It returns True when right is a suffix of left.
+- `D`: It returns the length of left.
+
+Choose exactly one option.
+
+### b1
+
+What is the returned value of relay_ok(["stone", "tone", "ones", "nest"])?
+
+- `A`: True
+- `B`: False
+- `C`: 4
+- `D`: 2
+
+Choose exactly one option.
+
+### b2
+
+The condition changes to shift_score(...) != 2. Which list of four words makes the changed relay_ok return True?
+
+- `A`: ["abcd", "xxxx", "abcd", "xxxx"]
+- `B`: ["stone", "tone", "ones", "nest"]
+- `C`: ["abcd", "bcxx", "xxxx", "abcd"]
+- `D`: ["tone", "onxx", "xxxx", "tone"]
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

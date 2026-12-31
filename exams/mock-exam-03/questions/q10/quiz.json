@@ -1,0 +1,61 @@
+{
+  "id": "mock-exam-03-q10",
+  "title": "Level numbers by recursion",
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single-choice",
+      "prompt": "What is the returned value of the first traced call named in part a?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "222",
+        "D": "-1"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "single-choice",
+      "prompt": "What is the returned value of the second traced call named in part a?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "221",
+        "D": "1"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "single-choice",
+      "prompt": "What does is_level(num) do in general?",
+      "options": {
+        "A": "It returns False for a one-digit number, and otherwise returns True only when every digit equals the digit on its right.",
+        "B": "It returns True for every positive integer.",
+        "C": "It returns True when the digits increase.",
+        "D": "It returns the first digit."
+      }
+    },
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "For the list named in part b, what does first_level return?",
+      "options": {
+        "A": "12",
+        "B": "22",
+        "C": "7",
+        "D": "-1"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "single-choice",
+      "prompt": "What does first_level do in general?",
+      "options": {
+        "A": "It returns the first level number in the list, or -1 if none is a level number.",
+        "B": "It returns the last level number.",
+        "C": "It returns True when every number is a level number.",
+        "D": "It returns how many level numbers the list has."
+      }
+    }
+  ]
+}

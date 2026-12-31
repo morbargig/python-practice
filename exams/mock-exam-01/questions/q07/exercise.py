@@ -1,6 +1,6 @@
 # Question 7. Trace a reverse window score.
 # The functions below are given. Do not change them.
-# Write your answers in answer.md.
+# Write your answers in answers.json.
 
 
 def window_score(left, right):

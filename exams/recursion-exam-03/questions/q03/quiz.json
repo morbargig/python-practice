@@ -1,0 +1,50 @@
+{
+  "id": "recursion-exam-03-q03",
+  "title": "Reverse a range with two indexes",
+  "questions": [
+    {
+      "id": "a",
+      "type": "single-choice",
+      "prompt": "values starts as [4, 7, 1, 9, 2]. What is the list after reverse_range(values, 1, 3)?",
+      "options": {
+        "A": "[4, 9, 1, 7, 2]",
+        "B": "[4, 7, 1, 9, 2]",
+        "C": "[2, 9, 1, 7, 4]",
+        "D": "[4, 7, 9, 1, 2]"
+      }
+    },
+    {
+      "id": "b",
+      "type": "single-choice",
+      "prompt": "values starts as [4, 7, 1, 9, 2]. What is the list after reverse_range(values, 0, 4)?",
+      "options": {
+        "A": "[2, 9, 1, 7, 4]",
+        "B": "[4, 9, 1, 7, 2]",
+        "C": "[4, 7, 1, 9, 2]",
+        "D": "[2, 7, 1, 9, 4]"
+      }
+    },
+    {
+      "id": "c1",
+      "type": "single-choice",
+      "prompt": "What does reverse_range do in general?",
+      "options": {
+        "A": "It changes the original list by reversing the elements from index left through index right.",
+        "B": "It creates a new reversed list and leaves the original unchanged.",
+        "C": "It returns the reversed range.",
+        "D": "It sorts the range."
+      }
+    },
+    {
+      "id": "c2",
+      "type": "single-choice",
+      "prompt": "What does the base case left >= right do?",
+      "options": {
+        "A": "It stops the recursion and leaves the list as it is at that moment.",
+        "B": "It swaps left and right one more time.",
+        "C": "It returns the reversed list.",
+        "D": "It raises an error."
+      }
+    }
+  ]
+}

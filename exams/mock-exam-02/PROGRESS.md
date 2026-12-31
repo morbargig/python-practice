@@ -8,7 +8,7 @@ Three statuses:
 - **PASS.** All required public tests pass.
 - **FAIL.** A submitted program fails one or more required tests.
 
-A written answer can still need instructor review after PASS.
+Quiz answers are graded automatically.
 
 Select questions before grading. See [README.md](README.md).
 

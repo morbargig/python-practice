@@ -23,8 +23,8 @@ python -m pytest practices/01-python-basics/01-variables/exercises/02-trace-next
 9. Compare the actual lines with the expected lines. The failure shows an Expected block and a Got block.
 10. Read the hint. The hint does not tell you the cause, and it does not give the solution.
 11. Change the program and run the test again.
-12. Answer the reflection questions on the exercise page. Pytest does not read them.
-13. Mark the progress box when the public tests pass. That status is PASS. The reflection in step 12 is for your instructor.
+12. When the page has a quiz, choose the answers in `answers.json`. Pytest grades those choices.
+13. Mark the progress box when the public tests pass. That status is PASS.
 
 The same commands work on Windows, macOS, and Linux. On some computers the command is `python3`. In Colab, paste the file into a cell and call `main()`.
 

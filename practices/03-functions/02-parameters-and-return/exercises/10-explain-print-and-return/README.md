@@ -11,18 +11,49 @@
 
 ## Task
 
-Explain why this function can print `5` and still give back `None`.
+Use this call: `result = add(2, 3)`.
 
 ```python
 def add(left, right):
     print(left + right)
 ```
 
-Then explain what changes if the function returns `left + right` and does not print.
+This is a quiz. Choose answers. Do not write a program.
 
-Use this call: `result = add(2, 3)`.
+## Quiz
 
-Write the explanation in `answer.md`. Replace `Write your explanation here.` Pytest does not grade the words.
+### q1
+
+What does `add(2, 3)` print with the given function?
+
+- `A`: 5
+- `B`: None
+- `C`: 2 3
+- `D`: Nothing
+
+Choose exactly one option.
+
+### q2
+
+What value does `result = add(2, 3)` store with the given function?
+
+- `A`: 5
+- `B`: None
+- `C`: 2
+- `D`: 3
+
+Choose exactly one option.
+
+### q3
+
+If `add` returns `left + right` and does not print, what does the caller receive?
+
+- `A`: The caller receives 5
+- `B`: The caller receives None
+- `C`: The caller receives the printed line
+- `D`: The caller receives both 2 and 3 as text
+
+Choose exactly one option.
 
 ## Input
 
@@ -32,55 +63,54 @@ Do not call `input()`.
 
 ## Output
 
-Write the explanation under `Answer:` in `answer.md`.
+Save the choices in `answers.json`.
 
 ## Examples
 
 ### Example 1
 
-The call `add(2, 3)` in the printed version writes:
+Input:
 
 ```text
-5
+(no input)
 ```
 
-The value stored in `result` is not `5`.
+Output:
 
-### Example 2
-
-If `add` returns the sum and `main` prints `result`, the screen can still show `5`. The stored value is then the sum.
-
-## Restrictions
-
-- Use short sentences.
-- Use the words print and return.
-- Say what the caller receives.
+```text
+A printed line can appear even when the returned value is None.
+```
 
 ## Edge cases
 
-- A printed line can appear even when the returned value is `None`.
-- A returned value can stay unused if the caller never prints it.
+- Read every question before you choose.
+- An unfinished `answers.json` still has `null` values.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
+3. Identify the output.
 4. Design the algorithm.
 5. Trace the algorithm by hand.
-6. Write the explanation under Answer:.
-7. Read the explanation again.
-8. Check the edge cases named in the task.
-9. Explain the solution in your own words.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
 
-## Hints
+## How to answer
 
-- Print writes a line.
-- Return gives a value back to the caller.
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
 
-## Where you write
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
 
-Edit `answer.md`. Keep the line `Answer:`. Replace the placeholder sentence.
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -90,11 +120,14 @@ From the repository root:
 python -m pytest practices/03-functions/02-parameters-and-return/exercises/10-explain-print-and-return
 ```
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+On Windows you can also use:
 
-## Common mistakes
+```bash
+python3 -m pytest practices/03-functions/02-parameters-and-return/exercises/10-explain-print-and-return
+```
 
-- The placeholder is still in `answer.md`.
-- The explanation says print and return are the same step.
+A correct set of answers passes. A wrong answer fails. An unfinished answer fails.
+
+This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).

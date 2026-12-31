@@ -9,22 +9,22 @@
 
 ## Task
 
-Ask a why question. Name the words the student should use. Do not include the model answer.
+Ask a why question. Turn each original written prompt into one or more quiz questions. Do not include the correct choice in a hint.
 
-The student writes under `Answer:` in `answer.md`.
+The student saves choices in `answers.json`. The questions are in `quiz.json`.
 
 ## Output
 
-A short written explanation. Pytest only checks that the placeholder is gone. The instructor grades the words.
+Quiz choices in `answers.json`. Pytest grades the choices.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
+3. Identify the output.
 4. Design the algorithm.
 5. Trace the algorithm by hand.
-6. Write the explanation under Answer:.
-7. Read the explanation again.
+6. Choose the quiz answers.
+7. Test the result.
 8. Check the edge cases named in the task.
-9. Explain the solution in your own words.
+9. Explain the solution.

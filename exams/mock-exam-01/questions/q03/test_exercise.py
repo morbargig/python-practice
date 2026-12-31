@@ -1,15 +1,15 @@
 from pathlib import Path
 
-from tests.exam_support import expect_quiz_choice
+from tests.exam_support import expect_quiz_question
 
-QUIZ = Path(__file__).resolve().parent / "quiz_answers.py"
+EXERCISE = Path(__file__).resolve().parent
 
 # Public tests must store the expected choices to grade this unofficial quiz.
 # A reader of this file can see those choices. They are not hidden.
 _EXPECTED = {
-    "a": 3,
-    "b": 1,
-    "c": 4,
+    "a": "C",
+    "b": "A",
+    "c": "D",
 }
 
 _HINTS = {
@@ -26,30 +26,12 @@ _REVIEWS = {
 
 
 def test_part_a_choice():
-    expect_quiz_choice(
-        QUIZ,
-        "a",
-        _EXPECTED["a"],
-        hint=_HINTS["a"],
-        review=_REVIEWS["a"],
-    )
+    expect_quiz_question(EXERCISE, "a", _EXPECTED["a"], hint=_HINTS["a"], review=_REVIEWS["a"])
 
 
 def test_part_b_choice():
-    expect_quiz_choice(
-        QUIZ,
-        "b",
-        _EXPECTED["b"],
-        hint=_HINTS["b"],
-        review=_REVIEWS["b"],
-    )
+    expect_quiz_question(EXERCISE, "b", _EXPECTED["b"], hint=_HINTS["b"], review=_REVIEWS["b"])
 
 
 def test_part_c_choice():
-    expect_quiz_choice(
-        QUIZ,
-        "c",
-        _EXPECTED["c"],
-        hint=_HINTS["c"],
-        review=_REVIEWS["c"],
-    )
+    expect_quiz_question(EXERCISE, "c", _EXPECTED["c"], hint=_HINTS["c"], review=_REVIEWS["c"])

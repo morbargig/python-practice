@@ -13,46 +13,97 @@
 
 A program keeps a test score. One student uses the name `s`. Another uses the name `score`.
 
-Explain which name is clearer, and why. Write the explanation in `answer.md`.
+This is a quiz. Choose answers. Do not write a program.
+
+## Quiz
+
+### q1
+
+Which name is clearer for a stored test score?
+
+- `A`: `s`, because a short name is always clearer
+- `B`: `score`, because the name describes the stored value
+- `C`: `s` and `score` are equally clear
+- `D`: Neither name can store a score
+
+Choose exactly one option.
+
+### q2
+
+Why should a variable name describe the value?
+
+- `A`: Python requires every name to be at least five letters
+- `B`: A descriptive name helps a reader know what the value means
+- `C`: A descriptive name changes the stored number
+- `D`: A short name cannot store an integer
+
+Choose exactly one option.
+
+### q3
+
+A short name is clearer only because it is short.
+
+- `T`: True
+- `F`: False
+
+Choose `T` or `F`.
 
 ## Input
 
 There is no input.
 
+Do not call `input()`.
+
 ## Output
 
-There is no printed output. The answer is your sentences.
+Save the choices in `answers.json`.
 
 ## Examples
 
-No sample answer is given. Use your own words.
+### Example 1
 
-## Restrictions
+Input:
 
-- Write at least two short sentences.
-- Do not write a program.
+```text
+(no input)
+```
+
+Output:
+
+```text
+A short name is not clearer only because it is short.
+```
 
 ## Edge cases
 
-- A short name is not clearer only because it is short.
+- Read every question before you choose.
+- An unfinished `answers.json` still has `null` values.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
-4. Divide the problem into small steps. An algorithm is those steps.
+3. Identify the output.
+4. Design the algorithm.
 5. Trace the algorithm by hand.
-6. Write the explanation under Answer: in `answer.md`.
-7. Read the explanation again.
-8. Check the edge cases named in the task.
-9. Explain the solution in your own words.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
 
-## Your answer
+## How to answer
 
-Write in `answer.md` under `Answer:`. Replace the line `Write your explanation here.`
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
 
-Pytest does not grade the words. It only checks that the placeholder is gone. Your instructor reads the explanation.
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
+
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -62,6 +113,14 @@ From the repository root:
 python -m pytest practices/01-python-basics/01-variables/exercises/07-explain-a-clear-name
 ```
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+On Windows you can also use:
+
+```bash
+python3 -m pytest practices/01-python-basics/01-variables/exercises/07-explain-a-clear-name
+```
+
+A correct set of answers passes. A wrong answer fails. An unfinished answer fails.
+
+This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).

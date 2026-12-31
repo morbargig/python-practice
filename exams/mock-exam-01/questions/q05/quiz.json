@@ -1,0 +1,50 @@
+{
+  "id": "mock-exam-01-q05",
+  "title": "Heat jumps in a weather log",
+  "questions": [
+    {
+      "id": "c1",
+      "type": "single-choice",
+      "prompt": "A log has n readings. What is the smallest possible length of the list returned by heat_jump_days?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "n",
+        "D": "n - 1"
+      }
+    },
+    {
+      "id": "c2",
+      "type": "single-choice",
+      "prompt": "Which log of length 4 and limit reach that smallest length?",
+      "options": {
+        "A": "[[1, 10], [2, 10], [3, 10], [4, 10]] with limit 3",
+        "B": "[[1, 10], [2, 20], [3, 30], [4, 40]] with limit 3",
+        "C": "[[1, 20], [2, 21], [3, 26], [4, 30]] with limit 3",
+        "D": "[[1, 1], [2, 5], [3, 9], [4, 13]] with limit 3"
+      }
+    },
+    {
+      "id": "c3",
+      "type": "single-choice",
+      "prompt": "What is the largest possible length of the list returned by heat_jump_days for a log of length 4?",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "2",
+        "D": "1"
+      }
+    },
+    {
+      "id": "c4",
+      "type": "single-choice",
+      "prompt": "Which log of length 4 and limit reach that largest length?",
+      "options": {
+        "A": "[[1, 1], [2, 5], [3, 9], [4, 13]] with limit 3",
+        "B": "[[1, 10], [2, 10], [3, 10], [4, 10]] with limit 3",
+        "C": "[[1, 20], [2, 21], [3, 22], [4, 23]] with limit 3",
+        "D": "[[1, 4], [2, 3], [3, 2], [4, 1]] with limit 0"
+      }
+    }
+  ]
+}

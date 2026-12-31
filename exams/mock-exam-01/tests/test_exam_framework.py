@@ -16,6 +16,8 @@ ROOT = Path(__file__).resolve().parents[3]
 EXAM = ROOT / "exams" / "mock-exam-01"
 sys.path.insert(0, str(EXAM / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts"))
+for _cached in ("exam_lib", "grade_exam"):
+    sys.modules.pop(_cached, None)
 
 from ci_run_subject import classify, collect_results  # noqa: E402
 from exam_lib import (  # noqa: E402
@@ -183,8 +185,8 @@ def test_unselected_questions_do_not_affect_score():
     assert 3 not in numbers
     assert 10 not in numbers
     assert report["maxPoints"] == 100
-    assert report["finalGrade"] is None
-    assert report["manualReviewPending"] is True
+    assert report["manualReviewPending"] is False
+    assert report["complete"] is True
 
 
 def test_selected_maximum_is_100():
@@ -195,24 +197,26 @@ def test_selected_maximum_is_100():
     assert total == 100
 
 
-def test_missing_manual_grades_keep_final_incomplete():
-    exam = load_exam()
-    question = exam["questions"][6]
-    scored = score_question(question, "PASS", {"test_written_answers_are_started": "passed"}, {"grades": {}})
-    assert scored["manualPending"] is True
-    assert scored["awarded"] is None
-
-
-def test_manual_points_cannot_exceed_available():
+def test_quiz_subpart_awards_proportional_points():
     exam = load_exam()
     question = exam["questions"][6]
     scored = score_question(
         question,
-        "PASS",
-        {"test_written_answers_are_started": "passed"},
-        {"grades": {"q07": {"a": 99, "b": 7}}},
+        "FAIL",
+        {
+            "test_quiz_a1": "passed",
+            "test_quiz_a2": "passed",
+            "test_quiz_a3": "failed",
+            "test_quiz_a4": "failed",
+            "test_quiz_b1": "passed",
+            "test_quiz_b2": "passed",
+        },
+        {"grades": {}},
     )
-    assert scored["awarded"] == 15
+    assert scored["manualPending"] is False
+    assert scored["awarded"] == 11
+    assert scored["quizCorrect"] == 4
+    assert scored["quizIncorrect"] == 2
 
 
 def test_q03_is_automated_and_worth_12():

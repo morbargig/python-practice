@@ -1,0 +1,50 @@
+{
+  "id": "recursion-exam-02-q04",
+  "title": "Explain a digit count",
+  "questions": [
+    {
+      "id": "a",
+      "type": "single-choice",
+      "prompt": "What does count_big_digits(17605) return?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "5"
+      }
+    },
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "What does count_big_digits(0) return?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "5",
+        "D": "True"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "single-choice",
+      "prompt": "What does count_big_digits(9) return?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "9",
+        "D": "False"
+      }
+    },
+    {
+      "id": "c",
+      "type": "single-choice",
+      "prompt": "What does count_big_digits(n) do in general?",
+      "options": {
+        "A": "It returns how many digits of n are greater than 5. For n == 0 it returns 0.",
+        "B": "It returns how many digits of n are greater than or equal to 5.",
+        "C": "It returns n itself.",
+        "D": "It returns 1 for every n, including 0."
+      }
+    }
+  ]
+}

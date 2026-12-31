@@ -1,9 +1,22 @@
 from pathlib import Path
 
-from tests.support import expect_explanation_started
+from tests.support import expect_quiz
 
 EXERCISE = Path(__file__).resolve().parent
 
+# Public tests must store the expected choices to grade this practice quiz.
+# A reader of this file can see those choices. They are not hidden.
+_EXPECTED = {
+    "q1": "A",
+    "q2": "B",
+    "q3": "A"
+}
 
-def test_explanation_is_started():
-    expect_explanation_started(EXERCISE / "answer.md")
+
+def test_quiz_answers():
+    expect_quiz(
+        EXERCISE,
+        _EXPECTED,
+        hint="Read each question. Trace the given code when the page shows code.",
+        review="A wrong choice fails. An unfinished answers.json stays unfinished.",
+    )

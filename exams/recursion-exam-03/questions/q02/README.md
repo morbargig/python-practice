@@ -9,7 +9,7 @@ It is a topic-specific recursion exam. It is not a complete 97103 paper.
 | Identifier | `recursion-exam-03-q02` |
 | Difficulty | Advanced |
 | Points | 20 |
-| Assessment | Manual |
+| Assessment | Automated |
 
 A positive integer is a **wide-gap number** when it has at least two digits and every pair of neighboring digits differs by 2 or more.
 
@@ -70,7 +70,7 @@ Give a list of four positive integers for which `smallest_wide` returns `-1`. Ex
 
 Write code in `exercise.py` when the question asks for a function. Keep the given names. Remove `raise NotImplementedError` when you write a function.
 
-Write a trace or an explanation in `answer.md` when the question asks for one. Keep the line `Answer:`. Replace `Write your explanation here.`
+Choose the quiz answers in `answers.json` when the question has a quiz. Leave a value as `null` until you choose.
 
 Print and return stay different. If the question asks for a returned value, return it.
 
@@ -82,6 +82,66 @@ From the repository root:
 python -m pytest exams/recursion-exam-03/questions/q02
 ```
 
-A passing test checks that `answer.md` was started. It does not grade a written trace. The instructor grades written work.
+A passing test grades the quiz answers. Pytest grades the choices.
 
-The unfinished starter fails until you replace the placeholder in `answer.md`.
+The unfinished starter fails until you replace the placeholder in `answers.json`.
+
+## Quiz
+
+### a
+
+The list is values = [12, 135, 8, 2468, 131]. What does smallest_wide(values) return?
+
+- `A`: 12
+- `B`: 135
+- `C`: 131
+- `D`: -1
+
+Choose exactly one option.
+
+### b1
+
+What does smallest_wide return for an empty list?
+
+- `A`: -1
+- `B`: 0
+- `C`: True
+- `D`: None
+
+Choose exactly one option.
+
+### b2
+
+What does smallest_wide do in general?
+
+- `A`: It returns the smallest wide-gap number in the list, or -1 if the list is empty or has no wide-gap number.
+- `B`: It returns the first wide-gap number.
+- `C`: It returns the largest wide-gap number.
+- `D`: It returns True when every number is a wide-gap number.
+
+Choose exactly one option.
+
+### c
+
+Which list of four positive integers makes smallest_wide return -1?
+
+- `A`: [12, 8, 21, 10]
+- `B`: [13, 8, 21, 10]
+- `C`: [135, 12, 8, 21]
+- `D`: [2468, 12, 8, 10]
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

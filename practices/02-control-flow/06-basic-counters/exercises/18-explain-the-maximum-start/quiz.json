@@ -1,0 +1,39 @@
+{
+  "id": "py.m02.cnt.w01",
+  "title": "Explain the Maximum Start",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "If the largest starts at 0, what happens for -5 and -1?",
+      "options": {
+        "A": "The program prints 0, which is greater than both values",
+        "B": "The program prints -1, because 0 is ignored",
+        "C": "The program prints -5",
+        "D": "The program cannot compare negative numbers"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "What is a correct start for -5 and -1?",
+      "options": {
+        "A": "Start at 0",
+        "B": "Start at the first value, -5",
+        "C": "Start at 1",
+        "D": "Start at 100"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "What is a correct start for 3 and 1?",
+      "options": {
+        "A": "Start at the first value, 3",
+        "B": "Start at -1",
+        "C": "The start must be 0 for positive values",
+        "D": "Start at 1 and never compare 3"
+      }
+    }
+  ]
+}

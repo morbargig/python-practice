@@ -1,0 +1,50 @@
+{
+  "id": "recursion-exam-03-q01",
+  "title": "Wide-gap numbers",
+  "questions": [
+    {
+      "id": "a",
+      "type": "single-choice",
+      "prompt": "What does is_wide_gap(135) return?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "135",
+        "D": "3"
+      }
+    },
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "What does is_wide_gap(131) return?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "131",
+        "D": "1"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "single-choice",
+      "prompt": "What does is_wide_gap(12) return?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "12",
+        "D": "2"
+      }
+    },
+    {
+      "id": "c",
+      "type": "single-choice",
+      "prompt": "What does is_wide_gap(num) do in general?",
+      "options": {
+        "A": "It returns False for a one-digit number. For a number with two or more digits, it returns True only when every pair of neighboring digits differs by 2 or more.",
+        "B": "It returns True for every one-digit number.",
+        "C": "It returns True when neighboring digits differ by 1.",
+        "D": "It returns the largest digit."
+      }
+    }
+  ]
+}

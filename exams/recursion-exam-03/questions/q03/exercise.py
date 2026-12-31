@@ -1,6 +1,6 @@
 # Question 3. Reverse a range with two indexes.
 # The function reverse_range is given. Do not change it.
-# Write the trace in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def reverse_range(values, left, right):
@@ -11,7 +11,7 @@ def reverse_range(values, left, right):
 
 
 def main():
-    print("Write the trace in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

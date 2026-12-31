@@ -1,0 +1,50 @@
+{
+  "id": "recursion-exam-01-q01",
+  "title": "Trace a digit product",
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single-choice",
+      "prompt": "In the trace of digit_product(234), which call is the base case?",
+      "options": {
+        "A": "digit_product(2)",
+        "B": "digit_product(23)",
+        "C": "digit_product(234)",
+        "D": "digit_product(4)"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "single-choice",
+      "prompt": "What does digit_product(23) return during that trace?",
+      "options": {
+        "A": "6",
+        "B": "2",
+        "C": "3",
+        "D": "5"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "single-choice",
+      "prompt": "What is the returned value of digit_product(234)?",
+      "options": {
+        "A": "9",
+        "B": "24",
+        "C": "234",
+        "D": "0"
+      }
+    },
+    {
+      "id": "b",
+      "type": "single-choice",
+      "prompt": "What is the returned value of digit_product(105)?",
+      "options": {
+        "A": "0",
+        "B": "5",
+        "C": "6",
+        "D": "105"
+      }
+    }
+  ]
+}

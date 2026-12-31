@@ -11,7 +11,7 @@
 | נקודות | 15 |
 | מטרות למידה | לעבור על ערכים דמויי רשומה. לכתוב פונקציית עזר לאינדקס אחד. ליצור רשימת תוצאה חדשה. |
 | ידע קודם | רשימות, פונקציות והשוואות |
-| בדיקה | אוטומטית וידנית |
+| בדיקה | אוטומטית |
 
 יומן מזג אוויר הוא רשימה של קריאות. כל קריאה היא רשימה `[day, temperature]`.
 
@@ -48,7 +48,7 @@ def heat_jump_days(log, limit):
 1. מה האורך הקטן ביותר האפשרי של הרשימה שמוחזרת מ-`heat_jump_days`? תנו יומן באורך 4 וערך `limit` שמגיעים לאורך הזה.
 2. מה האורך הגדול ביותר האפשרי של הרשימה שמוחזרת מ-`heat_jump_days`? תנו יומן באורך 4 וערך `limit` שמגיעים לאורך הזה.
 
-כתבו את סעיף ג ב-`answer.md`.
+בוחרים את תשובות השאלון לסעיף ג ב-`answers.json`. משאירים ערך `null` עד שבוחרים.
 
 ## הגבלות
 
@@ -88,3 +88,63 @@ python -m pytest exams/mock-exam-01/questions/q05
 העמוד באנגלית: [README.md](README.md).
 
 </div>
+
+## Quiz
+
+### c1
+
+A log has n readings. What is the smallest possible length of the list returned by heat_jump_days?
+
+- `A`: 0
+- `B`: 1
+- `C`: n
+- `D`: n - 1
+
+Choose exactly one option.
+
+### c2
+
+Which log of length 4 and limit reach that smallest length?
+
+- `A`: [[1, 10], [2, 10], [3, 10], [4, 10]] with limit 3
+- `B`: [[1, 10], [2, 20], [3, 30], [4, 40]] with limit 3
+- `C`: [[1, 20], [2, 21], [3, 26], [4, 30]] with limit 3
+- `D`: [[1, 1], [2, 5], [3, 9], [4, 13]] with limit 3
+
+Choose exactly one option.
+
+### c3
+
+What is the largest possible length of the list returned by heat_jump_days for a log of length 4?
+
+- `A`: 4
+- `B`: 3
+- `C`: 2
+- `D`: 1
+
+Choose exactly one option.
+
+### c4
+
+Which log of length 4 and limit reach that largest length?
+
+- `A`: [[1, 1], [2, 5], [3, 9], [4, 13]] with limit 3
+- `B`: [[1, 10], [2, 10], [3, 10], [4, 10]] with limit 3
+- `C`: [[1, 20], [2, 21], [3, 22], [4, 23]] with limit 3
+- `D`: [[1, 4], [2, 3], [3, 2], [4, 1]] with limit 0
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
