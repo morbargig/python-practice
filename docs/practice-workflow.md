@@ -23,7 +23,7 @@ python -m pytest practices/01-python-basics/01-variables/exercises/02-trace-next
 9. Compare the actual lines with the expected lines. The failure shows an Expected block and a Got block.
 10. Read the hint. The hint does not tell you the cause, and it does not give the solution.
 11. Change the program and run the test again.
-12. When the page has a quiz, start the quiz from the repository root:
+12. When the page has a quiz, open a file in that folder, choose **Quiz: Closest Quiz** in **Run and Debug**, and click the green play button. You can also start the quiz from the repository root:
 
 ```bash
 python scripts/run_quiz.py PATH_TO_EXERCISE

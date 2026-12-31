@@ -79,6 +79,8 @@ Other launch choices:
 | **Pytest: Closest Test** | The test file for the open exercise, challenge, or exam question |
 | **Pytest: Current Folder** | Every test in the open file's folder |
 | **Pytest: Choose File or Folder** | A path you type, such as `practices/01-python-basics` |
+| **Quiz: Closest Quiz** | The quiz in the open exercise or exam question folder |
+| **Quiz: Choose Folder** | A quiz folder you type, such as `exams/recursion-exam-01/questions/q01` |
 | **Python: Current File** | The open Python file, such as `exercise.py` |
 
 You can also run these commands from the repository root after you activate `.venv`. On Windows PowerShell and Command Prompt, use `python -m pytest`.

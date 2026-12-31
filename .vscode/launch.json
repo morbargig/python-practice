@@ -104,6 +104,42 @@
       "windows": {
         "python": "${workspaceFolder}/.venv/Scripts/python.exe"
       }
+    },
+    {
+      "name": "Quiz: Closest Quiz",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/.vscode/run_closest_quiz.py",
+      "args": ["${file}"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true,
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "preLaunchTask": "Ensure Python venv",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}"
+      },
+      "windows": {
+        "python": "${workspaceFolder}/.venv/Scripts/python.exe"
+      }
+    },
+    {
+      "name": "Quiz: Choose Folder",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/run_quiz.py",
+      "args": ["${workspaceFolder}/${input:quizPath}"],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true,
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "preLaunchTask": "Ensure Python venv",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}"
+      },
+      "windows": {
+        "python": "${workspaceFolder}/.venv/Scripts/python.exe"
+      }
     }
   ],
   "inputs": [
@@ -118,6 +154,12 @@
       "type": "promptString",
       "description": "Test file or folder (relative to workspace)",
       "default": "practices/01-python-basics/03-input-and-output/exercises/01-print-a-message"
+    },
+    {
+      "id": "quizPath",
+      "type": "promptString",
+      "description": "Quiz folder (relative to workspace)",
+      "default": "practices/01-python-basics/01-variables/exercises/07-explain-a-clear-name"
     }
   ]
 }

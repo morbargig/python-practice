@@ -173,7 +173,7 @@ python3 -m pytest practices/01-python-basics/03-input-and-output/exercises/01-pr
 
 The pytest guide is [How to invoke pytest](https://docs.pytest.org/en/stable/how-to/usage.html).
 
-When an exercise has a quiz, start it from the repository root:
+When an exercise has a quiz, open a file in that folder, choose **Quiz: Closest Quiz** in **Run and Debug**, and click the green play button. You can also start it from the repository root:
 
 ```bash
 python scripts/run_quiz.py practices/01-python-basics/01-variables/exercises/07-explain-a-clear-name
