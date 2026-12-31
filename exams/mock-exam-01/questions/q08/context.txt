@@ -1,0 +1,7 @@
+A matrix has at least 3 rows and 3 columns.
+
+A boundary cell is on the first row, the last row, the first column, or the last column.
+
+An interior cell is any other cell.
+
+A matrix is layered when every interior value is greater than or equal to every boundary value.

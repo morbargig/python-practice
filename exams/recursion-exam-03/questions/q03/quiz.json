@@ -46,5 +46,9 @@
         "D": "It raises an error."
       }
     }
-  ]
+  ],
+  "context": {
+    "text": "Assume values is a list of integers. left and right are indexes. Assume 0 <= left and right < len(values). The function may receive left greater than right. This function changes the original list. It does not create a new list. It does not return a result value.",
+    "codeFile": "context.py"
+  }
 }

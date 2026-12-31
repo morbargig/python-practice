@@ -11,12 +11,17 @@ They are not hidden.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 QUESTION_TYPES = frozenset({"single-choice", "multiple-select", "true-false"})
-QUIZ_FIELDS = frozenset({"id", "title", "questions"})
-QUESTION_FIELDS = frozenset({"id", "type", "prompt", "options"})
+QUIZ_FIELDS = frozenset({"id", "title", "questions", "context"})
+QUESTION_FIELDS = frozenset({"id", "type", "prompt", "options", "context"})
+CONTEXT_FIELDS = frozenset({"text", "code", "codeFile", "textFile"})
+CONTEXT_FILE_SUFFIXES = frozenset({".py", ".txt"})
+BLOCKED_CONTEXT_NAMES = frozenset({"quiz.json", "answers.json", "test_exercise.py"})
 TRUE_FALSE_OPTIONS = {"T": "True", "F": "False"}
+WINDOWS_DRIVE = re.compile(r"^[A-Za-z]:")
 
 
 class QuizError(ValueError):
@@ -59,6 +64,8 @@ def validate_quiz(quiz: dict) -> list[str]:
     title = quiz.get("title")
     if title is not None and (not isinstance(title, str) or not title.strip()):
         errors.append("quiz title must be a non-empty string when present")
+    if "context" in quiz:
+        errors.extend(validate_context(quiz.get("context"), "quiz context"))
     questions = quiz.get("questions")
     if not isinstance(questions, list) or not questions:
         errors.append("quiz must contain at least one question")
@@ -86,6 +93,8 @@ def validate_quiz(quiz: dict) -> list[str]:
         prompt = question.get("prompt")
         if not isinstance(prompt, str) or not prompt.strip():
             errors.append(f"{label} prompt must be a non-empty string")
+        if "context" in question:
+            errors.extend(validate_context(question.get("context"), f"{label} context"))
         options = question.get("options")
         if qtype == "true-false":
             if options is None:
@@ -106,9 +115,142 @@ def validate_quiz(quiz: dict) -> list[str]:
     return errors
 
 
+def validate_context(context, label: str) -> list[str]:
+    """Return validation errors for one optional quiz or question context."""
+    errors = []
+    if not isinstance(context, dict):
+        return [f"{label} must be a JSON object"]
+    extra = sorted(set(context) - CONTEXT_FIELDS)
+    if extra:
+        errors.append(f"{label} has unexpected fields: {', '.join(extra)}")
+    if not context:
+        errors.append(f"{label} must name text, code, codeFile, or textFile")
+        return errors
+    if "code" in context and "codeFile" in context:
+        errors.append(f"{label} cannot set both code and codeFile")
+    if "text" in context and "textFile" in context:
+        errors.append(f"{label} cannot set both text and textFile")
+    for field in ("text", "code"):
+        if field not in context:
+            continue
+        value = context.get(field)
+        if not isinstance(value, str) or not value.strip():
+            errors.append(f"{label} {field} must be a non-empty string")
+    for field in ("codeFile", "textFile"):
+        if field not in context:
+            continue
+        errors.extend(validate_context_path(context.get(field), f"{label} {field}"))
+    return errors
+
+
+def validate_context_path(raw, label: str) -> list[str]:
+    """Reject absolute paths, parent walks, and blocked file names."""
+    if not isinstance(raw, str) or not raw.strip():
+        return [f"{label} must be a non-empty relative path"]
+    text = raw.strip().replace("\\", "/")
+    if text.startswith("/") or text.startswith("~") or WINDOWS_DRIVE.match(text):
+        return [f"{label} must stay inside the exercise folder"]
+    parts = [part for part in text.split("/") if part not in ("", ".")]
+    if not parts or ".." in parts:
+        return [f"{label} must stay inside the exercise folder"]
+    name = parts[-1]
+    suffix = Path(name).suffix.lower()
+    if suffix not in CONTEXT_FILE_SUFFIXES:
+        return [f"{label} must be a .py or .txt file"]
+    if name in BLOCKED_CONTEXT_NAMES:
+        return [f"{label} cannot use {name}"]
+    return []
+
+
+def resolve_context_file(exercise_dir: Path, raw: str) -> Path:
+    """Return a context file that stays inside the exercise folder."""
+    errors = validate_context_path(raw, "context file")
+    if errors:
+        raise QuizError(errors[0])
+    folder = Path(exercise_dir).resolve()
+    relative = Path(str(raw).strip().replace("\\", "/"))
+    resolved = (folder / relative).resolve()
+    try:
+        resolved.relative_to(folder)
+    except ValueError as error:
+        raise QuizError("context file must stay inside the exercise folder") from error
+    if not resolved.is_file():
+        raise QuizError(f"context file is missing: {raw}")
+    return resolved
+
+
+def read_context_file(path: Path) -> str:
+    """Read a context file as text. Do not execute it."""
+    try:
+        text = Path(path).read_text(encoding="utf-8")
+    except OSError as error:
+        raise QuizError(f"context file could not be read: {error}") from error
+    if not text.strip():
+        raise QuizError(f"context file is empty: {Path(path).name}")
+    return text.replace("\r\n", "\n").replace("\r", "\n")
+
+
+def load_context_block(exercise_dir: Path, context: dict | None) -> dict:
+    """Load one context object into display text and code. Missing context is empty."""
+    loaded = {"text": "", "code": ""}
+    if not context:
+        return loaded
+    errors = validate_context(context, "context")
+    if errors:
+        raise QuizError("quiz context is not valid:\n- " + "\n- ".join(errors))
+    if "text" in context:
+        loaded["text"] = context["text"].replace("\r\n", "\n").replace("\r", "\n")
+    elif "textFile" in context:
+        loaded["text"] = read_context_file(resolve_context_file(exercise_dir, context["textFile"]))
+    if "code" in context:
+        loaded["code"] = context["code"].replace("\r\n", "\n").replace("\r", "\n")
+    elif "codeFile" in context:
+        loaded["code"] = read_context_file(resolve_context_file(exercise_dir, context["codeFile"]))
+    return loaded
+
+
+def merge_context(base: dict, extra: dict) -> dict:
+    """Join quiz-level context with question-level context."""
+    text_parts = [part.strip("\n") for part in (base.get("text"), extra.get("text")) if part and part.strip()]
+    code_parts = [part for part in (base.get("code"), extra.get("code")) if part and part.strip()]
+    code = "\n\n".join(part.rstrip("\n") for part in code_parts)
+    if code:
+        code += "\n"
+    return {
+        "text": "\n\n".join(text_parts),
+        "code": code,
+    }
+
+
+def validate_quiz_files(exercise_dir: Path, quiz: dict) -> list[str]:
+    """Check that every context file exists and stays inside the exercise folder."""
+    errors = []
+    folder = Path(exercise_dir)
+    blocks = []
+    if "context" in quiz:
+        blocks.append(("quiz context", quiz.get("context")))
+    for question in quiz.get("questions") or []:
+        if isinstance(question, dict) and "context" in question:
+            blocks.append((f"question {question.get('id')} context", question.get("context")))
+    for label, context in blocks:
+        if not isinstance(context, dict):
+            continue
+        for field in ("codeFile", "textFile"):
+            if field not in context:
+                continue
+            try:
+                resolve_context_file(folder, context[field])
+            except QuizError as error:
+                errors.append(f"{label} {field}: {error}")
+    return errors
+
+
 def load_quiz(path: Path) -> dict:
-    quiz = _read_json(Path(path), "quiz.json")
+    quiz_path = Path(path)
+    quiz = _read_json(quiz_path, "quiz.json")
     errors = validate_quiz(quiz)
+    if not errors:
+        errors.extend(validate_quiz_files(quiz_path.parent, quiz))
     if errors:
         raise QuizError("quiz.json is not valid:\n- " + "\n- ".join(errors))
     return quiz

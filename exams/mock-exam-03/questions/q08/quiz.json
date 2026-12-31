@@ -22,5 +22,8 @@
         "F": "False"
       }
     }
-  ]
+  ],
+  "context": {
+    "textFile": "context.txt"
+  }
 }

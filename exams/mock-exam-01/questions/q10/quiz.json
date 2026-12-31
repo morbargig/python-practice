@@ -57,5 +57,9 @@
         "D": "It returns how many falling numbers the list has."
       }
     }
-  ]
+  ],
+  "context": {
+    "text": "A positive integer is a falling number when it has at least two digits and each digit is strictly greater than the digit to its right. Part a traces is_falling(9521) and is_falling(9551). The list for part b is values = [12, 41, 21, 9].",
+    "codeFile": "context.py"
+  }
 }

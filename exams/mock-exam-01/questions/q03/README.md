@@ -76,7 +76,7 @@ Write the choices in `answers.json`.
 1. Read the supplied Python code.
 2. Study each question.
 3. Choose the correct answer.
-4. Save the answers in `answers.json`.
+4. Start the quiz and choose the answers in the window.
 5. Run the test.
 6. Review the feedback.
 7. Retry when an answer is incorrect.
@@ -91,6 +91,32 @@ This demonstration is not Question 3. It only shows the answer format:
   "b": "D",
   "c": "A"
 }
+```
+
+## Start the quiz
+
+From the repository root:
+
+```bash
+python scripts/run_quiz.py exams/mock-exam-01/questions/q03
+```
+
+On some computers the command is `python3`.
+
+Choose your answers in the window.
+
+Your answers will be saved automatically in `answers.json`.
+
+If a window cannot open, the same command uses the terminal.
+
+Do not edit `answers.json` by hand.
+
+## Check your answers
+
+From the repository root:
+
+```bash
+python -m pytest exams/mock-exam-01/questions/q03
 ```
 
 ## Restrictions
@@ -133,7 +159,7 @@ python -m pytest exams/mock-exam-01/questions/q03
 
 `UNRESOLVED` means a choice is still `null`.
 
-If a test fails, change the choice in `answers.json` and run the same command again. The failure names the part. It does not print the correct choice.
+If a test fails, open the quiz again, change the choice, and run the same command again. The failure names the part. It does not print the correct choice.
 
 This is unofficial self-practice. The public tests must store the expected choices to check correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 

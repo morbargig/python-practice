@@ -1,0 +1,7 @@
+A match log is a list of readings. Each reading is a list [round, score].
+
+A recovery at index k happens only when k is greater than 0, the score at k - 1 is less than floor, and the score at k is greater than or equal to floor.
+
+Index 0 is never a recovery. A previous score equal to floor is not below the floor. A current score equal to floor is a recovery if the previous score is below the floor.
+
+Example: [[1, 40], [2, 55], [3, 48], [4, 62], [5, 51]] with floor = 50 has recoveries in rounds 2 and 4.

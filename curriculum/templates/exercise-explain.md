@@ -16,9 +16,9 @@ SUBJECT · Explain the algorithm · LEVEL
 
 Ask a why question. Turn each original written prompt into one or more quiz questions. Do not include the correct choice in a hint.
 
-The student saves choices in `answers.json`. The questions are in `quiz.json`.
+The student starts the quiz with `python scripts/run_quiz.py PATH_TO_EXERCISE`. The choices save in `answers.json`. The questions are in `quiz.json`.
 
-Show quiz instructions only on a page that has a quiz.
+Show quiz instructions only on a page that has a quiz. Do not tell the student to edit `answers.json` by hand.
 
 ## Input
 
@@ -50,7 +50,25 @@ Do not print the assessed answers on this page.
 
 ## How to submit
 
-Leave a value as `null` until you choose. Save the choices in `answers.json`.
+Leave a value as `null` until you choose. Start the quiz. The choices save in `answers.json`.
+
+## Start the quiz
+
+From the repository root:
+
+```bash
+python scripts/run_quiz.py practices/MODULE/SUBJECT/exercises/FOLDER
+```
+
+Choose your answers in the window.
+
+Your answers will be saved automatically.
+
+## Check your answers
+
+```bash
+python -m pytest practices/MODULE/SUBJECT/exercises/FOLDER
+```
 
 ## Test
 

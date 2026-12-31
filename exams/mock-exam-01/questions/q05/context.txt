@@ -1,0 +1,7 @@
+A weather log is a list of readings. Each reading is a list [day, temperature].
+
+A heat jump at index k happens only when k is greater than 0, and the temperature at k is greater than the temperature at k - 1 by more than limit.
+
+Index 0 is never a heat jump. A rise equal to limit is not a heat jump.
+
+Example: [[1, 20], [2, 21], [3, 26], [4, 25], [5, 30]] with limit = 3 has heat jumps on days 3 and 5.

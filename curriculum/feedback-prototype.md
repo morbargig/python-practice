@@ -13,7 +13,7 @@ What already works:
 - After data types, a test may also read the names stored in `main`. Students do not call `locals()`. The inspector in [inspect_main.py](../tests/inspect_main.py) reads the frame's local names. It does not call `locals()`.
 - [validate.yml](../.github/workflows/validate.yml) is repository integrity. It checks structure, links, examples, helper tests, and unfinished starters. It stays green while the starters are unfinished. It does not grade a finished student folder.
 - [exercise-tests.yml](../.github/workflows/exercise-tests.yml) grades a submission on `student/answers`, on a pull request into that branch, or when an instructor starts it. It does not run on the teaching branch. A starter fails there until the program is written. A wrong program fails there too.
-- Explain tasks are quizzes. Pytest grades the choices in `answers.json`.
+- Explain tasks are quizzes. Students start the quiz with `python scripts/run_quiz.py`. Pytest grades the choices in `answers.json`.
 - The nine steps, the glossary, and the activity types are consistent.
 
 Weaknesses this prototype answers:

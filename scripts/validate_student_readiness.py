@@ -150,6 +150,8 @@ def check_practice_exercise(errors, exercise):
             fail(errors, f"{exercise['id']} still has the retired answer.md file")
         if "answers.json" not in readme:
             fail(errors, f"{exercise['id']} README does not tell the student to use answers.json")
+        if "scripts/run_quiz.py" not in readme:
+            fail(errors, f"{exercise['id']} README does not tell the student to start the quiz")
         exercise_path = folder / "exercise.py"
         if exercise_path.is_file():
             source = exercise_path.read_text(encoding="utf-8")
@@ -264,8 +266,12 @@ def check_exam(errors, exam_dir):
                 fail(errors, f"{exam_id} {qid} must not keep the retired answer.md file")
             if "answers.json" not in readme_q:
                 fail(errors, f"{exam_id} {qid} README does not tell the student to use answers.json")
+            if "scripts/run_quiz.py" not in readme_q:
+                fail(errors, f"{exam_id} {qid} README does not tell the student to start the quiz")
             if hebrew_q and "answers.json" not in hebrew_q:
                 fail(errors, f"{exam_id} {qid} Hebrew README does not tell the student to use answers.json")
+            if hebrew_q and "scripts/run_quiz.py" not in hebrew_q:
+                fail(errors, f"{exam_id} {qid} Hebrew README does not tell the student to start the quiz")
         for required in question.get("required") or []:
             token = required.split("(")[0]
             simple = token.split(".")[-1]

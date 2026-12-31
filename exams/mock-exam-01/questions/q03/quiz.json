@@ -35,5 +35,9 @@
         "D": "The claim is true. A True result means the list strictly decreases and then strictly increases, so no two neighbors are equal."
       }
     }
-  ]
+  ],
+  "context": {
+    "text": "The list for part a is values = [9, 6, 3, 4, 8, 8].",
+    "codeFile": "context.py"
+  }
 }

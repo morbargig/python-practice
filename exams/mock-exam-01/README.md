@@ -71,8 +71,8 @@ Useful pages:
 2. Read `README.md` or `README.he.md`.
 3. Write code in `exercise.py`. Keep the given names.
 4. Remove `raise NotImplementedError` when you write a function or a method.
-5. When a question has a quiz, choose the answers in `answers.json`.
-6. Leave a quiz value as `null` until you choose.
+5. When a question has a quiz, run `python scripts/run_quiz.py` on that question folder. The answers save in `answers.json`.
+6. Leave a quiz value as `null` until you choose. Do not edit `answers.json` by hand.
 
 Print and return stay different. If the question asks for a returned value, return it.
 

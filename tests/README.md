@@ -52,3 +52,5 @@ python -m pytest tests
 The design notes are in [feedback-prototype.md](../curriculum/feedback-prototype.md).
 
 Each exercise test file is named `test_exercise.py`. `pytest.ini` uses importlib mode so those tests can be collected together. The helper tests live in this folder. They are not exercise tests.
+
+Quiz grading lives in [quiz.py](quiz.py). Students start a quiz with `python scripts/run_quiz.py PATH_TO_EXERCISE`. That runner saves `answers.json`. It does not grade the quiz. When a quiz has Python code, `quiz.json` names a local `context.py` or `context.txt` file. The runner shows that file. It does not run it. The runner tests in [test_quiz_runner.py](test_quiz_runner.py) do not open a window.

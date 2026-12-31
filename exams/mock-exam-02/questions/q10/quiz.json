@@ -57,5 +57,9 @@
         "D": "It returns how many step numbers the list has."
       }
     }
-  ]
+  ],
+  "context": {
+    "text": "A positive integer is a step number when it has at least two digits and each pair of neighboring digits differs by exactly 1. Part a traces is_step(2321) and is_step(2324). The list for part b is values = [14, 45, 23, 8].",
+    "codeFile": "context.py"
+  }
 }

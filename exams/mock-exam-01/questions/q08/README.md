@@ -106,7 +106,7 @@ Choose `T` or `F`.
 1. Read the supplied Python code.
 2. Study each question.
 3. Choose the correct answer.
-4. Save the answers in `answers.json`.
+4. Start the quiz and choose the answers in the window.
 5. Run the test.
 6. Review the feedback.
 7. Retry when an answer is incorrect.
@@ -114,6 +114,32 @@ Choose `T` or `F`.
 Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
 
 This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
+
+## Start the quiz
+
+From the repository root:
+
+```bash
+python scripts/run_quiz.py exams/mock-exam-01/questions/q08
+```
+
+On some computers the command is `python3`.
+
+Choose your answers in the window.
+
+Your answers will be saved automatically in `answers.json`.
+
+If a window cannot open, the same command uses the terminal.
+
+Do not edit `answers.json` by hand.
+
+## Check your answers
+
+From the repository root:
+
+```bash
+python -m pytest exams/mock-exam-01/questions/q08
+```
 
 ---
 
