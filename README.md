@@ -21,7 +21,7 @@ Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings,
 | [Expert Algorithms](practices/14-expert-algorithms/README.md) | Stacks, queues, backtracking, dynamic programming, and graphs stay planned. |
 | [Practices](practices/README.md) | All 14 modules |
 | [Challenges](challenges/README.md) | Combined tasks |
-| [Mock exams](exams/README.md) | Unofficial practice papers |
+| [Mock exams](exams/README.md) | Unofficial practice papers and recursion topic exams |
 | [Templates](curriculum/templates/README.md) | The pattern for a later subject |
 | [Notebook](labs/README.md) | Google Colab |
 | [Dev container](.devcontainer/README.md) | Python 3.12 inside VS Code or Codespaces |
@@ -172,7 +172,7 @@ curriculum/     Metadata, glossary, templates
 docs/           Getting started and the practice workflow
 .devcontainer/  Python environment for VS Code and Codespaces
 challenges/     Combined tasks
-exams/          Mock exams. Mock Exam 01 and Mock Exam 02 are unofficial practice.
+exams/          Mock exams and recursion topic exams. Mock Exam 01, Mock Exam 02, and Mock Exam 03 are unofficial practice.
 labs/           Old Colab entry
 tests/          Shared test helper
 ```

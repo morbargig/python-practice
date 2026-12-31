@@ -312,8 +312,15 @@ def main():
     elif pytest_could_not_collect(strings_output):
         print(strings_output)
         errors += fail("Data Structures tests have collection errors")
-    for exam_id in ("mock-exam-01", "mock-exam-02"):
-        exam_question = ROOT / "exams" / exam_id / "questions/q01"
+    for exam_id, question_id in (
+        ("mock-exam-01", "q01"),
+        ("mock-exam-02", "q01"),
+        ("mock-exam-03", "q01"),
+        ("recursion-exam-01", "q03"),
+        ("recursion-exam-02", "q05"),
+        ("recursion-exam-03", "q04"),
+    ):
+        exam_question = ROOT / "exams" / exam_id / "questions" / question_id
         if not exam_question.is_dir():
             continue
         exam = subprocess.run(

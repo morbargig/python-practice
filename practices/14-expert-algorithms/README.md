@@ -8,7 +8,6 @@ Teach a subject when its prerequisites are done. The module number is not the te
 
 | Subject | Status | Start |
 | --- | --- | --- |
-| Recursion | moved | [practices/03-functions/03-recursion](../03-functions/03-recursion/README.md) |
 | Stacks | planned | Not written yet |
 | Queues | planned | Not written yet |
 | Backtracking | planned | Not written yet |

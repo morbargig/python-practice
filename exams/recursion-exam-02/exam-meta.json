@@ -1,0 +1,15 @@
+{
+  "id": "recursion-exam-02",
+  "title": "Recursion Exam 02 — Intermediate",
+  "official": false,
+  "topicExam": true,
+  "durationMinutes": 75,
+  "totalPoints": 60,
+  "questions": [
+    {"number": 1, "id": "q01", "title": "Trace odd digits with a helper", "points": 12, "path": "questions/q01"},
+    {"number": 2, "id": "q02", "title": "Search a list by recursion", "points": 12, "path": "questions/q02"},
+    {"number": 3, "id": "q03", "title": "Stop at the first non-positive value", "points": 12, "path": "questions/q03"},
+    {"number": 4, "id": "q04", "title": "Explain a digit count", "points": 12, "path": "questions/q04"},
+    {"number": 5, "id": "q05", "title": "Count values with odd digits", "points": 12, "path": "questions/q05"}
+  ]
+}

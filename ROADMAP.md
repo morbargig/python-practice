@@ -5,8 +5,8 @@ The subject order is the prerequisite order in [curriculum/metadata/curriculum.j
 | Status | What |
 | --- | --- |
 | Published | Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings, Lists, and Recursion |
-| Planned pages only | The rest of Functions, the rest of Data Structures, modules 05 through 13, Expert Algorithms, mock exams 03 through 05 |
-| Unofficial practice | [Mock Exam 01](exams/mock-exam-01/README.md) and [Mock Exam 02](exams/mock-exam-02/README.md) |
+| Planned pages only | The rest of Functions, the rest of Data Structures, modules 05 through 13, Expert Algorithms, mock exams 04 through 05 |
+| Unofficial practice | [Mock Exam 01](exams/mock-exam-01/README.md), [Mock Exam 02](exams/mock-exam-02/README.md), [Mock Exam 03](exams/mock-exam-03/README.md), and the [recursion topic exams](exams/README.md) |
 
 ## Published now
 
@@ -46,4 +46,6 @@ Recursion is published. Stacks, queues, backtracking, dynamic programming, and g
 
 ## Exams
 
-Five mock exams are planned. [Mock Exam 01](exams/mock-exam-01/README.md) and [Mock Exam 02](exams/mock-exam-02/README.md) are unofficial practice. They are not an official exam until the instructor supplies the syllabus. Mock exams 03 through 05 are not written yet.
+Five mock exams are planned. [Mock Exam 01](exams/mock-exam-01/README.md), [Mock Exam 02](exams/mock-exam-02/README.md), and [Mock Exam 03](exams/mock-exam-03/README.md) are unofficial practice. They are not an official exam until the instructor supplies the syllabus. Mock exams 04 and 05 are not written yet.
+
+Three topic-specific recursion exams are unofficial practice. They are not a complete 97103 paper. See [exams](exams/README.md).
