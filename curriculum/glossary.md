@@ -79,3 +79,7 @@ Use these words in every subject. A new term is added here before a subject uses
 | call | קריאה | Run a function. Write its name and parentheses. |
 | parameter | פרמטר | A name in the function definition. The call stores an argument in that name. |
 | argument | ארגומנט | A value passed into a function call. |
+| recursion | רקורסיה | A function calls itself. |
+| base case | מקרה בסיס | The call that stops. It is also called the stop condition. |
+| recursive case | מקרה רקורסיבי | The call that uses a smaller input. |
+| call stack | מחסנית קריאות | The unfinished calls that wait until a later call returns. |

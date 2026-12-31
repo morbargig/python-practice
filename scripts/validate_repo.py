@@ -66,6 +66,9 @@ DATA_STRUCTURES_EXAMPLE_OUTPUT = {
     "strings/examples.py": "c\n4\ne\ncode\n",
     "lists/examples.py": "5\n3\n8\n4\n2\n4\n",
 }
+EXPERT_EXAMPLE_OUTPUT = {
+    "recursion/examples.py": "3\n2\n1\nDone\n6\n24\n13\n12\n",
+}
 RESULT_STYLES = ("print", "return")
 ORIGINAL_STUDY_ORDER = [
     "py.l01.e01", "py.l01.p01", "py.l01.e02", "py.l01.e03", "py.l01.p02", "py.l01.w01",
@@ -453,6 +456,16 @@ def check_examples():
         )
         if result.returncode != 0 or result.stdout != expected:
             errors += fail(f"data structures {relative} output changed")
+    expert = ROOT / "practices/14-expert-algorithms"
+    for relative, expected in EXPERT_EXAMPLE_OUTPUT.items():
+        result = subprocess.run(
+            [sys.executable, str(expert / relative)],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0 or result.stdout != expected:
+            errors += fail(f"expert algorithms {relative} output changed")
     return errors
 
 

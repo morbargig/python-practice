@@ -4,8 +4,8 @@ The subject order is the prerequisite order in [curriculum/metadata/curriculum.j
 
 | Status | What |
 | --- | --- |
-| Published | Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings, and Lists |
-| Planned pages only | The rest of Functions, the rest of Data Structures, modules 05 through 14, mock exams 03 through 05 |
+| Published | Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings, Lists, and Recursion |
+| Planned pages only | The rest of Functions, the rest of Data Structures, modules 05 through 13, the rest of Expert Algorithms, mock exams 03 through 05 |
 | Unofficial practice | [Mock Exam 01](exams/mock-exam-01/README.md) and [Mock Exam 02](exams/mock-exam-02/README.md) |
 
 ## Published now
@@ -21,6 +21,8 @@ Parameters and Return teaches a parameter, an argument, and a returned value. Pr
 Strings teaches a character, an index, the length, a walk through the characters, and a new string. The programs print. They do not use lists. No PDF row maps to this subject.
 
 Lists teaches a list, an index, the length, a walk, a count, a change to the original list, and a new list. Some functions return a value. Print and return stay different. Eight PDF rows map to this subject. Those rows stay planned because their original problem text is not stored in this repository.
+
+Recursion teaches a function that calls itself, a base case, a recursive case, a returned value, and a list walk with an index. Recursion is published at [practices/14-expert-algorithms/recursion](practices/14-expert-algorithms/recursion/README.md). The other Expert Algorithms subjects stay planned. No PDF row maps to this subject.
 
 None of the published tasks is an official exam.
 
@@ -40,7 +42,7 @@ Lists use basic counters from control flow. The harder counting problems stay in
 
 ## Expert track
 
-Recursion, stacks, queues, backtracking, dynamic programming, and graphs. Expert is the track name. It is not a difficulty level. This track is not required for the exam path.
+Recursion is published. Stacks, queues, backtracking, dynamic programming, and graphs stay planned. Expert is the track name. It is not a difficulty level. This track is not required for the exam path.
 
 ## Exams
 

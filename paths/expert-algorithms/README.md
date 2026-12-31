@@ -41,7 +41,7 @@ Required subjects, in prerequisite order:
 35. [Grid Neighbors](../../practices/09-grid-algorithms/README.md)
 36. [Blocks and Spiral Order](../../practices/09-grid-algorithms/README.md)
 37. [Islands](../../practices/09-grid-algorithms/README.md)
-38. [Recursion](../../practices/14-expert-algorithms/README.md)
+38. [Recursion](../../practices/14-expert-algorithms/recursion/README.md)
 39. [Stacks](../../practices/14-expert-algorithms/README.md)
 40. [Queues](../../practices/14-expert-algorithms/README.md)
 41. [Backtracking](../../practices/14-expert-algorithms/README.md)
