@@ -115,7 +115,7 @@ These public tests store the expected lines so they can check the result. A pers
 
 ## Common mistakes
 
-- Every integer from 7 down to 1 is added.
+- Every integer from 7 down is added without checking the step.
 - The function is treated as if it stopped at 0 only.
 - The returned value is not printed.
 

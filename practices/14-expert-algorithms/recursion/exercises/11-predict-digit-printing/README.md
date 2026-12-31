@@ -65,7 +65,7 @@ Compute the lines by hand. This page does not show the output of the program in 
 ## Edge cases
 
 - A one-digit number prints that digit.
-- `508` has a 0 in the middle.
+- Read what `n % 10` and `n // 10` do with `508`.
 - The base case is `n < 10`.
 
 ## Steps
@@ -117,8 +117,8 @@ These public tests store the expected lines so they can check the result. A pers
 
 ## Common mistakes
 
-- The digits are printed from left to right.
-- The middle 0 is skipped.
+- The printed order is guessed from the first digit.
+- A printed digit is missing.
 - `/` is used instead of `//`.
 
 The subject page is [README.md](../../README.md).

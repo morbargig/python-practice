@@ -65,7 +65,7 @@ A program that only calls `show(0)` prints `end`. That is not this exercise.
 ## Edge cases
 
 - `show(0)` would print only `end`.
-- `3` is printed last, not first.
+- Read whether each call prints before or after the next call.
 
 ## Steps
 
@@ -116,8 +116,8 @@ These public tests store the expected lines so they can check the result. A pers
 
 ## Common mistakes
 
-- The numbers are printed from 3 down to 1.
-- `end` is printed last.
+- The printed order is guessed from the first call only.
+- `end` is missing.
 - Print and return are treated as the same step.
 
 The subject page is [README.md](../../README.md).

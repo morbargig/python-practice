@@ -76,8 +76,8 @@ Compute the structured lines by hand. This page does not show those lines.
 
 ## Edge cases
 
-- `climb(1)` uses the base case.
-- The domain starts at 1, so `n == 0` is not the stop used here.
+- The domain starts at 1.
+- Read the condition that returns without a recursive call.
 
 ## Steps
 
@@ -125,7 +125,7 @@ These public tests store the expected lines so they can check the result. A pers
 ## Common mistakes
 
 - The recursive line is chosen as the base case.
-- The stop is written as n == 0.
+- A traced value is missing.
 - Only the choice is printed.
 
 The subject page is [README.md](../../README.md).

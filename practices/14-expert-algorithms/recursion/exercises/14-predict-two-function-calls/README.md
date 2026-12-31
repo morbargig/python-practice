@@ -72,8 +72,8 @@ Compute the lines by hand. This page does not show the output of the program in 
 ## Edge cases
 
 - `second(0)` prints and does not call `first`.
-- `first(0)` is not reached by this program.
-- `back 3` is printed after `back 1`.
+- Read which `back` lines wait until a later call returns.
+- A printed label is not a returned value.
 
 ## Steps
 
@@ -125,7 +125,7 @@ These public tests store the expected lines so they can check the result. A pers
 
 ## Common mistakes
 
-- The back lines are printed in call order.
+- The back lines are written in the wrong order.
 - `second(0)` is treated as a call to `first(0)`.
 - Only the `first` lines are printed.
 

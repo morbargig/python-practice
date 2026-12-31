@@ -76,7 +76,7 @@ Compute the structured lines by hand. This page does not show those lines.
 ## Edge cases
 
 - `values` stays the same list.
-- `total` changes, but the base case tests `index`.
+- Read the base-case test.
 - An empty list uses the base case on the first call.
 
 ## Steps
@@ -124,8 +124,8 @@ These public tests store the expected lines so they can check the result. A pers
 
 ## Common mistakes
 
-- total is chosen because it changes.
-- values is chosen because the list is walked.
+- The choice number is missing.
 - The returned value is missing.
+- The labels are missing.
 
 The subject page is [README.md](../../README.md).

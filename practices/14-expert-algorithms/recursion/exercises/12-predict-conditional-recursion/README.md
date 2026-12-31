@@ -68,8 +68,8 @@ Compute the lines by hand. This page does not show the output of the program in 
 ## Edge cases
 
 - `walk(0)` prints nothing.
-- After `even 6`, the next call receives 5.
-- After an odd print, the next call skips one integer.
+- Read the next call on the even branch.
+- Read the next call on the odd branch.
 
 ## Steps
 
@@ -86,7 +86,7 @@ Compute the lines by hand. This page does not show the output of the program in 
 ## Hints
 
 - Check whether `n` is even or odd on each call.
-- An even call uses `n - 1`. An odd call uses `n - 2`.
+- Read the next call on each branch.
 
 ## Where you write
 
@@ -120,7 +120,7 @@ These public tests store the expected lines so they can check the result. A pers
 
 ## Common mistakes
 
-- Every integer from 6 down to 1 is printed.
+- Every integer from 6 down is printed without checking the branch.
 - The even branch and the odd branch use the same next call.
 - The base case still prints a line.
 

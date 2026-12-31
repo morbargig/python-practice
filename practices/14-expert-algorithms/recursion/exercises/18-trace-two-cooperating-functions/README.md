@@ -138,7 +138,7 @@ These public tests store the expected lines so they can check the result. A pers
 
 ## Common mistakes
 
-- Every value from 5 down to 1 is added.
+- A traced value is missing.
 - The function name is missing.
 - The rows are written in call order.
 

@@ -22,7 +22,7 @@ The source of truth for the examples is [lesson-contract.md](lesson-contract.md)
 - Predict printed lines and returned values from unfamiliar recursive code.
 - Trace call order and return order.
 - Explain what a recursive function does.
-- Find a missing base case, a missing return, or a wrong condition.
+- Find a bug in a recursive function and write a corrected function.
 
 ## Why it is useful
 
@@ -153,7 +153,7 @@ Work through the parts in order. Each part stays in its own folders.
 | `py.m14.rec.p04` | predict-output | Easy | [Predict a Different Stopping Sum](exercises/10-predict-a-different-stopping-sum/README.md) |
 | `py.m14.rec.p05` | predict-output | Intermediate | [Predict Digit Printing](exercises/11-predict-digit-printing/README.md) |
 | `py.m14.rec.p06` | predict-output | Intermediate | [Predict Conditional Recursion](exercises/12-predict-conditional-recursion/README.md) |
-| `py.m14.rec.p07` | predict-output | Intermediate | [Predict a Reverse List Walk](exercises/13-predict-a-reverse-list-walk/README.md) |
+| `py.m14.rec.p07` | predict-output | Intermediate | [Predict a List Walk Print](exercises/13-predict-a-list-walk-print/README.md) |
 | `py.m14.rec.p08` | predict-output | Advanced | [Predict Two Function Calls](exercises/14-predict-two-function-calls/README.md) |
 | `py.m14.rec.t01` | trace-table | Easy | [Trace Recursive Calls](exercises/15-trace-recursive-calls/README.md) |
 | `py.m14.rec.t02` | trace-table | Easy | [Trace Returned Values](exercises/16-trace-returned-values/README.md) |
@@ -164,12 +164,12 @@ Work through the parts in order. Each part stays in its own folders.
 
 | ID | Activity | Difficulty | Exercise |
 | --- | --- | --- | --- |
-| `py.m14.rec.w01` | explain | Easy | [Identify a Digit Count](exercises/19-identify-a-digit-count/README.md) |
-| `py.m14.rec.w02` | explain | Intermediate | [Identify a Largest Digit](exercises/20-identify-a-largest-digit/README.md) |
-| `py.m14.rec.w03` | explain | Intermediate | [Identify a List Search](exercises/21-identify-a-list-search/README.md) |
-| `py.m14.rec.w04` | explain | Advanced | [Explain a Neighbor Check](exercises/22-explain-a-neighbor-check/README.md) |
-| `py.m14.rec.w05` | explain | Advanced | [Explain Adjacent Equals](exercises/23-explain-adjacent-equals/README.md) |
-| `py.m14.rec.w06` | explain | Challenge | [Explain a Digit Helper](exercises/24-explain-a-digit-helper/README.md) |
+| `py.m14.rec.w01` | explain | Easy | [Explain a Number Function](exercises/19-explain-a-number-function/README.md) |
+| `py.m14.rec.w02` | explain | Intermediate | [Explain a Digit Function](exercises/20-explain-a-digit-function/README.md) |
+| `py.m14.rec.w03` | explain | Intermediate | [Explain a List Function](exercises/21-explain-a-list-function/README.md) |
+| `py.m14.rec.w04` | explain | Advanced | [Explain a Boolean List Function](exercises/22-explain-a-boolean-list-function/README.md) |
+| `py.m14.rec.w05` | explain | Advanced | [Explain a List Walk Function](exercises/23-explain-a-list-walk-function/README.md) |
+| `py.m14.rec.w06` | explain | Challenge | [Explain a Helper Function](exercises/24-explain-a-helper-function/README.md) |
 
 ### Part 4 — Exam-Style Recursion Practice
 
@@ -179,10 +179,10 @@ Work through the parts in order. Each part stays in its own folders.
 | `py.m14.rec.p10` | predict-output | Beginner | [Identify the Changing Argument](exercises/26-identify-the-changing-argument/README.md) |
 | `py.m14.rec.p11` | predict-output | Easy | [Determine When Recursion Stops](exercises/27-determine-when-recursion-stops/README.md) |
 | `py.m14.rec.p12` | predict-output | Advanced | [Compare Two Recursive Functions](exercises/28-compare-two-recursive-functions/README.md) |
-| `py.m14.rec.d01` | debug | Easy | [Fix a Missing Base Case](exercises/29-fix-a-missing-base-case/README.md) |
-| `py.m14.rec.d02` | debug | Intermediate | [Fix a Missing Return](exercises/30-fix-a-missing-return/README.md) |
-| `py.m14.rec.d03` | debug | Intermediate | [Fix the Index Step](exercises/31-fix-the-index-step/README.md) |
-| `py.m14.rec.d04` | debug | Advanced | [Fix the Condition](exercises/32-fix-the-condition/README.md) |
+| `py.m14.rec.d01` | debug | Easy | [Debug a Countdown](exercises/29-debug-a-countdown/README.md) |
+| `py.m14.rec.d02` | debug | Intermediate | [Debug a Returned Sum](exercises/30-debug-a-returned-sum/README.md) |
+| `py.m14.rec.d03` | debug | Intermediate | [Debug a List Total](exercises/31-debug-a-list-total/README.md) |
+| `py.m14.rec.d04` | debug | Advanced | [Debug a Zero Count](exercises/32-debug-a-zero-count/README.md) |
 | `py.m14.rec.c01` | complete-code | Beginner | [Complete the Base Case](exercises/33-complete-the-base-case/README.md) |
 | `py.m14.rec.c02` | complete-code | Intermediate | [Complete the Recursive Step](exercises/34-complete-the-recursive-step/README.md) |
 | `py.m14.rec.c03` | complete-code | Intermediate | [Fix the Helper Count](exercises/35-fix-the-helper-count/README.md) |

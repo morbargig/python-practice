@@ -5,7 +5,7 @@ from tests.support import expect_output, expect_return
 EXERCISE = Path(__file__).resolve().parent
 
 CHECKED = "the value returned by add_even"
-HINT = "Stop when n is 0. Return 0 from that call."
+HINT = "The recursive call uses n - 2. The stop must match that step."
 REVIEW = "The base case must match a step of 2."
 
 

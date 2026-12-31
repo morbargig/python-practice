@@ -65,7 +65,7 @@ A program that only calls `show(0)` prints `end`. That is not this exercise.
 ## Edge cases
 
 - `show(0)` would print only `end`. That call is not this exercise.
-- The number `3` is printed before the next call.
+- Read whether each call prints before or after the next call.
 
 ## Steps
 

@@ -66,7 +66,7 @@ A program that only calls `show(1)` prints `mid`. That is not this exercise.
 ## Edge cases
 
 - The base case is `n == 1`, not `n == 0`.
-- `out 3` is printed after `out 2`.
+- Read which lines wait until the later call returns.
 
 ## Steps
 
@@ -118,7 +118,7 @@ These public tests store the expected lines so they can check the result. A pers
 ## Common mistakes
 
 - Only the `in` lines are printed.
-- The `out` lines are printed in call order.
+- The `out` lines are written in the wrong order.
 - The base case is treated as `n == 0`.
 
 The subject page is [README.md](../../README.md).

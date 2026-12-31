@@ -85,7 +85,7 @@ Compute the structured lines by hand. This page does not show those lines.
 
 - `left(0)` returns 0.
 - `right(0)` returns 0.
-- `left` skips every second integer.
+- Read the recursive step of each function.
 
 ## Steps
 
@@ -132,8 +132,8 @@ These public tests store the expected lines so they can check the result. A pers
 
 ## Common mistakes
 
-- The same sum is printed for left and right.
-- left(6) adds every integer from 6 down to 1.
+- A traced value is missing.
 - The labels are missing.
+- The two functions are treated as the same for every input.
 
 The subject page is [README.md](../../README.md).

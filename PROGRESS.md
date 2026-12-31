@@ -376,7 +376,7 @@ Study guide and notebook: [Data Structures](practices/04-data-structures/README.
 - [ ] py.m14.rec.p04 Predict a Different Stopping Sum
 - [ ] py.m14.rec.p05 Predict Digit Printing
 - [ ] py.m14.rec.p06 Predict Conditional Recursion
-- [ ] py.m14.rec.p07 Predict a Reverse List Walk
+- [ ] py.m14.rec.p07 Predict a List Walk Print
 - [ ] py.m14.rec.p08 Predict Two Function Calls
 - [ ] py.m14.rec.p09 Identify the Base Case
 - [ ] py.m14.rec.p10 Identify the Changing Argument
@@ -394,19 +394,19 @@ Study guide and notebook: [Data Structures](practices/04-data-structures/README.
 
 Pytest checks the structured printed lines. Pytest only checks that the placeholder is gone. Your instructor reads the words.
 
-- [ ] py.m14.rec.w01 Identify a Digit Count
-- [ ] py.m14.rec.w02 Identify a Largest Digit
-- [ ] py.m14.rec.w03 Identify a List Search
-- [ ] py.m14.rec.w04 Explain a Neighbor Check
-- [ ] py.m14.rec.w05 Explain Adjacent Equals
-- [ ] py.m14.rec.w06 Explain a Digit Helper
+- [ ] py.m14.rec.w01 Explain a Number Function
+- [ ] py.m14.rec.w02 Explain a Digit Function
+- [ ] py.m14.rec.w03 Explain a List Function
+- [ ] py.m14.rec.w04 Explain a Boolean List Function
+- [ ] py.m14.rec.w05 Explain a List Walk Function
+- [ ] py.m14.rec.w06 Explain a Helper Function
 
 ### Find and fix a bug
 
-- [ ] py.m14.rec.d01 Fix a Missing Base Case
-- [ ] py.m14.rec.d02 Fix a Missing Return
-- [ ] py.m14.rec.d03 Fix the Index Step
-- [ ] py.m14.rec.d04 Fix the Condition
+- [ ] py.m14.rec.d01 Debug a Countdown
+- [ ] py.m14.rec.d02 Debug a Returned Sum
+- [ ] py.m14.rec.d03 Debug a List Total
+- [ ] py.m14.rec.d04 Debug a Zero Count
 
 ### Complete the code
 

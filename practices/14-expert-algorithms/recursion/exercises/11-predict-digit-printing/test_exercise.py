@@ -5,7 +5,7 @@ from tests.support import expect_output
 EXERCISE = Path(__file__).resolve().parent
 
 CHECKED = "the printed digits"
-HINT = "Print the last digit first. Then walk the remaining number."
+HINT = "Trace digits(508) by hand. Then write the printed lines."
 REVIEW = "Integer division and remainder are different operations."
 
 

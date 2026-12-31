@@ -81,7 +81,7 @@ Printed line:
 ## Edge cases
 
 - `0` returns 0.
-- A digit that is not greater than 5 does not add to the result.
+- Compare the one-digit rows with the longer rows.
 - Greater than does not include equal.
 
 ## Steps

@@ -16,7 +16,7 @@
 6. Predict printed lines and returned values from unfamiliar recursive code.
 7. Trace call order and return order.
 8. Explain what a recursive function does.
-9. Find a missing base case, a missing return, or a wrong condition.
+9. Find a bug in a recursive function and write a corrected function.
 
 ## Difficulty
 

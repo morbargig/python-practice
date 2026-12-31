@@ -6,7 +6,7 @@ EXERCISE = Path(__file__).resolve().parent
 
 CHECKED = "the four stop-condition results"
 HINT = "Trace first(-1) and second(-1) separately. Equal is not the same as less than or equal to."
-REVIEW = "A strict stop can miss a negative input."
+REVIEW = "Read each base-case test. Equal is not the same as less than or equal to."
 
 
 def test_printed_answer():

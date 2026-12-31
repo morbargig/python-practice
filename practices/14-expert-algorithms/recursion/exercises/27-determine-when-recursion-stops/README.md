@@ -84,8 +84,8 @@ Compute the structured lines by hand. This page does not show those lines.
 ## Edge cases
 
 - `first(0)` returns 0.
-- `second(-1)` stops at once.
-- `first(-1)` never reaches `n == 0`.
+- The domain includes negative integers.
+- Read each base-case test.
 
 ## Steps
 
@@ -101,8 +101,8 @@ Compute the structured lines by hand. This page does not show those lines.
 
 ## Hints
 
-- `n == 0` is False for a negative number.
-- `n <= 0` is True for a negative number.
+- Read each base-case test.
+- Trace a negative input on each function.
 
 ## Where you write
 
@@ -132,8 +132,8 @@ These public tests store the expected lines so they can check the result. A pers
 
 ## Common mistakes
 
-- first(-1) is given a returned number.
-- second(-1) is treated as an error.
+- A result is missing.
+- The labels are missing.
 - The two functions are treated as the same for every input.
 
 The subject page is [README.md](../../README.md).
