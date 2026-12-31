@@ -1,0 +1,39 @@
+{
+  "id": "py.m14.rec.w01",
+  "title": "Explain a Number Function",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "What does the returned value of `process(n)` represent?",
+      "options": {
+        "A": "`n` itself",
+        "B": "How many digits `n` has",
+        "C": "The sum of the digits of `n`",
+        "D": "`n // 10`"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "Why does `process(0)` return 1?",
+      "options": {
+        "A": "0 is less than 10, so the base case returns 1",
+        "B": "0 has zero digits, and the function returns 0",
+        "C": "The function returns `n` itself",
+        "D": "The function adds the digits of 0 and gets 0"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "What is the base case of `process`?",
+      "options": {
+        "A": "`n < 10`",
+        "B": "`n == 0` only",
+        "C": "`n // 10 == 0` after the recursive call",
+        "D": "There is no base case"
+      }
+    }
+  ]
+}

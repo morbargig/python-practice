@@ -1,0 +1,39 @@
+{
+  "id": "py.m03.param.w01",
+  "title": "Explain Print and Return",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "What does `add(2, 3)` print with the given function?",
+      "options": {
+        "A": "5",
+        "B": "None",
+        "C": "2 3",
+        "D": "Nothing"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "What value does `result = add(2, 3)` store with the given function?",
+      "options": {
+        "A": "5",
+        "B": "None",
+        "C": "2",
+        "D": "3"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "If `add` returns `left + right` and does not print, what does the caller receive?",
+      "options": {
+        "A": "The caller receives 5",
+        "B": "The caller receives None",
+        "C": "The caller receives the printed line",
+        "D": "The caller receives both 2 and 3 as text"
+      }
+    }
+  ]
+}

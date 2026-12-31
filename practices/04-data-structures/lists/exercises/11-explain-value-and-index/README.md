@@ -19,11 +19,40 @@ print(0)
 print(numbers[0])
 ```
 
-Then explain what `numbers[0]` is, and what `0` is.
+This is a quiz. Choose answers. Do not write a program.
 
-Write the explanation in `answer.md`. Replace `Write your explanation here.` Pytest does not grade the words.
+## Quiz
 
-Hebrew: הסבירו למה ערך אינו אינדקס.
+### q1
+
+What is `0` in this program?
+
+- `A`: An index, the position number of the first element
+- `B`: The first element of the list
+- `C`: The length of the list
+- `D`: The last element of the list
+
+Choose exactly one option.
+
+### q2
+
+What is `numbers[0]`?
+
+- `A`: The element 4
+- `B`: The index 0
+- `C`: The list `[4, 7, 2]`
+- `D`: The element 2
+
+Choose exactly one option.
+
+### q3
+
+A value is the same thing as the index of that value.
+
+- `T`: True
+- `F`: False
+
+Choose `T` or `F`.
 
 ## Input
 
@@ -33,57 +62,54 @@ Do not call `input()`.
 
 ## Output
 
-Write the explanation under `Answer:` in `answer.md`.
+Save the choices in `answers.json`.
 
 ## Examples
 
 ### Example 1
 
-`print(0)` writes:
+Input:
 
 ```text
-0
+(no input)
 ```
 
-### Example 2
-
-`print(numbers[0])` writes:
+Output:
 
 ```text
-4
+`print(0)` writes 0. `print(numbers[0])` writes 4.
 ```
-
-## Restrictions
-
-- Use short sentences.
-- Use the words index and element.
-- Say what each printed line shows.
 
 ## Edge cases
 
-- The first index is `0`.
-- The first element of `[4, 7, 2]` is `4`.
+- Read every question before you choose.
+- An unfinished `answers.json` still has `null` values.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
+3. Identify the output.
 4. Design the algorithm.
 5. Trace the algorithm by hand.
-6. Write the explanation under Answer:.
-7. Read the explanation again.
-8. Check the edge cases named in the task.
-9. Explain the solution in your own words.
+6. Write the code.
+7. Test the result.
+8. Check the edge cases.
+9. Explain the solution.
 
-## Hints
+## How to answer
 
-- An index is a position number.
-- An element is the value at that position.
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
 
-## Where you write
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
 
-Edit `answer.md`. Keep the line `Answer:`. Replace the placeholder sentence.
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -93,11 +119,14 @@ From the repository root:
 python -m pytest practices/04-data-structures/lists/exercises/11-explain-value-and-index
 ```
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+On Windows you can also use:
 
-## Common mistakes
+```bash
+python3 -m pytest practices/04-data-structures/lists/exercises/11-explain-value-and-index
+```
 
-- The placeholder is still in `answer.md`.
-- The explanation says the index and the element are the same.
+A correct set of answers passes. A wrong answer fails. An unfinished answer fails.
+
+This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).

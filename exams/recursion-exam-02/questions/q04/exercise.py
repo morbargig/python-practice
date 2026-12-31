@@ -1,6 +1,6 @@
 # Question 4. Explain a digit count.
 # The function count_big_digits is given. Do not change it.
-# Write the answers in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def count_big_digits(n):
@@ -11,7 +11,7 @@ def count_big_digits(n):
 
 
 def main():
-    print("Write the answers in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

@@ -51,7 +51,7 @@ Trees, backtracking, and dynamic programming stay later. Digit recursion is used
 
 Public tests check printed lines or returned values. They do not prove that the student used recursion. The instructor checks that restriction.
 
-Explain exercises print structured answers and also keep `answer.md`. Pytest checks the structured lines and checks that the explanation placeholder is gone. The instructor reads the words.
+Explain exercises print structured answers and also keep `quiz.json` and `answers.json`. Pytest checks the structured lines and the quiz choices.
 
 Public tests store the expected values. Those values are not hidden.
 

@@ -1,0 +1,39 @@
+{
+  "id": "py.m02.cmp.w01",
+  "title": "Explain Greater Than",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "What is the result of `10 > 10`?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "10",
+        "D": "An error"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "What is the result of `10 >= 10`?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "10",
+        "D": "An error"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "Why are the two results different?",
+      "options": {
+        "A": "`>` is True only when the left value is greater. `>=` is also True when the values are equal",
+        "B": "`>` and `>=` always give the same result",
+        "C": "`>=` is True only when the left value is greater",
+        "D": "Equal numbers make both comparisons False"
+      }
+    }
+  ]
+}

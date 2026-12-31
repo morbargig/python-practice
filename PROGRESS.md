@@ -77,7 +77,7 @@ The subject pages explain the ideas. The original 28 activities are still here. 
 
 ### Explain the algorithm
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+Pytest grades the quiz answers.
 
 - [ ] py.l01.w01 Explain 83 and 11
 - [ ] py.m01.var.w01 Explain a Clear Name
@@ -230,7 +230,7 @@ Study guide and notebook: [Control Flow](practices/02-control-flow/README.md).
 
 ### Explain the algorithm
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+Pytest grades the quiz answers.
 
 - [ ] py.m03.def.w01 Explain Define and Call
 
@@ -266,7 +266,7 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 
 #### Explain the algorithm
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+Pytest grades the quiz answers.
 
 - [ ] py.m03.param.w01 Explain Print and Return
 
@@ -305,7 +305,7 @@ Study guide and notebook: [Functions](practices/03-functions/README.md). Paramet
 
 ### Explain the algorithm
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+Pytest grades the quiz answers.
 
 - [ ] py.m04.str.w01 Explain Index and Character
 
@@ -347,7 +347,7 @@ Study guide and notebook: [Data Structures](practices/04-data-structures/README.
 
 ### Explain the algorithm
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+Pytest grades the quiz answers.
 
 - [ ] py.m04.list.w01 Explain Value and Index
 
@@ -392,7 +392,7 @@ Study guide and notebook: [Data Structures](practices/04-data-structures/README.
 
 ### Explain
 
-Pytest checks the structured printed lines. Pytest only checks that the placeholder is gone. Your instructor reads the words.
+Pytest checks the structured printed lines. Pytest grades the quiz answers.
 
 - [ ] py.m14.rec.w01 Explain a Number Function
 - [ ] py.m14.rec.w02 Explain a Digit Function
@@ -422,7 +422,7 @@ Study guide: [Recursion](practices/03-functions/03-recursion/README.md).
 
 ## Mock Exam 01
 
-[Mock Exam 01](exams/mock-exam-01/README.md) is unofficial practice. It is not an official exam. Leave these boxes empty until the selected questions pass and the instructor reviews the written parts.
+[Mock Exam 01](exams/mock-exam-01/README.md) is unofficial practice. It is not an official exam. Leave these boxes empty until the selected questions pass.
 
 The paper uses lists, matrices, classes, and recursion. Strings, Lists, and Recursion are published. Advanced matrices and object-oriented programming are not published yet. Attempt the paper only after those later subjects have been taught.
 
@@ -430,7 +430,7 @@ The question checklist is on the [Mock Exam 01 progress page](exams/mock-exam-01
 
 ## Mock Exam 02
 
-[Mock Exam 02](exams/mock-exam-02/README.md) is unofficial practice. It is not an official exam. Leave these boxes empty until the selected questions pass and the instructor reviews the written parts.
+[Mock Exam 02](exams/mock-exam-02/README.md) is unofficial practice. It is not an official exam. Leave these boxes empty until the selected questions pass.
 
 The paper uses lists, matrices, classes, and recursion. Strings, Lists, and Recursion are published. Advanced matrices and object-oriented programming are not published yet. Attempt the paper only after those later subjects have been taught.
 
@@ -438,7 +438,7 @@ The question checklist is on the [Mock Exam 02 progress page](exams/mock-exam-02
 
 ## Mock Exam 03
 
-[Mock Exam 03](exams/mock-exam-03/README.md) is unofficial practice. It is not an official exam. Leave these boxes empty until the selected questions pass and the instructor reviews the written parts.
+[Mock Exam 03](exams/mock-exam-03/README.md) is unofficial practice. It is not an official exam. Leave these boxes empty until the selected questions pass.
 
 The paper uses lists, matrices, classes, and recursion. Strings, Lists, and Recursion are published. Advanced matrices and object-oriented programming are not published yet. Attempt the paper only after those later subjects have been taught.
 

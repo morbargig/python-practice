@@ -1,0 +1,26 @@
+{
+  "id": "mock-exam-02-q08",
+  "title": "Framed matrices",
+  "questions": [
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "What is the time complexity of is_framed for a matrix with r rows and c columns?",
+      "options": {
+        "A": "O(r * c), because each cell can be visited",
+        "B": "O(1), because one comparison is enough",
+        "C": "O(r + c), because only one row is visited",
+        "D": "O(r * r * c), because every boundary cell is compared with every other boundary cell only"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "true-false",
+      "prompt": "A framed check must compare boundary values with interior values.",
+      "options": {
+        "T": "True",
+        "F": "False"
+      }
+    }
+  ]
+}

@@ -9,7 +9,7 @@ This is unofficial practice material. It is not an official Mahat examination.
 | Points | 15 |
 | Learning objectives | Traverse record-like values. Write a helper for one index. Create a new result list. |
 | Prerequisites | Lists, functions, and comparisons |
-| Assessment | Automated and manual |
+| Assessment | Automated |
 
 A match log is a list of readings. Each reading is a list `[round, score]`.
 
@@ -46,7 +46,7 @@ A log has `n` readings.
 1. What is the smallest possible length of the list returned by `recovery_rounds`? Give a log of length 4 and a `floor` that reach that length.
 2. What is the largest possible length of the list returned by `recovery_rounds`? Give a log of length 4 and a `floor` that reach that length.
 
-Write part c in `answer.md`.
+Choose the quiz answers for part c in `answers.json`. Leave a value as `null` until you choose.
 
 ## Restrictions
 
@@ -83,3 +83,63 @@ python -m pytest exams/mock-exam-02/questions/q05
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+## Quiz
+
+### c1
+
+What is the smallest possible length of the list returned by recovery_rounds?
+
+- `A`: 0
+- `B`: 1
+- `C`: n
+- `D`: n - 1
+
+Choose exactly one option.
+
+### c2
+
+Which log of length 4 and floor reach that smallest length?
+
+- `A`: [[1, 50], [2, 50], [3, 50], [4, 50]] with floor 50
+- `B`: [[1, 40], [2, 50], [3, 40], [4, 50]] with floor 50
+- `C`: [[1, 10], [2, 60], [3, 10], [4, 60]] with floor 50
+- `D`: [[1, 49], [2, 50], [3, 51], [4, 52]] with floor 50
+
+Choose exactly one option.
+
+### c3
+
+What is the largest possible length of the list returned by recovery_rounds for a log of length 4?
+
+- `A`: 4
+- `B`: 3
+- `C`: 2
+- `D`: 1
+
+Choose exactly one option.
+
+### c4
+
+Which log of length 4 and floor reach that largest length?
+
+- `A`: [[1, 40], [2, 50], [3, 40], [4, 50]] with floor 50
+- `B`: [[1, 50], [2, 50], [3, 50], [4, 50]] with floor 50
+- `C`: [[1, 60], [2, 70], [3, 80], [4, 90]] with floor 50
+- `D`: [[1, 40], [2, 41], [3, 42], [4, 43]] with floor 50
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

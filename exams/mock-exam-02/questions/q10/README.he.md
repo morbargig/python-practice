@@ -11,7 +11,7 @@
 | נקודות | 17 |
 | מטרות למידה | לעקוב אחרי ניתוח מספרים ברקורסיה. לעקוב אחרי עיבוד רשימה ברקורסיה. לכתוב פונקציה רקורסיבית. |
 | ידע קודם | רקורסיה, חילוק שלם ורשימות |
-| בדיקה | ידנית ואוטומטית |
+| בדיקה | אוטומטית ואוטומטית |
 
 מספר שלם חיובי נקרא **מספר צעד** כאשר יש בו לפחות שתי ספרות, וכל זוג ספרות סמוכות נבדל בדיוק ב-1.
 
@@ -65,7 +65,7 @@ def all_step(values):
 
 החזירו `True` אם כל מספר ב-`values` הוא מספר צעד. אחרת החזירו `False`. רשימה ריקה מחזירה `True`. השתמשו ברקורסיה. אין להשתמש בלולאה ב-`all_step`. מותר לכתוב שתי פונקציות שעובדות יחד. מותר לקרוא ל-`is_step`.
 
-כתבו את סעיפים א ו-ב ב-`answer.md`.
+בוחרים את תשובות השאלון לסעיפים א ו-ב ב-`answers.json`. משאירים ערך `null` עד שבוחרים.
 
 ## צעדים
 
@@ -90,3 +90,74 @@ python -m pytest exams/mock-exam-02/questions/q10
 העמוד באנגלית: [README.md](README.md).
 
 </div>
+
+## Quiz
+
+### a1
+
+What is the returned value of the first traced call named in part a?
+
+- `A`: True
+- `B`: False
+- `C`: 2321
+- `D`: -1
+
+Choose exactly one option.
+
+### a2
+
+What is the returned value of the second traced call named in part a?
+
+- `A`: True
+- `B`: False
+- `C`: 2324
+- `D`: 1
+
+Choose exactly one option.
+
+### a3
+
+What does is_step(num) do in general?
+
+- `A`: It returns False for a one-digit number, and otherwise returns True only when each pair of neighboring digits differs by exactly 1.
+- `B`: It returns True for every positive integer.
+- `C`: It returns True when every digit is even.
+- `D`: It returns the first digit.
+
+Choose exactly one option.
+
+### b1
+
+For the list named in part b, what does first_step return?
+
+- `A`: 14
+- `B`: 45
+- `C`: 23
+- `D`: -1
+
+Choose exactly one option.
+
+### b2
+
+What does first_step do in general?
+
+- `A`: It returns the first step number in the list, or -1 if none is a step number.
+- `B`: It returns the last step number.
+- `C`: It returns True when every number is a step number.
+- `D`: It returns how many step numbers the list has.
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

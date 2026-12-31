@@ -5,13 +5,13 @@
 | Exercise ID | `py.m14.rec.w04` |
 | Activity | Explain the algorithm |
 | Difficulty | Advanced |
-| Exam readiness | Not an official exam. Use: Lesson check. |
-| Learning objective | Explain what a recursive Boolean list function returns. |
+| Exam readiness | Not an official exam. Use: Practice. |
+| Learning objective | Identify which list inputs make a recursive check return True or False. |
 | Prerequisites | py.m14.rec.w03 |
 
 ## Task
 
-Read this function. Do not change it. The name does not tell you the purpose.
+Read this function. Do not change it.
 
 ```python
 def check(values, index):
@@ -22,35 +22,42 @@ def check(values, index):
     return check(values, index + 1)
 ```
 
-The first call uses `index` 0.
-
-Choose one purpose. Exactly one choice is correct.
-
-1. It returns `True` when every element is strictly greater than the next element.
-2. It returns `True` when no element is greater than the next element.
-3. It returns `True` when the list is empty.
-4. It returns `True` when every pair of neighbors is different.
-
-Then trace these calls:
-
-- `check([1, 2, 2, 4], 0)`
-- `check([1, 3, 2], 0)`
-- `check([], 0)`
-
-Print four lines, in this form:
-
-```text
-choice NUMBER
-first True_OR_False
-second True_OR_False
-empty True_OR_False
-```
-
-Write `True` or `False`. Do not write the text in quotes.
-
-Then explain, in `answer.md`, which inputs cause `True` and which inputs cause `False`. Use the words greater than and equal.
+Print the structured lines named on this page. Then answer the quiz.
 
 Print and return stay different. A returned value is not printed unless you print it.
+
+## Quiz
+
+### q1
+
+Which inputs cause `check` to return True?
+
+- `A`: A list in which no element is greater than the next element, including an empty list or a one-element list
+- `B`: Only a strictly decreasing list
+- `C`: Only a list with different neighbors
+- `D`: Only a list whose first element is greater than the last element
+
+Choose exactly one option.
+
+### q2
+
+Which inputs cause `check` to return False?
+
+- `A`: A list that has at least one pair where the left element is greater than the next element
+- `B`: A list with two equal neighbors
+- `C`: An empty list
+- `D`: A strictly increasing list
+
+Choose exactly one option.
+
+### q3
+
+Equal neighbors make `check` return False.
+
+- `T`: True
+- `F`: False
+
+Choose `T` or `F`.
 
 ## Input
 
@@ -60,9 +67,7 @@ Do not call `input()`.
 
 ## Output
 
-Print the four structured lines. Write the explanation in `answer.md`.
-
-Write the explanation under `Answer:` in `answer.md`.
+Print the structured lines from `exercise.py`. Save the quiz choices in `answers.json`.
 
 ## Examples
 
@@ -76,49 +81,45 @@ Output:
 
 Compute the structured lines by hand. This page does not show those lines.
 
-### Example 2 — a different call
-
-Trace `check([4, 5], 0)` by hand. That call is not the structured answer.
-
 ## Restrictions
 
 - Work by hand before you run the shown function.
 - Keep the structured labels named on this page.
 - Do not add a library.
-- Do not use a dictionary, a set, or a tuple.
 
 ## Edge cases
 
-- The list can be empty.
-- A list can have one element.
-- Greater than does not include equal.
+- Read the base case before you trace a call.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
-4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+3. Identify the output.
+4. Design the algorithm.
 5. Trace the algorithm by hand.
 6. Write the code.
 7. Test the result.
 8. Check the edge cases.
-9. Explain the solution in your own words.
-
-## Hints
-
-- Read each condition that can return without a recursive call.
-- Trace each listed call by hand.
+9. Explain the solution.
 
 ## Where you write
 
 Edit `exercise.py`. Write the structured print lines inside `main()`. Leave the last lines that call `main()`.
 
-Edit `answer.md`. Keep the line `Answer:`. Replace the placeholder sentence.
+## How to answer
 
-## Starter
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
 
-The unfinished function raises `NotImplementedError`. The explanation still has the placeholder.
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
+
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -128,16 +129,14 @@ From the repository root:
 python -m pytest practices/03-functions/03-recursion/exercises/22-explain-a-boolean-list-function
 ```
 
-A test failure names the check, the expected result, the actual result, a hint, and a page to review.
+On Windows you can also use:
 
-Pytest checks the structured printed lines. Pytest only checks that the explanation placeholder is gone. Your instructor reads the words.
+```bash
+python3 -m pytest practices/03-functions/03-recursion/exercises/22-explain-a-boolean-list-function
+```
 
-These public tests store the expected lines so they can check the result. A person who reads the test file can see those lines. They are not hidden.
+Pytest checks the structured printed lines and the quiz answers.
 
-## Common mistakes
-
-- The choice number is missing.
-- The Boolean values are printed as text with quotes.
-- The explanation placeholder is still in answer.md.
+These public tests store the expected lines and choices so they can check the result. A person who reads the test file can see those values. They are not hidden.
 
 The subject page is [README.md](../../README.md).

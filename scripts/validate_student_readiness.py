@@ -6,8 +6,7 @@ documentation mismatches. It does not grade student answers. It does not
 prove that prose is understandable. A human review still uses
 docs/student-readiness-checklist.md.
 
-Unfinished starters are valid. Written-only activities may use answer.md
-instead of exercise.py.
+Unfinished starters are valid. Quiz activities use quiz.json and answers.json.
 """
 
 from __future__ import annotations
@@ -143,9 +142,21 @@ def check_practice_exercise(errors, exercise):
     if f"pytest {exercise['path']}" not in readme:
         fail(errors, f"{exercise['id']} README does not show its pytest path")
     if exercise["activityType"] == "explain":
-        answer = folder / "answer.md"
-        if not answer.is_file():
-            fail(errors, f"{exercise['id']} is missing answer.md")
+        if not (folder / "quiz.json").is_file():
+            fail(errors, f"{exercise['id']} is missing quiz.json")
+        if not (folder / "answers.json").is_file():
+            fail(errors, f"{exercise['id']} is missing answers.json")
+        if (folder / "answer.md").is_file():
+            fail(errors, f"{exercise['id']} still has the retired answer.md file")
+        if "answers.json" not in readme:
+            fail(errors, f"{exercise['id']} README does not tell the student to use answers.json")
+        exercise_path = folder / "exercise.py"
+        if exercise_path.is_file():
+            source = exercise_path.read_text(encoding="utf-8")
+            try:
+                ast.parse(source)
+            except SyntaxError as error:
+                fail(errors, f"{exercise['id']} exercise.py has invalid syntax: {error}")
         return
     exercise_path = folder / "exercise.py"
     if not exercise_path.is_file():
@@ -241,24 +252,20 @@ def check_exam(errors, exam_dir):
         for test_name in mapped_tests:
             if test_source and f"def {test_name}(" not in test_source:
                 fail(errors, f"{exam_id} {qid} maps missing test {test_name}")
-        quiz = folder / "quiz_answers.py"
-        if exam_id == "mock-exam-01" and qid == "q03":
-            if not quiz.is_file():
-                fail(errors, "mock-exam-01 q03 is missing quiz_answers.py")
-            else:
-                quiz_source = quiz.read_text(encoding="utf-8")
-                if (
-                    '"a": None' not in quiz_source
-                    or '"b": None' not in quiz_source
-                    or '"c": None' not in quiz_source
-                ):
-                    fail(errors, "mock-exam-01 q03 quiz_answers.py is missing the unanswered placeholders")
+        if (folder / "quiz.json").is_file() or (folder / "answers.json").is_file():
+            if not (folder / "quiz.json").is_file():
+                fail(errors, f"{exam_id} {qid} is missing quiz.json")
+            answers = folder / "answers.json"
+            if not answers.is_file():
+                fail(errors, f"{exam_id} {qid} is missing answers.json")
+            elif "null" not in answers.read_text(encoding="utf-8"):
+                fail(errors, f"{exam_id} {qid} answers.json is missing the unanswered placeholders")
             if (folder / "answer.md").is_file():
-                fail(errors, "mock-exam-01 q03 must not keep the retired answer.md file")
-            if "quiz_answers.py" not in readme_q:
-                fail(errors, "mock-exam-01 q03 README does not tell the student to use quiz_answers.py")
-            if hebrew_q and "quiz_answers.py" not in hebrew_q:
-                fail(errors, "mock-exam-01 q03 Hebrew README does not tell the student to use quiz_answers.py")
+                fail(errors, f"{exam_id} {qid} must not keep the retired answer.md file")
+            if "answers.json" not in readme_q:
+                fail(errors, f"{exam_id} {qid} README does not tell the student to use answers.json")
+            if hebrew_q and "answers.json" not in hebrew_q:
+                fail(errors, f"{exam_id} {qid} Hebrew README does not tell the student to use answers.json")
         for required in question.get("required") or []:
             token = required.split("(")[0]
             simple = token.split(".")[-1]

@@ -41,4 +41,4 @@ An existing Classroom assignment does not change when this repository moves file
 ## Done when
 
 - The named pytest commands pass on the student computer.
-- The written explanations are in the student's own sentences.
+- The quiz answers in `answers.json` pass the public tests.

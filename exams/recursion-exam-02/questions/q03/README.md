@@ -9,7 +9,7 @@ It is a topic-specific recursion exam. It is not a complete 97103 paper.
 | Identifier | `recursion-exam-02-q03` |
 | Difficulty | Intermediate |
 | Points | 12 |
-| Assessment | Manual |
+| Assessment | Automated |
 
 Assume `values` is a list of integers. The list may be empty. A positive number is greater than 0.
 
@@ -37,7 +37,7 @@ Explain the two base cases. Why can the function return `False` before it reache
 
 Write code in `exercise.py` when the question asks for a function. Keep the given names. Remove `raise NotImplementedError` when you write a function.
 
-Write a trace or an explanation in `answer.md` when the question asks for one. Keep the line `Answer:`. Replace `Write your explanation here.`
+Choose the quiz answers in `answers.json` when the question has a quiz. Leave a value as `null` until you choose.
 
 Print and return stay different. If the question asks for a returned value, return it.
 
@@ -49,6 +49,77 @@ From the repository root:
 python -m pytest exams/recursion-exam-02/questions/q03
 ```
 
-A passing test checks that `answer.md` was started. It does not grade a written trace. The instructor grades written work.
+A passing test grades the quiz answers. Pytest grades the choices.
 
-The unfinished starter fails until you replace the placeholder in `answer.md`.
+The unfinished starter fails until you replace the placeholder in `answers.json`.
+
+## Quiz
+
+### a1
+
+What does all_positive([2, 5, 1]) return?
+
+- `A`: True
+- `B`: False
+- `C`: 2
+- `D`: -1
+
+Choose exactly one option.
+
+### a2
+
+What does all_positive([2, 0, 1]) return?
+
+- `A`: True
+- `B`: False
+- `C`: 0
+- `D`: 1
+
+Choose exactly one option.
+
+### a3
+
+Which call stops the walk for all_positive([2, 0, 1])?
+
+- `A`: all_positive([2, 0, 1], 1), because 0 is not greater than 0
+- `B`: all_positive([2, 0, 1], 0), because 2 is positive
+- `C`: all_positive([2, 0, 1], 3), the end of the list
+- `D`: The walk never stops
+
+Choose exactly one option.
+
+### b1
+
+Which statements name the two base cases?
+
+- `A`: index == len(values) returns True
+- `B`: values[index] <= 0 returns False
+- `C`: index == 0 returns True
+- `D`: the list is sorted
+
+Select every correct option.
+
+### b2
+
+Why can the function return False before it reaches the end of the list?
+
+- `A`: A non-positive element makes the current call return False without checking later elements.
+- `B`: The function always returns False on the first element.
+- `C`: The function returns False only at the end of the list.
+- `D`: The function cannot return False.
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

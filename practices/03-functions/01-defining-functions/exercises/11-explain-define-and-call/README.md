@@ -11,9 +11,7 @@
 
 ## Task
 
-Explain why the indented lines do not run when you define the function. Explain why they run when you call the function.
-
-Use this program. Do not run it first.
+Read this program. Do not run it first. The program prints Start, then Note. If main never calls print_note, the program prints Start only.
 
 ```python
 def print_note():
@@ -29,9 +27,42 @@ if __name__ == "__main__":
     main()
 ```
 
-The program prints `Start`, then `Note`. If `main` never calls `print_note`, the program prints `Start` only.
+This is a quiz. Choose answers. Do not write a program.
 
-Write the explanation in `answer.md`. Replace `Write your explanation here.` Pytest does not grade the words.
+## Quiz
+
+### q1
+
+Why do the indented lines of `print_note` not run at the `def` line?
+
+- `A`: `def` stores the steps. It does not run them
+- `B`: `def` runs the steps immediately
+- `C`: `print` cannot appear inside a function
+- `D`: The function name is missing parentheses, so Python skips the file
+
+Choose exactly one option.
+
+### q2
+
+When do the indented lines of `print_note` run?
+
+- `A`: When the function is called
+- `B`: When the function is defined
+- `C`: Only if `main` is missing
+- `D`: Only after the program ends
+
+Choose exactly one option.
+
+### q3
+
+What does this program print?
+
+- `A`: Note, then Start
+- `B`: Start, then Note
+- `C`: Start only
+- `D`: Note only
+
+Choose exactly one option.
 
 ## Input
 
@@ -41,7 +72,7 @@ Do not call `input()`.
 
 ## Output
 
-Write the explanation under `Answer:` in `answer.md`.
+Save the choices in `answers.json`.
 
 ## Examples
 
@@ -49,54 +80,46 @@ Write the explanation under `Answer:` in `answer.md`.
 
 Input:
 
-The program reads no input.
+```text
+(no input)
+```
 
 Output:
 
 ```text
-Start
-Note
+Defining print_note is not a call. A missing call does not print Note.
 ```
-
-### Example 2
-
-Input:
-
-The program reads no input.
-
-Output:
-
-```text
-Start
-```
-
-## Restrictions
-
-- Use short sentences.
-- Use the words define and call.
-- Say that print writes a line.
 
 ## Edge cases
 
-- Defining `print_note` is not a call.
-- A missing call does not print `Note`.
+- Read every question before you choose.
+- An unfinished `answers.json` still has `null` values.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
-4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+3. Identify the output.
+4. Design the algorithm.
 5. Trace the algorithm by hand.
-6. Write the explanation under Answer:.
+6. Write the code.
 7. Test the result.
 8. Check the edge cases.
-9. Explain the solution in your own words.
+9. Explain the solution.
 
-## Hints
+## How to answer
 
-- `def` stores the steps.
-- The parentheses on the call run those steps.
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
+
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -106,6 +129,14 @@ From the repository root:
 python -m pytest practices/03-functions/01-defining-functions/exercises/11-explain-define-and-call
 ```
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+On Windows you can also use:
+
+```bash
+python3 -m pytest practices/03-functions/01-defining-functions/exercises/11-explain-define-and-call
+```
+
+A correct set of answers passes. A wrong answer fails. An unfinished answer fails.
+
+This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).

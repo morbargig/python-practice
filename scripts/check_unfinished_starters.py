@@ -16,7 +16,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from starter_policy import require_unfinished_starters  # noqa: E402
-from tests.support import expect_explanation_started, run_program  # noqa: E402
+from tests.support import expect_quiz_started, run_program  # noqa: E402
 
 
 def fail(message):
@@ -39,7 +39,7 @@ def main():
     print_exercise = ROOT / "practices/01-python-basics/03-input-and-output/exercises/01-print-a-message"
     explanation = (
         ROOT
-        / "practices/01-python-basics/04-type-conversion/exercises/03-explain-text-and-number/answer.md"
+        / "practices/01-python-basics/04-type-conversion/exercises/03-explain-text-and-number"
     )
     try:
         run_program(print_exercise, "")
@@ -50,12 +50,12 @@ def main():
         errors += fail("The print exercise starter did not fail")
 
     try:
-        expect_explanation_started(explanation)
+        expect_quiz_started(explanation)
     except AssertionError as error:
-        if "not written" not in str(error):
-            errors += fail(f"Unexpected explanation failure: {error}")
+        if "not finished" not in str(error):
+            errors += fail(f"Unexpected quiz failure: {error}")
     else:
-        errors += fail("The explanation placeholder did not fail")
+        errors += fail("The unfinished quiz did not fail")
 
     result = subprocess.run(
         [

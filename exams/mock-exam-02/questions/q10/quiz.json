@@ -1,0 +1,61 @@
+{
+  "id": "mock-exam-02-q10",
+  "title": "Step numbers by recursion",
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single-choice",
+      "prompt": "What is the returned value of the first traced call named in part a?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "2321",
+        "D": "-1"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "single-choice",
+      "prompt": "What is the returned value of the second traced call named in part a?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "2324",
+        "D": "1"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "single-choice",
+      "prompt": "What does is_step(num) do in general?",
+      "options": {
+        "A": "It returns False for a one-digit number, and otherwise returns True only when each pair of neighboring digits differs by exactly 1.",
+        "B": "It returns True for every positive integer.",
+        "C": "It returns True when every digit is even.",
+        "D": "It returns the first digit."
+      }
+    },
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "For the list named in part b, what does first_step return?",
+      "options": {
+        "A": "14",
+        "B": "45",
+        "C": "23",
+        "D": "-1"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "single-choice",
+      "prompt": "What does first_step do in general?",
+      "options": {
+        "A": "It returns the first step number in the list, or -1 if none is a step number.",
+        "B": "It returns the last step number.",
+        "C": "It returns True when every number is a step number.",
+        "D": "It returns how many step numbers the list has."
+      }
+    }
+  ]
+}

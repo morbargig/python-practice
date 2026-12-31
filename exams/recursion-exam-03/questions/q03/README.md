@@ -9,7 +9,7 @@ It is a topic-specific recursion exam. It is not a complete 97103 paper.
 | Identifier | `recursion-exam-03-q03` |
 | Difficulty | Advanced |
 | Points | 20 |
-| Assessment | Manual |
+| Assessment | Automated |
 
 Assume `values` is a list of integers. `left` and `right` are indexes. Assume `0 <= left` and `right < len(values)`. The function may receive `left` greater than `right`.
 
@@ -42,7 +42,7 @@ What does `reverse_range` do in general? Explain the base case `left >= right`.
 
 Write code in `exercise.py` when the question asks for a function. Keep the given names. Remove `raise NotImplementedError` when you write a function.
 
-Write a trace or an explanation in `answer.md` when the question asks for one. Keep the line `Answer:`. Replace `Write your explanation here.`
+Choose the quiz answers in `answers.json` when the question has a quiz. Leave a value as `null` until you choose.
 
 Print and return stay different. If the question asks for a returned value, return it.
 
@@ -54,6 +54,66 @@ From the repository root:
 python -m pytest exams/recursion-exam-03/questions/q03
 ```
 
-A passing test checks that `answer.md` was started. It does not grade a written trace. The instructor grades written work.
+A passing test grades the quiz answers. Pytest grades the choices.
 
-The unfinished starter fails until you replace the placeholder in `answer.md`.
+The unfinished starter fails until you replace the placeholder in `answers.json`.
+
+## Quiz
+
+### a
+
+values starts as [4, 7, 1, 9, 2]. What is the list after reverse_range(values, 1, 3)?
+
+- `A`: [4, 9, 1, 7, 2]
+- `B`: [4, 7, 1, 9, 2]
+- `C`: [2, 9, 1, 7, 4]
+- `D`: [4, 7, 9, 1, 2]
+
+Choose exactly one option.
+
+### b
+
+values starts as [4, 7, 1, 9, 2]. What is the list after reverse_range(values, 0, 4)?
+
+- `A`: [2, 9, 1, 7, 4]
+- `B`: [4, 9, 1, 7, 2]
+- `C`: [4, 7, 1, 9, 2]
+- `D`: [2, 7, 1, 9, 4]
+
+Choose exactly one option.
+
+### c1
+
+What does reverse_range do in general?
+
+- `A`: It changes the original list by reversing the elements from index left through index right.
+- `B`: It creates a new reversed list and leaves the original unchanged.
+- `C`: It returns the reversed range.
+- `D`: It sorts the range.
+
+Choose exactly one option.
+
+### c2
+
+What does the base case left >= right do?
+
+- `A`: It stops the recursion and leaves the list as it is at that moment.
+- `B`: It swaps left and right one more time.
+- `C`: It returns the reversed list.
+- `D`: It raises an error.
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

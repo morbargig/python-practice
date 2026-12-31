@@ -44,6 +44,7 @@ _STUDENT_ENV_KEEP = (
 )
 
 EXPLANATION_PLACEHOLDER = "Write your explanation here."
+UNFINISHED_QUIZ = "The quiz is not finished. Choose an answer for every question in answers.json."
 STUDENT_START = "# STUDENT CODE — START"
 STUDENT_END = "# STUDENT CODE — END"
 UNFINISHED = "The exercise is not finished. Write your program inside main()."
@@ -684,6 +685,99 @@ def expect_return_unchanged(
         _fail(ProgramTimeout, str(error), checked, hint, review)
     except AssertionError as error:
         _fail(type(error), str(error), checked, hint, review)
+
+
+def _quiz_folder(path):
+    folder = Path(path)
+    if folder.is_file():
+        return folder.parent
+    return folder
+
+
+def expect_quiz(exercise_folder, expected, *, hint=None, review=None):
+    """Grade every quiz question. Do not print the correct choices."""
+    from tests.quiz import QuizError, grade_quiz, load_answers, load_quiz
+
+    folder = _quiz_folder(exercise_folder)
+    try:
+        quiz = load_quiz(folder / "quiz.json")
+        answers = load_answers(folder / "answers.json")
+        report = grade_quiz(quiz, answers, expected)
+    except QuizError as error:
+        message = str(error)
+        if "is missing" in message:
+            raise MissingExercise(message) from error
+        raise AssertionError(message) from error
+    if report["unanswered"]:
+        raise ExerciseNotFinished(UNFINISHED_QUIZ)
+    if report["incorrect"]:
+        names = [
+            item["id"]
+            for item in report["questions"]
+            if item["status"] == "incorrect"
+        ]
+        _fail(
+            AssertionError,
+            "A quiz answer is not correct.\n"
+            f"Questions: {', '.join(names)}",
+            "the quiz answers",
+            hint,
+            review,
+        )
+
+
+def expect_quiz_question(exercise_folder, question_id, expected, *, hint=None, review=None):
+    """Grade one quiz question. Do not print the correct choice."""
+    from tests.quiz import QuizError, load_answers, load_quiz, normalize_choice, question_map
+
+    folder = _quiz_folder(exercise_folder)
+    try:
+        quiz = load_quiz(folder / "quiz.json")
+        answers = load_answers(folder / "answers.json")
+        questions = question_map(quiz)
+        if question_id not in questions:
+            raise QuizError(f"quiz.json has no question {question_id}.")
+        extra = sorted(set(answers) - set(questions))
+        if extra:
+            raise QuizError(
+                "answers.json has unexpected question ids: " + ", ".join(extra)
+            )
+        question = questions[question_id]
+        choice = normalize_choice(question, answers.get(question_id))
+        key = expected
+        if question["type"] == "multiple-select":
+            key = frozenset(expected)
+    except QuizError as error:
+        message = str(error)
+        if "is missing" in message:
+            raise MissingExercise(message) from error
+        raise AssertionError(message) from error
+    if choice is None:
+        raise ExerciseNotFinished(
+            f"The quiz is not finished. Choose an answer for question {question_id} in answers.json."
+        )
+    if choice != key:
+        _fail(
+            AssertionError,
+            f"Question {question_id} is not correct.",
+            f"the choice for question {question_id}",
+            hint,
+            review,
+        )
+
+
+def expect_quiz_started(exercise_folder):
+    """Fail when answers.json still has only unanswered placeholders."""
+    from tests.quiz import QuizError, load_answers, load_quiz
+
+    folder = _quiz_folder(exercise_folder)
+    try:
+        quiz = load_quiz(folder / "quiz.json")
+        answers = load_answers(folder / "answers.json")
+    except QuizError as error:
+        raise AssertionError(str(error)) from error
+    if all(answers.get(question["id"]) in (None, [], "") for question in quiz["questions"]):
+        raise ExerciseNotFinished(UNFINISHED_QUIZ)
 
 
 def expect_explanation_started(answer_path):

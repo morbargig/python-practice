@@ -9,7 +9,7 @@ It is a topic-specific recursion exam. It is not a complete 97103 paper.
 | Identifier | `recursion-exam-02-q02` |
 | Difficulty | Intermediate |
 | Points | 12 |
-| Assessment | Manual |
+| Assessment | Automated |
 
 Assume `values` is a list of integers. The list may be empty. `limit` is an integer.
 
@@ -39,7 +39,7 @@ What does `first_above` do in general? Include the empty list and the case where
 
 Write code in `exercise.py` when the question asks for a function. Keep the given names. Remove `raise NotImplementedError` when you write a function.
 
-Write a trace or an explanation in `answer.md` when the question asks for one. Keep the line `Answer:`. Replace `Write your explanation here.`
+Choose the quiz answers in `answers.json` when the question has a quiz. Leave a value as `null` until you choose.
 
 Print and return stay different. If the question asks for a returned value, return it.
 
@@ -51,6 +51,55 @@ From the repository root:
 python -m pytest exams/recursion-exam-02/questions/q02
 ```
 
-A passing test checks that `answer.md` was started. It does not grade a written trace. The instructor grades written work.
+A passing test grades the quiz answers. Pytest grades the choices.
 
-The unfinished starter fails until you replace the placeholder in `answer.md`.
+The unfinished starter fails until you replace the placeholder in `answers.json`.
+
+## Quiz
+
+### a
+
+The list is values = [2, 9, 4, 11]. What does first_above(values, 8) return?
+
+- `A`: 2
+- `B`: 9
+- `C`: 11
+- `D`: -1
+
+Choose exactly one option.
+
+### b1
+
+What does first_above return for an empty list?
+
+- `A`: -1
+- `B`: 0
+- `C`: True
+- `D`: limit
+
+Choose exactly one option.
+
+### b2
+
+What does first_above do in general?
+
+- `A`: It returns the first element greater than limit, or -1 if no such element exists.
+- `B`: It returns the last element greater than limit.
+- `C`: It returns True when every element is greater than limit.
+- `D`: It returns the index of the first element equal to limit.
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

@@ -1,6 +1,6 @@
 # Question 3. Stop at the first non-positive value.
 # The function all_positive is given. Do not change it.
-# Write the answers in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def all_positive(values, index=0):
@@ -12,7 +12,7 @@ def all_positive(values, index=0):
 
 
 def main():
-    print("Write the answers in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

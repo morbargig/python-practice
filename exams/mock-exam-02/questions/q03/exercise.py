@@ -1,6 +1,6 @@
 # Question 3. Trace a wave check.
 # The function below is given. Do not change it.
-# Write your answers in answer.md.
+# Write your answers in answers.json.
 
 
 def is_wave(values):

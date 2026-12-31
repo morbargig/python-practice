@@ -27,6 +27,8 @@ from tests.support import (
     _crash_message,
     _fail,
     _run_student,
+    expect_quiz,
+    expect_quiz_question,
 )
 
 INSPECTOR = Path(__file__).resolve().parents[1] / "exams" / "mock-exam-01" / "scripts" / "inspect_exam.py"

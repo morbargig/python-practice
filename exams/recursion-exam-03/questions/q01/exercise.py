@@ -1,6 +1,6 @@
 # Question 1. Wide-gap numbers.
 # The functions gap_from and is_wide_gap are given. Do not change them.
-# Write the trace in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def gap_from(n, prev):
@@ -22,7 +22,7 @@ def is_wide_gap(num):
 
 
 def main():
-    print("Write the trace in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

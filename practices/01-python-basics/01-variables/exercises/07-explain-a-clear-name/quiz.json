@@ -1,0 +1,37 @@
+{
+  "id": "py.m01.var.w01",
+  "title": "Explain a Clear Name",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "Which name is clearer for a stored test score?",
+      "options": {
+        "A": "`s`, because a short name is always clearer",
+        "B": "`score`, because the name describes the stored value",
+        "C": "`s` and `score` are equally clear",
+        "D": "Neither name can store a score"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "Why should a variable name describe the value?",
+      "options": {
+        "A": "Python requires every name to be at least five letters",
+        "B": "A descriptive name helps a reader know what the value means",
+        "C": "A descriptive name changes the stored number",
+        "D": "A short name cannot store an integer"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "true-false",
+      "prompt": "A short name is clearer only because it is short.",
+      "options": {
+        "T": "True",
+        "F": "False"
+      }
+    }
+  ]
+}

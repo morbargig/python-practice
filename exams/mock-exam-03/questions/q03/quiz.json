@@ -1,0 +1,59 @@
+{
+  "id": "mock-exam-03-q03",
+  "title": "Trace a ridge check",
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single-choice",
+      "prompt": "The list is values = [2, 5, 8, 4, 1]. What does is_ridge(values) return?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "8",
+        "D": "None"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "single-choice",
+      "prompt": "In that call, which index is the peak?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "true-false",
+      "prompt": "A different order of the same numbers can make is_ridge return a different value.",
+      "options": {
+        "T": "True",
+        "F": "False"
+      }
+    },
+    {
+      "id": "b",
+      "type": "single-choice",
+      "prompt": "What does is_ridge do in general?",
+      "options": {
+        "A": "It returns True when the list has at least 3 values, one peak that is not at an end, a strict increase up to that peak, and a strict decrease after it.",
+        "B": "It returns True when the list is sorted.",
+        "C": "It returns True when the list length is odd.",
+        "D": "It returns True when the largest value is first."
+      }
+    },
+    {
+      "id": "c",
+      "type": "single-choice",
+      "prompt": "A student claims: if is_ridge returns True, then the list length is always odd. Which statement is correct?",
+      "options": {
+        "A": "The claim is false. [1, 3, 5, 2] returns True and has even length.",
+        "B": "The claim is true for every True result.",
+        "C": "The claim is false because is_ridge never returns True.",
+        "D": "The claim is true only when the peak is at index 0."
+      }
+    }
+  ]
+}

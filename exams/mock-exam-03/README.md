@@ -70,8 +70,8 @@ Useful pages:
 2. Read `README.md` or `README.he.md`.
 3. Write code in `exercise.py`. Keep the given names.
 4. Remove `raise NotImplementedError` when you write a function or a method.
-5. Write a trace or an explanation in `answer.md` when the question asks for one.
-6. Keep the line `Answer:`. Replace `Write your explanation here.`
+5. When a question has a quiz, choose the answers in `answers.json`.
+6. Leave a quiz value as `null` until you choose.
 
 Print and return stay different. If the question asks for a returned value, return it.
 
@@ -84,13 +84,12 @@ exams/mock-exam-03/
   exam.json
   PROGRESS.md
   selection.json
-  manual-grades.json
   questions/q01 ... q10
   tests/
   scripts/
 ```
 
-Each question folder has `README.md`, `README.he.md`, `exercise.py`, and `test_exercise.py`. A written part also has `answer.md`.
+Each question folder has `README.md`, `README.he.md`, `exercise.py`, and `test_exercise.py`. A quiz question also has `quiz.json` and `answers.json`.
 
 ## Run one question
 
@@ -125,26 +124,15 @@ The command writes:
 
 Statuses are `UNRESOLVED`, `PASS`, and `FAIL`. An infrastructure error is not a student status.
 
-`PASS` means the public tests passed. It does not prove that a written explanation is correct.
+`PASS` means the public tests passed, including quiz choices.
 
 Automated points are awarded only when the tests of that subpart pass. A submitted file does not receive full points by itself.
 
-## Manual assessment
+## Quiz grading
 
-Trace tables, explanations, and complexity answers need instructor review. Pytest only checks that a written answer was started.
+Trace and explanation parts are quizzes. Each quiz subpart keeps its original points. A proportional subpart awards points for each correct quiz question. An unanswered or wrong choice receives zero points for that item. A quiz file does not receive points by itself.
 
-The instructor writes points in `manual-grades.json`. Example:
-
-```json
-{
-  "examId": "mock-exam-03",
-  "grades": {
-    "q03": {"a": 5, "b": 3, "c": 2}
-  }
-}
-```
-
-If a manual grade is missing, the report stays incomplete. It does not invent a final grade.
+Public tests store the expected choices. Those choices are not hidden.
 
 ## Troubleshooting
 

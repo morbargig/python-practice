@@ -80,4 +80,4 @@ No Lesson 01 exercise implements a PDF source id. The PDF map stays in [source-m
 
 ## Tests
 
-Public tests compare printed text. They include zero, negatives where the task allows them, and the boundaries named in each exercise. They do not prove that the program avoids a loop, and they do not measure speed. Explanation tests only check that the placeholder is gone.
+Public tests compare printed text. They include zero, negatives where the task allows them, and the boundaries named in each exercise. They do not prove that the program avoids a loop, and they do not measure speed. Explanation tests grade the quiz choices.

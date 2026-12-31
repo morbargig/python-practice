@@ -306,11 +306,22 @@ def check_published_exercises(metadata):
         if f"pytest {exercise['path']}" not in readme:
             errors += fail(f"{exercise['id']} README does not show its pytest path")
         if exercise["activityType"] == "explain":
-            answer = folder / "answer.md"
-            if not answer.is_file():
-                errors += fail(f"{exercise['id']} is missing answer.md")
-            elif expect_starters and "Write your explanation here." not in answer.read_text(encoding="utf-8"):
-                errors += fail(f"{exercise['id']} answer.md is missing the placeholder")
+            quiz = folder / "quiz.json"
+            answers = folder / "answers.json"
+            if not quiz.is_file():
+                errors += fail(f"{exercise['id']} is missing quiz.json")
+            if not answers.is_file():
+                errors += fail(f"{exercise['id']} is missing answers.json")
+            elif expect_starters and "null" not in answers.read_text(encoding="utf-8"):
+                errors += fail(f"{exercise['id']} answers.json is missing the unanswered placeholders")
+            if (folder / "answer.md").is_file():
+                errors += fail(f"{exercise['id']} still has the retired answer.md file")
+            exercise_file = folder / "exercise.py"
+            if exercise_file.is_file():
+                source = exercise_file.read_text(encoding="utf-8")
+                if expect_starters and "NotImplementedError" not in source:
+                    errors += fail(f"{exercise['id']} starter does not raise NotImplementedError")
+                compile(ast.parse(source), str(exercise_file), "exec")
         else:
             exercise_file = folder / "exercise.py"
             if not exercise_file.is_file():

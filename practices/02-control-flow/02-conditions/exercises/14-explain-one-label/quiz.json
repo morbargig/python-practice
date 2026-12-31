@@ -1,0 +1,39 @@
+{
+  "id": "py.m02.cond.w01",
+  "title": "Explain One Label",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "Why can three separate `if` tests print three labels for score 90?",
+      "options": {
+        "A": "Each `if` is a separate condition, so every matching branch can run",
+        "B": "`if` stops after the first True condition",
+        "C": "Score 90 matches none of the tests",
+        "D": "Python prints a label only when every `if` is False"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "Why does `elif` print one label for score 90?",
+      "options": {
+        "A": "`elif` runs only when the earlier condition was False, so later matching tests are skipped",
+        "B": "`elif` runs every matching branch",
+        "C": "`elif` ignores the score",
+        "D": "`elif` prints a label only for score 59"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "What happens for score 59 when the pass tests use `>= 90`, `>= 75`, and `>= 60`?",
+      "options": {
+        "A": "None of the pass conditions match, so the Fail branch can run",
+        "B": "All three pass conditions match",
+        "C": "Only `>= 90` matches",
+        "D": "Score 59 is greater than or equal to 60"
+      }
+    }
+  ]
+}

@@ -9,7 +9,7 @@ This is unofficial practice material. It is not an official Mahat examination.
 | Points | 17 |
 | Learning objectives | Trace recursive number analysis. Trace recursive list processing. Write a recursive function. |
 | Prerequisites | Recursion, integer division, and lists |
-| Assessment | Manual and automated |
+| Assessment | Automated and automated |
 
 A positive integer is a **falling number** when it has at least two digits and each digit is strictly greater than the digit to its right.
 
@@ -62,7 +62,7 @@ def all_falling(values):
 
 Return `True` if every number in `values` is a falling number. Otherwise return `False`. An empty list returns `True`. Use recursion. Do not use a loop in `all_falling`. You may write two functions that work together. You may call `is_falling`.
 
-Write parts a and b in `answer.md`.
+Choose the quiz answers for parts a and b in `answers.json`. Leave a value as `null` until you choose.
 
 ## Steps
 
@@ -85,3 +85,74 @@ python -m pytest exams/mock-exam-01/questions/q10
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+## Quiz
+
+### a1
+
+What is the returned value of the first traced call named in part a?
+
+- `A`: True
+- `B`: False
+- `C`: 9521
+- `D`: -1
+
+Choose exactly one option.
+
+### a2
+
+What is the returned value of the second traced call named in part a?
+
+- `A`: True
+- `B`: False
+- `C`: 9551
+- `D`: 1
+
+Choose exactly one option.
+
+### a3
+
+What does is_falling(num) do in general?
+
+- `A`: It returns False for a one-digit number, and otherwise returns True only when each digit is strictly greater than the digit to its right.
+- `B`: It returns True for every positive integer.
+- `C`: It returns True when the digits are sorted from smallest to largest.
+- `D`: It returns the first falling digit.
+
+Choose exactly one option.
+
+### b1
+
+For the list named in part b, what does first_falling return?
+
+- `A`: 12
+- `B`: 41
+- `C`: 21
+- `D`: -1
+
+Choose exactly one option.
+
+### b2
+
+What does first_falling do in general?
+
+- `A`: It returns the first falling number in the list, or -1 if none is falling.
+- `B`: It returns the last falling number.
+- `C`: It returns True when every number is falling.
+- `D`: It returns how many falling numbers the list has.
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

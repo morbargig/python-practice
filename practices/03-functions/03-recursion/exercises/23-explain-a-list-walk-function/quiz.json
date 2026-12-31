@@ -1,0 +1,39 @@
+{
+  "id": "py.m14.rec.w05",
+  "title": "Explain a List Walk Function",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "Why can `[2, 2, 2]` add more than 1?",
+      "options": {
+        "A": "Each equal adjacent pair adds 1, and this list has two such pairs",
+        "B": "The function returns the length of the list",
+        "C": "The function counts how many times 2 appears, which is 3",
+        "D": "The function adds 1 only once for the whole list"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "What does `analyze` count?",
+      "options": {
+        "A": "How many elements appear at least twice",
+        "B": "How many pairs of adjacent elements are equal",
+        "C": "How many pairs of adjacent elements are different",
+        "D": "The length of the list"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "What does `analyze([], 0)` return?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "True"
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Question 2. Smallest wide-gap value.
 # The functions gap_from, is_wide_gap, and smallest_wide are given. Do not change them.
-# Write the trace in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def gap_from(n, prev):
@@ -34,7 +34,7 @@ def smallest_wide(values, index=0):
 
 
 def main():
-    print("Write the trace in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,50 @@
+{
+  "id": "recursion-exam-02-q01",
+  "title": "Trace odd digits with a helper",
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single-choice",
+      "prompt": "What does all_odd_digits(135) return?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "135",
+        "D": "3"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "single-choice",
+      "prompt": "Which helper calls happen for all_odd_digits(135)?",
+      "options": {
+        "A": "odd_digits_from(135), then 13, then 1, then 0",
+        "B": "odd_digits_from(135) only",
+        "C": "odd_digits_from(0) first",
+        "D": "odd_digits_from(5), then 3, then 1"
+      }
+    },
+    {
+      "id": "b",
+      "type": "single-choice",
+      "prompt": "What does all_odd_digits(125) return?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "125",
+        "D": "2"
+      }
+    },
+    {
+      "id": "c",
+      "type": "single-choice",
+      "prompt": "What does all_odd_digits(n) do in general?",
+      "options": {
+        "A": "It returns False for a negative number and for 0. For a positive number, it returns True only when every digit is odd.",
+        "B": "It returns True for 0.",
+        "C": "It returns True for every negative number.",
+        "D": "It returns the count of odd digits."
+      }
+    }
+  ]
+}

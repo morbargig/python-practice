@@ -61,12 +61,20 @@ def main() -> int:
                 ast.parse(test_path.read_text(encoding="utf-8"))
             except SyntaxError as error:
                 errors += fail(f"{question['id']} test_exercise.py has invalid syntax: {error}")
-        answer = folder / "answer.md"
-        needs_answer = "| Assessment | Manual |" in qreadme
-        if needs_answer and not answer.is_file():
-            errors += fail(f"{question['id']} is missing answer.md")
-        if answer.is_file() and "Write your explanation here." not in answer.read_text(encoding="utf-8"):
-            errors += fail(f"{question['id']} answer.md is missing the placeholder")
+        quiz = folder / "quiz.json"
+        answers = folder / "answers.json"
+        needs_quiz = "| Assessment | Automated |" in qreadme and quiz.is_file() or "| Assessment | Manual |" in qreadme
+        if (folder / "answer.md").is_file():
+            errors += fail(f"{question['id']} still has the retired answer.md file")
+        if quiz.is_file() or answers.is_file() or "quiz.json" in qreadme:
+            if not quiz.is_file():
+                errors += fail(f"{question['id']} is missing quiz.json")
+            if not answers.is_file():
+                errors += fail(f"{question['id']} is missing answers.json")
+            elif "null" not in answers.read_text(encoding="utf-8"):
+                errors += fail(f"{question['id']} answers.json is missing the unanswered placeholders")
+            if "answers.json" not in qreadme:
+                errors += fail(f"{question['id']} README does not tell the student to use answers.json")
         lowered = qreadme.lower()
         for leak in ("the returned value is", "answer key", "instructor solution"):
             if leak in lowered:

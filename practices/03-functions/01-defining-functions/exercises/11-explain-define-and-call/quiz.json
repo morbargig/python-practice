@@ -1,0 +1,39 @@
+{
+  "id": "py.m03.def.w01",
+  "title": "Explain Define and Call",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "Why do the indented lines of `print_note` not run at the `def` line?",
+      "options": {
+        "A": "`def` stores the steps. It does not run them",
+        "B": "`def` runs the steps immediately",
+        "C": "`print` cannot appear inside a function",
+        "D": "The function name is missing parentheses, so Python skips the file"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "When do the indented lines of `print_note` run?",
+      "options": {
+        "A": "When the function is called",
+        "B": "When the function is defined",
+        "C": "Only if `main` is missing",
+        "D": "Only after the program ends"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "What does this program print?",
+      "options": {
+        "A": "Note, then Start",
+        "B": "Start, then Note",
+        "C": "Start only",
+        "D": "Note only"
+      }
+    }
+  ]
+}

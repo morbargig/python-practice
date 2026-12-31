@@ -1,0 +1,39 @@
+{
+  "id": "recursion-exam-01-q02",
+  "title": "Trace a positive count",
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single-choice",
+      "prompt": "The list is values = [3, -1, 0, 4]. What does count_positive_from(values, 0) return?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "single-choice",
+      "prompt": "Which values in that list are counted as positive?",
+      "options": {
+        "A": "3 and 4",
+        "B": "3, -1, and 4",
+        "C": "0 and 4",
+        "D": "every value"
+      }
+    },
+    {
+      "id": "b",
+      "type": "single-choice",
+      "prompt": "What does count_positive_from(values, 2) return for the same list?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      }
+    }
+  ]
+}

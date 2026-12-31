@@ -1,0 +1,72 @@
+{
+  "id": "mock-exam-03-q07",
+  "title": "Trace a reverse pair score",
+  "questions": [
+    {
+      "id": "a1",
+      "type": "single-choice",
+      "prompt": "What is the returned value of reverse_score(\"lamp\", \"palm\")?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "4"
+      }
+    },
+    {
+      "id": "a2",
+      "type": "single-choice",
+      "prompt": "On the first pass of that call, which two characters are compared?",
+      "options": {
+        "A": "l and m",
+        "B": "l and p",
+        "C": "p and p",
+        "D": "a and a"
+      }
+    },
+    {
+      "id": "a3",
+      "type": "single-choice",
+      "prompt": "Which pair of different strings has reverse_score 3?",
+      "options": {
+        "A": "\"abc\" and \"cba\"",
+        "B": "\"lamp\" and \"palm\"",
+        "C": "\"ab\" and \"xx\"",
+        "D": "\"code\" and \"code\""
+      }
+    },
+    {
+      "id": "a4",
+      "type": "single-choice",
+      "prompt": "What does reverse_score do in general?",
+      "options": {
+        "A": "It counts positions where left[index] equals the character at the matching reverse index of right.",
+        "B": "It counts equal characters at the same index.",
+        "C": "It returns True when the strings are equal.",
+        "D": "It returns the length of right."
+      }
+    },
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "What is the returned value of chain_ok([\"lamp\", \"palm\", \"map\", \"pam\"])?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "1",
+        "D": "2"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "single-choice",
+      "prompt": "The condition changes to reverse_score(...) != 2. Which list of four words makes the changed chain_ok return True?",
+      "options": {
+        "A": "[\"ab\", \"xx\", \"cd\", \"yy\"]",
+        "B": "[\"abc\", \"cba\", \"abc\", \"cba\"]",
+        "C": "[\"lamp\", \"palm\", \"map\", \"pam\"]",
+        "D": "[\"aa\", \"aa\", \"aa\", \"aa\"]"
+      }
+    }
+  ]
+}

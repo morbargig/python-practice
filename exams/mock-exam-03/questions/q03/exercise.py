@@ -1,6 +1,6 @@
 # Question 3. Trace a ridge check.
 # The function is_ridge is given. Do not change it.
-# Write the answers in answer.md.
+# Choose the quiz answers in answers.json.
 
 
 def is_ridge(values):
@@ -28,7 +28,7 @@ def is_ridge(values):
 
 
 def main():
-    print("Write the answers in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

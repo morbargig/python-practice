@@ -11,11 +11,44 @@
 
 ## Task
 
-Explain why `range(1, 4)` prints 1, 2, and 3, not 4.
+Explain why `range(1, 4)` prints 1, 2, and 3, not 4. Then explain the step in `range(2, 7, 2)`.
 
-Then explain what the step does in `range(2, 7, 2)`.
+This is a quiz. Choose answers. Do not write a program.
 
-Write the explanation in `answer.md`. Replace `Write your explanation here.` Pytest does not grade the words.
+## Quiz
+
+### q1
+
+Which values does `range(1, 4)` visit?
+
+- `A`: 1, 2, 3, 4
+- `B`: 1, 2, 3
+- `C`: 0, 1, 2, 3
+- `D`: 4 only
+
+Choose exactly one option.
+
+### q2
+
+Why is 4 not visited by `range(1, 4)`?
+
+- `A`: The stop value is not included
+- `B`: 4 is less than the start value
+- `C`: range never visits odd numbers
+- `D`: The start value is not included
+
+Choose exactly one option.
+
+### q3
+
+What does the step do in `range(2, 7, 2)`?
+
+- `A`: It adds 2 after each value, so the loop visits 2, 4, and 6
+- `B`: It stops at 2
+- `C`: It visits every integer from 2 to 7, including 7
+- `D`: It starts at 7 and counts down
+
+Choose exactly one option.
 
 ## Input
 
@@ -25,7 +58,7 @@ Do not call `input()`.
 
 ## Output
 
-Write the explanation under `Answer:` in `answer.md`.
+Save the choices in `answers.json`.
 
 ## Examples
 
@@ -33,56 +66,46 @@ Write the explanation under `Answer:` in `answer.md`.
 
 Input:
 
-The program reads no input.
+```text
+(no input)
+```
 
 Output:
 
 ```text
-1
-2
-3
+`range(1, 4)` visits 1, 2, 3. `range(2, 7, 2)` visits 2, 4, 6.
 ```
-
-### Example 2
-
-Input:
-
-The program reads no input.
-
-Output:
-
-```text
-2
-4
-6
-```
-
-## Restrictions
-
-- Use short sentences.
-- Use the words stop and step.
 
 ## Edge cases
 
-- The stop value is not visited.
-- The step changes the gap between values.
+- Read every question before you choose.
+- An unfinished `answers.json` still has `null` values.
 
 ## Steps
 
 1. Read the problem.
 2. Identify the input.
-3. Identify the expected output.
-4. Design the algorithm. An algorithm is the steps that turn the input into the output.
+3. Identify the output.
+4. Design the algorithm.
 5. Trace the algorithm by hand.
-6. Write the explanation under Answer: in `answer.md`.
+6. Write the code.
 7. Test the result.
 8. Check the edge cases.
-9. Explain the solution in your own words.
+9. Explain the solution.
 
-## Hints
+## How to answer
 
-- Say where the loop starts.
-- Say the first value that is not printed.
+1. Read the supplied Python code, if the page shows code.
+2. Study each question in `quiz.json` and on this page.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
+
+Do not write a program just to report a choice.
 
 ## Test
 
@@ -92,6 +115,14 @@ From the repository root:
 python -m pytest practices/02-control-flow/03-for-loops/exercises/13-explain-stop-and-step
 ```
 
-Pytest only checks that the placeholder is gone. Your instructor reads the words.
+On Windows you can also use:
+
+```bash
+python3 -m pytest practices/02-control-flow/03-for-loops/exercises/13-explain-stop-and-step
+```
+
+A correct set of answers passes. A wrong answer fails. An unfinished answer fails.
+
+This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).

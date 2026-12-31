@@ -24,4 +24,4 @@ Push your fork. Paste the repository link in this Classroom assignment.
 ## Done when
 
 - The named pytest commands pass on the student computer.
-- The written explanations are in the student's own sentences.
+- The quiz answers in `answers.json` pass the public tests.

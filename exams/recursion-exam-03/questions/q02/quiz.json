@@ -1,0 +1,50 @@
+{
+  "id": "recursion-exam-03-q02",
+  "title": "Smallest wide-gap value",
+  "questions": [
+    {
+      "id": "a",
+      "type": "single-choice",
+      "prompt": "The list is values = [12, 135, 8, 2468, 131]. What does smallest_wide(values) return?",
+      "options": {
+        "A": "12",
+        "B": "135",
+        "C": "131",
+        "D": "-1"
+      }
+    },
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "What does smallest_wide return for an empty list?",
+      "options": {
+        "A": "-1",
+        "B": "0",
+        "C": "True",
+        "D": "None"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "single-choice",
+      "prompt": "What does smallest_wide do in general?",
+      "options": {
+        "A": "It returns the smallest wide-gap number in the list, or -1 if the list is empty or has no wide-gap number.",
+        "B": "It returns the first wide-gap number.",
+        "C": "It returns the largest wide-gap number.",
+        "D": "It returns True when every number is a wide-gap number."
+      }
+    },
+    {
+      "id": "c",
+      "type": "single-choice",
+      "prompt": "Which list of four positive integers makes smallest_wide return -1?",
+      "options": {
+        "A": "[12, 8, 21, 10]",
+        "B": "[13, 8, 21, 10]",
+        "C": "[135, 12, 8, 21]",
+        "D": "[2468, 12, 8, 10]"
+      }
+    }
+  ]
+}

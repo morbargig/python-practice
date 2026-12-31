@@ -1,0 +1,39 @@
+{
+  "id": "recursion-exam-02-q02",
+  "title": "Search a list by recursion",
+  "questions": [
+    {
+      "id": "a",
+      "type": "single-choice",
+      "prompt": "The list is values = [2, 9, 4, 11]. What does first_above(values, 8) return?",
+      "options": {
+        "A": "2",
+        "B": "9",
+        "C": "11",
+        "D": "-1"
+      }
+    },
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "What does first_above return for an empty list?",
+      "options": {
+        "A": "-1",
+        "B": "0",
+        "C": "True",
+        "D": "limit"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "single-choice",
+      "prompt": "What does first_above do in general?",
+      "options": {
+        "A": "It returns the first element greater than limit, or -1 if no such element exists.",
+        "B": "It returns the last element greater than limit.",
+        "C": "It returns True when every element is greater than limit.",
+        "D": "It returns the index of the first element equal to limit."
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "recursion-exam-01-q05",
+  "title": "Trace calls and returns",
+  "questions": [
+    {
+      "id": "a",
+      "type": "single-choice",
+      "prompt": "Which printed lines does show(2) write, in order?",
+      "options": {
+        "A": "call 2 / call 1 / stop / back 1 / back 2",
+        "B": "stop / call 1 / call 2 / back 1 / back 2",
+        "C": "call 2 / call 1 / back 1 / back 2 / stop",
+        "D": "call 2 / stop / back 2"
+      }
+    },
+    {
+      "id": "b1",
+      "type": "single-choice",
+      "prompt": "What is the base case of show?",
+      "options": {
+        "A": "n == 0",
+        "B": "n == 2",
+        "C": "n < 0",
+        "D": "There is no base case"
+      }
+    },
+    {
+      "id": "b2",
+      "type": "single-choice",
+      "prompt": "Why does print(\"back\", n) run after the recursive call?",
+      "options": {
+        "A": "The recursive call must finish before the next line of the current call runs.",
+        "B": "print always runs before a recursive call.",
+        "C": "The base case prints back.",
+        "D": "Python prints every line in reverse order."
+      }
+    }
+  ]
+}

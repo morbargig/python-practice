@@ -1,6 +1,6 @@
 # Question 3. Trace a valley check.
 # The function below is given. Do not change it.
-# Write your choices in quiz_answers.py.
+# Write your choices in answers.json.
 
 
 def is_valley(values):

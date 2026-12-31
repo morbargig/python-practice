@@ -1,0 +1,37 @@
+{
+  "id": "py.m04.list.w01",
+  "title": "Explain Value and Index",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "What is `0` in this program?",
+      "options": {
+        "A": "An index, the position number of the first element",
+        "B": "The first element of the list",
+        "C": "The length of the list",
+        "D": "The last element of the list"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "What is `numbers[0]`?",
+      "options": {
+        "A": "The element 4",
+        "B": "The index 0",
+        "C": "The list `[4, 7, 2]`",
+        "D": "The element 2"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "true-false",
+      "prompt": "A value is the same thing as the index of that value.",
+      "options": {
+        "T": "True",
+        "F": "False"
+      }
+    }
+  ]
+}

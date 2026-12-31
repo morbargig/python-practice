@@ -1,0 +1,37 @@
+{
+  "id": "py.m04.str.w01",
+  "title": "Explain Index and Character",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "What is `0` in this program?",
+      "options": {
+        "A": "An index, the position number of the first character",
+        "B": "The first character of `\"code\"`",
+        "C": "The length of `\"code\"`",
+        "D": "The last character of `\"code\"`"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "What is `word[0]`?",
+      "options": {
+        "A": "The character `\"c\"`",
+        "B": "The index 0",
+        "C": "The string `\"code\"`",
+        "D": "The character `\"e\"`"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "true-false",
+      "prompt": "An index is the same thing as the character stored at that index.",
+      "options": {
+        "T": "True",
+        "F": "False"
+      }
+    }
+  ]
+}

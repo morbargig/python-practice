@@ -9,7 +9,7 @@ This is unofficial practice material. It is not an official Mahat examination.
 | Points | 12 |
 | Learning objectives | Trace an unfamiliar function. Identify its purpose. Explain an edge case. |
 | Prerequisites | Lists, loops, and tracing |
-| Assessment | Manual |
+| Assessment | Automated |
 
 The function below is given. Do not change it.
 
@@ -58,7 +58,7 @@ A student claims: if `is_ridge` returns `True`, then the list length is always o
 
 Decide whether the claim is true. Explain. Use an example if you need one.
 
-Write the answers in `answer.md`. Pytest only checks that the placeholder is gone. The instructor grades the words.
+Choose the quiz answers in `answers.json`. Pytest grades the choices.
 
 
 ## Steps
@@ -82,3 +82,72 @@ python -m pytest exams/mock-exam-03/questions/q03
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+## Quiz
+
+### a1
+
+The list is values = [2, 5, 8, 4, 1]. What does is_ridge(values) return?
+
+- `A`: True
+- `B`: False
+- `C`: 8
+- `D`: None
+
+Choose exactly one option.
+
+### a2
+
+In that call, which index is the peak?
+
+- `A`: 0
+- `B`: 1
+- `C`: 2
+- `D`: 4
+
+Choose exactly one option.
+
+### a3
+
+A different order of the same numbers can make is_ridge return a different value.
+
+- `T`: True
+- `F`: False
+
+Choose `T` or `F`.
+
+### b
+
+What does is_ridge do in general?
+
+- `A`: It returns True when the list has at least 3 values, one peak that is not at an end, a strict increase up to that peak, and a strict decrease after it.
+- `B`: It returns True when the list is sorted.
+- `C`: It returns True when the list length is odd.
+- `D`: It returns True when the largest value is first.
+
+Choose exactly one option.
+
+### c
+
+A student claims: if is_ridge returns True, then the list length is always odd. Which statement is correct?
+
+- `A`: The claim is false. [1, 3, 5, 2] returns True and has even length.
+- `B`: The claim is true for every True result.
+- `C`: The claim is false because is_ridge never returns True.
+- `D`: The claim is true only when the peak is at index 0.
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.

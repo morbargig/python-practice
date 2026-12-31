@@ -1,0 +1,37 @@
+{
+  "id": "py.m14.rec.w04",
+  "title": "Explain a Boolean List Function",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "Which inputs cause `check` to return True?",
+      "options": {
+        "A": "A list in which no element is greater than the next element, including an empty list or a one-element list",
+        "B": "Only a strictly decreasing list",
+        "C": "Only a list with different neighbors",
+        "D": "Only a list whose first element is greater than the last element"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "Which inputs cause `check` to return False?",
+      "options": {
+        "A": "A list that has at least one pair where the left element is greater than the next element",
+        "B": "A list with two equal neighbors",
+        "C": "An empty list",
+        "D": "A strictly increasing list"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "true-false",
+      "prompt": "Equal neighbors make `check` return False.",
+      "options": {
+        "T": "True",
+        "F": "False"
+      }
+    }
+  ]
+}

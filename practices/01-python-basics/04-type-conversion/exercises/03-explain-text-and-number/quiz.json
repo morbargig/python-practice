@@ -1,0 +1,50 @@
+{
+  "id": "py.l01.w01",
+  "title": "25 — Explain 83 and 11",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "What does the first line print?",
+      "options": {
+        "A": "11",
+        "B": "83",
+        "C": "8 3",
+        "D": "An error"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "Why does the first line print that result?",
+      "options": {
+        "A": "`+` joins the two strings `\"8\"` and `\"3\"`",
+        "B": "`+` adds the integers 8 and 3",
+        "C": "`print` converts both values to integers first",
+        "D": "Python ignores the quotes and adds the digits"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "What does the second line print?",
+      "options": {
+        "A": "83",
+        "B": "11",
+        "C": "\"8\" + \"3\"",
+        "D": "An error"
+      }
+    },
+    {
+      "id": "q4",
+      "type": "single-choice",
+      "prompt": "Why does the second line print that result?",
+      "options": {
+        "A": "`int()` converts each string to an integer, then `+` adds the integers",
+        "B": "`int()` joins the two strings",
+        "C": "`print` always adds numbers",
+        "D": "The second line still concatenates text"
+      }
+    }
+  ]
+}

@@ -33,14 +33,14 @@ These rules are local classroom rules. They are not official Mahat rules.
 - Use Python 3.
 - Do not use a solutions file.
 - You may use the published Recursion lesson pages.
-- Tracing and written explanations need instructor grading.
+- Tracing questions are graded by the quiz.
 
 ## Instructions
 
 1. Read every question.
 2. Trace by hand when the question asks for a trace.
 3. Write functions in `exercise.py`.
-4. Write traces and explanations in `answer.md`.
+4. When a question has a quiz, choose the answers in `answers.json`.
 5. Do not change a given function unless the question says so.
 
 Prerequisites: Recursion Exam 01 skills, helper parameters, and list walks with an index.
@@ -55,7 +55,7 @@ Prerequisites: Recursion Exam 01 skills, helper parameters, and list walks with 
 
 ## Submit
 
-Keep the same file names. Write functions in `exercise.py`. Write traces and explanations in `answer.md`. Tracing and written explanations need instructor grading.
+Keep the same file names. Write functions in `exercise.py`. Choose quiz answers in `answers.json`. Tracing questions are graded by the quiz.
 
 ## Run the tests
 

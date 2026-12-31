@@ -1,6 +1,6 @@
 # Question 5. Trace calls and returns.
 # The function show is given. Do not change it.
-# Write the printed lines in answer.md.
+# Write the printed lines in answers.json.
 
 
 def show(n):
@@ -13,7 +13,7 @@ def show(n):
 
 
 def main():
-    print("Write the trace in answer.md.")
+    print("Choose the quiz answers in answers.json.")
 
 
 if __name__ == "__main__":

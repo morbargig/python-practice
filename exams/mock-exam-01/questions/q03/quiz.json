@@ -1,0 +1,39 @@
+{
+  "id": "mock-exam-01-q03",
+  "title": "Trace a valley check",
+  "questions": [
+    {
+      "id": "a",
+      "type": "single-choice",
+      "prompt": "The list is values = [9, 6, 3, 4, 8, 8]. What is true about is_valley(values)?",
+      "options": {
+        "A": "The function returns True, because the values first decrease and then increase.",
+        "B": "The function returns True, because the smallest value is not at an end.",
+        "C": "The function returns False, because the last two values are equal, so the increasing walk stops before the last index.",
+        "D": "The function returns False, because the list never starts with a decrease."
+      }
+    },
+    {
+      "id": "b",
+      "type": "single-choice",
+      "prompt": "What does is_valley do in general?",
+      "options": {
+        "A": "It returns True when the list has at least 3 values, strictly decreases to one bottom, and then strictly increases to the end.",
+        "B": "It returns True when the smallest value is not the first value and not the last value.",
+        "C": "It returns True when the list is sorted from the smallest value to the largest value.",
+        "D": "It returns True when every pair of neighbors is different."
+      }
+    },
+    {
+      "id": "c",
+      "type": "single-choice",
+      "prompt": "A student claims: if is_valley returns True, then every pair of neighbors is different. Which statement is correct?",
+      "options": {
+        "A": "The claim is false. [9, 6, 3, 4, 8, 8] returns True and has two equal neighbors.",
+        "B": "The claim is false. [4, 3, 3, 5] returns True.",
+        "C": "The claim is false. A list of length 2 can return True.",
+        "D": "The claim is true. A True result means the list strictly decreases and then strictly increases, so no two neighbors are equal."
+      }
+    }
+  ]
+}

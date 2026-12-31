@@ -44,7 +44,7 @@ No PDF row in `source-map.json` maps to `py.m03.defining`. Do not invent an orig
 
 ## Tests
 
-Public tests compare printed lines. A trace prints the call table. An explanation test checks that the placeholder is gone. It does not grade the words.
+Public tests compare printed lines. A trace prints the call table. An explanation test grades the quiz choices.
 
 A passing test does not prove that every step lives inside the function. The exercise page states that restriction. A passing test does not prove speed.
 

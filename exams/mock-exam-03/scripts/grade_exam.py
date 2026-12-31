@@ -3,7 +3,7 @@
 
 Only selected questions contribute to the unofficial practice-exam score.
 Unselected questions are not failed or unresolved submissions.
-A final grade is omitted while instructor review is pending.
+Every selected subpart is graded automatically.
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ REPO_ROOT = SCRIPT_DIR.parents[2]
 sys.path.insert(0, str(SCRIPT_DIR))
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
-from ci_run_subject import classify, collect_results, count_results  # noqa: E402
+from ci_run_subject import classify, collect_results, count_results, parse_junit  # noqa: E402
 from exam_lib import (  # noqa: E402
     EXAM_ROOT,
     FAIL,
@@ -71,16 +71,15 @@ def grade_selected(exam_root: Path, selection: dict, manual_grades: dict) -> dic
         scored["infrastructureError"] = status is None
         if status is None:
             scored["status"] = None
-            scored["automatedAwarded"] = 0
-            scored["provisionalAutomated"] = 0
         rows.append(scored)
         if captured and status == FAIL:
             details.append(f"Question {number} failed one or more public tests.")
     automated = sum(row["automatedAwarded"] for row in rows)
-    manual_pending = any(row["manualPending"] for row in rows)
-    manual = None if manual_pending else sum(row["manualAwarded"] or 0 for row in rows)
-    awarded_known = automated + (0 if manual is None else manual)
-    complete = (not infrastructure) and (not manual_pending) and all(
+    quiz_correct = sum(row.get("quizCorrect") or 0 for row in rows)
+    quiz_incorrect = sum(row.get("quizIncorrect") or 0 for row in rows)
+    quiz_unanswered = sum(row.get("quizUnanswered") or 0 for row in rows)
+    awarded_known = automated
+    complete = (not infrastructure) and all(
         row["status"] in {PASS, FAIL, UNRESOLVED} for row in rows
     )
     final_grade = awarded_known if complete else None
@@ -100,8 +99,11 @@ def grade_selected(exam_root: Path, selection: dict, manual_grades: dict) -> dic
         },
         "questions": rows,
         "automatedPoints": automated,
-        "manualPoints": manual,
-        "manualReviewPending": manual_pending,
+        "manualPoints": 0,
+        "manualReviewPending": False,
+        "quizCorrect": quiz_correct,
+        "quizIncorrect": quiz_incorrect,
+        "quizUnanswered": quiz_unanswered,
         "provisionalPoints": awarded_known,
         "finalGrade": final_grade,
         "complete": complete,
@@ -133,13 +135,11 @@ def render_markdown(report: dict) -> str:
             f"Selected Part C: {selected.get('partC')}",
             "",
             f"Automated points: {report.get('automatedPoints')}",
+            f"Quiz correct: {report.get('quizCorrect')}",
+            f"Quiz incorrect: {report.get('quizIncorrect')}",
+            f"Quiz unanswered: {report.get('quizUnanswered')}",
             (
-                "Manual-review points: pending"
-                if report.get("manualReviewPending")
-                else f"Manual-review points: {report.get('manualPoints')}"
-            ),
-            (
-                "Final grade: incomplete. Written answers still require instructor review."
+                "Final grade: incomplete."
                 if not report.get("complete")
                 else f"Final grade: {report.get('finalGrade')}"
             ),
@@ -150,8 +150,7 @@ def render_markdown(report: dict) -> str:
             ),
             "",
             "PASS means the public tests for that question passed.",
-            "PASS does not mean that a written explanation is correct.",
-            "UNRESOLVED means the starter or the written answer is still unfinished.",
+            "UNRESOLVED means the starter or the quiz is still unfinished.",
             "FAIL means a submitted answer fails one or more required tests.",
             "An infrastructure error is not a student status.",
             "",
@@ -163,31 +162,16 @@ def render_markdown(report: dict) -> str:
     for section in ("A", "B", "C"):
         lines.append(f"## Part {section}")
         lines.append("")
-        lines.append("| Question | Status | Automated | Manual | Awarded | Tests passed | Tests failed |")
-        lines.append("| --- | --- | --- | --- | --- | --- | --- |")
+        lines.append("| Question | Status | Selected | Awarded | Possible | Quiz correct | Quiz incorrect | Quiz unanswered | Tests passed | Tests failed |")
+        lines.append("| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |")
         for row in by_section[section]:
             status = "Infrastructure error" if row.get("infrastructureError") else row.get("status")
-            manual = "pending" if row.get("manualPending") else row.get("manualAwarded")
             awarded = "incomplete" if row.get("awarded") is None else row.get("awarded")
             lines.append(
-                f"| {row['number']}. {row['title']} | {status} | {row['automatedAwarded']} | "
-                f"{manual} | {awarded} | {row.get('testsPassed')} | {row.get('testsFailed')} |"
+                f"| {row['number']}. {row['title']} | {status} | selected | {awarded} | "
+                f"{row.get('points')} | {row.get('quizCorrect')} | {row.get('quizIncorrect')} | "
+                f"{row.get('quizUnanswered')} | {row.get('testsPassed')} | {row.get('testsFailed')} |"
             )
-        lines.append("")
-    pending = [
-        row["number"]
-        for row in report.get("questions") or []
-        if row.get("manualPending")
-    ]
-    if pending:
-        lines.append("## Manual review")
-        lines.append("")
-        lines.append(
-            "Instructor review is still required for questions: "
-            + ", ".join(str(number) for number in pending)
-            + "."
-        )
-        lines.append("A placeholder check only shows that an answer was started.")
         lines.append("")
     if report.get("errors"):
         lines.append("## Notes")
@@ -201,13 +185,11 @@ def render_markdown(report: dict) -> str:
 def main() -> int:
     exam_root = EXAM_ROOT
     selection_path = exam_root / "selection.json"
-    manual_path = exam_root / "manual-grades.json"
     if not selection_path.is_file():
         print("Infrastructure error: selection.json is missing.", file=sys.stderr)
         return 2
     selection = load_json(selection_path)
-    manual = load_json(manual_path) if manual_path.is_file() else {"grades": {}}
-    report = grade_selected(exam_root, selection, manual)
+    report = grade_selected(exam_root, selection, {"grades": {}})
     reports = REPO_ROOT / "reports"
     reports.mkdir(parents=True, exist_ok=True)
     markdown = render_markdown(report)

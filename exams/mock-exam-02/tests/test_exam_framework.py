@@ -16,6 +16,8 @@ ROOT = Path(__file__).resolve().parents[3]
 EXAM = ROOT / "exams" / "mock-exam-02"
 sys.path.insert(0, str(EXAM / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts"))
+for _cached in ("exam_lib", "grade_exam"):
+    sys.modules.pop(_cached, None)
 
 from ci_run_subject import classify, collect_results  # noqa: E402
 from exam_lib import (  # noqa: E402
@@ -183,8 +185,8 @@ def test_unselected_questions_do_not_affect_score():
     assert 3 not in numbers
     assert 10 not in numbers
     assert report["maxPoints"] == 100
-    assert report["finalGrade"] is None
-    assert report["manualReviewPending"] is True
+    assert report["manualReviewPending"] is False
+    assert report["complete"] is True
     assert report["examId"] == "mock-exam-02"
 
 
@@ -196,24 +198,17 @@ def test_selected_maximum_is_100():
     assert total == 100
 
 
-def test_missing_manual_grades_keep_final_incomplete():
-    exam = load_exam()
-    question = exam["questions"][2]
-    scored = score_question(question, "PASS", {"test_written_answers_are_started": "passed"}, {"grades": {}})
-    assert scored["manualPending"] is True
-    assert scored["awarded"] is None
-
-
-def test_manual_points_cannot_exceed_available():
+def test_quiz_question_awards_points_only_for_correct_choices():
     exam = load_exam()
     question = exam["questions"][2]
     scored = score_question(
         question,
-        "PASS",
-        {"test_written_answers_are_started": "passed"},
-        {"grades": {"q03": {"a": 99, "b": 3, "c": 3}}},
+        "FAIL",
+        {"test_quiz_a1": "passed", "test_quiz_a2": "failed", "test_quiz_a3": "passed", "test_quiz_b": "passed", "test_quiz_c": "failed"},
+        {"grades": {}},
     )
-    assert scored["awarded"] == 12
+    assert scored["manualPending"] is False
+    assert scored["awarded"] == 7
 
 
 def test_broken_infrastructure_is_not_a_student_status(tmp_path, monkeypatch):

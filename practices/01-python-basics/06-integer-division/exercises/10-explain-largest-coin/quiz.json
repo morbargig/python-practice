@@ -1,0 +1,39 @@
+{
+  "id": "py.l01.w02",
+  "title": "26 — Explain the Largest Coin",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single-choice",
+      "prompt": "Using the rule, how many coins of 10, 5, and 1 make change for 16?",
+      "options": {
+        "A": "0 coins of 10, 3 coins of 5, and 1 coin of 1",
+        "B": "1 coin of 10, 1 coin of 5, and 1 coin of 1",
+        "C": "1 coin of 10, 0 coins of 5, and 6 coins of 1",
+        "D": "0 coins of 10, 2 coins of 5, and 6 coins of 1"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "single-choice",
+      "prompt": "If coins of 5 come first, how many coins of 5, then 10, then 1 make change for 16?",
+      "options": {
+        "A": "1 coin of 5, 1 coin of 10, and 1 coin of 1",
+        "B": "3 coins of 5, 0 coins of 10, and 1 coin of 1",
+        "C": "2 coins of 5, 0 coins of 10, and 6 coins of 1",
+        "D": "0 coins of 5, 1 coin of 10, and 6 coins of 1"
+      }
+    },
+    {
+      "id": "q3",
+      "type": "single-choice",
+      "prompt": "Why does the rule start with coins of 10?",
+      "options": {
+        "A": "Starting with the largest coin uses fewer coins for this change",
+        "B": "A coin of 10 cannot be used when the change is 16",
+        "C": "Coins of 5 always make fewer coins than coins of 10",
+        "D": "The rule starts with 10 because 16 is a multiple of 5"
+      }
+    }
+  ]
+}

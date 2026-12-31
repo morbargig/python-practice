@@ -190,7 +190,7 @@ Work through the parts in order. Each part stays in its own folders.
 
 These exercises are unofficial practice. They are not verified past-examination questions. Extra optional tracing is on [exam-style practice](exam-style-practice.md). That page is unofficial.
 
-Public tests store the expected printed lines or returned values. A person who reads a test file can see those values. They are not hidden. An explain exercise also has a short written answer. Pytest checks the structured lines. The instructor reads the words.
+Public tests store the expected printed lines or returned values. A person who reads a test file can see those values. They are not hidden. An explain exercise also has a quiz. Pytest checks the structured lines and the quiz choices.
 
 ## Topic exams
 

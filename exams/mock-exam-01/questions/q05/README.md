@@ -9,7 +9,7 @@ This is unofficial practice material. It is not an official Mahat examination.
 | Points | 15 |
 | Learning objectives | Traverse record-like values. Write a helper for one index. Create a new result list. |
 | Prerequisites | Lists, functions, and comparisons |
-| Assessment | Automated and manual |
+| Assessment | Automated |
 
 A weather log is a list of readings. Each reading is a list `[day, temperature]`.
 
@@ -46,7 +46,7 @@ A log has `n` readings.
 1. What is the smallest possible length of the list returned by `heat_jump_days`? Give a log of length 4 and a `limit` that reach that length.
 2. What is the largest possible length of the list returned by `heat_jump_days`? Give a log of length 4 and a `limit` that reach that length.
 
-Write part c in `answer.md`.
+Choose the quiz answers for part c in `answers.json`. Leave a value as `null` until you choose.
 
 ## Restrictions
 
@@ -84,3 +84,63 @@ python -m pytest exams/mock-exam-01/questions/q05
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+## Quiz
+
+### c1
+
+A log has n readings. What is the smallest possible length of the list returned by heat_jump_days?
+
+- `A`: 0
+- `B`: 1
+- `C`: n
+- `D`: n - 1
+
+Choose exactly one option.
+
+### c2
+
+Which log of length 4 and limit reach that smallest length?
+
+- `A`: [[1, 10], [2, 10], [3, 10], [4, 10]] with limit 3
+- `B`: [[1, 10], [2, 20], [3, 30], [4, 40]] with limit 3
+- `C`: [[1, 20], [2, 21], [3, 26], [4, 30]] with limit 3
+- `D`: [[1, 1], [2, 5], [3, 9], [4, 13]] with limit 3
+
+Choose exactly one option.
+
+### c3
+
+What is the largest possible length of the list returned by heat_jump_days for a log of length 4?
+
+- `A`: 4
+- `B`: 3
+- `C`: 2
+- `D`: 1
+
+Choose exactly one option.
+
+### c4
+
+Which log of length 4 and limit reach that largest length?
+
+- `A`: [[1, 1], [2, 5], [3, 9], [4, 13]] with limit 3
+- `B`: [[1, 10], [2, 10], [3, 10], [4, 10]] with limit 3
+- `C`: [[1, 20], [2, 21], [3, 22], [4, 23]] with limit 3
+- `D`: [[1, 4], [2, 3], [3, 2], [4, 1]] with limit 0
+
+Choose exactly one option.
+
+## How to answer the quiz
+
+1. Read the supplied Python code.
+2. Study each question.
+3. Choose the correct answer.
+4. Save the answers in `answers.json`.
+5. Run the test.
+6. Review the feedback.
+7. Retry when an answer is incorrect.
+
+Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
+
+This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
