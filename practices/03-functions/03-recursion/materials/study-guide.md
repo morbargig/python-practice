@@ -1,6 +1,6 @@
 # Recursion study guide
 
-Read this page before the exercises. The locked examples are also on [lesson-contract.md](lesson-contract.md).
+Read this page before the exercises. The locked examples are also on [lesson-contract.md](../instructor/lesson-contract.md).
 
 ## Learning objectives
 
@@ -139,7 +139,7 @@ Call order is the order the calls start. Return order is the order the calls fin
 
 A helper can carry an extra parameter, such as an index or a running total. Trace that extra parameter on every call.
 
-These study examples are not the graded exercises. The graded reading exercises are on the [subject page](README.md).
+These study examples are not the graded exercises. The graded reading exercises are on the [subject page](../README.md).
 
 ## After the writing exercises
 

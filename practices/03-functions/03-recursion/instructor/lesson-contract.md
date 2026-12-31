@@ -244,16 +244,16 @@ The paste-ready slide text is in [gamma-handoff.md](gamma-handoff.md).
 
 | Order | Title | Path |
 | --- | --- | --- |
-| 1 | Recursive Countdown | [exercises/01-recursive-countdown](exercises/01-recursive-countdown/README.md) |
-| 2 | Sum to N | [exercises/02-recursive-sum-to-n](exercises/02-recursive-sum-to-n/README.md) |
-| 3 | Factorial | [exercises/03-factorial](exercises/03-factorial/README.md) |
-| 4 | Count List Elements | [exercises/04-count-list-items](exercises/04-count-list-items/README.md) |
-| 5 | Sum List Elements | [exercises/05-sum-list-elements](exercises/05-sum-list-elements/README.md) |
-| 6 | Count Target Occurrences | [exercises/06-count-target-occurrences](exercises/06-count-target-occurrences/README.md) |
+| 1 | Recursive Countdown | [exercises/01-recursive-countdown](../exercises/01-recursive-countdown/README.md) |
+| 2 | Sum to N | [exercises/02-recursive-sum-to-n](../exercises/02-recursive-sum-to-n/README.md) |
+| 3 | Factorial | [exercises/03-factorial](../exercises/03-factorial/README.md) |
+| 4 | Count List Elements | [exercises/04-count-list-items](../exercises/04-count-list-items/README.md) |
+| 5 | Sum List Elements | [exercises/05-sum-list-elements](../exercises/05-sum-list-elements/README.md) |
+| 6 | Count Target Occurrences | [exercises/06-count-target-occurrences](../exercises/06-count-target-occurrences/README.md) |
 
 Exercise 5 uses `sum_list(values, index=0)`.
 
-After those six writing exercises, the subject continues with reading, tracing, and exam-style practice. The full list is on [README.md](README.md). The new exercises are original. They are not verified past-examination questions.
+After those six writing exercises, the subject continues with reading, tracing, and exam-style practice. The full list is on [README.md](../README.md). The new exercises are original. They are not verified past-examination questions.
 
 ## 11. Original MAHAT-style quiz
 
@@ -295,17 +295,17 @@ Questions:
 
 Teaching purpose: later 97103-style papers often ask students to trace a recursive helper, trace a list walk with an index, and write a recursive function. This quiz practices that shape after the six beginner exercises. It does not invent an official exam requirement.
 
-The same quiz is on [exam-style-practice.md](exam-style-practice.md).
+The same quiz is on [exam-style-practice.md](../materials/exam-style-practice.md).
 
 ## 12. GitHub resources
 
-- Subject page: [README.md](README.md)
-- Study guide: [study-guide.md](study-guide.md)
-- Worked examples: [examples.py](examples.py)
+- Subject page: [README.md](../README.md)
+- Study guide: [study-guide.md](../materials/study-guide.md)
+- Worked examples: [examples.py](../examples.py)
 - Gamma handoff: [gamma-handoff.md](gamma-handoff.md)
 - Presentation outline: [presentation-outline.md](presentation-outline.md)
 - NotebookLM source: [notebooklm-source.md](notebooklm-source.md)
-- Classroom text: [classroom.md](classroom.md)
-- Exam-style practice: [exam-style-practice.md](exam-style-practice.md)
-- Homework: [homework.md](homework.md)
+- Classroom text: [classroom.md](../materials/classroom.md)
+- Exam-style practice: [exam-style-practice.md](../materials/exam-style-practice.md)
+- Homework: [homework.md](../materials/homework.md)
 - Assessment: [assessment.md](assessment.md)
