@@ -65,16 +65,20 @@ def main(argv: list[str] | None = None) -> int:
         return 1
     mode = choose_mode(args.terminal)
     if mode == "gui":
-        from quiz_gui import run_gui
-
         try:
-            return run_gui(session)
-        except Exception as error:
+            from quiz_gui import GuiUnavailable, run_gui
+        except ImportError as error:
             print(f"The quiz window could not open: {error}", file=sys.stderr)
             print("Continuing in the terminal.", file=sys.stderr)
-    else:
-        if not args.terminal:
-            print("A quiz window is not available. Using the terminal.")
+            return run_terminal(session)
+        try:
+            return run_gui(session)
+        except GuiUnavailable as error:
+            print(f"The quiz window could not open: {error}", file=sys.stderr)
+            print("Continuing in the terminal.", file=sys.stderr)
+            return run_terminal(session)
+    if not args.terminal:
+        print("A quiz window is not available. Using the terminal.")
     return run_terminal(session)
 
 

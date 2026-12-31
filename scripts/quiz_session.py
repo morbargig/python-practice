@@ -22,7 +22,9 @@ from tests.quiz import (  # noqa: E402
     TRUE_FALSE_OPTIONS,
     QuizError,
     load_answers,
+    load_context_block,
     load_quiz,
+    merge_context,
     normalize_choice,
     unanswered_answers,
 )
@@ -111,18 +113,20 @@ def atomic_write_text(path: Path, text: str) -> None:
         suffix=".tmp",
         dir=str(directory),
     )
+    replaced = False
     try:
         with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as handle:
             handle.write(text)
             handle.flush()
             os.fsync(handle.fileno())
         os.replace(tmp_name, path)
-    except Exception:
-        try:
-            os.unlink(tmp_name)
-        except OSError:
-            pass
-        raise
+        replaced = True
+    finally:
+        if not replaced:
+            try:
+                os.unlink(tmp_name)
+            except OSError:
+                pass
 
 
 def dump_answers(answers: dict) -> str:
@@ -167,6 +171,12 @@ class QuizSession:
         self.answers = answers
         self.index = 0
         self.last_saved = None
+        self.quiz_context = load_context_block(self.exercise_dir, quiz.get("context"))
+        self.question_contexts = {}
+        for question in quiz["questions"]:
+            self.question_contexts[question["id"]] = load_context_block(
+                self.exercise_dir, question.get("context")
+            )
 
     @property
     def questions(self) -> list[dict]:
@@ -191,6 +201,13 @@ class QuizSession:
 
     def current_choice(self):
         return self.answers.get(self.current_question()["id"])
+
+    def current_context(self) -> dict:
+        question = self.current_question()
+        return merge_context(
+            self.quiz_context,
+            self.question_contexts.get(question["id"], {"text": "", "code": ""}),
+        )
 
     def answered_count(self) -> int:
         count = 0

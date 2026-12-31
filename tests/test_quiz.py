@@ -83,6 +83,37 @@ def test_unexpected_quiz_fields_fail_validation():
     assert any("unexpected" in item for item in errors)
 
 
+def test_quiz_context_fields_are_allowed():
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"code": "def sample():\n    return 4\n"}
+    quiz["questions"][0]["context"] = {"text": "Read the function."}
+    assert validate_quiz(quiz) == []
+
+
+def test_context_cannot_set_code_and_code_file():
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"code": "print(1)\n", "codeFile": "context.py"}
+    errors = validate_quiz(quiz)
+    assert any("code and codeFile" in item for item in errors)
+
+
+def test_context_path_cannot_leave_the_exercise_folder():
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"codeFile": "../secret.py"}
+    errors = validate_quiz(quiz)
+    assert any("exercise folder" in item for item in errors)
+
+
+def test_windows_context_path_cannot_leave_the_exercise_folder():
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"codeFile": r"..\secret.py"}
+    errors = validate_quiz(quiz)
+    assert any("exercise folder" in item for item in errors)
+    quiz["context"] = {"codeFile": r"C:\temp\secret.py"}
+    errors = validate_quiz(quiz)
+    assert any("exercise folder" in item for item in errors)
+
+
 def test_correct_answers_pass():
     report = grade_quiz(QUIZ, {"q1": "B", "q2": "T", "q3": ["C", "A"]}, EXPECTED)
     assert report["correct"] == 3

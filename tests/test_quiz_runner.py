@@ -29,9 +29,14 @@ from quiz_session import (  # noqa: E402
     open_exercise,
     resolve_exercise_dir,
 )
-from quiz_terminal import parse_choice, run_terminal  # noqa: E402
-from run_quiz import main  # noqa: E402
-from tests.quiz import load_answers, unanswered_answers  # noqa: E402
+from quiz_terminal import parse_choice, render_question, run_terminal  # noqa: E402
+from quiz_view import (  # noqa: E402
+    build_view,
+    handle_multiple_toggle,
+    handle_single_choice,
+)
+from run_quiz import choose_mode, main  # noqa: E402
+from tests.quiz import QuizError, load_answers, load_quiz, unanswered_answers  # noqa: E402
 from tests.support import ExerciseNotFinished, expect_quiz  # noqa: E402
 
 
@@ -310,3 +315,285 @@ def test_code_prompt_keeps_newlines():
 def test_run_quiz_script_help():
     script = ROOT / "scripts" / "run_quiz.py"
     assert script.is_file()
+
+
+CODE = "def process(n):\n    if n < 10:\n        return 1\n    return 1 + process(n // 10)\n"
+
+
+def write_code_quiz(folder: Path, code=CODE, code_name="context.py") -> Path:
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"codeFile": code_name, "text": "Read the function. Do not change it."}
+    write_quiz(folder, quiz=quiz)
+    (folder / code_name).write_text(code, encoding="utf-8")
+    return folder
+
+
+def test_question_context_loads_code_and_text(tmp_path):
+    folder = write_code_quiz(tmp_path)
+    session = load_session(folder)
+    context = session.current_context()
+    assert "Read the function" in context["text"]
+    assert context["code"] == CODE
+    view = build_view(session)
+    assert view["has_code"] is True
+    assert "    return 1" in view["context_code"]
+    assert view["context_code"].splitlines()[1].startswith("    ")
+
+
+def test_quiz_without_code_has_empty_context(tmp_path):
+    folder = write_quiz(tmp_path)
+    session = load_session(folder)
+    view = build_view(session)
+    assert view["has_code"] is False
+    assert view["context_code"] == ""
+    rendered = render_question(session)
+    assert "Python code:" not in rendered
+
+
+def test_terminal_shows_complete_code(tmp_path):
+    folder = write_code_quiz(tmp_path)
+    session = load_session(folder)
+    rendered = render_question(session)
+    assert "Python code:" in rendered
+    assert "def process(n):" in rendered
+    assert "    return 1 + process(n // 10)" in rendered
+    assert "answer key" not in rendered.lower()
+
+
+def test_inline_code_keeps_indentation(tmp_path):
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"code": CODE}
+    folder = write_quiz(tmp_path, quiz=quiz)
+    session = load_session(folder)
+    assert session.current_context()["code"] == CODE
+
+
+def test_question_context_merges_with_quiz_context(tmp_path):
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"text": "Shared note."}
+    quiz["questions"][0]["context"] = {"code": CODE}
+    folder = write_quiz(tmp_path, quiz=quiz)
+    session = load_session(folder)
+    context = session.current_context()
+    assert context["text"] == "Shared note."
+    assert "def process(n):" in context["code"]
+    session.go_next()
+    later = session.current_context()
+    assert later["text"] == "Shared note."
+    assert later["code"] == ""
+
+
+def test_missing_code_file_is_rejected(tmp_path):
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"codeFile": "context.py"}
+    folder = write_quiz(tmp_path, quiz=quiz)
+    with pytest.raises(QuizSessionError, match="missing"):
+        load_session(folder)
+
+
+def test_malformed_context_is_rejected(tmp_path):
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"codeFile": "notes.md"}
+    folder = write_quiz(tmp_path, quiz=quiz)
+    (folder / "notes.md").write_text("nope\n", encoding="utf-8")
+    with pytest.raises(QuizSessionError, match="not valid"):
+        load_session(folder)
+
+
+def test_context_file_cannot_escape_exercise_folder(tmp_path):
+    outside = tmp_path / "secret.py"
+    outside.write_text("print('no')\n", encoding="utf-8")
+    quiz = json.loads(json.dumps(QUIZ))
+    quiz["context"] = {"codeFile": "../secret.py"}
+    folder = write_quiz(tmp_path / "exercise", quiz=quiz)
+    with pytest.raises((QuizSessionError, QuizError), match="exercise folder"):
+        load_session(folder)
+
+
+def test_windows_context_path_stays_inside_folder(tmp_path):
+    folder = write_code_quiz(tmp_path / "exam folder", code_name="context.py")
+    quiz = json.loads((folder / "quiz.json").read_text(encoding="utf-8"))
+    quiz["context"]["codeFile"] = "context.py"
+    (folder / "quiz.json").write_text(json.dumps(quiz, indent=2) + "\n", encoding="utf-8")
+    session = open_exercise(str(folder).replace("/", "\\"), cwd=tmp_path)
+    assert "def process(n):" in session.current_context()["code"]
+    quiz["context"]["codeFile"] = r"..\secret.py"
+    (folder / "quiz.json").write_text(json.dumps(quiz, indent=2) + "\n", encoding="utf-8")
+    with pytest.raises(QuizSessionError, match="exercise folder"):
+        load_session(folder)
+
+
+def test_context_file_is_not_executed(tmp_path):
+    folder = write_code_quiz(
+        tmp_path,
+        code="raise RuntimeError('context.py must not run')\n",
+    )
+    session = load_session(folder)
+    assert "must not run" in session.current_context()["code"]
+
+
+def test_ui_handler_saves_single_choice(tmp_path):
+    folder = write_quiz(tmp_path)
+    session = load_session(folder)
+    handle_single_choice(session, "B")
+    assert load_answers(folder / "answers.json")["q1"] == "B"
+
+
+def test_ui_handler_saves_true_false_and_multiple_select(tmp_path):
+    folder = write_quiz(tmp_path)
+    session = load_session(folder)
+    session.go_to(1)
+    handle_single_choice(session, "F")
+    session.go_to(2)
+    handle_multiple_toggle(session, "C")
+    handle_multiple_toggle(session, "A")
+    saved = load_answers(folder / "answers.json")
+    assert saved["q2"] == "F"
+    assert saved["q3"] == ["A", "C"]
+    assert saved["q1"] is None
+
+
+def test_reopen_keeps_selection_then_updates(tmp_path):
+    folder = write_quiz(tmp_path)
+    session = load_session(folder)
+    handle_single_choice(session, "B")
+    reopened = load_session(folder)
+    assert reopened.current_choice() == "B"
+    assert build_view(reopened)["choice"] == "B"
+    handle_single_choice(reopened, "C")
+    saved = load_answers(folder / "answers.json")
+    assert saved["q1"] == "C"
+    assert saved["q2"] is None
+    assert saved["q3"] is None
+
+
+def test_lifecycle_saved_answers_are_graded(tmp_path):
+    folder = write_quiz(tmp_path)
+    session = load_session(folder)
+    handle_single_choice(session, "B")
+    session.go_to(1)
+    handle_single_choice(session, "T")
+    session.go_to(2)
+    handle_multiple_toggle(session, "A")
+    handle_multiple_toggle(session, "C")
+    expect_quiz(folder, EXPECTED)
+
+
+def test_gui_available_does_not_create_a_root(monkeypatch):
+    import quiz_gui
+
+    created = []
+
+    class Boom:
+        def __init__(self, *args, **kwargs):
+            created.append(True)
+            raise AssertionError("gui_available must not create Tk")
+
+    if quiz_gui.tk is None:
+        assert quiz_gui.gui_available() is False
+        return
+    monkeypatch.setattr(quiz_gui.tk, "Tk", Boom)
+    quiz_gui.gui_available()
+    assert created == []
+
+
+def test_no_graphical_display_uses_terminal(monkeypatch):
+    monkeypatch.setattr("run_quiz.choose_mode", lambda force_terminal: "terminal")
+    assert choose_mode(True) == "terminal"
+
+
+def test_linux_without_display_is_not_gui(monkeypatch):
+    import quiz_gui
+
+    monkeypatch.setattr(quiz_gui.sys, "platform", "linux")
+    monkeypatch.delenv("DISPLAY", raising=False)
+    monkeypatch.delenv("WAYLAND_DISPLAY", raising=False)
+    assert quiz_gui.gui_available() is False
+
+
+def test_gui_startup_failure_falls_back_to_terminal(tmp_path, monkeypatch, capsys):
+    import quiz_gui
+
+    folder = write_quiz(tmp_path)
+    monkeypatch.setattr("run_quiz.choose_mode", lambda force_terminal: "gui")
+
+    def fail(_session):
+        raise quiz_gui.GuiUnavailable("no display")
+
+    monkeypatch.setattr(quiz_gui, "run_gui", fail)
+    answers = iter(["B", "q"])
+    monkeypatch.setattr("builtins.input", lambda: next(answers))
+    code = main([str(folder)])
+    assert code == 0
+    err = capsys.readouterr().err
+    assert "could not open" in err
+    assert "terminal" in err.lower()
+    assert load_answers(folder / "answers.json")["q1"] == "B"
+
+
+def test_gui_programming_error_is_not_hidden(tmp_path, monkeypatch):
+    import quiz_gui
+
+    folder = write_quiz(tmp_path)
+    monkeypatch.setattr("run_quiz.choose_mode", lambda force_terminal: "gui")
+
+    def fail(_session):
+        raise AttributeError("broken layout")
+
+    monkeypatch.setattr(quiz_gui, "run_gui", fail)
+    with pytest.raises(AttributeError, match="broken layout"):
+        main([str(folder)])
+
+
+def test_run_gui_closes_the_window(monkeypatch, tmp_path):
+    import quiz_gui
+
+    folder = write_quiz(tmp_path)
+    session = load_session(folder)
+    closed = []
+
+    class FakeWindow:
+        def __init__(self, _session):
+            self.session = _session
+
+        def run(self):
+            closed.append("run")
+
+        def close(self):
+            closed.append("close")
+
+    monkeypatch.setattr(quiz_gui, "tk", object())
+    monkeypatch.setattr(quiz_gui, "QuizWindow", FakeWindow)
+    assert quiz_gui.run_gui(session) == 0
+    assert closed == ["run"]
+
+
+def test_missing_tkinter_is_not_gui(monkeypatch):
+    import quiz_gui
+
+    monkeypatch.setattr(quiz_gui, "tk", None)
+    assert quiz_gui.gui_available() is False
+    folder_session = None
+    with pytest.raises(quiz_gui.GuiUnavailable, match="Tkinter"):
+        quiz_gui.run_gui(folder_session)
+
+
+def test_published_quizzes_load_with_context():
+    quiz_files = sorted(ROOT.glob("**/quiz.json"))
+    assert quiz_files
+    for path in quiz_files:
+        quiz = load_quiz(path)
+        session = load_session(path.parent)
+        view = build_view(session)
+        assert view["title"]
+        readme = path.parent / "README.md"
+        if readme.is_file() and "```python" in readme.read_text(encoding="utf-8"):
+            if path.parent.name in {"q05", "q08"} and "mock-exam" in path.as_posix():
+                assert view["has_text"] or view["has_code"]
+            else:
+                assert view["has_code"], f"{path} needs Python code in the quiz window"
+        if quiz.get("context", {}).get("codeFile"):
+            code_path = path.parent / quiz["context"]["codeFile"]
+            assert code_path.is_file()
+            source = code_path.read_text(encoding="utf-8")
+            assert "NotImplementedError" not in source

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from quiz_session import QuizSession, QuizSessionError, option_items
+from quiz_view import format_terminal_question
 
 
 HELP = (
@@ -13,32 +14,7 @@ HELP = (
 
 
 def render_question(session: QuizSession) -> str:
-    question = session.current_question()
-    lines = [
-        "",
-        session.title,
-        session.progress_text(),
-        "",
-        question["prompt"],
-        "",
-    ]
-    for option_id, label in option_items(question):
-        lines.append(f"{option_id}. {label}")
-    lines.append("")
-    choice = session.current_choice()
-    if choice is None:
-        lines.append("Current choice: unanswered")
-    elif isinstance(choice, list):
-        lines.append("Current choice: " + ", ".join(choice))
-    else:
-        lines.append(f"Current choice: {choice}")
-    lines.append(session.status_text())
-    if question["type"] == "multiple-select":
-        lines.append("Choose one or more ids, separated by commas:")
-    else:
-        ids = "/".join(option_id for option_id, _label in option_items(question))
-        lines.append(f"Choose {ids}:")
-    return "\n".join(lines)
+    return format_terminal_question(session)
 
 
 def parse_choice(session: QuizSession, raw: str):

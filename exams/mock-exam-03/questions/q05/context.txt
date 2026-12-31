@@ -1,0 +1,7 @@
+A weather log is a list of readings. Each reading is a list [day, temperature].
+
+A cold drop at index k happens only when k is greater than 0, the temperature at k - 1 is greater than limit, and the temperature at k is less than or equal to limit.
+
+Index 0 is never a cold drop. A previous temperature equal to limit is not greater than the limit. A current temperature equal to limit is a cold drop if the previous temperature is greater than the limit.
+
+Example: [[1, 12], [2, 7], [3, 9], [4, 6], [5, 8]] with limit = 8 has cold drops on days 2 and 4.

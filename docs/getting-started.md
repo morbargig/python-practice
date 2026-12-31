@@ -179,7 +179,7 @@ When an exercise has a quiz, start it from the repository root:
 python scripts/run_quiz.py practices/01-python-basics/01-variables/exercises/07-explain-a-clear-name
 ```
 
-Choose the answers in the window. The answers save automatically. Then run the pytest command for that folder. Do not edit `answers.json` by hand. If a window cannot open, the same quiz command uses the terminal. The window uses Tkinter from the Python standard library. The official Python installers include it.
+Choose the answers in the window. The window shows the quiz title, the Python code when the quiz has code, and the choices. The answers save automatically. Then run the pytest command for that folder. Do not edit `answers.json` by hand. If a window cannot open, the same quiz command uses the terminal. The window uses Tkinter from the Python standard library. The official Python installers include it.
 
 ## 11. Run all Python Basics tests
 

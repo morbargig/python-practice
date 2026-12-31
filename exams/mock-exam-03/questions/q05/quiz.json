@@ -46,5 +46,8 @@
         "D": "[[1, 12], [2, 11], [3, 10], [4, 9]] with limit 8"
       }
     }
-  ]
+  ],
+  "context": {
+    "textFile": "context.txt"
+  }
 }

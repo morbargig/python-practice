@@ -46,5 +46,8 @@
         "D": "[[1, 40], [2, 41], [3, 42], [4, 43]] with floor 50"
       }
     }
-  ]
+  ],
+  "context": {
+    "textFile": "context.txt"
+  }
 }

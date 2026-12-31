@@ -46,5 +46,9 @@
         "D": "[2468, 12, 8, 10]"
       }
     }
-  ]
+  ],
+  "context": {
+    "text": "A positive integer is a wide-gap number when it has at least two digits and every pair of neighboring digits differs by 2 or more. Assume values is a list of positive integers. The list may be empty.",
+    "codeFile": "context.py"
+  }
 }

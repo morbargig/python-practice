@@ -57,5 +57,9 @@
         "D": "It returns how many level numbers the list has."
       }
     }
-  ]
+  ],
+  "context": {
+    "text": "A positive integer is a level number when it has at least two digits and every digit is equal to the digit on its right. Part a traces is_level(222) and is_level(221). The list for part b is values = [12, 22, 7, 111].",
+    "codeFile": "context.py"
+  }
 }
