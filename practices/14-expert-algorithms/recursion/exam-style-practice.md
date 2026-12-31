@@ -9,8 +9,9 @@ No exam syllabus has been supplied. Do not treat these questions as official req
 | Kind | Where | What it is |
 | --- | --- | --- |
 | Beginner recursion practice | The first three exercises | Countdown, sum to n, and factorial |
-| Intermediate recursion practice | The last three exercises | Recursive list count, list sum, and target count |
-| Original MAHAT-style practice | This page | New tracing and writing questions in the same shape as later papers |
+| Intermediate recursion practice | Exercises 4 to 6 | Recursive list count, list sum, and target count |
+| Reading and tracing practice | Exercises 7 to 36 | Predict, trace, explain, debug, and one short write-from-trace task |
+| Original MAHAT-style practice | This page | Extra unofficial tracing and writing questions |
 | Verified past-examination questions | Not stored here | Official papers stay on the official exam site. This repository does not copy them. |
 
 The official paper search is the Mahat examination archive, questionnaire 97103. This course does not invent official requirements from that archive.
@@ -30,7 +31,7 @@ A recursion question on those papers often:
 - uses a stopping condition
 - uses integer division and remainder for digits
 
-The first six exercises do not require digit recursion. `mystery(246)` is a locked tracing example. It is not a seventh graded exercise.
+The first six exercises do not require digit recursion. `mystery(246)` is a locked tracing example. Later graded exercises do use digit walks, helpers, and list indexes. Those exercises are original. They are not verified past-examination questions.
 
 ## Optional intermediate practice
 

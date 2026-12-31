@@ -8,7 +8,7 @@ Recursion
 
 ## Instructions
 
-Read the subject page. Then do the exercises linked from that page.
+Read the subject page. Then do the exercises linked from that page, in the four parts.
 
 1. Read the problem.
 2. Identify the input.
@@ -42,3 +42,4 @@ An existing Classroom assignment does not change when this repository moves file
 
 - The named pytest commands pass on the student computer.
 - The student can name the base case and the recursive case.
+- The student can predict a short recursive printout and trace call order and return order.

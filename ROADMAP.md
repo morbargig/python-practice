@@ -22,7 +22,7 @@ Strings teaches a character, an index, the length, a walk through the characters
 
 Lists teaches a list, an index, the length, a walk, a count, a change to the original list, and a new list. Some functions return a value. Print and return stay different. Eight PDF rows map to this subject. Those rows stay planned because their original problem text is not stored in this repository.
 
-Recursion teaches a function that calls itself, a base case, a recursive case, a returned value, and a list walk with an index. Recursion is published at [practices/14-expert-algorithms/recursion](practices/14-expert-algorithms/recursion/README.md). The other Expert Algorithms subjects stay planned. No PDF row maps to this subject.
+Recursion teaches a function that calls itself, a base case, a recursive case, a returned value, and a list walk with an index. Later exercises predict, trace, and explain recursive code. Recursion is published at [practices/14-expert-algorithms/recursion](practices/14-expert-algorithms/recursion/README.md). The other Expert Algorithms subjects stay planned. No PDF row maps to this subject.
 
 None of the published tasks is an official exam.
 

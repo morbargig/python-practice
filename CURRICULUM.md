@@ -78,7 +78,7 @@ Tuples, dictionaries, and sets stay planned.
 
 ## Recursion — published
 
-[Recursion](practices/14-expert-algorithms/recursion/README.md) writes a function that calls itself, writes the base case, traces a small input, returns a value, and walks a list with an index. Recursion stays in module 14. The other Expert Algorithms subjects stay planned. Expert is the track name. It is not a difficulty level. No PDF row maps to this subject.
+[Recursion](practices/14-expert-algorithms/recursion/README.md) writes a function that calls itself, writes the base case, traces a small input, returns a value, and walks a list with an index. Later exercises predict, trace, and explain unfamiliar recursive code. Recursion stays in module 14. The other Expert Algorithms subjects stay planned. Expert is the track name. It is not a difficulty level. No PDF row maps to this subject.
 
 ## Modules still planned
 

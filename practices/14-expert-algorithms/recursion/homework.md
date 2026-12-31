@@ -1,6 +1,6 @@
 # Recursion homework
 
-Do this after the study order. Use the nine steps before you write code.
+Do this after the first six writing exercises, or after the full study order. Use the nine steps before you write code.
 
 This homework is not graded by pytest.
 

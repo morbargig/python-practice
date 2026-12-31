@@ -6,7 +6,7 @@ Status: implemented.
 
 A teacher can use this subject for one classroom session, combine it with other subjects in one session, or spread it across sessions. The subject id does not change when the teaching order changes.
 
-This subject is on the expert algorithms track. Expert is the track name. It is not a difficulty level. The first six exercises stay beginner and intermediate practice. They are not an official exam.
+This subject is on the expert algorithms track. Expert is the track name. It is not a difficulty level. The exercises are practice. They are not an official exam.
 
 The source of truth for the examples is [lesson-contract.md](lesson-contract.md).
 
@@ -19,6 +19,10 @@ The source of truth for the examples is [lesson-contract.md](lesson-contract.md)
 - Trace factorial in a table.
 - Walk a list with recursion and an index.
 - Trace `mystery(246)` and return the digit sum.
+- Predict printed lines and returned values from unfamiliar recursive code.
+- Trace call order and return order.
+- Explain what a recursive function does.
+- Find a missing base case, a missing return, or a wrong condition.
 
 ## Why it is useful
 
@@ -126,6 +130,10 @@ Run [examples.py](examples.py) from this folder.
 
 ## Exercises
 
+Work through the parts in order. Each part stays in its own folders.
+
+### Part 1 — Learn Recursion
+
 | ID | Activity | Difficulty | Exercise |
 | --- | --- | --- | --- |
 | `py.m14.rec.e01` | write-code | Beginner | [Recursive Countdown](exercises/01-recursive-countdown/README.md) |
@@ -135,11 +143,58 @@ Run [examples.py](examples.py) from this folder.
 | `py.m14.rec.e05` | write-code | Intermediate | [Sum List Elements](exercises/05-sum-list-elements/README.md) |
 | `py.m14.rec.e06` | write-code | Intermediate | [Count Target Occurrences](exercises/06-count-target-occurrences/README.md) |
 
-Beginner and intermediate practice is the six exercises above. Original MAHAT-style tracing is on [exam-style practice](exam-style-practice.md). That page is unofficial. It is not a verified past examination.
+### Part 2 — Read and Trace Recursive Code
+
+| ID | Activity | Difficulty | Exercise |
+| --- | --- | --- | --- |
+| `py.m14.rec.p01` | predict-output | Beginner | [Predict Print Before the Call](exercises/07-predict-print-before-the-call/README.md) |
+| `py.m14.rec.p02` | predict-output | Beginner | [Predict Print After the Call](exercises/08-predict-print-after-the-call/README.md) |
+| `py.m14.rec.p03` | predict-output | Easy | [Predict Print Before and After](exercises/09-predict-print-before-and-after/README.md) |
+| `py.m14.rec.p04` | predict-output | Easy | [Predict a Different Stopping Sum](exercises/10-predict-a-different-stopping-sum/README.md) |
+| `py.m14.rec.p05` | predict-output | Intermediate | [Predict Digit Printing](exercises/11-predict-digit-printing/README.md) |
+| `py.m14.rec.p06` | predict-output | Intermediate | [Predict Conditional Recursion](exercises/12-predict-conditional-recursion/README.md) |
+| `py.m14.rec.p07` | predict-output | Intermediate | [Predict a Reverse List Walk](exercises/13-predict-a-reverse-list-walk/README.md) |
+| `py.m14.rec.p08` | predict-output | Advanced | [Predict Two Function Calls](exercises/14-predict-two-function-calls/README.md) |
+| `py.m14.rec.t01` | trace-table | Easy | [Trace Recursive Calls](exercises/15-trace-recursive-calls/README.md) |
+| `py.m14.rec.t02` | trace-table | Easy | [Trace Returned Values](exercises/16-trace-returned-values/README.md) |
+| `py.m14.rec.t03` | trace-table | Intermediate | [Trace an Index Walk](exercises/17-trace-an-index-walk/README.md) |
+| `py.m14.rec.t04` | trace-table | Advanced | [Trace Two Cooperating Functions](exercises/18-trace-two-cooperating-functions/README.md) |
+
+### Part 3 — Understand Recursive Algorithms
+
+| ID | Activity | Difficulty | Exercise |
+| --- | --- | --- | --- |
+| `py.m14.rec.w01` | explain | Easy | [Identify a Digit Count](exercises/19-identify-a-digit-count/README.md) |
+| `py.m14.rec.w02` | explain | Intermediate | [Identify a Largest Digit](exercises/20-identify-a-largest-digit/README.md) |
+| `py.m14.rec.w03` | explain | Intermediate | [Identify a List Search](exercises/21-identify-a-list-search/README.md) |
+| `py.m14.rec.w04` | explain | Advanced | [Explain a Neighbor Check](exercises/22-explain-a-neighbor-check/README.md) |
+| `py.m14.rec.w05` | explain | Advanced | [Explain Adjacent Equals](exercises/23-explain-adjacent-equals/README.md) |
+| `py.m14.rec.w06` | explain | Challenge | [Explain a Digit Helper](exercises/24-explain-a-digit-helper/README.md) |
+
+### Part 4 — Exam-Style Recursion Practice
+
+| ID | Activity | Difficulty | Exercise |
+| --- | --- | --- | --- |
+| `py.m14.rec.p09` | predict-output | Beginner | [Identify the Base Case](exercises/25-identify-the-base-case/README.md) |
+| `py.m14.rec.p10` | predict-output | Beginner | [Identify the Changing Argument](exercises/26-identify-the-changing-argument/README.md) |
+| `py.m14.rec.p11` | predict-output | Easy | [Determine When Recursion Stops](exercises/27-determine-when-recursion-stops/README.md) |
+| `py.m14.rec.p12` | predict-output | Advanced | [Compare Two Recursive Functions](exercises/28-compare-two-recursive-functions/README.md) |
+| `py.m14.rec.d01` | debug | Easy | [Fix a Missing Base Case](exercises/29-fix-a-missing-base-case/README.md) |
+| `py.m14.rec.d02` | debug | Intermediate | [Fix a Missing Return](exercises/30-fix-a-missing-return/README.md) |
+| `py.m14.rec.d03` | debug | Intermediate | [Fix the Index Step](exercises/31-fix-the-index-step/README.md) |
+| `py.m14.rec.d04` | debug | Advanced | [Fix the Condition](exercises/32-fix-the-condition/README.md) |
+| `py.m14.rec.c01` | complete-code | Beginner | [Complete the Base Case](exercises/33-complete-the-base-case/README.md) |
+| `py.m14.rec.c02` | complete-code | Intermediate | [Complete the Recursive Step](exercises/34-complete-the-recursive-step/README.md) |
+| `py.m14.rec.c03` | complete-code | Intermediate | [Fix the Helper Count](exercises/35-fix-the-helper-count/README.md) |
+| `py.m14.rec.e07` | write-code | Challenge | [Write from a Trace](exercises/36-write-from-a-trace/README.md) |
+
+These exercises are unofficial practice. They are not verified past-examination questions. Extra optional tracing is on [exam-style practice](exam-style-practice.md). That page is unofficial.
+
+Public tests store the expected printed lines or returned values. A person who reads a test file can see those values. They are not hidden. An explain exercise also has a short written answer. Pytest checks the structured lines. The instructor reads the words.
 
 ## What you will build
 
-You will print a countdown, return a sum, return a factorial, count list elements, add list elements, and count a target. Each function uses recursion.
+You will print a countdown, return a sum, return a factorial, count list elements, add list elements, and count a target. Then you will predict, trace, and explain recursive code. A few later tasks complete or write a short recursive function.
 
 ## How you test
 
@@ -160,6 +215,10 @@ A passing test checks the values named on the exercise page. It does not prove s
 - You can say why `factorial(0)` is 1.
 - You can walk `[4, 7, 2]` with `sum_list` and stop when the index equals the length.
 - You can trace `mystery(246)` and write the returned value 12.
+- You can predict printed lines when a function prints before a call, after a call, or both.
+- You can write a call table in call order and a return table in return order.
+- You can name the purpose of an unfamiliar recursive function.
+- You can say when `n == 0` and `n <= 0` stop on different inputs.
 
 ## Materials
 

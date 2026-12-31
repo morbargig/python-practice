@@ -368,6 +368,56 @@ Study guide and notebook: [Data Structures](practices/04-data-structures/README.
 - [ ] py.m14.rec.e05 Sum List Elements
 - [ ] py.m14.rec.e06 Count Target Occurrences
 
+### Predict the output
+
+- [ ] py.m14.rec.p01 Predict Print Before the Call
+- [ ] py.m14.rec.p02 Predict Print After the Call
+- [ ] py.m14.rec.p03 Predict Print Before and After
+- [ ] py.m14.rec.p04 Predict a Different Stopping Sum
+- [ ] py.m14.rec.p05 Predict Digit Printing
+- [ ] py.m14.rec.p06 Predict Conditional Recursion
+- [ ] py.m14.rec.p07 Predict a Reverse List Walk
+- [ ] py.m14.rec.p08 Predict Two Function Calls
+- [ ] py.m14.rec.p09 Identify the Base Case
+- [ ] py.m14.rec.p10 Identify the Changing Argument
+- [ ] py.m14.rec.p11 Determine When Recursion Stops
+- [ ] py.m14.rec.p12 Compare Two Recursive Functions
+
+### Trace table
+
+- [ ] py.m14.rec.t01 Trace Recursive Calls
+- [ ] py.m14.rec.t02 Trace Returned Values
+- [ ] py.m14.rec.t03 Trace an Index Walk
+- [ ] py.m14.rec.t04 Trace Two Cooperating Functions
+
+### Explain
+
+Pytest checks the structured printed lines. Pytest only checks that the placeholder is gone. Your instructor reads the words.
+
+- [ ] py.m14.rec.w01 Identify a Digit Count
+- [ ] py.m14.rec.w02 Identify a Largest Digit
+- [ ] py.m14.rec.w03 Identify a List Search
+- [ ] py.m14.rec.w04 Explain a Neighbor Check
+- [ ] py.m14.rec.w05 Explain Adjacent Equals
+- [ ] py.m14.rec.w06 Explain a Digit Helper
+
+### Find and fix a bug
+
+- [ ] py.m14.rec.d01 Fix a Missing Base Case
+- [ ] py.m14.rec.d02 Fix a Missing Return
+- [ ] py.m14.rec.d03 Fix the Index Step
+- [ ] py.m14.rec.d04 Fix the Condition
+
+### Complete the code
+
+- [ ] py.m14.rec.c01 Complete the Base Case
+- [ ] py.m14.rec.c02 Complete the Recursive Step
+- [ ] py.m14.rec.c03 Fix the Helper Count
+
+### Write from a trace
+
+- [ ] py.m14.rec.e07 Write from a Trace
+
 Study guide: [Recursion](practices/14-expert-algorithms/recursion/README.md).
 
 ## Mock Exam 01
