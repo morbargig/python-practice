@@ -73,4 +73,6 @@ jobs:
             reports/mock-exam-01-report.json
             reports/mock-exam-02-report.md
             reports/mock-exam-02-report.json
+            reports/mock-exam-03-report.md
+            reports/mock-exam-03-report.json
           if-no-files-found: ignore

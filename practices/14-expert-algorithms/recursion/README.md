@@ -137,6 +137,18 @@ Run [examples.py](examples.py) from this folder.
 
 Beginner and intermediate practice is the six exercises above. Original MAHAT-style tracing is on [exam-style practice](exam-style-practice.md). That page is unofficial. It is not a verified past examination.
 
+## Topic exams
+
+These papers are unofficial recursion practice. They are not a complete 97103 paper. They are not an official Mahat examination.
+
+| Exam | Time | What it practices |
+| --- | --- | --- |
+| [Recursion Exam 01 — Foundation](../../../exams/recursion-exam-01/README.md) | 50 minutes | Base cases, calls and returns, digit recursion, list walks, short traces |
+| [Recursion Exam 02 — Intermediate](../../../exams/recursion-exam-02/README.md) | 75 minutes | Helper functions, digit conditions, list search, early stops, explanations |
+| [Recursion Exam 03 — MAHAT-level](../../../exams/recursion-exam-03/README.md) | 110 minutes | Multi-part traces, cooperating functions, two indexes, writing a recursive function |
+
+A full unofficial 10-question paper is [Mock Exam 03](../../../exams/mock-exam-03/README.md). Research notes are in [research/mahat-97103](../../../research/mahat-97103/README.md).
+
 ## What you will build
 
 You will print a countdown, return a sum, return a factorial, count list elements, add list elements, and count a target. Each function uses recursion.
@@ -173,6 +185,7 @@ A passing test checks the values named on the exercise page. It does not prove s
 | NotebookLM source | [notebooklm-source.md](notebooklm-source.md) |
 | Classroom text | [classroom.md](classroom.md) |
 | Exam-style practice | [exam-style-practice.md](exam-style-practice.md) |
+| Topic exams | [Recursion Exam 01](../../../exams/recursion-exam-01/README.md), [02](../../../exams/recursion-exam-02/README.md), [03](../../../exams/recursion-exam-03/README.md) |
 | Homework | [homework.md](homework.md) |
 | Assessment | [assessment.md](assessment.md) |
 | Instructor specification | [specification.md](specification.md) |

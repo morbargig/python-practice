@@ -118,7 +118,10 @@ This page has no answer key. The instructor reads the trace and the written func
 
 ## After this page
 
-Mock Exam 01 question 10 and Mock Exam 02 question 10 are unofficial exam-style recursion questions already in this repository. They are not official papers.
+Mock Exam 01 question 10, Mock Exam 02 question 10, and Mock Exam 03 question 10 are unofficial exam-style recursion questions already in this repository. They are not official papers.
 
 - [Mock Exam 01 question 10](../../../exams/mock-exam-01/questions/q10/README.md)
 - [Mock Exam 02 question 10](../../../exams/mock-exam-02/questions/q10/README.md)
+- [Mock Exam 03 question 10](../../../exams/mock-exam-03/questions/q10/README.md)
+
+The three topic-specific recursion exams are listed on the [Recursion subject page](README.md).
