@@ -23,7 +23,13 @@ python -m pytest practices/01-python-basics/01-variables/exercises/02-trace-next
 9. Compare the actual lines with the expected lines. The failure shows an Expected block and a Got block.
 10. Read the hint. The hint does not tell you the cause, and it does not give the solution.
 11. Change the program and run the test again.
-12. When the page has a quiz, choose the answers in `answers.json`. Pytest grades those choices.
+12. When the page has a quiz, start the quiz from the repository root:
+
+```bash
+python scripts/run_quiz.py PATH_TO_EXERCISE
+```
+
+Choose the answers in the window. The answers save automatically in `answers.json`. Do not edit that file by hand. If a window cannot open, the same command uses the terminal. Then run pytest. Pytest grades those choices.
 13. Mark the progress box when the public tests pass. That status is PASS.
 
 The same commands work on Windows, macOS, and Linux. On some computers the command is `python3`. In Colab, paste the file into a cell and call `main()`.

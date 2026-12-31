@@ -76,7 +76,7 @@ python exams/mock-exam-03/scripts/select_questions.py --part-a 1 2 4 --part-b 5 
 2. קוראים את `README.he.md` או את `README.md`.
 3. כותבים קוד ב-`exercise.py`. שומרים על השמות הנתונים.
 4. מוחקים את `raise NotImplementedError` כשכותבים פונקציה או מתודה.
-5. כשיש שאלון, בוחרים תשובות ב-`answers.json`.
+5. כשיש שאלון, מריצים `python scripts/run_quiz.py` על תיקיית השאלה. התשובות נשמרות ב-`answers.json`.
 6. משאירים ערך `null` עד שבוחרים.
 
 הדפסה והחזרה הן פעולות שונות. אם השאלה מבקשת ערך מוחזר, מחזירים אותו.

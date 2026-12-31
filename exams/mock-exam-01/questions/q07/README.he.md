@@ -147,7 +147,7 @@ Choose exactly one option.
 1. Read the supplied Python code.
 2. Study each question.
 3. Choose the correct answer.
-4. Save the answers in `answers.json`.
+4. Start the quiz and choose the answers in the window.
 5. Run the test.
 6. Review the feedback.
 7. Retry when an answer is incorrect.
@@ -156,3 +156,28 @@ Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`.
 
 This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
 
+## התחלת השאלון
+
+מתיקיית השורש של המאגר:
+
+```bash
+python scripts/run_quiz.py exams/mock-exam-01/questions/q07
+```
+
+בחלק מהמחשבים הפקודה היא `python3`.
+
+בוחרים תשובות בחלון.
+
+התשובות נשמרות אוטומטית בקובץ `answers.json`.
+
+אם אי אפשר לפתוח חלון, אותה פקודה משתמשת במסוף.
+
+אין לערוך את `answers.json` ביד.
+
+## בדיקת התשובות
+
+מתיקיית השורש של המאגר:
+
+```bash
+python -m pytest exams/mock-exam-01/questions/q07
+```

@@ -24,4 +24,4 @@ Push your fork. Paste the repository link in this Classroom assignment.
 ## Done when
 
 - The named pytest commands pass on the student computer.
-- The quiz answers in `answers.json` pass the public tests.
+- The student starts each quiz with `python scripts/run_quiz.py` and the quiz answers in `answers.json` pass the public tests.

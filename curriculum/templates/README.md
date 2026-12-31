@@ -13,6 +13,7 @@ Use GitHub Flavored Markdown only. Keep the file name `README.md`.
 - Keep Python samples in fenced `python` blocks.
 - Put hints in a collapsible `details` block. A hint must not reveal the assessed answer.
 - Show quiz instructions only when the folder has `quiz.json`.
+- A quiz page tells the student to run `python scripts/run_quiz.py` on that folder. The answers save automatically. Do not tell the student to edit `answers.json` by hand.
 - End an exercise page with Previous and Next links.
 - Do not add custom CSS, JavaScript, large banners, or external badge images.
 - Keep relative links valid after a folder move.

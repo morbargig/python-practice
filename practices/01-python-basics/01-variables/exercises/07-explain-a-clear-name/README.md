@@ -99,7 +99,7 @@ A short name is not clearer only because it is short.
 1. Read the supplied Python code, if the page shows code.
 2. Study each question in `quiz.json` and on this page.
 3. Choose the correct answer.
-4. Save the answers in `answers.json`.
+4. Start the quiz and choose the answers in the window.
 5. Run the test.
 6. Review the feedback.
 7. Retry when an answer is incorrect.
@@ -107,6 +107,32 @@ A short name is not clearer only because it is short.
 Leave a value as `null` until you choose. A single-choice or true-false answer is one option id, such as `"A"` or `"T"`. A multiple-select answer is a list of option ids, such as `["A", "C"]`. Order does not matter.
 
 Do not write a program just to report a choice.
+
+## Start the quiz
+
+From the repository root:
+
+```bash
+python scripts/run_quiz.py practices/01-python-basics/01-variables/exercises/07-explain-a-clear-name
+```
+
+On some computers the command is `python3`.
+
+Choose your answers in the window.
+
+Your answers will be saved automatically in `answers.json`.
+
+If a window cannot open, the same command uses the terminal.
+
+Do not edit `answers.json` by hand.
+
+## Check your answers
+
+From the repository root:
+
+```bash
+python -m pytest practices/01-python-basics/01-variables/exercises/07-explain-a-clear-name
+```
 
 ## Test
 

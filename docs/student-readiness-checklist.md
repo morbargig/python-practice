@@ -29,6 +29,7 @@ Do not put a completed solution or an answer key in this repository.
 ## Starter consistency
 
 - [ ] The starter file name is `exercise.py`, or `answers.json` for a quiz.
+- [ ] A quiz page tells the student to run `python scripts/run_quiz.py` on that folder. It does not tell the student to edit `answers.json` by hand.
 - [ ] Function names and parameter names match the exercise page.
 - [ ] The unfinished starter raises `NotImplementedError`, or the quiz choices are still `null`.
 - [ ] The starter does not contain a solution.
@@ -57,6 +58,7 @@ Do not put a completed solution or an answer key in this repository.
 ## Correct execution commands
 
 - [ ] The pytest command uses the real folder path.
+- [ ] A quiz page shows the matching `python scripts/run_quiz.py` command.
 - [ ] Beginner pages do not send the student to later challenges.
 - [ ] Links resolve from the folder of the page that contains them.
 
