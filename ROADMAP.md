@@ -5,7 +5,7 @@ The subject order is the prerequisite order in [curriculum/metadata/curriculum.j
 | Status | What |
 | --- | --- |
 | Published | Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings, Lists, and Recursion |
-| Planned pages only | The rest of Functions, the rest of Data Structures, modules 05 through 13, the rest of Expert Algorithms, mock exams 04 through 05 |
+| Planned pages only | The rest of Functions, the rest of Data Structures, modules 05 through 13, Expert Algorithms, mock exams 04 through 05 |
 | Unofficial practice | [Mock Exam 01](exams/mock-exam-01/README.md), [Mock Exam 02](exams/mock-exam-02/README.md), [Mock Exam 03](exams/mock-exam-03/README.md), and the [recursion topic exams](exams/README.md) |
 
 ## Published now
@@ -22,7 +22,7 @@ Strings teaches a character, an index, the length, a walk through the characters
 
 Lists teaches a list, an index, the length, a walk, a count, a change to the original list, and a new list. Some functions return a value. Print and return stay different. Eight PDF rows map to this subject. Those rows stay planned because their original problem text is not stored in this repository.
 
-Recursion teaches a function that calls itself, a base case, a recursive case, a returned value, and a list walk with an index. Recursion is published at [practices/14-expert-algorithms/recursion](practices/14-expert-algorithms/recursion/README.md). The other Expert Algorithms subjects stay planned. No PDF row maps to this subject.
+Recursion teaches a function that calls itself, a base case, a recursive case, a returned value, and a list walk with an index. Recursion is published at [practices/03-functions/03-recursion](practices/03-functions/03-recursion/README.md). The subject id stays `py.m14.recursion`. Expert Algorithms stays planned. No PDF row maps to this subject.
 
 None of the published tasks is an official exam.
 
@@ -30,7 +30,7 @@ None of the published tasks is an official exam.
 
 Default Arguments stays planned. Tuples stays planned. Do not start the next subject until the instructor approves it.
 
-An instructor demonstration of `return` lives in [curriculum/demonstrations/parameters-and-return](curriculum/demonstrations/parameters-and-return/README.md). It is not a lesson and it has no exercise id. The published subject is [Parameters and Return](practices/03-functions/parameters-and-return/README.md).
+An instructor demonstration of `return` lives in [curriculum/demonstrations/parameters-and-return](curriculum/demonstrations/parameters-and-return/README.md). It is not a lesson and it has no exercise id. The published subject is [Parameters and Return](practices/03-functions/02-parameters-and-return/README.md).
 
 Trace the Calls still stores `called`. A proposal to check only the printed call order is in [the demonstrations index](curriculum/demonstrations/README.md). That change is not applied.
 

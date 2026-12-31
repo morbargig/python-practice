@@ -175,28 +175,28 @@ Mock Exam 01 Question 3 is now an automated quiz. The earlier written-trace revi
 | `practices/02-control-flow/06-basic-counters/exercises/16-smallest-of-n-values` | Basic Counters and Accumulators | OK | Fixed | py.m02.cnt.e10 | Advanced | Ready | Added a test where the smallest value is not first. |
 | `practices/02-control-flow/06-basic-counters/exercises/17-statistics-until-zero` | Basic Counters and Accumulators | OK | OK | py.m02.cnt.e11 | Advanced | Ready | None |
 | `practices/02-control-flow/06-basic-counters/exercises/18-explain-the-maximum-start` | Basic Counters and Accumulators | Fixed | OK | py.m02.cnt.e12 | Intermediate | Ready | Exercise page wording, examples, or steps were aligned with the tests. |
-| `practices/03-functions/defining-functions/exercises/01-predict-two-calls` | Defining Functions | Fixed | OK | py.m02.nested-loops | Beginner | Ready | Example 1 now shows both calls. |
-| `practices/03-functions/defining-functions/exercises/02-print-a-welcome` | Defining Functions | OK | OK | py.m03.def.p01 | Beginner | Ready | None |
-| `practices/03-functions/defining-functions/exercises/03-call-a-function-twice` | Defining Functions | OK | OK | py.m03.def.e01 | Easy | Ready | None |
-| `practices/03-functions/defining-functions/exercises/04-two-functions-in-order` | Defining Functions | OK | OK | py.m03.def.e02 | Easy | Ready | None |
-| `practices/03-functions/defining-functions/exercises/05-trace-the-calls` | Defining Functions | Fixed | OK | py.m03.def.e03 | Easy | Ready | Exercise page wording, examples, or steps were aligned with the tests. |
-| `practices/03-functions/defining-functions/exercises/06-add-the-call` | Defining Functions | OK | OK | py.m03.def.t01 | Easy | Ready | None |
-| `practices/03-functions/defining-functions/exercises/07-fix-the-indented-line` | Defining Functions | OK | OK | py.m03.def.c01 | Intermediate | Ready | None |
-| `practices/03-functions/defining-functions/exercises/08-read-inside-the-function` | Defining Functions | OK | OK | py.m03.def.d01 | Intermediate | Ready | None |
-| `practices/03-functions/defining-functions/exercises/09-one-function-calls-another` | Defining Functions | OK | OK | py.m03.def.e04 | Intermediate | Ready | None |
-| `practices/03-functions/defining-functions/exercises/10-repeat-a-block` | Defining Functions | OK | OK | py.m03.def.e05 | Advanced | Ready | None |
-| `practices/03-functions/defining-functions/exercises/11-explain-define-and-call` | Defining Functions | Fixed | OK | py.m03.def.e06 | Intermediate | Ready | Exercise page wording, examples, or steps were aligned with the tests. |
-| `practices/03-functions/parameters-and-return/exercises/01-predict-print-and-return` | Parameters and Return | OK | OK | py.m03.defining | Beginner | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/02-return-a-doubled-number` | Parameters and Return | OK | OK | py.m03.param.p01 | Beginner | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/03-add-two-values` | Parameters and Return | OK | OK | py.m03.param.e01 | Easy | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/04-trace-a-returned-sum` | Parameters and Return | OK | OK | py.m03.param.e02 | Easy | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/05-complete-the-return` | Parameters and Return | OK | OK | py.m03.param.t01 | Easy | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/06-fix-print-instead-of-return` | Parameters and Return | OK | OK | py.m03.param.c01 | Intermediate | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/07-return-a-sign-label` | Parameters and Return | OK | OK | py.m03.param.d01 | Intermediate | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/08-one-function-uses-another` | Parameters and Return | OK | OK | py.m03.param.e03 | Intermediate | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/09-read-call-and-print` | Parameters and Return | OK | OK | py.m03.param.e04 | Advanced | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/10-explain-print-and-return` | Parameters and Return | OK | OK | py.m03.param.e05 | Intermediate | Ready | None |
-| `practices/03-functions/parameters-and-return/exercises/11-bill-with-a-function` | Parameters and Return | OK | OK | py.m03.param.e05, py.m03.param.w01 | Challenge | Ready | None |
+| `practices/03-functions/01-defining-functions/exercises/01-predict-two-calls` | Defining Functions | Fixed | OK | py.m02.nested-loops | Beginner | Ready | Example 1 now shows both calls. |
+| `practices/03-functions/01-defining-functions/exercises/02-print-a-welcome` | Defining Functions | OK | OK | py.m03.def.p01 | Beginner | Ready | None |
+| `practices/03-functions/01-defining-functions/exercises/03-call-a-function-twice` | Defining Functions | OK | OK | py.m03.def.e01 | Easy | Ready | None |
+| `practices/03-functions/01-defining-functions/exercises/04-two-functions-in-order` | Defining Functions | OK | OK | py.m03.def.e02 | Easy | Ready | None |
+| `practices/03-functions/01-defining-functions/exercises/05-trace-the-calls` | Defining Functions | Fixed | OK | py.m03.def.e03 | Easy | Ready | Exercise page wording, examples, or steps were aligned with the tests. |
+| `practices/03-functions/01-defining-functions/exercises/06-add-the-call` | Defining Functions | OK | OK | py.m03.def.t01 | Easy | Ready | None |
+| `practices/03-functions/01-defining-functions/exercises/07-fix-the-indented-line` | Defining Functions | OK | OK | py.m03.def.c01 | Intermediate | Ready | None |
+| `practices/03-functions/01-defining-functions/exercises/08-read-inside-the-function` | Defining Functions | OK | OK | py.m03.def.d01 | Intermediate | Ready | None |
+| `practices/03-functions/01-defining-functions/exercises/09-one-function-calls-another` | Defining Functions | OK | OK | py.m03.def.e04 | Intermediate | Ready | None |
+| `practices/03-functions/01-defining-functions/exercises/10-repeat-a-block` | Defining Functions | OK | OK | py.m03.def.e05 | Advanced | Ready | None |
+| `practices/03-functions/01-defining-functions/exercises/11-explain-define-and-call` | Defining Functions | Fixed | OK | py.m03.def.e06 | Intermediate | Ready | Exercise page wording, examples, or steps were aligned with the tests. |
+| `practices/03-functions/02-parameters-and-return/exercises/01-predict-print-and-return` | Parameters and Return | OK | OK | py.m03.defining | Beginner | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/02-return-a-doubled-number` | Parameters and Return | OK | OK | py.m03.param.p01 | Beginner | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/03-add-two-values` | Parameters and Return | OK | OK | py.m03.param.e01 | Easy | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/04-trace-a-returned-sum` | Parameters and Return | OK | OK | py.m03.param.e02 | Easy | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/05-complete-the-return` | Parameters and Return | OK | OK | py.m03.param.t01 | Easy | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/06-fix-print-instead-of-return` | Parameters and Return | OK | OK | py.m03.param.c01 | Intermediate | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/07-return-a-sign-label` | Parameters and Return | OK | OK | py.m03.param.d01 | Intermediate | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/08-one-function-uses-another` | Parameters and Return | OK | OK | py.m03.param.e03 | Intermediate | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/09-read-call-and-print` | Parameters and Return | OK | OK | py.m03.param.e04 | Advanced | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/10-explain-print-and-return` | Parameters and Return | OK | OK | py.m03.param.e05 | Intermediate | Ready | None |
+| `practices/03-functions/02-parameters-and-return/exercises/11-bill-with-a-function` | Parameters and Return | OK | OK | py.m03.param.e05, py.m03.param.w01 | Challenge | Ready | None |
 | `practices/04-data-structures/strings/exercises/01-predict-a-character-and-an-index` | Strings | OK | OK | py.m02.for.e01, py.m01.tc.e01 | Beginner | Ready | None |
 | `practices/04-data-structures/strings/exercises/02-print-the-first-character` | Strings | OK | OK | py.m04.str.p01 | Beginner | Ready | None |
 | `practices/04-data-structures/strings/exercises/03-print-the-length` | Strings | OK | OK | py.m04.str.e01 | Easy | Ready | None |
@@ -312,7 +312,7 @@ Mock Exam 01 Question 3 is now an automated quiz. The earlier written-trace revi
 - Fix applied: Examples now show the graded output. A second example is labeled as not this exercise.
 - Verification: Correct stand-ins print the example lines, and those lines match the tests.
 
-### P1 — `practices/03-functions/defining-functions/exercises/01-predict-two-calls/README.md`
+### P1 — `practices/03-functions/01-defining-functions/exercises/01-predict-two-calls/README.md`
 
 - Problem: Example 1 showed one call. The shown program calls `show_bell` twice.
 - Evidence: Example: Ding / Dong. Test: Ding / Dong / Ding / Dong.

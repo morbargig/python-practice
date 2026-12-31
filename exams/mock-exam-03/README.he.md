@@ -56,7 +56,7 @@ python exams/mock-exam-03/scripts/select_questions.py --part-a 1 2 4 --part-b 5 
 
 עמודים שימושיים:
 
-- [Parameters and Return](../../practices/03-functions/parameters-and-return/README.md)
+- [Parameters and Return](../../practices/03-functions/02-parameters-and-return/README.md)
 - [Strings](../../practices/04-data-structures/strings/README.md)
 - [Lists](../../practices/04-data-structures/lists/README.md)
 - [Data Structures](../../practices/04-data-structures/README.md)
@@ -65,6 +65,7 @@ python exams/mock-exam-03/scripts/select_questions.py --part-a 1 2 4 --part-b 5 
 - [Advanced Algorithms](../../practices/07-advanced-algorithms/README.md)
 - [Matrices](../../practices/08-matrices/README.md)
 - [Object-Oriented Programming](../../practices/10-object-oriented-programming/README.md)
+- [Recursion](../../practices/03-functions/03-recursion/README.md)
 - [Expert Algorithms](../../practices/14-expert-algorithms/README.md)
 
 ## 8. איך כותבים תשובות
@@ -170,6 +171,7 @@ python exams/mock-exam-03/scripts/grade_exam.py
 - [אלגוריתמים מתקדמים](../../practices/07-advanced-algorithms/README.md)
 - [מטריצות](../../practices/08-matrices/README.md)
 - [תכנות מונחה עצמים](../../practices/10-object-oriented-programming/README.md)
+- [רקורסיה](../../practices/03-functions/03-recursion/README.md)
 - [אלגוריתמים למומחים](../../practices/14-expert-algorithms/README.md)
 
 ## השאלות
