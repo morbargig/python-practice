@@ -1,13 +1,19 @@
 # 01 — Print a Message
 
+Python Basics · Write code · Beginner
+
 | | |
 | --- | --- |
 | Exercise ID | `py.l01.e01` |
+| Subject | Input and output |
 | Activity | Write code |
 | Difficulty | Beginner |
 | Exam readiness | Not an official exam. Use: Practice. |
 | Learning objective | Use print() to show one exact line. |
 | Prerequisites | None. Start here. |
+
+> [!NOTE]
+> Print and return are different. This program prints the result. It does not return a value.
 
 ## Task
 
@@ -66,10 +72,15 @@ Hello, Python
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - print writes one line and then ends the line.
 - The text must be inside quotes.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -78,6 +89,8 @@ Run the program from this folder:
 ```bash
 python exercise.py
 ```
+
+Keep the file name `exercise.py`.
 
 ## Test
 
@@ -90,3 +103,7 @@ python -m pytest practices/01-python-basics/03-input-and-output/exercises/01-pri
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: Start of Python Basics · Next: [Print Four Types](../../../02-data-types/exercises/01-print-four-types/README.md)

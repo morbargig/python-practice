@@ -1,5 +1,7 @@
 # Question 1. Stable shelf labels
 
+Mock Exam 01 · Section A · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -7,9 +9,16 @@ This is unofficial practice material. It is not an official Mahat examination.
 | Question | 1 |
 | Section | A |
 | Points | 12 |
+| Activity | Exam practice |
+| Exam readiness | Not an official exam. Use: Practice. |
 | Learning objectives | Analyze characters in a string. Write a helper function. Process several input lines. |
 | Prerequisites | Strings, functions, loops, and input |
 | Assessment | Automated |
+
+> [!NOTE]
+> This page is unofficial practice. It is not an official Mahat examination.
+
+## Task
 
 A shelf label is **stable** when it is not empty and no character appears more than twice. Comparison is case-sensitive. `'A'` and `'a'` are different characters.
 
@@ -86,6 +95,12 @@ END
 8. Check the edge cases.
 9. Explain the solution.
 
+## How to submit
+
+Write code in `exercise.py`. Keep the given names. Remove `raise NotImplementedError` when you write a function.
+
+Print and return stay different. If the question asks for a returned value, return it.
+
 ## Test
 
 From the repository root:
@@ -95,3 +110,7 @@ python -m pytest exams/mock-exam-01/questions/q01
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: Start of Mock Exam 01 · Next: [Even numbers and adjacent pairs](../q02/README.md)

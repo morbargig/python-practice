@@ -1,13 +1,19 @@
 # Recursive Countdown
 
+Recursion · Write code · Beginner
+
 | | |
 | --- | --- |
 | Exercise ID | `py.m14.rec.e01` |
+| Subject | Recursion |
 | Activity | Write code |
 | Difficulty | Beginner |
 | Exam readiness | Not an official exam. Use: Practice. |
 | Learning objective | Print a countdown with a function that calls itself. |
 | Prerequisites | py.m03.param.e05, py.m02.cond.e01 |
+
+> [!NOTE]
+> Print and return are different. `countdown` prints. It does not return a result.
 
 ## Task
 
@@ -98,15 +104,18 @@ Done
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The base case is `n` equal to 0 or less. Print `Done`.
 - The recursive case prints `n` and then calls `countdown(n - 1)`.
 - Each call must use a smaller number.
 
-## Where you write
+</details>
+
+## How to submit
 
 Edit `exercise.py`. Write `countdown` and `main`. Leave the last lines that call `main()`.
-
-## Starter
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -136,3 +145,7 @@ A passing test checks the printed lines. It does not prove that the function use
 - `main` prints the numbers, and `countdown` stays empty.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: Start of Recursion · Next: [Sum to N](../02-recursive-sum-to-n/README.md)
