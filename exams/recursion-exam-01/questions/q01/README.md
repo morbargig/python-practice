@@ -53,6 +53,6 @@ From the repository root:
 python -m pytest exams/recursion-exam-01/questions/q01
 ```
 
-A passing test checks the public cases named in the test file. It does not grade a written trace. The instructor grades written work.
+A passing test checks that `answer.md` was started. It does not grade a written trace. The instructor grades written work.
 
-The unfinished starter fails until you write the program.
+The unfinished starter fails until you replace the placeholder in `answer.md`.

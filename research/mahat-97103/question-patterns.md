@@ -8,14 +8,14 @@ The 2026 summer B item is counted in a separate column because the full paper wa
 
 ## Pattern support
 
-| Pattern | Opened papers | 2026 summer B secondary page |
+| Pattern | Opened questions | 2026 summer B secondary page |
 | --- | --- | --- |
 | Recursive functions that process integer digits | 6 | yes |
 | Recursive functions with helper parameters | 8 | yes |
 | Recursive functions that process lists using an index | 6 | yes |
 | Recursive functions with two indexes | 5 | yes |
 | Conditional recursion | 8 | yes |
-| Recursive list transformations and swaps | 4 | no |
+| Recursive list transformations and swaps | 5 | no |
 | Trace tables | 11 | yes |
 | Predicting returned values | 11 | yes |
 | Explaining what a function does | 11 | yes |
