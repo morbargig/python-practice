@@ -1,6 +1,6 @@
 # Predict an Element and an Index
 
-Data Structures · Predict the output · Beginner
+Lists · Predict the output · Beginner
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Statistics Until Zero
 
-Control Flow · Write code · Advanced
+Basic Counters and Accumulators · Write code · Advanced
 
 | | |
 | --- | --- |

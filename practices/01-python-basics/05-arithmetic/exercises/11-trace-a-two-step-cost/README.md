@@ -1,6 +1,6 @@
 # Trace a Two-Step Cost
 
-Python Basics · Trace table · Easy
+Arithmetic Operators · Trace table · Easy
 
 | | |
 | --- | --- |

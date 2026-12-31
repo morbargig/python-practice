@@ -1,6 +1,6 @@
 # Fix a Quoted Number
 
-Python Basics · Find and fix a bug · Easy
+Data Types · Find and fix a bug · Easy
 
 | | |
 | --- | --- |

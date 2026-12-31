@@ -1,6 +1,6 @@
 # Predict a Range
 
-Control Flow · Predict the output · Beginner
+For Loops · Predict the output · Beginner
 
 | | |
 | --- | --- |

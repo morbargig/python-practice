@@ -1,6 +1,6 @@
 # Print Odd Numbers
 
-Control Flow · Write code · Easy
+For Loops · Write code · Easy
 
 | | |
 | --- | --- |

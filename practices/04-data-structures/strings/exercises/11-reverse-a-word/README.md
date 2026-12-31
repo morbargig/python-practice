@@ -1,6 +1,6 @@
 # Reverse a Word
 
-Data Structures · Write code · Advanced
+Strings · Write code · Advanced
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # 03 — Add Two Numbers
 
-Python Basics · Write code · Easy
+Arithmetic Operators · Write code · Easy
 
 | | |
 | --- | --- |

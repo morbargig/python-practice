@@ -1,6 +1,6 @@
 # 19 — Fix a Joined Sum
 
-Python Basics · Find and fix a bug · Easy
+Type Conversion · Find and fix a bug · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Count List Elements
 
-Functions · Write code · Easy
+Recursion · Write code · Easy
 
 | | |
 | --- | --- |

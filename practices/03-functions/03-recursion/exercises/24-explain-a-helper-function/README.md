@@ -1,6 +1,6 @@
 # Explain a Helper Function
 
-Functions · Explain the algorithm · Challenge
+Recursion · Explain the algorithm · Challenge
 
 | | |
 | --- | --- |

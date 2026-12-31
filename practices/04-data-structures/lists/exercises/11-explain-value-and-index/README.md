@@ -1,6 +1,6 @@
 # Explain Value and Index
 
-Data Structures · Explain the algorithm · Intermediate
+Lists · Explain the algorithm · Intermediate
 
 | | |
 | --- | --- |

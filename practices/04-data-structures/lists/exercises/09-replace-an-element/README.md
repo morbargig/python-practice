@@ -1,6 +1,6 @@
 # Replace an Element
 
-Data Structures · Write code · Intermediate
+Lists · Write code · Intermediate
 
 | | |
 | --- | --- |

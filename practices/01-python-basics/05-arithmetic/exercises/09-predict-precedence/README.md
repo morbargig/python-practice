@@ -1,6 +1,6 @@
 # Predict Precedence
 
-Python Basics · Predict the output · Easy
+Arithmetic Operators · Predict the output · Easy
 
 | | |
 | --- | --- |

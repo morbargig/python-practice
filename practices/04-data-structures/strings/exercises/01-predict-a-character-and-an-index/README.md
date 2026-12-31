@@ -1,6 +1,6 @@
 # Predict a Character and an Index
 
-Data Structures · Predict the output · Beginner
+Strings · Predict the output · Beginner
 
 | | |
 | --- | --- |

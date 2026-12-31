@@ -1,6 +1,6 @@
 # Identify the Changing Argument
 
-Functions · Predict the output · Beginner
+Recursion · Predict the output · Beginner
 
 | | |
 | --- | --- |

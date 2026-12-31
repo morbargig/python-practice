@@ -1,6 +1,6 @@
 # Divisible by Both
 
-Control Flow · Write code · Intermediate
+Conditions · Write code · Intermediate
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Debug a Zero Count
 
-Functions · Find and fix a bug · Advanced
+Recursion · Find and fix a bug · Advanced
 
 | | |
 | --- | --- |

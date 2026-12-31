@@ -1,6 +1,6 @@
 # Fix Print Instead of Return
 
-Functions · Find and fix a bug · Intermediate
+Parameters and Return · Find and fix a bug · Intermediate
 
 | | |
 | --- | --- |

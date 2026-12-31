@@ -1,6 +1,6 @@
 # 21 — Fix the Time Split
 
-Python Basics · Find and fix a bug · Advanced
+Integer Division and Remainder · Find and fix a bug · Advanced
 
 | | |
 | --- | --- |

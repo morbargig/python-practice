@@ -1,6 +1,6 @@
 # Print Each Character
 
-Data Structures · Write code · Easy
+Strings · Write code · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Print the Length
 
-Data Structures · Write code · Easy
+Lists · Write code · Easy
 
 | | |
 | --- | --- |

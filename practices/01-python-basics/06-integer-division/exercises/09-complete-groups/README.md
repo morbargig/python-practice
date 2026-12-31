@@ -1,6 +1,6 @@
 # 24 — Complete Groups and Leftover
 
-Python Basics · Complete the code · Intermediate
+Integer Division and Remainder · Complete the code · Intermediate
 
 | | |
 | --- | --- |

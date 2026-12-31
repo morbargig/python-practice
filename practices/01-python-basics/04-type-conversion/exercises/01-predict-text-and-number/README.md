@@ -1,6 +1,6 @@
 # 12 — Predict Text and a Number
 
-Python Basics · Predict the output · Easy
+Type Conversion · Predict the output · Easy
 
 | | |
 | --- | --- |

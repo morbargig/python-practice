@@ -1,6 +1,6 @@
 # 05 — Calculate Rectangle Area
 
-Python Basics · Write code · Easy
+Arithmetic Operators · Write code · Easy
 
 | | |
 | --- | --- |

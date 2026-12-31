@@ -1,6 +1,6 @@
 # Split Tens and Ones
 
-Python Basics · Write code · Intermediate
+Integer Division and Remainder · Write code · Intermediate
 
 | | |
 | --- | --- |

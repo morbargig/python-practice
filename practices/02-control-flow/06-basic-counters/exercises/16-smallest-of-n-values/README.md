@@ -1,6 +1,6 @@
 # Smallest of N Values
 
-Control Flow · Write code · Advanced
+Basic Counters and Accumulators · Write code · Advanced
 
 | | |
 | --- | --- |

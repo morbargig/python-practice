@@ -1,6 +1,6 @@
 # Print the First Character
 
-Data Structures · Write code · Beginner
+Strings · Write code · Beginner
 
 | | |
 | --- | --- |

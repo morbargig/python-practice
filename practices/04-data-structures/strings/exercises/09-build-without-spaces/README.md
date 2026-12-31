@@ -1,6 +1,6 @@
 # Build a New String Without Spaces
 
-Data Structures · Write code · Advanced
+Strings · Write code · Advanced
 
 | | |
 | --- | --- |

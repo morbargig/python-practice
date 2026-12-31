@@ -1,6 +1,6 @@
 # Add Two Values
 
-Functions · Write code · Easy
+Parameters and Return · Write code · Easy
 
 | | |
 | --- | --- |

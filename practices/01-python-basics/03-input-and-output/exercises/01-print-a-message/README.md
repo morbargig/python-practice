@@ -1,6 +1,6 @@
 # 01 — Print a Message
 
-Python Basics · Write code · Beginner
+Input and Output · Write code · Beginner
 
 | | |
 | --- | --- |

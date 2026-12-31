@@ -1,6 +1,6 @@
 # Complete Text from a Number
 
-Python Basics · Complete the code · Easy
+Type Conversion · Complete the code · Easy
 
 | | |
 | --- | --- |

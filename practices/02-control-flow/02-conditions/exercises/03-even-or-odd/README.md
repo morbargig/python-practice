@@ -1,6 +1,6 @@
 # Even or Odd
 
-Control Flow · Write code · Easy
+Conditions · Write code · Easy
 
 | | |
 | --- | --- |

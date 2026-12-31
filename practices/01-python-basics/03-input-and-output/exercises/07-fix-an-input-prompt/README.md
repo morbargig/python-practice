@@ -1,6 +1,6 @@
 # Fix an Input Prompt
 
-Python Basics · Find and fix a bug · Easy
+Input and Output · Find and fix a bug · Easy
 
 | | |
 | --- | --- |

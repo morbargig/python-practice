@@ -1,6 +1,6 @@
 # Factorial
 
-Functions · Write code · Easy
+Recursion · Write code · Easy
 
 | | |
 | --- | --- |

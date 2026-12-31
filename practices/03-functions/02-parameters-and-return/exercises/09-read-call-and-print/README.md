@@ -1,6 +1,6 @@
 # Read, Call, and Print
 
-Functions · Write code · Advanced
+Parameters and Return · Write code · Advanced
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Fix the Last Element
 
-Data Structures · Find and fix a bug · Intermediate
+Lists · Find and fix a bug · Intermediate
 
 | | |
 | --- | --- |

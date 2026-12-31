@@ -1,6 +1,6 @@
 # 16 — Trace Age Next Year
 
-Python Basics · Trace table · Beginner
+Variables · Trace table · Beginner
 
 | | |
 | --- | --- |

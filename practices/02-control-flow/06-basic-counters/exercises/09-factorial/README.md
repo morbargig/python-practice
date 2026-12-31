@@ -1,6 +1,6 @@
 # Factorial
 
-Control Flow · Write code · Intermediate
+Basic Counters and Accumulators · Write code · Intermediate
 
 | | |
 | --- | --- |

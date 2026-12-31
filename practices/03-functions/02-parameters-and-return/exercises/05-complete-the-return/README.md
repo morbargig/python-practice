@@ -1,6 +1,6 @@
 # Complete the Return
 
-Functions · Complete the code · Easy
+Parameters and Return · Complete the code · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Recursive Countdown
 
-Functions · Write code · Beginner
+Recursion · Write code · Beginner
 
 | | |
 | --- | --- |

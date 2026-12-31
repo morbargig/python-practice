@@ -1,6 +1,6 @@
 # Compare Two Recursive Functions
 
-Functions · Predict the output · Advanced
+Recursion · Predict the output · Advanced
 
 | | |
 | --- | --- |

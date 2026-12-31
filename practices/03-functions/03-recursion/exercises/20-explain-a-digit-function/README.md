@@ -1,6 +1,6 @@
 # Explain a Digit Function
 
-Functions · Explain the algorithm · Intermediate
+Recursion · Explain the algorithm · Intermediate
 
 | | |
 | --- | --- |

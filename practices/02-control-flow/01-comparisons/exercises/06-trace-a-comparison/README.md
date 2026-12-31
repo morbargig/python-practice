@@ -1,6 +1,6 @@
 # Trace a Comparison
 
-Control Flow · Trace table · Easy
+Comparisons · Trace table · Easy
 
 | | |
 | --- | --- |

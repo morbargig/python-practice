@@ -1,6 +1,6 @@
 # Convert a Counted Loop
 
-Control Flow · Write code · Advanced
+While Loops · Write code · Advanced
 
 | | |
 | --- | --- |

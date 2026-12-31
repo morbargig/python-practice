@@ -1,6 +1,6 @@
 # Loop and Condition
 
-Control Flow · Write code · Intermediate
+For Loops · Write code · Intermediate
 
 | | |
 | --- | --- |

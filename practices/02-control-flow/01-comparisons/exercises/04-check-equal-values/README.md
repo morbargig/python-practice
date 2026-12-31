@@ -1,6 +1,6 @@
 # Check Equal Values
 
-Control Flow · Write code · Easy
+Comparisons · Write code · Easy
 
 | | |
 | --- | --- |

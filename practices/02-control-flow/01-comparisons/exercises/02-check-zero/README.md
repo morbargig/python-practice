@@ -1,6 +1,6 @@
 # Check Zero
 
-Control Flow · Write code · Beginner
+Comparisons · Write code · Beginner
 
 | | |
 | --- | --- |

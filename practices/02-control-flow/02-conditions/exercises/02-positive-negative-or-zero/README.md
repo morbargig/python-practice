@@ -1,6 +1,6 @@
 # Positive, Negative, or Zero
 
-Control Flow · Write code · Easy
+Conditions · Write code · Easy
 
 | | |
 | --- | --- |

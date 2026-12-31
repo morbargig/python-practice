@@ -1,6 +1,6 @@
 # 14 — Predict 125 Seconds
 
-Python Basics · Predict the output · Advanced
+Integer Division and Remainder · Predict the output · Advanced
 
 | | |
 | --- | --- |

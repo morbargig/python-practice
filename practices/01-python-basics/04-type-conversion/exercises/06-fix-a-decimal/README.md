@@ -1,6 +1,6 @@
 # Fix a Decimal Conversion
 
-Python Basics · Find and fix a bug · Intermediate
+Type Conversion · Find and fix a bug · Intermediate
 
 | | |
 | --- | --- |

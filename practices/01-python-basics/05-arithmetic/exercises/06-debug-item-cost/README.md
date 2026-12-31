@@ -1,6 +1,6 @@
 # 20 — Fix an Item Cost
 
-Python Basics · Find and fix a bug · Easy
+Arithmetic Operators · Find and fix a bug · Easy
 
 | | |
 | --- | --- |

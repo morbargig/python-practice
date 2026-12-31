@@ -1,6 +1,6 @@
 # Fix an Infinite Loop
 
-Control Flow · Find and fix a bug · Intermediate
+While Loops · Find and fix a bug · Intermediate
 
 | | |
 | --- | --- |

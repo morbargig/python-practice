@@ -1,6 +1,6 @@
 # Print Multiples
 
-Control Flow · Write code · Intermediate
+For Loops · Write code · Intermediate
 
 | | |
 | --- | --- |

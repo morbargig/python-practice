@@ -1,6 +1,6 @@
 # 10 — Calculate Change Using Coins
 
-Python Basics · Write code · Challenge
+Integer Division and Remainder · Write code · Challenge
 
 | | |
 | --- | --- |

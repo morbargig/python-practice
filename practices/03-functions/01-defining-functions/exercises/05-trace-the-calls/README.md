@@ -1,6 +1,6 @@
 # Trace the Calls
 
-Functions · Trace table · Easy
+Defining Functions · Trace table · Easy
 
 | | |
 | --- | --- |

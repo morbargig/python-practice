@@ -1,6 +1,6 @@
 # Count a Letter
 
-Data Structures · Write code · Intermediate
+Strings · Write code · Intermediate
 
 | | |
 | --- | --- |

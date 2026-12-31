@@ -1,6 +1,6 @@
 # Decreasing Triangle
 
-Control Flow · Write code · Intermediate
+Nested Loops · Write code · Intermediate
 
 | | |
 | --- | --- |

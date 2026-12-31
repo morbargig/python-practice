@@ -1,6 +1,6 @@
 # Predict One Branch
 
-Control Flow · Predict the output · Beginner
+Conditions · Predict the output · Beginner
 
 | | |
 | --- | --- |

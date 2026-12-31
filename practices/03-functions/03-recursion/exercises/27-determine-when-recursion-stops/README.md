@@ -1,6 +1,6 @@
 # Determine When Recursion Stops
 
-Functions · Predict the output · Easy
+Recursion · Predict the output · Easy
 
 | | |
 | --- | --- |

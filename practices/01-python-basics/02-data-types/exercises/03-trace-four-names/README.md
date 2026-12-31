@@ -1,6 +1,6 @@
 # Trace Four Names
 
-Python Basics · Trace table · Easy
+Data Types · Trace table · Easy
 
 | | |
 | --- | --- |

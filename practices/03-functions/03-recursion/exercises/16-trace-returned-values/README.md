@@ -1,6 +1,6 @@
 # Trace Returned Values
 
-Functions · Trace table · Easy
+Recursion · Trace table · Easy
 
 | | |
 | --- | --- |

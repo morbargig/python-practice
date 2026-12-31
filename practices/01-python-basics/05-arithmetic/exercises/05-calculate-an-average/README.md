@@ -1,6 +1,6 @@
 # 09 — Calculate an Average
 
-Python Basics · Write code · Intermediate
+Arithmetic Operators · Write code · Intermediate
 
 | | |
 | --- | --- |

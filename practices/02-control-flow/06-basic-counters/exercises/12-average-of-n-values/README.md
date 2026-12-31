@@ -1,6 +1,6 @@
 # Average of N Values
 
-Control Flow · Write code · Intermediate
+Basic Counters and Accumulators · Write code · Intermediate
 
 | | |
 | --- | --- |

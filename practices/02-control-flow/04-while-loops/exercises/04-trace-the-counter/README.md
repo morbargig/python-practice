@@ -1,6 +1,6 @@
 # Trace the Counter
 
-Control Flow · Trace table · Easy
+While Loops · Trace table · Easy
 
 | | |
 | --- | --- |

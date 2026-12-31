@@ -1,6 +1,6 @@
 # Print with a Counter
 
-Control Flow · Write code · Easy
+Basic Counters and Accumulators · Write code · Easy
 
 | | |
 | --- | --- |

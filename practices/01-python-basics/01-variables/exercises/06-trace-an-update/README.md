@@ -1,6 +1,6 @@
 # Trace an Update
 
-Python Basics · Trace table · Easy
+Variables · Trace table · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Square of Numbers
 
-Control Flow · Write code · Easy
+Nested Loops · Write code · Easy
 
 | | |
 | --- | --- |

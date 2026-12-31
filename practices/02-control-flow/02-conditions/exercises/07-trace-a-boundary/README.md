@@ -1,6 +1,6 @@
 # Trace a Boundary
 
-Control Flow · Trace table · Easy
+Conditions · Trace table · Easy
 
 | | |
 | --- | --- |

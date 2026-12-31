@@ -1,6 +1,6 @@
 # Add Then Multiply
 
-Python Basics · Write code · Intermediate
+Arithmetic Operators · Write code · Intermediate
 
 | | |
 | --- | --- |

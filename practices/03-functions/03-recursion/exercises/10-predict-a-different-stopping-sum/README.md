@@ -1,6 +1,6 @@
 # Predict a Different Stopping Sum
 
-Functions · Predict the output · Easy
+Recursion · Predict the output · Easy
 
 | | |
 | --- | --- |

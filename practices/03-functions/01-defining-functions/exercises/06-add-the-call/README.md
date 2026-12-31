@@ -1,6 +1,6 @@
 # Add the Call
 
-Functions · Complete the code · Easy
+Defining Functions · Complete the code · Easy
 
 | | |
 | --- | --- |

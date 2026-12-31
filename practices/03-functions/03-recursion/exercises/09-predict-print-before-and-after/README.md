@@ -1,6 +1,6 @@
 # Predict Print Before and After
 
-Functions · Predict the output · Easy
+Recursion · Predict the output · Easy
 
 | | |
 | --- | --- |

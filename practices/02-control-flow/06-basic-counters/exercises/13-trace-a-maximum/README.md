@@ -1,6 +1,6 @@
 # Trace a Maximum
 
-Control Flow · Trace table · Intermediate
+Basic Counters and Accumulators · Trace table · Intermediate
 
 | | |
 | --- | --- |

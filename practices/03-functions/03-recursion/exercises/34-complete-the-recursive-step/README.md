@@ -1,6 +1,6 @@
 # Complete the Recursive Step
 
-Functions · Complete the code · Intermediate
+Recursion · Complete the code · Intermediate
 
 | | |
 | --- | --- |

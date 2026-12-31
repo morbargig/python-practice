@@ -1,6 +1,6 @@
 # Add and Remove the Last Element
 
-Data Structures · Write code · Intermediate
+Lists · Write code · Intermediate
 
 | | |
 | --- | --- |

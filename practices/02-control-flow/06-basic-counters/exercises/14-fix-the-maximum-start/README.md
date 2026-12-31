@@ -1,6 +1,6 @@
 # Fix the Maximum Start
 
-Control Flow · Find and fix a bug · Advanced
+Basic Counters and Accumulators · Find and fix a bug · Advanced
 
 | | |
 | --- | --- |

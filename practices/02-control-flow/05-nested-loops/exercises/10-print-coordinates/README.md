@@ -1,6 +1,6 @@
 # Print Coordinates
 
-Control Flow · Write code · Intermediate
+Nested Loops · Write code · Intermediate
 
 | | |
 | --- | --- |

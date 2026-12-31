@@ -1,6 +1,6 @@
 # Call a Function Twice
 
-Functions · Write code · Easy
+Defining Functions · Write code · Easy
 
 | | |
 | --- | --- |

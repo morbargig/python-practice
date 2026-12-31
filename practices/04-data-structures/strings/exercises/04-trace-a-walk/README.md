@@ -1,6 +1,6 @@
 # Trace a Walk Through a Word
 
-Data Structures · Trace table · Easy
+Strings · Trace table · Easy
 
 | | |
 | --- | --- |

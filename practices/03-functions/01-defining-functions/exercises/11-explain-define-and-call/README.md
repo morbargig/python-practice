@@ -1,6 +1,6 @@
 # Explain Define and Call
 
-Functions · Explain the algorithm · Intermediate
+Defining Functions · Explain the algorithm · Intermediate
 
 | | |
 | --- | --- |

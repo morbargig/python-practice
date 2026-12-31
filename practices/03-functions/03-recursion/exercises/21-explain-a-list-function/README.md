@@ -1,6 +1,6 @@
 # Explain a List Function
 
-Functions · Explain the algorithm · Intermediate
+Recursion · Explain the algorithm · Intermediate
 
 | | |
 | --- | --- |

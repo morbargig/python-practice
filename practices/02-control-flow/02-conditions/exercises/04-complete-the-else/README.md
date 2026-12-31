@@ -1,6 +1,6 @@
 # Complete the Else
 
-Control Flow · Complete the code · Easy
+Conditions · Complete the code · Easy
 
 | | |
 | --- | --- |

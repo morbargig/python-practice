@@ -1,6 +1,6 @@
 # Debug a List Total
 
-Functions · Find and fix a bug · Intermediate
+Recursion · Find and fix a bug · Intermediate
 
 | | |
 | --- | --- |

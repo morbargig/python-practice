@@ -1,6 +1,6 @@
 # Fix Overlapping Conditions
 
-Control Flow · Find and fix a bug · Intermediate
+Conditions · Find and fix a bug · Intermediate
 
 | | |
 | --- | --- |

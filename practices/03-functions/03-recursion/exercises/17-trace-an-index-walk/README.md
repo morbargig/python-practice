@@ -1,6 +1,6 @@
 # Trace an Index Walk
 
-Functions · Trace table · Intermediate
+Recursion · Trace table · Intermediate
 
 | | |
 | --- | --- |

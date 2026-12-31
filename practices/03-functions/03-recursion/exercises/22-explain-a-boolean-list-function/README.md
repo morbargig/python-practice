@@ -1,6 +1,6 @@
 # Explain a Boolean List Function
 
-Functions · Explain the algorithm · Advanced
+Recursion · Explain the algorithm · Advanced
 
 | | |
 | --- | --- |

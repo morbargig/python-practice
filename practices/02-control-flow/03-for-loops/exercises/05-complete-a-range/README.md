@@ -1,6 +1,6 @@
 # Complete a Range
 
-Control Flow · Complete the code · Easy
+For Loops · Complete the code · Easy
 
 | | |
 | --- | --- |

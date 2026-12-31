@@ -1,6 +1,6 @@
 # Read Two Lines
 
-Python Basics · Write code · Easy
+Input and Output · Write code · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Predict a Running Total
 
-Control Flow · Predict the output · Easy
+Basic Counters and Accumulators · Predict the output · Easy
 
 | | |
 | --- | --- |

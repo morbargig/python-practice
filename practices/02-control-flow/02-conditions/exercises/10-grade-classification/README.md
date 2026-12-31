@@ -1,6 +1,6 @@
 # Grade Classification
 
-Control Flow · Write code · Intermediate
+Conditions · Write code · Intermediate
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Predict Conditional Recursion
 
-Functions · Predict the output · Intermediate
+Recursion · Predict the output · Intermediate
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Predict Comparison Results
 
-Control Flow · Predict the output · Beginner
+Comparisons · Predict the output · Beginner
 
 | | |
 | --- | --- |

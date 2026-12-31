@@ -1,6 +1,6 @@
 # Read Inside the Function
 
-Functions · Write code · Intermediate
+Defining Functions · Write code · Intermediate
 
 | | |
 | --- | --- |

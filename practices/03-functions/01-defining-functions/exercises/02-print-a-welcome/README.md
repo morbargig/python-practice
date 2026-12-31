@@ -1,6 +1,6 @@
 # Print a Welcome
 
-Functions · Write code · Beginner
+Defining Functions · Write code · Beginner
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Read a Decimal
 
-Python Basics · Write code · Easy
+Type Conversion · Write code · Easy
 
 | | |
 | --- | --- |

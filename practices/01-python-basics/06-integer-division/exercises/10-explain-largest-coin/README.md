@@ -1,6 +1,6 @@
 # 26 — Explain the Largest Coin
 
-Python Basics · Explain the algorithm · Advanced
+Integer Division and Remainder · Explain the algorithm · Advanced
 
 | | |
 | --- | --- |

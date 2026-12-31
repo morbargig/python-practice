@@ -1,6 +1,6 @@
 # Identify the Base Case
 
-Functions · Predict the output · Beginner
+Recursion · Predict the output · Beginner
 
 | | |
 | --- | --- |

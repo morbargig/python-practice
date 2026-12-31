@@ -1,6 +1,6 @@
 # All Number Pairs
 
-Control Flow · Write code · Intermediate
+Nested Loops · Write code · Intermediate
 
 | | |
 | --- | --- |

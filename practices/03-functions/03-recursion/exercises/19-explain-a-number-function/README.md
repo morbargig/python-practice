@@ -1,6 +1,6 @@
 # Explain a Number Function
 
-Functions · Explain the algorithm · Easy
+Recursion · Explain the algorithm · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Complete the Last Index
 
-Data Structures · Complete the code · Easy
+Lists · Complete the code · Easy
 
 | | |
 | --- | --- |

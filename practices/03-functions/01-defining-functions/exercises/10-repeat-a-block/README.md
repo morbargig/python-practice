@@ -1,6 +1,6 @@
 # Repeat a Block
 
-Functions · Write code · Advanced
+Defining Functions · Write code · Advanced
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Leap Year
 
-Control Flow · Write code · Advanced
+Conditions · Write code · Advanced
 
 | | |
 | --- | --- |

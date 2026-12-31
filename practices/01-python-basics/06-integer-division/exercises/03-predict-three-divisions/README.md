@@ -1,6 +1,6 @@
 # 13 — Predict Three Divisions
 
-Python Basics · Predict the output · Easy
+Integer Division and Remainder · Predict the output · Easy
 
 | | |
 | --- | --- |

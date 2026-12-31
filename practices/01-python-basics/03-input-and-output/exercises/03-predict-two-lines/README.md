@@ -1,6 +1,6 @@
 # 11 — Predict Two Printed Lines
 
-Python Basics · Predict the output · Beginner
+Input and Output · Predict the output · Beginner
 
 | | |
 | --- | --- |

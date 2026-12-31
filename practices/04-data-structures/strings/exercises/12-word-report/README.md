@@ -1,6 +1,6 @@
 # Word Report
 
-Data Structures · Combined challenge · Challenge
+Strings · Combined challenge · Challenge
 
 | | |
 | --- | --- |

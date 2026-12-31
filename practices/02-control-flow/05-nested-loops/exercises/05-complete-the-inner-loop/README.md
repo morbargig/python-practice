@@ -1,6 +1,6 @@
 # Complete the Inner Loop
 
-Control Flow · Complete the code · Easy
+Nested Loops · Complete the code · Easy
 
 | | |
 | --- | --- |

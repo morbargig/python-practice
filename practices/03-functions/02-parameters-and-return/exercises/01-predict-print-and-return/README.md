@@ -1,6 +1,6 @@
 # Predict Print and Return
 
-Functions · Predict the output · Beginner
+Parameters and Return · Predict the output · Beginner
 
 | | |
 | --- | --- |

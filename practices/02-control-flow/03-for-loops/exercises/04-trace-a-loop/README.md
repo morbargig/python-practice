@@ -1,6 +1,6 @@
 # Trace a Loop
 
-Control Flow · Trace table · Easy
+For Loops · Trace table · Easy
 
 | | |
 | --- | --- |

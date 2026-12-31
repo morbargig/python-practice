@@ -1,6 +1,6 @@
 # Complete the Start Value
 
-Control Flow · Complete the code · Easy
+Basic Counters and Accumulators · Complete the code · Easy
 
 | | |
 | --- | --- |

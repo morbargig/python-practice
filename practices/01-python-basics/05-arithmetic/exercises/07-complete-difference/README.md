@@ -1,6 +1,6 @@
 # 22 — Complete the Difference
 
-Python Basics · Complete the code · Easy
+Arithmetic Operators · Complete the code · Easy
 
 | | |
 | --- | --- |

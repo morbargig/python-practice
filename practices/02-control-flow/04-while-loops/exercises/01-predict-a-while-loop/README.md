@@ -1,6 +1,6 @@
 # Predict a While Loop
 
-Control Flow · Predict the output · Easy
+While Loops · Predict the output · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Sum to N
 
-Functions · Write code · Beginner
+Recursion · Write code · Beginner
 
 | | |
 | --- | --- |

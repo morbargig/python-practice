@@ -1,6 +1,6 @@
 # Debug a Countdown
 
-Functions · Find and fix a bug · Easy
+Recursion · Find and fix a bug · Easy
 
 | | |
 | --- | --- |

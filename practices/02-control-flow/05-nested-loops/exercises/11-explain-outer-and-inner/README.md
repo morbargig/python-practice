@@ -1,6 +1,6 @@
 # Explain Outer and Inner
 
-Control Flow · Explain the algorithm · Easy
+Nested Loops · Explain the algorithm · Easy
 
 | | |
 | --- | --- |

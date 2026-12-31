@@ -1,6 +1,6 @@
 # Predict a Space
 
-Python Basics · Predict the output · Easy
+Input and Output · Predict the output · Easy
 
 | | |
 | --- | --- |

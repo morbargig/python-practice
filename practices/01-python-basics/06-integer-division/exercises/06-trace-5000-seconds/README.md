@@ -1,6 +1,6 @@
 # 17 — Trace 5000 Seconds
 
-Python Basics · Trace table · Advanced
+Integer Division and Remainder · Trace table · Advanced
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Explain the Maximum Start
 
-Control Flow · Explain the algorithm · Intermediate
+Basic Counters and Accumulators · Explain the algorithm · Intermediate
 
 | | |
 | --- | --- |

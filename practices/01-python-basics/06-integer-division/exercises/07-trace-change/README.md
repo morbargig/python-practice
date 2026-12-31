@@ -1,6 +1,6 @@
 # 18 — Trace Change of 54
 
-Python Basics · Trace table · Challenge
+Integer Division and Remainder · Trace table · Challenge
 
 | | |
 | --- | --- |

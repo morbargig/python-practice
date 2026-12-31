@@ -1,6 +1,6 @@
 # Bill with a Function
 
-Functions · Combined challenge · Challenge
+Parameters and Return · Combined challenge · Challenge
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # One Function Uses Another
 
-Functions · Write code · Intermediate
+Parameters and Return · Write code · Intermediate
 
 | | |
 | --- | --- |

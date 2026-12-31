@@ -1,6 +1,6 @@
 # Numbers Divisible by K
 
-Control Flow · Write code · Intermediate
+For Loops · Write code · Intermediate
 
 | | |
 | --- | --- |

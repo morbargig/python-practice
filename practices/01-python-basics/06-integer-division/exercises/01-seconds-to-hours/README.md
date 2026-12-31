@@ -1,6 +1,6 @@
 # 07 — Convert Seconds to Hours, Minutes and Seconds
 
-Python Basics · Write code · Advanced
+Integer Division and Remainder · Write code · Advanced
 
 | | |
 | --- | --- |

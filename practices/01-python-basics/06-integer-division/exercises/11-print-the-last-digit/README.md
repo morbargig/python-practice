@@ -1,6 +1,6 @@
 # Print the Last Digit
 
-Python Basics · Write code · Easy
+Integer Division and Remainder · Write code · Easy
 
 | | |
 | --- | --- |

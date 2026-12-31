@@ -1,6 +1,6 @@
 # Trace Recursive Calls
 
-Functions · Trace table · Easy
+Recursion · Trace table · Easy
 
 | | |
 | --- | --- |

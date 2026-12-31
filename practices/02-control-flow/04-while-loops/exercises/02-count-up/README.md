@@ -1,6 +1,6 @@
 # Count Up
 
-Control Flow · Write code · Easy
+While Loops · Write code · Easy
 
 | | |
 | --- | --- |

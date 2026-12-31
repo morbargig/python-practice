@@ -1,6 +1,6 @@
 # Compare Two Numbers
 
-Control Flow · Write code · Easy
+Comparisons · Write code · Easy
 
 | | |
 | --- | --- |

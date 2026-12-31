@@ -1,6 +1,6 @@
 # Count a Target
 
-Data Structures · Write code · Intermediate
+Lists · Write code · Intermediate
 
 | | |
 | --- | --- |

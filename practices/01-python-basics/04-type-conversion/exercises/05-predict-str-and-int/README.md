@@ -1,6 +1,6 @@
 # Predict str and int
 
-Python Basics · Predict the output · Easy
+Type Conversion · Predict the output · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Debug a Returned Sum
 
-Functions · Find and fix a bug · Intermediate
+Recursion · Find and fix a bug · Intermediate
 
 | | |
 | --- | --- |

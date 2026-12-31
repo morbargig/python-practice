@@ -1,6 +1,6 @@
 # Predict Nested Output
 
-Control Flow · Predict the output · Easy
+Nested Loops · Predict the output · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Print Each Element
 
-Data Structures · Write code · Easy
+Lists · Write code · Easy
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Triangle Check
 
-Control Flow · Write code · Intermediate
+Conditions · Write code · Intermediate
 
 | | |
 | --- | --- |

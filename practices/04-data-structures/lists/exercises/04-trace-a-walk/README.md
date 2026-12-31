@@ -1,6 +1,6 @@
 # Trace a Walk Through a List
 
-Data Structures · Trace table · Easy
+Lists · Trace table · Easy
 
 | | |
 | --- | --- |

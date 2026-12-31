@@ -1,6 +1,6 @@
 # Return a Sign Label
 
-Functions · Write code · Intermediate
+Parameters and Return · Write code · Intermediate
 
 | | |
 | --- | --- |

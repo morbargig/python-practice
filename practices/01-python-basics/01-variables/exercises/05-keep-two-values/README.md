@@ -1,6 +1,6 @@
 # Keep Two Values
 
-Python Basics · Write code · Easy
+Variables · Write code · Easy
 
 | | |
 | --- | --- |

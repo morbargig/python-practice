@@ -1,6 +1,6 @@
 # Print the First Element
 
-Data Structures · Write code · Beginner
+Lists · Write code · Beginner
 
 | | |
 | --- | --- |

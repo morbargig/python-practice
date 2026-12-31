@@ -1,6 +1,6 @@
 # Predict a New Value
 
-Python Basics · Predict the output · Beginner
+Variables · Predict the output · Beginner
 
 | | |
 | --- | --- |

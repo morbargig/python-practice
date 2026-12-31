@@ -1,6 +1,6 @@
 # Fix the Last Character
 
-Data Structures · Find and fix a bug · Intermediate
+Strings · Find and fix a bug · Intermediate
 
 | | |
 | --- | --- |

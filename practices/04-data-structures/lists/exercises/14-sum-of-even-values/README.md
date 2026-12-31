@@ -1,6 +1,6 @@
 # Sum of Even Values
 
-Data Structures · Write code · Advanced
+Lists · Write code · Advanced
 
 | | |
 | --- | --- |

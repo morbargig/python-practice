@@ -1,6 +1,6 @@
 # Explain Greater Than
 
-Control Flow · Explain the algorithm · Easy
+Comparisons · Explain the algorithm · Easy
 
 | | |
 | --- | --- |

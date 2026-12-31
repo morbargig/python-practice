@@ -1,6 +1,6 @@
 # 08 — Calculate a Shopping Bill
 
-Python Basics · Write code · Intermediate
+Arithmetic Operators · Write code · Intermediate
 
 | | |
 | --- | --- |

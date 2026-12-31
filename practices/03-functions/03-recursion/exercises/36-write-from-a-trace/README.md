@@ -1,6 +1,6 @@
 # Write from a Trace
 
-Functions · Write code · Challenge
+Recursion · Write code · Challenge
 
 | | |
 | --- | --- |

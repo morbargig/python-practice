@@ -1,6 +1,6 @@
 # Return a Doubled Number
 
-Functions · Write code · Beginner
+Parameters and Return · Write code · Beginner
 
 | | |
 | --- | --- |

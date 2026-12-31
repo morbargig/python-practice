@@ -1,6 +1,6 @@
 # 06 — Convert Minutes to Seconds
 
-Python Basics · Write code · Easy
+Arithmetic Operators · Write code · Easy
 
 | | |
 | --- | --- |

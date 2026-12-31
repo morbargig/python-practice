@@ -1,6 +1,6 @@
 # Check a Positive Number
 
-Control Flow · Write code · Easy
+Comparisons · Write code · Easy
 
 | | |
 | --- | --- |

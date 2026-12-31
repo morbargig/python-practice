@@ -1,6 +1,6 @@
 # Trace a Sum
 
-Control Flow · Trace table · Easy
+Basic Counters and Accumulators · Trace table · Easy
 
 | | |
 | --- | --- |

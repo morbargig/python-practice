@@ -1,6 +1,6 @@
 # Predict Print Before the Call
 
-Functions · Predict the output · Beginner
+Recursion · Predict the output · Beginner
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # 23 — Complete One Item Cost
 
-Python Basics · Complete the code · Easy
+Arithmetic Operators · Complete the code · Easy
 
 | | |
 | --- | --- |

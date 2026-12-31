@@ -1,6 +1,6 @@
 # Fix a Comparison
 
-Control Flow · Find and fix a bug · Easy
+Comparisons · Find and fix a bug · Easy
 
 | | |
 | --- | --- |

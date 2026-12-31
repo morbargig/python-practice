@@ -1,6 +1,6 @@
 # Explain a Clear Name
 
-Python Basics · Explain the algorithm · Easy
+Variables · Explain the algorithm · Easy
 
 | | |
 | --- | --- |

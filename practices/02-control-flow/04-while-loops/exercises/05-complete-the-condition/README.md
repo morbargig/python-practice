@@ -1,6 +1,6 @@
 # Complete the Condition
 
-Control Flow · Complete the code · Easy
+While Loops · Complete the code · Easy
 
 | | |
 | --- | --- |

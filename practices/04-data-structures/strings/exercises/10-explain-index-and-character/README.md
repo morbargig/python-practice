@@ -1,6 +1,6 @@
 # Explain Index and Character
 
-Data Structures · Explain the algorithm · Intermediate
+Strings · Explain the algorithm · Intermediate
 
 | | |
 | --- | --- |

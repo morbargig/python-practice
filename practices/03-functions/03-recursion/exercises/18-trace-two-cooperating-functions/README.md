@@ -1,6 +1,6 @@
 # Trace Two Cooperating Functions
 
-Functions · Trace table · Advanced
+Recursion · Trace table · Advanced
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Print Four Types
 
-Python Basics · Write code · Beginner
+Data Types · Write code · Beginner
 
 | | |
 | --- | --- |

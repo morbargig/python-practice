@@ -1,6 +1,6 @@
 # Fix the Helper Count
 
-Functions · Complete the code · Intermediate
+Recursion · Complete the code · Intermediate
 
 | | |
 | --- | --- |

@@ -1,6 +1,6 @@
 # Predict a Value and Its Text
 
-Python Basics · Predict the output · Beginner
+Data Types · Predict the output · Beginner
 
 | | |
 | --- | --- |

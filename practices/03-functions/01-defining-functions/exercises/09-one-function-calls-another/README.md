@@ -1,6 +1,6 @@
 # One Function Calls Another
 
-Functions · Write code · Intermediate
+Defining Functions · Write code · Intermediate
 
 | | |
 | --- | --- |

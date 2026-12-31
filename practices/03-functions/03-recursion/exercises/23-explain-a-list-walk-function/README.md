@@ -1,6 +1,6 @@
 # Explain a List Walk Function
 
-Functions · Explain the algorithm · Advanced
+Recursion · Explain the algorithm · Advanced
 
 | | |
 | --- | --- |

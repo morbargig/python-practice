@@ -1,6 +1,6 @@
 # Explain Print and Return
 
-Functions · Explain the algorithm · Intermediate
+Parameters and Return · Explain the algorithm · Intermediate
 
 | | |
 | --- | --- |

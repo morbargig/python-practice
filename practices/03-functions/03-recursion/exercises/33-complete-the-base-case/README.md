@@ -1,6 +1,6 @@
 # Complete the Base Case
 
-Functions · Complete the code · Beginner
+Recursion · Complete the code · Beginner
 
 | | |
 | --- | --- |

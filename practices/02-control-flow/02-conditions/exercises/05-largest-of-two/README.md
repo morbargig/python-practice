@@ -1,6 +1,6 @@
 # Largest of Two
 
-Control Flow · Write code · Easy
+Conditions · Write code · Easy
 
 | | |
 | --- | --- |

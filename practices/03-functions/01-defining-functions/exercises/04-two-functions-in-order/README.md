@@ -1,6 +1,6 @@
 # Two Functions in Order
 
-Functions · Write code · Easy
+Defining Functions · Write code · Easy
 
 | | |
 | --- | --- |

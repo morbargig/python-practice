@@ -1,6 +1,6 @@
 # Multiples Until a Limit
 
-Control Flow · Write code · Easy
+While Loops · Write code · Easy
 
 | | |
 | --- | --- |

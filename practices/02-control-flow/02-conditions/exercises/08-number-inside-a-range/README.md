@@ -1,6 +1,6 @@
 # Number Inside a Range
 
-Control Flow · Write code · Easy
+Conditions · Write code · Easy
 
 | | |
 | --- | --- |

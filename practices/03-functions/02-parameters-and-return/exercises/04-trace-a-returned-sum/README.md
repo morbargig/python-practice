@@ -1,6 +1,6 @@
 # Trace a Returned Sum
 
-Functions · Trace table · Easy
+Parameters and Return · Trace table · Easy
 
 | | |
 | --- | --- |

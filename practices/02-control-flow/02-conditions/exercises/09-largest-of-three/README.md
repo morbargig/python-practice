@@ -1,6 +1,6 @@
 # Largest of Three
 
-Control Flow · Write code · Intermediate
+Conditions · Write code · Intermediate
 
 | | |
 | --- | --- |

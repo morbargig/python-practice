@@ -1,6 +1,6 @@
 # Count Even Numbers
 
-Control Flow · Write code · Easy
+Basic Counters and Accumulators · Write code · Easy
 
 | | |
 | --- | --- |

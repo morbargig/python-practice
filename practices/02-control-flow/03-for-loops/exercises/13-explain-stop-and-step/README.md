@@ -1,6 +1,6 @@
 # Explain Stop and Step
 
-Control Flow · Explain the algorithm · Easy
+For Loops · Explain the algorithm · Easy
 
 | | |
 | --- | --- |

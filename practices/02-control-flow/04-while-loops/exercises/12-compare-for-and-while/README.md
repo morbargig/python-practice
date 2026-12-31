@@ -1,6 +1,6 @@
 # Compare For and While
 
-Control Flow · Explain the algorithm · Easy
+While Loops · Explain the algorithm · Easy
 
 | | |
 | --- | --- |

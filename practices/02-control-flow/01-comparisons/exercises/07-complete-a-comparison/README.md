@@ -1,6 +1,6 @@
 # Complete a Comparison
 
-Control Flow · Complete the code · Easy
+Comparisons · Complete the code · Easy
 
 | | |
 | --- | --- |

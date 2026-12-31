@@ -1,6 +1,6 @@
 # Trace Outer and Inner
 
-Control Flow · Trace table · Easy
+Nested Loops · Trace table · Easy
 
 | | |
 | --- | --- |

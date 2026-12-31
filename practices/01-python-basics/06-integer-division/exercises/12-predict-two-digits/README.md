@@ -1,6 +1,6 @@
 # Predict Two Digits
 
-Python Basics · Predict the output · Easy
+Integer Division and Remainder · Predict the output · Easy
 
 | | |
 | --- | --- |

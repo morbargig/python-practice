@@ -1,6 +1,6 @@
 # Print 1 to N
 
-Control Flow · Write code · Easy
+For Loops · Write code · Easy
 
 | | |
 | --- | --- |

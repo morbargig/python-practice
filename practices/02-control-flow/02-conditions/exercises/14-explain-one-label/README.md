@@ -1,6 +1,6 @@
 # Explain One Label
 
-Control Flow · Explain the algorithm · Intermediate
+Conditions · Explain the algorithm · Intermediate
 
 | | |
 | --- | --- |

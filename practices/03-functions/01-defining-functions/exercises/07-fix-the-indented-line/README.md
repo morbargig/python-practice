@@ -1,6 +1,6 @@
 # Fix the Indented Line
 
-Functions · Find and fix a bug · Intermediate
+Defining Functions · Find and fix a bug · Intermediate
 
 | | |
 | --- | --- |

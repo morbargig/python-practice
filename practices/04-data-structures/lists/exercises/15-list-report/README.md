@@ -1,6 +1,6 @@
 # List Report
 
-Data Structures · Combined challenge · Challenge
+Lists · Combined challenge · Challenge
 
 | | |
 | --- | --- |

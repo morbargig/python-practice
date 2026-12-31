@@ -1,6 +1,6 @@
 # Predict Two Calls
 
-Functions · Predict the output · Beginner
+Defining Functions · Predict the output · Beginner
 
 | | |
 | --- | --- |

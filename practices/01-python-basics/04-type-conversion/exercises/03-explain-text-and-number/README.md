@@ -1,6 +1,6 @@
 # 25 — Explain 83 and 11
 
-Python Basics · Explain the algorithm · Easy
+Type Conversion · Explain the algorithm · Easy
 
 | | |
 | --- | --- |

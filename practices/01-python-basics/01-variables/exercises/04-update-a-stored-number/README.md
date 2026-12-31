@@ -1,6 +1,6 @@
 # Update a Stored Number
 
-Python Basics · Write code · Easy
+Variables · Write code · Easy
 
 | | |
 | --- | --- |

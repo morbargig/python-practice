@@ -1,6 +1,6 @@
 # Sum List Elements
 
-Functions · Write code · Intermediate
+Recursion · Write code · Intermediate
 
 | | |
 | --- | --- |

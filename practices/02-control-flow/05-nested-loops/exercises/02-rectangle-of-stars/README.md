@@ -1,6 +1,6 @@
 # Rectangle of Stars
 
-Control Flow · Write code · Easy
+Nested Loops · Write code · Easy
 
 | | |
 | --- | --- |

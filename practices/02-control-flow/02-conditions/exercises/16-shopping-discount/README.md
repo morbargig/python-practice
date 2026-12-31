@@ -1,6 +1,6 @@
 # Shopping Discount
 
-Control Flow · Write code · Advanced
+Conditions · Write code · Advanced
 
 | | |
 | --- | --- |

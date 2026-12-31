@@ -1,6 +1,6 @@
 # Fix the Stop Value
 
-Control Flow · Find and fix a bug · Easy
+For Loops · Find and fix a bug · Easy
 
 | | |
 | --- | --- |

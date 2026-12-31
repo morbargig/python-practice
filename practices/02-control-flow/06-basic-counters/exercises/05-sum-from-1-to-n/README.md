@@ -1,6 +1,6 @@
 # Sum from 1 to N
 
-Control Flow · Write code · Easy
+Basic Counters and Accumulators · Write code · Easy
 
 | | |
 | --- | --- |
