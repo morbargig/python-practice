@@ -274,7 +274,7 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 
 - [ ] py.m03.param.m01 Bill with a Function
 
-Study guide and notebook: [Functions](practices/03-functions/README.md). Parameters and Return: [subject page](practices/03-functions/parameters-and-return/README.md).
+Study guide and notebook: [Functions](practices/03-functions/README.md). Parameters and Return: [subject page](practices/03-functions/02-parameters-and-return/README.md).
 
 ## Strings
 
@@ -418,7 +418,7 @@ Pytest checks the structured printed lines. Pytest only checks that the placehol
 
 - [ ] py.m14.rec.e07 Write from a Trace
 
-Study guide: [Recursion](practices/14-expert-algorithms/recursion/README.md).
+Study guide: [Recursion](practices/03-functions/03-recursion/README.md).
 
 ## Mock Exam 01
 
@@ -436,9 +436,21 @@ The paper uses lists, matrices, classes, and recursion. Strings, Lists, and Recu
 
 The question checklist is on the [Mock Exam 02 progress page](exams/mock-exam-02/PROGRESS.md).
 
+## Mock Exam 03
+
+[Mock Exam 03](exams/mock-exam-03/README.md) is unofficial practice. It is not an official exam. Leave these boxes empty until the selected questions pass and the instructor reviews the written parts.
+
+The paper uses lists, matrices, classes, and recursion. Strings, Lists, and Recursion are published. Advanced matrices and object-oriented programming are not published yet. Attempt the paper only after those later subjects have been taught.
+
+The question checklist is on the [Mock Exam 03 progress page](exams/mock-exam-03/PROGRESS.md).
+
+## Recursion topic exams
+
+[Recursion Exam 01](exams/recursion-exam-01/README.md), [Recursion Exam 02](exams/recursion-exam-02/README.md), and [Recursion Exam 03](exams/recursion-exam-03/README.md) are unofficial topic practice. They are not a complete 97103 paper.
+
 ## Not published yet
 
-Default Arguments and the rest of Functions, Tuples and the rest of Data Structures, modules 05 through 13, the rest of Expert Algorithms, and mock exams 03 through 05 have no exercises in this repository yet. Recursion is published.
+Default Arguments and the rest of Functions, Tuples and the rest of Data Structures, modules 05 through 13, the rest of Expert Algorithms, and mock exams 04 through 05 have no exercises in this repository yet. Recursion is published.
 
 Four original PDF tasks for Python Basics stay planned: `src.logic.01`, `src.logic.02`, `src.logic.03`, and `src.logic.04`. Their original problem text is not stored in this repository.
 

@@ -1,0 +1,14 @@
+{
+  "id": "recursion-exam-03",
+  "title": "Recursion Exam 03 — MAHAT-level",
+  "official": false,
+  "topicExam": true,
+  "durationMinutes": 110,
+  "totalPoints": 80,
+  "questions": [
+    {"number": 1, "id": "q01", "title": "Wide-gap numbers", "points": 20, "path": "questions/q01"},
+    {"number": 2, "id": "q02", "title": "Smallest wide-gap value", "points": 20, "path": "questions/q02"},
+    {"number": 3, "id": "q03", "title": "Reverse a range with two indexes", "points": 20, "path": "questions/q03"},
+    {"number": 4, "id": "q04", "title": "Write a recursive all-values check", "points": 20, "path": "questions/q04"}
+  ]
+}

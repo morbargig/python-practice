@@ -52,7 +52,7 @@ This paper uses strings, numbers, lists, tracing, matrices, classes, and recursi
 
 Useful pages:
 
-- [Parameters and Return](../../practices/03-functions/parameters-and-return/README.md)
+- [Parameters and Return](../../practices/03-functions/02-parameters-and-return/README.md)
 - [Strings](../../practices/04-data-structures/strings/README.md)
 - [Lists](../../practices/04-data-structures/lists/README.md)
 - [Data Structures](../../practices/04-data-structures/README.md)

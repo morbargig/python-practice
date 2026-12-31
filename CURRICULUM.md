@@ -58,11 +58,11 @@ Exam readiness on a published task is Practice or Lesson check. Neither label is
 
 The original PDF tasks for this module stay planned. Their original problem text is not stored in this repository.
 
-## Functions — Defining Functions and Parameters and Return published
+## Functions — Defining Functions, Parameters and Return, and Recursion published
 
 [Functions](practices/03-functions/README.md) starts with Defining Functions. A function is a named block of steps. You define it, then you call it. Those programs print. They do not return a value. They do not pass a value into a function.
 
-[Parameters and Return](practices/03-functions/parameters-and-return/README.md) passes a value into a function and returns a value. Print and return stay different. Python Basics still prints.
+[Parameters and Return](practices/03-functions/02-parameters-and-return/README.md) passes a value into a function and returns a value. Print and return stay different. Python Basics still prints.
 
 Default arguments, keyword arguments, variable-length arguments, and variable scope stay planned.
 
@@ -78,7 +78,7 @@ Tuples, dictionaries, and sets stay planned.
 
 ## Recursion — published
 
-[Recursion](practices/14-expert-algorithms/recursion/README.md) writes a function that calls itself, writes the base case, traces a small input, returns a value, and walks a list with an index. Later exercises predict, trace, and explain unfamiliar recursive code. Recursion stays in module 14. The other Expert Algorithms subjects stay planned. Expert is the track name. It is not a difficulty level. No PDF row maps to this subject.
+[Recursion](practices/03-functions/03-recursion/README.md) writes a function that calls itself, writes the base case, traces a small input, returns a value, and walks a list with an index. Later exercises predict, trace, and explain unfamiliar recursive code. Recursion lives in Functions. The subject id stays `py.m14.recursion`. Recursion still needs Lists. Expert is the track name. It is not a difficulty level. No PDF row maps to this subject.
 
 ## Modules still planned
 
@@ -94,7 +94,7 @@ Tuples, dictionaries, and sets stay planned.
 | py.m11 | [Advanced Python](practices/11-advanced-python/README.md) |
 | py.m12 | [Practical Python](practices/12-practical-python/README.md) |
 | py.m13 | [Professional Python](practices/13-professional-python/README.md) |
-| py.m14 | [Expert Algorithms](practices/14-expert-algorithms/README.md) — Recursion published; the other subjects stay planned |
+| py.m14 | [Expert Algorithms](practices/14-expert-algorithms/README.md) |
 
 Defining Functions, Parameters and Return, Strings, Lists, and Recursion are published. Each remaining planned subject is listed on its module page and in the curriculum metadata. It has no exercises yet. The 90 PDF exercises stay planned. Control Flow is published, and its mapped PDF rows are still planned. Lists is published, and its mapped PDF rows are still planned. No PDF row maps to Defining Functions, Parameters and Return, or Strings.
 

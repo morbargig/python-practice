@@ -16,12 +16,12 @@ Python Basics, Control Flow, Defining Functions, Parameters and Return, Strings,
 | [Glossary](curriculum/glossary.md) | English and Hebrew terms |
 | [Python Basics](practices/01-python-basics/README.md) | The first published subjects |
 | [Control Flow](practices/02-control-flow/README.md) | Comparisons, conditions, and loops |
-| [Functions](practices/03-functions/README.md) | Defining Functions and Parameters and Return are published. The next subjects stay planned. |
+| [Functions](practices/03-functions/README.md) | Defining Functions, Parameters and Return, and Recursion are published. The next subjects stay planned. |
 | [Data Structures](practices/04-data-structures/README.md) | Strings and Lists are published. Tuples, dictionaries, and sets stay planned. |
-| [Expert Algorithms](practices/14-expert-algorithms/README.md) | Recursion is published. Stacks, queues, backtracking, dynamic programming, and graphs stay planned. |
+| [Expert Algorithms](practices/14-expert-algorithms/README.md) | Stacks, queues, backtracking, dynamic programming, and graphs stay planned. |
 | [Practices](practices/README.md) | All 14 modules |
 | [Challenges](challenges/README.md) | Combined tasks |
-| [Mock exams](exams/README.md) | Unofficial practice papers |
+| [Mock exams](exams/README.md) | Unofficial practice papers and recursion topic exams |
 | [Templates](curriculum/templates/README.md) | The pattern for a later subject |
 | [Notebook](labs/README.md) | Google Colab |
 | [Dev container](.devcontainer/README.md) | Python 3.12 inside VS Code or Codespaces |
@@ -102,13 +102,13 @@ python -m pytest practices/02-control-flow
 Defining Functions, after Control Flow:
 
 ```bash
-python -m pytest practices/03-functions/defining-functions challenges/35-call-the-right-message
+python -m pytest practices/03-functions/01-defining-functions challenges/35-call-the-right-message
 ```
 
 Parameters and Return, after Defining Functions:
 
 ```bash
-python -m pytest practices/03-functions/parameters-and-return
+python -m pytest practices/03-functions/02-parameters-and-return
 ```
 
 Strings, after For Loops and Type Conversion:
@@ -126,12 +126,12 @@ python -m pytest practices/04-data-structures/lists
 Recursion, after Parameters and Return, For Loops, While Loops, and Lists:
 
 ```bash
-python -m pytest practices/14-expert-algorithms/recursion
+python -m pytest practices/03-functions/03-recursion
 ```
 
 A failing test means that exercise is not finished, or the checked result does not match. A print check shows the input, the expected lines, and the printed lines. A return check shows the expected value and the returned value. The unfinished starter fails until you write the program. A passing test checks the result named on the exercise page. It does not prove speed, and it does not prove that every restriction was followed.
 
-[Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) and [Trace the Calls](practices/03-functions/defining-functions/exercises/05-trace-the-calls/README.md) also name the check, show a short hint, and name what to review. The other exercises keep the shorter message.
+[Trace Age Next Year](practices/01-python-basics/01-variables/exercises/02-trace-next-year/README.md) and [Trace the Calls](practices/03-functions/01-defining-functions/exercises/05-trace-the-calls/README.md) also name the check, show a short hint, and name what to review. The other exercises keep the shorter message.
 
 The practice steps are in [Practice workflow](docs/practice-workflow.md). A passing test means PASS. An unfinished starter is UNRESOLVED. A submitted program that fails a required test is FAIL.
 
@@ -159,6 +159,8 @@ The simplest submission path is `student/answers`, or a pull request into that b
 
 The old Lesson 01 pages still open, and they point here. An old exercise folder URL is not kept as a folder. The map is on the [old practice page](practices/lesson-01/README.md).
 
+The old Functions folder names and the old Recursion folder are not kept. The new paths are on [the Recursion path page](curriculum/recursion-id-map.md).
+
 A student fork does not update itself. A Google Classroom assignment that already quotes an old path does not update itself. The old Colab URL opens a pointer notebook. The working notebook is `practices/01-python-basics/notebook.ipynb`.
 
 ## Repository structure
@@ -170,7 +172,7 @@ curriculum/     Metadata, glossary, templates
 docs/           Getting started and the practice workflow
 .devcontainer/  Python environment for VS Code and Codespaces
 challenges/     Combined tasks
-exams/          Mock exams. Mock Exam 01 and Mock Exam 02 are unofficial practice.
+exams/          Mock exams and recursion topic exams. Mock Exam 01, Mock Exam 02, and Mock Exam 03 are unofficial practice.
 labs/           Old Colab entry
 tests/          Shared test helper
 ```

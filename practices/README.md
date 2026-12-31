@@ -1,6 +1,6 @@
 # Practices
 
-Each folder is one module. Python Basics and Control Flow are complete. Functions has Defining Functions and Parameters and Return. Data Structures has Strings and Lists. Expert Algorithms has Recursion. A planned subject is listed on its module page and in the curriculum metadata.
+Each folder is one module. Python Basics and Control Flow are complete. Functions has Defining Functions, Parameters and Return, and Recursion. Data Structures has Strings and Lists. Expert Algorithms stays planned. A planned subject is listed on its module page and in the curriculum metadata.
 
 The recommended order follows prerequisites. It does not follow the module number alone. Lists are in module 04 and depend on basic counters in module 02, not on the counting algorithms in module 05.
 
@@ -19,6 +19,6 @@ The recommended order follows prerequisites. It does not follow the module numbe
 | [Advanced Python](11-advanced-python/README.md) | planned |
 | [Practical Python](12-practical-python/README.md) | planned |
 | [Professional Python](13-professional-python/README.md) | planned |
-| [Expert Algorithms](14-expert-algorithms/README.md) | partial |
+| [Expert Algorithms](14-expert-algorithms/README.md) | planned |
 
-The old Lesson 01 folder names are listed on [lesson 01](lesson-01/README.md).
+The old Lesson 01 folder names are listed on [lesson 01](lesson-01/README.md). Functions subject folders are numbered. Recursion lives at [03-recursion](03-functions/03-recursion/README.md).

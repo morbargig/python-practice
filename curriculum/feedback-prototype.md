@@ -157,7 +157,7 @@ GitHub integrity runs `python -m pytest tests -q` before the structure check. Gr
 
 ## 11. Next step
 
-Phase 2, approved in the student-experience request, adds study notes to [Trace the Calls](../practices/03-functions/defining-functions/exercises/05-trace-the-calls/README.md) (`py.m03.def.t01`) and an instructor-only return demonstration. Do not copy the study notes onto another exercise until the instructor approves the next one.
+Phase 2, approved in the student-experience request, adds study notes to [Trace the Calls](../practices/03-functions/01-defining-functions/exercises/05-trace-the-calls/README.md) (`py.m03.def.t01`) and an instructor-only return demonstration. Do not copy the study notes onto another exercise until the instructor approves the next one.
 
 The published Trace the Calls contract still stores `called`. The proposal to check only the printed lines is in [the demonstrations index](demonstrations/README.md). Do not apply it without approval.
 

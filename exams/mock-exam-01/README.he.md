@@ -56,7 +56,7 @@ python exams/mock-exam-01/scripts/select_questions.py --part-a 1 2 4 --part-b 5 
 
 עמודים שימושיים:
 
-- [Parameters and Return](../../practices/03-functions/parameters-and-return/README.md)
+- [Parameters and Return](../../practices/03-functions/02-parameters-and-return/README.md)
 - [Strings](../../practices/04-data-structures/strings/README.md)
 - [Lists](../../practices/04-data-structures/lists/README.md)
 - [Data Structures](../../practices/04-data-structures/README.md)
