@@ -138,7 +138,18 @@ def check_graph(metadata):
         if not (ROOT / subject["path"] / "README.md").is_file():
             errors += fail(f"{subject['id']} is missing a README")
         if subject["status"] == "implemented":
-            for name in ("examples.py", "presentation-outline.md", "notebooklm-source.md", "classroom.md"):
+            required = ["examples.py"]
+            if subject["id"] == "py.m14.recursion":
+                required.extend(
+                    (
+                        "materials/classroom.md",
+                        "instructor/presentation-outline.md",
+                        "instructor/notebooklm-source.md",
+                    )
+                )
+            else:
+                required.extend(("presentation-outline.md", "notebooklm-source.md", "classroom.md"))
+            for name in required:
                 if not (ROOT / subject["path"] / name).is_file():
                     errors += fail(f"{subject['id']} is missing {name}")
     lists = by_id["py.m04.lists"]

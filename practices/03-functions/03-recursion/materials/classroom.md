@@ -27,10 +27,10 @@ Hebrew: רקורסיה היא פונקציה שקוראת לעצמה. מקרה �
 ## Links
 
 - Subject: `practices/03-functions/03-recursion/README.md`
-- Lesson contract: `practices/03-functions/03-recursion/lesson-contract.md`
-- Study guide: `practices/03-functions/03-recursion/study-guide.md`
-- Exam-style practice: `practices/03-functions/03-recursion/exam-style-practice.md`
-- Homework: `practices/03-functions/03-recursion/homework.md`
+- Lesson contract: `practices/03-functions/03-recursion/instructor/lesson-contract.md`
+- Study guide: `practices/03-functions/03-recursion/materials/study-guide.md`
+- Exam-style practice: `practices/03-functions/03-recursion/materials/exam-style-practice.md`
+- Homework: `practices/03-functions/03-recursion/materials/homework.md`
 
 ## Submit
 

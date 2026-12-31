@@ -40,8 +40,8 @@ Say that recursion means a function calls itself. Point to `countdown(n - 1)`. E
 
 Related GitHub resource:
 
-- [Study guide](study-guide.md)
-- [Recursive Countdown](exercises/01-recursive-countdown/README.md)
+- [Study guide](../materials/study-guide.md)
+- [Recursive Countdown](../exercises/01-recursive-countdown/README.md)
 
 ## Slide 2 — Base case and recursive case
 
@@ -80,7 +80,7 @@ If the input does not get smaller, the calls do not stop. `countdown(0)` prints 
 Related GitHub resource:
 
 - [Lesson contract](lesson-contract.md)
-- [Study guide](study-guide.md)
+- [Study guide](../materials/study-guide.md)
 
 ## Slide 3 — Recursive countdown calls
 
@@ -123,7 +123,7 @@ Trace the four calls. The last call is the base case. Countdown prints. It does 
 
 Related GitHub resource:
 
-- [Recursive Countdown](exercises/01-recursive-countdown/README.md)
+- [Recursive Countdown](../exercises/01-recursive-countdown/README.md)
 
 ## Slide 4 — Recursive summation and returning values
 
@@ -162,7 +162,7 @@ Read the returns from the base case back to the first call: 0, then 1, then 3, t
 
 Related GitHub resource:
 
-- [Sum to N](exercises/02-recursive-sum-to-n/README.md)
+- [Sum to N](../exercises/02-recursive-sum-to-n/README.md)
 
 ## Slide 5 — Factorial trace table
 
@@ -199,7 +199,7 @@ If the base case returned 0, every later product would be 0. Fill the table from
 
 Related GitHub resource:
 
-- [Factorial](exercises/03-factorial/README.md)
+- [Factorial](../exercises/03-factorial/README.md)
 
 ## Slide 6 — Recursion with lists
 
@@ -236,9 +236,9 @@ The first call uses `index=0`. Each recursive call uses `index + 1`. An empty li
 
 Related GitHub resource:
 
-- [Sum List Elements](exercises/05-sum-list-elements/README.md)
-- [Count List Elements](exercises/04-count-list-items/README.md)
-- [Count Target Occurrences](exercises/06-count-target-occurrences/README.md)
+- [Sum List Elements](../exercises/05-sum-list-elements/README.md)
+- [Count List Elements](../exercises/04-count-list-items/README.md)
+- [Count Target Occurrences](../exercises/06-count-target-occurrences/README.md)
 
 ## Slide 7 — Common recursion mistakes
 
@@ -269,7 +269,7 @@ Ask students to name the base case before they write the recursive case.
 
 Related GitHub resource:
 
-- [Study guide](study-guide.md)
+- [Study guide](../materials/study-guide.md)
 - [Lesson contract](lesson-contract.md)
 
 ## Slide 8 — Recursion versus loops and Big-O
@@ -302,7 +302,7 @@ These Big-O statements describe the first lesson functions. They are not a full 
 Related GitHub resource:
 
 - [Lesson contract](lesson-contract.md)
-- [Study guide](study-guide.md)
+- [Study guide](../materials/study-guide.md)
 
 ## Slide 9 — Original MAHAT 97103-style quiz
 
@@ -359,7 +359,7 @@ The teaching purpose is the later exam shape: helper function, stopping conditio
 
 Related GitHub resource:
 
-- [Exam-style practice](exam-style-practice.md)
+- [Exam-style practice](../materials/exam-style-practice.md)
 - [Lesson contract](lesson-contract.md)
 
 ## Slide 10 — Summary and GitHub homework
@@ -401,8 +401,8 @@ Homework starts with the six writing exercises. After that, the subject page lis
 
 Related GitHub resource:
 
-- [Subject page](README.md)
-- [Homework](homework.md)
+- [Subject page](../README.md)
+- [Homework](../materials/homework.md)
 - Recursive Countdown: `practices/03-functions/03-recursion/exercises/01-recursive-countdown`
 - Sum to N: `practices/03-functions/03-recursion/exercises/02-recursive-sum-to-n`
 - Factorial: `practices/03-functions/03-recursion/exercises/03-factorial`
