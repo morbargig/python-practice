@@ -120,7 +120,7 @@
       "id": "py.m14",
       "slug": "14-expert-algorithms",
       "title": "Expert Algorithms",
-      "status": "planned",
+      "status": "partial",
       "path": "practices/14-expert-algorithms"
     }
   ],
@@ -3753,23 +3753,99 @@
       "moduleId": "py.m14",
       "slug": "recursion",
       "title": "Recursion",
-      "status": "planned",
+      "status": "implemented",
       "prerequisites": [
         "py.m03.parameters",
         "py.m02.for-loops",
-        "py.m02.while-loops"
+        "py.m02.while-loops",
+        "py.m04.lists"
       ],
       "objectives": [
         "Write a function that calls itself.",
-        "Write the stop condition.",
-        "Trace the calls on a small input."
+        "Write the base case.",
+        "Trace the calls on a small input.",
+        "Return a value from a recursive function.",
+        "Walk a list with recursion and an index."
       ],
-      "note": "",
+      "note": "The first three exercises use numbers. The last three exercises use lists. Recursion stays on the expert track.",
       "paths": {
         "expert-algorithms": "required"
       },
       "path": "practices/14-expert-algorithms/recursion",
-      "exercises": []
+      "exercises": [
+        {
+          "id": "py.m14.rec.e01",
+          "title": "Recursive Countdown",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/14-expert-algorithms/recursion/exercises/01-recursive-countdown",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "print",
+          "subjectId": "py.m14.recursion"
+        },
+        {
+          "id": "py.m14.rec.e02",
+          "title": "Sum to N",
+          "activityType": "write-code",
+          "difficulty": "Beginner",
+          "examReadiness": "intro-practice",
+          "path": "practices/14-expert-algorithms/recursion/exercises/02-recursive-sum-to-n",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m14.recursion"
+        },
+        {
+          "id": "py.m14.rec.e03",
+          "title": "Factorial",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/14-expert-algorithms/recursion/exercises/03-factorial",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m14.recursion"
+        },
+        {
+          "id": "py.m14.rec.e04",
+          "title": "Count List Elements",
+          "activityType": "write-code",
+          "difficulty": "Easy",
+          "examReadiness": "intro-practice",
+          "path": "practices/14-expert-algorithms/recursion/exercises/04-count-list-items",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m14.recursion"
+        },
+        {
+          "id": "py.m14.rec.e05",
+          "title": "Sum List Elements",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "intro-practice",
+          "path": "practices/14-expert-algorithms/recursion/exercises/05-sum-list-elements",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m14.recursion"
+        },
+        {
+          "id": "py.m14.rec.e06",
+          "title": "Count Target Occurrences",
+          "activityType": "write-code",
+          "difficulty": "Intermediate",
+          "examReadiness": "lesson-check",
+          "path": "practices/14-expert-algorithms/recursion/exercises/06-count-target-occurrences",
+          "sourceId": null,
+          "legacyLessonId": null,
+          "resultStyle": "return",
+          "subjectId": "py.m14.recursion"
+        }
+      ]
     },
     {
       "id": "py.m14.stacks",
@@ -4440,6 +4516,14 @@
       "py.m04.list.e08",
       "py.m04.list.e09",
       "py.m04.list.m01"
+    ],
+    "py.m14": [
+      "py.m14.rec.e01",
+      "py.m14.rec.e02",
+      "py.m14.rec.e03",
+      "py.m14.rec.e04",
+      "py.m14.rec.e05",
+      "py.m14.rec.e06"
     ]
   },
   "legacyLessons": [

@@ -232,6 +232,62 @@ def main():
     else:
         errors += fail("The Lists starter did not fail")
 
+    recursion_starter = (
+        ROOT / "practices/14-expert-algorithms/recursion/exercises/01-recursive-countdown"
+    )
+    recursion = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "pytest",
+            str(recursion_starter),
+            "-q",
+            "--tb=line",
+        ],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    recursion_output = recursion.stdout + recursion.stderr
+    if recursion.returncode == 0:
+        print(recursion_output)
+        errors += fail("The Recursion starter passed")
+    elif recursion.returncode != 1:
+        print(recursion_output)
+        errors += fail("pytest could not collect the Recursion starter")
+    elif pytest_could_not_collect(recursion_output):
+        print(recursion_output)
+        errors += fail("Recursion starter tests have collection errors")
+    elif "not finished" not in recursion_output:
+        print(recursion_output)
+        errors += fail("The Recursion starter did not fail as unfinished")
+
+    recursion_suite = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "pytest",
+            "practices/14-expert-algorithms/recursion",
+            "-q",
+            "--tb=line",
+        ],
+        cwd=ROOT,
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    recursion_suite_output = recursion_suite.stdout + recursion_suite.stderr
+    if recursion_suite.returncode == 0:
+        print(recursion_suite_output)
+        errors += fail("Unfinished Recursion exercises passed")
+    elif recursion_suite.returncode != 1:
+        print(recursion_suite_output)
+        errors += fail("pytest could not collect the Recursion tests")
+    elif pytest_could_not_collect(recursion_suite_output):
+        print(recursion_suite_output)
+        errors += fail("Recursion tests have collection errors")
+
     strings = subprocess.run(
         [
             sys.executable,

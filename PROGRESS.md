@@ -357,11 +357,24 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 
 Study guide and notebook: [Data Structures](practices/04-data-structures/README.md). Lists: [subject page](practices/04-data-structures/lists/README.md).
 
+## Recursion
+
+### Write code
+
+- [ ] py.m14.rec.e01 Recursive Countdown
+- [ ] py.m14.rec.e02 Sum to N
+- [ ] py.m14.rec.e03 Factorial
+- [ ] py.m14.rec.e04 Count List Elements
+- [ ] py.m14.rec.e05 Sum List Elements
+- [ ] py.m14.rec.e06 Count Target Occurrences
+
+Study guide: [Recursion](practices/14-expert-algorithms/recursion/README.md).
+
 ## Mock Exam 01
 
 [Mock Exam 01](exams/mock-exam-01/README.md) is unofficial practice. It is not an official exam. Leave these boxes empty until the selected questions pass and the instructor reviews the written parts.
 
-The paper uses lists, matrices, classes, and recursion. Strings and Lists are published. Advanced matrices, object-oriented programming, and recursion are not published yet. Attempt the paper only after those later subjects have been taught.
+The paper uses lists, matrices, classes, and recursion. Strings, Lists, and Recursion are published. Advanced matrices and object-oriented programming are not published yet. Attempt the paper only after those later subjects have been taught.
 
 The question checklist is on the [Mock Exam 01 progress page](exams/mock-exam-01/PROGRESS.md).
 
@@ -369,13 +382,13 @@ The question checklist is on the [Mock Exam 01 progress page](exams/mock-exam-01
 
 [Mock Exam 02](exams/mock-exam-02/README.md) is unofficial practice. It is not an official exam. Leave these boxes empty until the selected questions pass and the instructor reviews the written parts.
 
-The paper uses lists, matrices, classes, and recursion. Strings and Lists are published. Advanced matrices, object-oriented programming, and recursion are not published yet. Attempt the paper only after those later subjects have been taught.
+The paper uses lists, matrices, classes, and recursion. Strings, Lists, and Recursion are published. Advanced matrices and object-oriented programming are not published yet. Attempt the paper only after those later subjects have been taught.
 
 The question checklist is on the [Mock Exam 02 progress page](exams/mock-exam-02/PROGRESS.md).
 
 ## Not published yet
 
-Default Arguments and the rest of Functions, Tuples and the rest of Data Structures, modules 05 through 14, mock exams 03 through 05, and the expert track have no exercises in this repository yet.
+Default Arguments and the rest of Functions, Tuples and the rest of Data Structures, modules 05 through 13, the rest of Expert Algorithms, and mock exams 03 through 05 have no exercises in this repository yet. Recursion is published.
 
 Four original PDF tasks for Python Basics stay planned: `src.logic.01`, `src.logic.02`, `src.logic.03`, and `src.logic.04`. Their original problem text is not stored in this repository.
 
