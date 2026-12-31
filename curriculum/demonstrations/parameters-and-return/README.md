@@ -1,6 +1,6 @@
 # Parameters and Return — instructor demonstration
 
-This folder is not a lesson. The published subject is [Parameters and Return](../../../practices/03-functions/parameters-and-return/README.md). There is no exercise id here, and there is no starter.
+This folder is not a lesson. The published subject is [Parameters and Return](../../../practices/03-functions/02-parameters-and-return/README.md). There is no exercise id here, and there is no starter.
 
 Students in Defining Functions define a function and call it. The call has empty parentheses. The function prints. It does not take a value, and it does not return a value.
 
@@ -47,4 +47,4 @@ python -m pytest curriculum/demonstrations/parameters-and-return -q
 
 The feature page follows [the template](../../templates/new-python-feature.md). The published subject asks students to use `return`.
 
-Defining Functions is still the published subject: [Defining Functions](../../../practices/03-functions/defining-functions/README.md).
+Defining Functions is still the published subject: [Defining Functions](../../../practices/03-functions/01-defining-functions/README.md).

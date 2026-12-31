@@ -2,13 +2,13 @@
 
 Module id: `py.m14`.
 
-Status: partial. Recursion is implemented. The other subjects stay planned.
+Status: planned. Recursion moved to Functions. The other subjects stay planned.
 
 Teach a subject when its prerequisites are done. The module number is not the teaching order.
 
 | Subject | Status | Start |
 | --- | --- | --- |
-| Recursion | implemented | [recursion](recursion/README.md) |
+| Recursion | moved | [practices/03-functions/03-recursion](../03-functions/03-recursion/README.md) |
 | Stacks | planned | Not written yet |
 | Queues | planned | Not written yet |
 | Backtracking | planned | Not written yet |
@@ -17,21 +17,6 @@ Teach a subject when its prerequisites are done. The module number is not the te
 
 Expert is the track name. It is not a difficulty level. This module is not required for the exam path.
 
-None of the published Recursion tasks is an official exam. No exam syllabus has been supplied.
+Recursion is still required on the expert track. Open the [Recursion subject](../03-functions/03-recursion/README.md).
 
-## Study order
-
-1. [Recursive Countdown](recursion/exercises/01-recursive-countdown/README.md)
-2. [Sum to N](recursion/exercises/02-recursive-sum-to-n/README.md)
-3. [Factorial](recursion/exercises/03-factorial/README.md)
-4. [Count List Elements](recursion/exercises/04-count-list-items/README.md)
-5. [Sum List Elements](recursion/exercises/05-sum-list-elements/README.md)
-6. [Count Target Occurrences](recursion/exercises/06-count-target-occurrences/README.md)
-
-## Run the tests
-
-```bash
-python -m pytest practices/14-expert-algorithms/recursion
-```
-
-Unfinished starters fail. That failure is expected until you write the program.
+The subject id stays `py.m14.recursion`. A student fork does not update itself. A Google Classroom assignment that already quotes the old path does not update itself.

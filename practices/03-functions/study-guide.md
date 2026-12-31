@@ -4,14 +4,15 @@ The subject pages are the teaching units. This page keeps the same terms and the
 
 | Subject | Status | Page |
 | --- | --- | --- |
-| Defining Functions | implemented | [defining-functions](defining-functions/README.md) |
-| Parameters and Return | implemented | [parameters-and-return](parameters-and-return/README.md) |
+| Defining Functions | implemented | [01-defining-functions](01-defining-functions/README.md) |
+| Parameters and Return | implemented | [02-parameters-and-return](02-parameters-and-return/README.md) |
+| Recursion | implemented | [03-recursion](03-recursion/README.md) |
 | Default Arguments | planned | Not written yet |
 | Keyword Arguments | planned | Not written yet |
 | Variable-Length Arguments | planned | Not written yet |
 | Variable Scope | planned | Not written yet |
 
-Read this page before the exercises. Defining Functions prints. It does not return a value. It does not pass a value into a function. Parameters and Return is the next published subject. Neither subject uses a list.
+Read this page before the exercises. Defining Functions prints. It does not return a value. It does not pass a value into a function. Parameters and Return is the next published subject. Recursion comes after Parameters and Return, For Loops, While Loops, and Lists. Defining Functions and Parameters and Return do not use a list.
 
 ## Nine steps for every problem
 
@@ -113,7 +114,7 @@ main
     print Cup
 ```
 
-Run the same program from [examples.py](defining-functions/examples.py).
+Run the same program from [examples.py](01-defining-functions/examples.py).
 
 You can step through a shorter call in [Python Tutor](https://pythontutor.com/render.html#code=def%20print_tea%28%29%3A%0A%20%20%20%20print%28%22Tea%22%29%0A%0Aprint%28%22Begin%22%29%0Aprint_tea%28%29%0A&cumulative=false&heapPrimitives=nevernest&mode=edit&origin=opt-frontend.js&py=3&rawInputLstJSON=%5B%5D&textReferences=false).
 
@@ -144,8 +145,8 @@ Print writes a line on the screen. Return gives a value back from a function. Th
 
 ## Practice
 
-Follow the study order on the [Functions page](README.md). Start with [Predict Two Calls](defining-functions/exercises/01-predict-two-calls/README.md).
+Follow the study order on the [Functions page](README.md). Start with [Predict Two Calls](01-defining-functions/exercises/01-predict-two-calls/README.md).
 
 Defining Functions does not use a list. It does not pass a value into a function. It does not return a value.
 
-The next published subject is [Parameters and Return](parameters-and-return/README.md). Read that subject page before those exercises.
+The next published subject is [Parameters and Return](02-parameters-and-return/README.md). Read that subject page before those exercises.

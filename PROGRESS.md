@@ -274,7 +274,7 @@ Pytest only checks that the placeholder is gone. Your instructor reads the words
 
 - [ ] py.m03.param.m01 Bill with a Function
 
-Study guide and notebook: [Functions](practices/03-functions/README.md). Parameters and Return: [subject page](practices/03-functions/parameters-and-return/README.md).
+Study guide and notebook: [Functions](practices/03-functions/README.md). Parameters and Return: [subject page](practices/03-functions/02-parameters-and-return/README.md).
 
 ## Strings
 
@@ -368,7 +368,7 @@ Study guide and notebook: [Data Structures](practices/04-data-structures/README.
 - [ ] py.m14.rec.e05 Sum List Elements
 - [ ] py.m14.rec.e06 Count Target Occurrences
 
-Study guide: [Recursion](practices/14-expert-algorithms/recursion/README.md).
+Study guide: [Recursion](practices/03-functions/03-recursion/README.md).
 
 ## Mock Exam 01
 
