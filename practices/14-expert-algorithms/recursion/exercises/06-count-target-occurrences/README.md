@@ -17,11 +17,11 @@ Write `count_target` and `main` in `exercise.py`. Keep this signature:
 def count_target(values, target, index=0):
 ```
 
-`count_target` returns how many elements from `index` to the end equal `target`. A call with the default index counts the whole list. An empty list returns 0. Use recursion. Do not use a loop.
+`count_target` returns how many elements from `index` to the end equal `target`. A call with the default index counts the whole list. An empty list returns 0. Use recursion in `count_target`. Do not use a loop in `count_target`.
 
 Do not print inside `count_target`. Do not read input inside `count_target`.
 
-`main` reads N, then N integers, then the target. It stores the integers in a list. It calls `count_target` and prints the returned value.
+`main` reads N, then N integers, then the target. It stores the integers in a list. It calls `count_target` and prints the returned value. `main` may use a loop to read the N integers.
 
 ## Input
 
@@ -81,7 +81,8 @@ The returned value is `0`. `main` prints `0`.
 
 - Keep the name `count_target` and the parameters `values`, `target`, and `index`.
 - Return the count. Do not print inside `count_target`.
-- Use recursion. Do not use a loop.
+- Use recursion in `count_target`. Do not use a loop in `count_target`.
+- `main` may use a loop to read the N integers.
 - Do not add a library.
 - Do not use a dictionary, a set, or a tuple.
 

@@ -17,11 +17,11 @@ Write `sum_list` and `main` in `exercise.py`. Keep this signature:
 def sum_list(values, index=0):
 ```
 
-`sum_list` returns the sum of the elements from `index` to the end of `values`. A call with the default index sums the whole list. An empty list returns 0. Use recursion. Do not use a loop. Do not use `sum`.
+`sum_list` returns the sum of the elements from `index` to the end of `values`. A call with the default index sums the whole list. An empty list returns 0. Use recursion in `sum_list`. Do not use a loop in `sum_list`. Do not use `sum`.
 
 Do not print inside `sum_list`. Do not read input inside `sum_list`.
 
-`main` reads N, then N integers, stores them in a list, calls `sum_list`, and prints the returned value.
+`main` reads N, then N integers, stores them in a list, calls `sum_list`, and prints the returned value. `main` may use a loop to read the N integers.
 
 ## Input
 
@@ -76,7 +76,8 @@ The returned value is `0`. `main` prints `0`.
 
 - Keep the name `sum_list` and the parameters `values` and `index`.
 - Return the sum. Do not print inside `sum_list`.
-- Use recursion. Do not use a loop. Do not use `sum`.
+- Use recursion in `sum_list`. Do not use a loop in `sum_list`. Do not use `sum`.
+- `main` may use a loop to read the N integers.
 - Do not add a library.
 - Do not use a dictionary, a set, or a tuple.
 

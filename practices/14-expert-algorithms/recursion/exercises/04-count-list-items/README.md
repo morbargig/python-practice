@@ -17,11 +17,11 @@ Write `count_items` and `main` in `exercise.py`. Keep this signature:
 def count_items(values, index=0):
 ```
 
-`count_items` returns how many elements remain from `index` to the end of `values`. A call with the default index counts the whole list. An empty list returns 0. Use recursion. Do not use a loop.
+`count_items` returns how many elements remain from `index` to the end of `values`. A call with the default index counts the whole list. An empty list returns 0. Use recursion in `count_items`. Do not use a loop in `count_items`.
 
 Do not print inside `count_items`. Do not read input inside `count_items`.
 
-`main` reads N, then N integers, stores them in a list, calls `count_items`, and prints the returned value.
+`main` reads N, then N integers, stores them in a list, calls `count_items`, and prints the returned value. `main` may use a loop to read the N integers.
 
 ## Input
 
@@ -76,7 +76,8 @@ The returned value is `0`. `main` prints `0`.
 
 - Keep the name `count_items` and the parameters `values` and `index`.
 - Return the count. Do not print inside `count_items`.
-- Use recursion. Do not use a loop.
+- Use recursion in `count_items`. Do not use a loop in `count_items`.
+- `main` may use a loop to read the N integers.
 - Do not add a library.
 - Do not use a dictionary, a set, or a tuple.
 
