@@ -66,4 +66,9 @@ python -m pytest exams/mock-exam-01/questions/q09
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: [שאלה 8. מטריצות בשכבות](../q08/README.he.md) · הבא: [שאלה 10. מספרים יורדים ברקורסיה](../q10/README.he.md)
+
 </div>
+

@@ -1,7 +1,10 @@
 # Complete the Last Index
 
+Strings · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -83,14 +86,19 @@ a
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `last_index` already holds the last position.
 - Print the character at that index.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Replace `raise NotImplementedError` with the missing print. Leave the other lines.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -117,3 +125,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - The stored last index line is changed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace a Walk Through a Word](../04-trace-a-walk/README.md) · Next: [Fix the Last Character](../06-fix-the-last-character/README.md)

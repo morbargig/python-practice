@@ -1,7 +1,10 @@
 # Two Functions in Order
 
+Defining Functions · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Defining Functions |
 | Exercise ID | `py.m03.def.e03` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -72,10 +75,15 @@ Close
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write two functions.
 - Call them from top to bottom inside `main`.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -96,3 +104,7 @@ python -m pytest practices/03-functions/01-defining-functions/exercises/04-two-f
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Call a Function Twice](../03-call-a-function-twice/README.md) · Next: [Trace the Calls](../05-trace-the-calls/README.md)

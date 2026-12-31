@@ -1,7 +1,10 @@
 # 22 — Complete the Difference
 
+Arithmetic Operators · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Arithmetic Operators |
 | Exercise ID | `py.l01.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -79,9 +82,14 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Subtract means the second value is taken away from the first.
 
-## Starter
+</details>
+
+## How to submit
 
 `exercise.py` already reads the input. Replace `raise NotImplementedError` with the missing lines.
 
@@ -102,3 +110,7 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/07-complete-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [27 — Greeting and Next Year](../../../../../challenges/27-combined-greeting-and-age/README.md) · Next: [05 — Calculate Rectangle Area](../02-rectangle-area/README.md)

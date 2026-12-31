@@ -1,5 +1,7 @@
 # Matrices
 
+Matrices · planned
+
 Module id: `py.m08`.
 
 Status: planned. No exercises are published in this module.

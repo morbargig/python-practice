@@ -1,7 +1,10 @@
 # Check Zero
 
+Comparisons · Write code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Comparisons |
 | Exercise ID | `py.m02.cmp.e04` |
 | Activity | Write code |
 | Difficulty | Beginner |
@@ -80,10 +83,15 @@ False
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `number == 0` is a Boolean value.
 - Print that value. Do not choose a branch.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -104,3 +112,7 @@ python -m pytest practices/02-control-flow/01-comparisons/exercises/02-check-zer
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Comparison Results](../01-predict-comparison-results/README.md) · Next: [Compare Two Numbers](../03-compare-two-numbers/README.md)

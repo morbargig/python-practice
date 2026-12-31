@@ -1,7 +1,10 @@
 # Sum to N
 
+Recursion · Write code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.e02` |
 | Activity | Write code |
 | Difficulty | Beginner |
@@ -95,15 +98,20 @@ The returned value is `0`. `main` prints `0`.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The base case returns 0 when `n` is 0.
 - The recursive case returns `n + sum_to_n(n - 1)`.
 - `main` prints the returned value.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `sum_to_n` and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -132,3 +140,7 @@ A passing test checks the returned value and the printed line. It does not prove
 - The recursive call does not use a smaller number.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Recursive Countdown](../01-recursive-countdown/README.md) · Next: [Factorial](../03-factorial/README.md)

@@ -1,7 +1,10 @@
 # Print the Length
 
+Strings · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -94,14 +97,19 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `len(word)` is a number.
 - An empty string is still a string.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -128,3 +136,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - The last index is printed instead of the length.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print the First Character](../02-print-the-first-character/README.md) · Next: [Trace a Walk Through a Word](../04-trace-a-walk/README.md)

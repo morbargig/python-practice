@@ -1,7 +1,10 @@
 # Predict a Running Total
 
+Basic Counters and Accumulators · Predict the output · Easy
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.p01` |
 | Activity | Predict the output |
 | Difficulty | Easy |
@@ -93,10 +96,15 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the total after each addition.
 - Start at 0. Add 1, then 2, then 3.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -117,3 +125,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/01-predic
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: Start · Next: [Print with a Counter](../02-print-with-a-counter/README.md)

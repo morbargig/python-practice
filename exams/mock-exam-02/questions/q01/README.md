@@ -1,5 +1,7 @@
 # Question 1. Ready garden tags
 
+Mock Exam 02 · Section A · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -105,3 +107,7 @@ python -m pytest exams/mock-exam-02/questions/q01
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: Start · Next: [Question 2. Positive numbers and rising pairs](../q02/README.md)

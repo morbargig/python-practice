@@ -1,7 +1,10 @@
 # Complete the Inner Loop
 
+Nested Loops · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Nested Loops |
 | Exercise ID | `py.m02.nest.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -93,10 +96,15 @@ Print no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start each row from an empty line.
 - Add one star per inner pass.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -117,3 +125,7 @@ python -m pytest practices/02-control-flow/05-nested-loops/exercises/05-complete
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace Outer and Inner](../04-trace-outer-and-inner/README.md) · Next: [Increasing Triangle](../06-increasing-triangle/README.md)

@@ -1,8 +1,11 @@
 # NN — TITLE
 
+SUBJECT · Trace table · LEVEL
+
 | | |
 | --- | --- |
 | Exercise ID | `ID` |
+| Subject | SUBJECT |
 | Activity | Trace table |
 | Difficulty | LEVEL |
 | Exam readiness | Not an official exam. Use: Practice or Lesson check. |
@@ -27,3 +30,15 @@ No sample output is given for the input in the task.
 ## Steps
 
 Include the nine steps. The printed answer is the trace, not only the final number.
+
+## Test
+
+From the repository root:
+
+```bash
+python -m pytest practices/MODULE/SUBJECT/exercises/FOLDER
+```
+
+---
+
+Previous: PREVIOUS TITLE · Next: NEXT TITLE

@@ -1,5 +1,7 @@
 # Comparisons
 
+Comparisons · implemented
+
 Subject id: `py.m02.comparisons`.
 
 Status: implemented.

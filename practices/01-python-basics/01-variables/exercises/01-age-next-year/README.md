@@ -1,7 +1,10 @@
 # Calculate Age Next Year
 
+Variables · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Variables |
 | Exercise ID | `py.l01.e04` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -78,9 +81,14 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Next year means add 1.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -101,3 +109,7 @@ python -m pytest practices/01-python-basics/01-variables/exercises/01-age-next-y
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [Complete Text from a Number](../../../04-type-conversion/exercises/07-complete-text-from-a-number/README.md) · Next: [Update a Stored Number](../04-update-a-stored-number/README.md)

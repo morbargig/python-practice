@@ -1,7 +1,10 @@
 # Return a Sign Label
 
+Parameters and Return · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.e03` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -87,14 +90,19 @@ Positive
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Test greater than 0 first, or test 0 first. Keep the three cases separate.
 - Return the text. Do not print it inside the function.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the body of `sign_label`. Leave `main` as it is.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -121,3 +129,7 @@ A test failure names the check, the expected value, the returned value, a hint, 
 - The returned text does not match `Positive`, `Negative`, or `Zero`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix Print Instead of Return](../06-fix-print-instead-of-return/README.md) · Next: [One Function Uses Another](../08-one-function-uses-another/README.md)

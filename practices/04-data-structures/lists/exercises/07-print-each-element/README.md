@@ -1,7 +1,10 @@
 # Print Each Element
 
+Lists · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.e03` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -86,14 +89,19 @@ The program prints no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - A `for` loop can visit each element.
 - Print inside the loop.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -120,3 +128,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - An empty list still prints a line.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix the Last Element](../06-fix-the-last-element/README.md) · Next: [Count a Target](../08-count-a-target/README.md)

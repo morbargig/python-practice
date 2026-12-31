@@ -1,7 +1,10 @@
 # Complete the Last Index
 
+Lists · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -91,14 +94,19 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `last_index` already holds the last position.
 - Print the element at that index.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Replace `raise NotImplementedError` with the missing print. Leave the other lines.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -125,3 +133,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - The stored last index line is changed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace a Walk Through a List](../04-trace-a-walk/README.md) · Next: [Fix the Last Element](../06-fix-the-last-element/README.md)

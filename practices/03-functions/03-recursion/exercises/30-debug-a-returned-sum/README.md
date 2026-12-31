@@ -1,7 +1,10 @@
 # Debug a Returned Sum
 
+Recursion · Find and fix a bug · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.d02` |
 | Activity | Find and fix a bug |
 | Difficulty | Intermediate |
@@ -107,8 +110,13 @@ The returned value is `0`. `main` prints `0`.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Trace `add_to(0)`, `add_to(1)`, and `add_to(2)` by hand.
 - Read each line of `add_to`.
+
+</details>
 
 ## Buggy program
 
@@ -124,7 +132,7 @@ A run can stop with an error, or it can finish with a wrong result. Read the tas
 
 Edit `exercise.py`. Write the corrected function and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -155,3 +163,7 @@ These public tests store the expected lines so they can check the result. A pers
 - Print and return are treated as the same step.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Debug a Countdown](../29-debug-a-countdown/README.md) · Next: [Debug a List Total](../31-debug-a-list-total/README.md)

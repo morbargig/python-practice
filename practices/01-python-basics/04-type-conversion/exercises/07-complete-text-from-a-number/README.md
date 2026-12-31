@@ -1,7 +1,10 @@
 # Complete Text from a Number
 
+Type Conversion · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Type Conversion |
 | Exercise ID | `py.m01.tc.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -76,7 +79,7 @@ count is 0
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -97,3 +100,7 @@ python -m pytest practices/01-python-basics/04-type-conversion/exercises/07-comp
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix a Decimal Conversion](../06-fix-a-decimal/README.md) · Next: [Calculate Age Next Year](../../../01-variables/exercises/01-age-next-year/README.md)

@@ -1,7 +1,10 @@
 # Predict a Character and an Index
 
+Strings · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.p01` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -92,9 +95,14 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the first character first.
 - Then write the length.
 - Then write the character at index `3`.
+
+</details>
 
 ## Where you write
 
@@ -102,7 +110,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not change the file name.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -129,3 +137,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - The first character is taken from index `1`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: Start · Next: [Print the First Character](../02-print-the-first-character/README.md)

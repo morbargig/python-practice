@@ -1,7 +1,10 @@
 # Combined Loop Challenge
 
+Combined challenges · Combined challenge · Challenge
+
 | | |
 | --- | --- |
+| Subject | Combined challenge |
 | Exercise ID | `py.m02.m06` |
 | Activity | Combined challenge |
 | Difficulty | Challenge |
@@ -101,10 +104,15 @@ largest none
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Keep a count, an even count, a sum, and a largest.
 - Update them before you read the next integer.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -125,3 +133,7 @@ python -m pytest challenges/34-combined-loop-challenge
 A test failure shows the input, the expected output, and the output your program printed.
 
 The module page is [Control Flow](../../practices/02-control-flow/README.md).
+
+---
+
+Previous: [Number Pattern](../33-number-pattern/README.md) · Next: [Call the Right Message](../35-call-the-right-message/README.md)

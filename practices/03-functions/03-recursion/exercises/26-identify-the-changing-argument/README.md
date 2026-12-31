@@ -1,7 +1,10 @@
 # Identify the Changing Argument
 
+Recursion · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p10` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -93,14 +96,19 @@ Compute the structured lines by hand. This page does not show those lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Read the base-case test.
 - See which argument in that test changes on the recursive call.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the structured print lines inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -129,3 +137,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The labels are missing.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Identify the Base Case](../25-identify-the-base-case/README.md) · Next: [Determine When Recursion Stops](../27-determine-when-recursion-stops/README.md)

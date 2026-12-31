@@ -1,7 +1,10 @@
 # Count Divisible Values
 
+Basic Counters and Accumulators · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.e04` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -86,10 +89,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Visit every integer from start through stop.
 - A remainder of 0 means divisible.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -110,3 +118,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/07-count-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Count Even Numbers](../06-count-even-numbers/README.md) · Next: [Sum of Even Numbers](../08-sum-of-even-numbers/README.md)

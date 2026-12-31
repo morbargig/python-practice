@@ -1,7 +1,10 @@
 # Shopping Discount
 
+Conditions · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e11` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -90,10 +93,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Multiply first.
 - Then test the total against 100.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -114,3 +122,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/16-shopping-d
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Leap Year](../15-leap-year/README.md) · Next: End

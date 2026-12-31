@@ -1,7 +1,10 @@
 # Print the First Element
 
+Lists · Write code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.e01` |
 | Activity | Write code |
 | Difficulty | Beginner |
@@ -90,14 +93,19 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Convert each line with `int()`.
 - The first index is `0`.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -124,3 +132,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - The index `0` is printed instead of the element.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict an Element and an Index](../01-predict-an-element-and-an-index/README.md) · Next: [Print the Length](../03-print-the-length/README.md)

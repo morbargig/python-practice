@@ -1,7 +1,10 @@
 # Explain Greater Than
 
+Comparisons · Explain the algorithm · Easy
+
 | | |
 | --- | --- |
+| Subject | Comparisons |
 | Exercise ID | `py.m02.cmp.w01` |
 | Activity | Explain the algorithm |
 | Difficulty | Easy |
@@ -126,3 +129,7 @@ A correct set of answers passes. A wrong answer fails. An unfinished answer fail
 This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix a Comparison](../08-fix-a-comparison/README.md) · Next: End

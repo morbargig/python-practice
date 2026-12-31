@@ -1,7 +1,10 @@
 # Explain a List Function
 
+Recursion · Explain the algorithm · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.w03` |
 | Activity | Explain the algorithm |
 | Difficulty | Intermediate |
@@ -140,3 +143,7 @@ Pytest checks the structured printed lines and the quiz answers.
 These public tests store the expected lines and choices so they can check the result. A person who reads the test file can see those values. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Explain a Digit Function](../20-explain-a-digit-function/README.md) · Next: [Explain a Boolean List Function](../22-explain-a-boolean-list-function/README.md)

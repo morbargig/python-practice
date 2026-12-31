@@ -1,7 +1,10 @@
 # Sum of Even Values
 
+Lists · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.e09` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -95,14 +98,19 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start the total at 0.
 - Add a value when it is even.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -129,3 +137,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - Zero is treated as odd.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Return a Count](../13-return-a-count/README.md) · Next: [List Report](../15-list-report/README.md)

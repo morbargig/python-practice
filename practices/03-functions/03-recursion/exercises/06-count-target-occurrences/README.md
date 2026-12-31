@@ -1,7 +1,10 @@
 # Count Target Occurrences
 
+Recursion · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.e06` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -106,15 +109,20 @@ The returned value is `0`. `main` prints `0`.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The base case is `index == len(values)`.
 - If `values[index]` equals the target, add 1 to the count from `index + 1`.
 - If `values[index]` does not equal the target, return the count from `index + 1`.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `count_target` and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -144,3 +152,7 @@ A passing test checks the returned value and the printed line. It does not prove
 - `count_target` prints the count and returns nothing.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Sum List Elements](../05-sum-list-elements/README.md) · Next: [Predict Print Before the Call](../07-predict-print-before-the-call/README.md)

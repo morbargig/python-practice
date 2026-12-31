@@ -1,5 +1,7 @@
 # Question 2. Trace a positive count
 
+Recursion Exam 01 · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 It is a topic-specific recursion exam. It is not a complete 97103 paper.
 
@@ -105,3 +107,7 @@ Choose exactly one option.
 Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
 
 This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
+
+---
+
+Previous: [Question 1. Trace a digit product](../q01/README.md) · Next: [Question 3. Count digits by recursion](../q03/README.md)

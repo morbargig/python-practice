@@ -1,7 +1,10 @@
 # Print Two Values
 
+Input and Output · Write code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Input and Output |
 | Exercise ID | `py.m01.io.e01` |
 | Activity | Write code |
 | Difficulty | Beginner |
@@ -62,7 +65,7 @@ red blue
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -83,3 +86,7 @@ python -m pytest practices/01-python-basics/03-input-and-output/exercises/04-pri
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [02 — Read and Print a Name](../02-read-and-print-a-name/README.md) · Next: [Predict a Space](../05-predict-a-space/README.md)

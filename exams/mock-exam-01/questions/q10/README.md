@@ -1,5 +1,7 @@
 # Question 10. Falling numbers by recursion
 
+Mock Exam 01 · Section C · Automated and automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -156,3 +158,7 @@ Choose exactly one option.
 Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
 
 This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
+
+---
+
+Previous: [Question 9. Museum exhibits](../q09/README.md) · Next: End

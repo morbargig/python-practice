@@ -86,4 +86,9 @@ python -m pytest exams/mock-exam-01/questions/q06
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: [שאלה 5. קפיצות חום ביומן מזג אוויר](../q05/README.he.md) · הבא: [שאלה 7. מעקב אחרי ציון חלון הפוך](../q07/README.he.md)
+
 </div>
+

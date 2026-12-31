@@ -1,7 +1,10 @@
 # Number Statistics
 
+Combined challenges · Combined challenge · Advanced
+
 | | |
 | --- | --- |
+| Subject | Combined challenge |
 | Exercise ID | `py.m02.m01` |
 | Activity | Combined challenge |
 | Difficulty | Advanced |
@@ -91,10 +94,15 @@ largest 4
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Read the first value before the loop.
 - Add the later values and compare them.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -115,3 +123,7 @@ python -m pytest challenges/29-number-statistics
 A test failure shows the input, the expected output, and the output your program printed.
 
 The module page is [Control Flow](../../practices/02-control-flow/README.md).
+
+---
+
+Previous: [28 — Cost and Change](../28-combined-cost-and-change/README.md) · Next: [Positive and Negative Numbers](../30-positive-and-negative-numbers/README.md)

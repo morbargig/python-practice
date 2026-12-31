@@ -1,7 +1,10 @@
 # Count a Target
 
+Lists · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.e04` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -97,14 +100,19 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start the counter at 0.
 - Add 1 when an element equals the target.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -131,3 +139,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - A missing target prints nothing instead of 0.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print Each Element](../07-print-each-element/README.md) · Next: [Replace an Element](../09-replace-an-element/README.md)

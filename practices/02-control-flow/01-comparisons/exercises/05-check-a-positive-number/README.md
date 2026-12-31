@@ -1,7 +1,10 @@
 # Check a Positive Number
 
+Comparisons · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Comparisons |
 | Exercise ID | `py.m02.cmp.e03` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -80,10 +83,15 @@ False
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Positive means greater than zero.
 - Print `number > 0`.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -104,3 +112,7 @@ python -m pytest practices/02-control-flow/01-comparisons/exercises/05-check-a-p
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Check Equal Values](../04-check-equal-values/README.md) · Next: [Trace a Comparison](../06-trace-a-comparison/README.md)

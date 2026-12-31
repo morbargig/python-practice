@@ -1,7 +1,10 @@
 # Complete the Else
 
+Conditions · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -90,10 +93,15 @@ Not negative
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `else` runs when the `if` test is False.
 - Zero is not less than zero.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -114,3 +122,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/04-complete-t
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Even or Odd](../03-even-or-odd/README.md) · Next: [Largest of Two](../05-largest-of-two/README.md)

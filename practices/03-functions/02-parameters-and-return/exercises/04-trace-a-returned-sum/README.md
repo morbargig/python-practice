@@ -1,7 +1,10 @@
 # Trace a Returned Sum
 
+Parameters and Return · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -91,14 +94,19 @@ Compute the four lines by hand. This page does not show the values for `add(2, 5
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `left` stores the first argument.
 - `returned` is the value that `add` gives back.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the four print lines inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -125,3 +133,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - The values from the different call `add(1, 1)` are printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Add Two Values](../03-add-two-values/README.md) · Next: [Complete the Return](../05-complete-the-return/README.md)

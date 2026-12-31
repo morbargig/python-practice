@@ -1,7 +1,10 @@
 # Increasing Input
 
+Combined challenges · Combined challenge · Advanced
+
 | | |
 | --- | --- |
+| Subject | Combined challenge |
 | Exercise ID | `py.m02.m04` |
 | Activity | Combined challenge |
 | Difficulty | Advanced |
@@ -86,10 +89,15 @@ No
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Store the first integer.
 - Compare each new integer with the stored one, then replace the stored one.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -110,3 +118,7 @@ python -m pytest challenges/32-increasing-input
 A test failure shows the input, the expected output, and the output your program printed.
 
 The module page is [Control Flow](../../practices/02-control-flow/README.md).
+
+---
+
+Previous: [Divisibility Statistics](../31-divisibility-statistics/README.md) · Next: [Number Pattern](../33-number-pattern/README.md)

@@ -1,7 +1,10 @@
 # Loop and Condition
 
+For Loops · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.e08` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -83,10 +86,15 @@ Print no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Greater than does not include an equal value.
 - The loop still visits the small values. It does not print them.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -107,3 +115,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/12-loop-and-co
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Numbers Divisible by K](../11-numbers-divisible-by-k/README.md) · Next: [Explain Stop and Step](../13-explain-stop-and-step/README.md)

@@ -1,7 +1,10 @@
 # Fix Print Instead of Return
 
+Parameters and Return · Find and fix a bug · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Intermediate |
@@ -78,14 +81,19 @@ Printed line:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Read what `buggy.py` prints.
 - `main` already prints `result`.
+
+</details>
 
 ## Where you write
 
 Read `buggy.py`. Write the fix in `exercise.py`. Change `add`. Leave `main` as it is.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -112,3 +120,7 @@ A test failure names the check, the expected value, the returned value, a hint, 
 - The starter line `raise NotImplementedError` is left in place.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Complete the Return](../05-complete-the-return/README.md) · Next: [Return a Sign Label](../07-return-a-sign-label/README.md)

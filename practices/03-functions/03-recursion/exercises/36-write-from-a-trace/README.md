@@ -1,7 +1,10 @@
 # Write from a Trace
 
+Recursion · Write code · Challenge
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.e07` |
 | Activity | Write code |
 | Difficulty | Challenge |
@@ -98,14 +101,19 @@ Printed line:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Compare the one-digit rows with the longer rows.
 - A last digit can be kept or skipped. The remaining digits use the same rule.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `keep_large_digits` and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -136,3 +144,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The number is converted to a string.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix the Helper Count](../35-fix-the-helper-count/README.md) · Next: End

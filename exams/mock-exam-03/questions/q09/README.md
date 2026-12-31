@@ -1,5 +1,7 @@
 # Question 9. Hotel rooms
 
+Mock Exam 03 · Section C · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -58,3 +60,7 @@ python -m pytest exams/mock-exam-03/questions/q09
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: [Question 8. Rim matrices](../q08/README.md) · Next: [Question 10. Level numbers by recursion](../q10/README.md)

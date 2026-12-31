@@ -1,7 +1,10 @@
 # Print Multiples
 
+For Loops · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.e05` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -84,11 +87,16 @@ Print no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start at the factor.
 - Step by the factor.
 - Stop after the limit.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/09-print-multi
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print Odd Numbers](../08-print-odd-numbers/README.md) · Next: [Multiplication Table](../10-multiplication-table/README.md)

@@ -1,7 +1,10 @@
 # Debug a Zero Count
 
+Recursion · Find and fix a bug · Advanced
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.d04` |
 | Activity | Find and fix a bug |
 | Difficulty | Advanced |
@@ -118,8 +121,13 @@ The returned value is `0`. `main` prints `0`.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Trace `count_zeros([0, 4, 0, 1, 5], 0)` by hand.
 - Compare that result with the intended count.
+
+</details>
 
 ## Buggy program
 
@@ -135,7 +143,7 @@ A run can stop with an error, or it can finish with a wrong result. Read the tas
 
 Edit `exercise.py`. Write the corrected function and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -166,3 +174,7 @@ These public tests store the expected lines so they can check the result. A pers
 - Print and return are treated as the same step.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Debug a List Total](../31-debug-a-list-total/README.md) · Next: [Complete the Base Case](../33-complete-the-base-case/README.md)

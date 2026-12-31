@@ -1,7 +1,10 @@
 # Triangle Check
 
+Conditions · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e09` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -86,10 +89,15 @@ No
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Each side must be less than the other two added.
 - Equal to the sum is not enough.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -110,3 +118,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/13-triangle-c
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Fix Overlapping Conditions](../12-fix-overlapping-conditions/README.md) · Next: [Explain One Label](../14-explain-one-label/README.md)

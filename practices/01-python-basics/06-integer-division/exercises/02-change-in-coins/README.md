@@ -1,7 +1,10 @@
 # 10 — Calculate Change Using Coins
 
+Integer Division and Remainder · Write code · Challenge
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.l01.e10` |
 | Activity | Write code |
 | Difficulty | Challenge |
@@ -87,12 +90,17 @@ ones 0
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Find the change first.
 - The same // and % steps from the seconds exercise work here.
 - The group sizes are 10 and then 5, not 3600 and 60.
 - A worked diagram is in the study guide.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -113,3 +121,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/02-cha
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [26 — Explain the Largest Coin](../10-explain-largest-coin/README.md) · Next: [28 — Cost and Change](../../../../../challenges/28-combined-cost-and-change/README.md)

@@ -1,7 +1,10 @@
 # Sum from 1 to N
 
+Basic Counters and Accumulators · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -81,10 +84,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start at 0.
 - Add the loop variable.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -105,3 +113,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/05-sum-fr
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Complete the Start Value](../04-complete-the-start-value/README.md) · Next: [Count Even Numbers](../06-count-even-numbers/README.md)

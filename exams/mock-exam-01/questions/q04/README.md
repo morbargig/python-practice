@@ -1,5 +1,7 @@
 # Question 4. Workshop seats
 
+Mock Exam 01 · Section A · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -82,3 +84,7 @@ python -m pytest exams/mock-exam-01/questions/q04
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: [Question 3. Trace a valley check](../q03/README.md) · Next: [Question 5. Heat jumps in a weather log](../q05/README.md)

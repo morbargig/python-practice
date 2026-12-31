@@ -1,7 +1,10 @@
 # Debug a List Total
 
+Recursion · Find and fix a bug · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.d03` |
 | Activity | Find and fix a bug |
 | Difficulty | Intermediate |
@@ -119,8 +122,13 @@ The returned value is `0`. `main` prints `0`.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Trace an empty list and a nonempty list by hand.
 - Read each argument of the recursive call.
+
+</details>
 
 ## Buggy program
 
@@ -136,7 +144,7 @@ A run can stop with an error, or it can finish with a wrong result. Read the tas
 
 Edit `exercise.py`. Write the corrected function and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -167,3 +175,7 @@ These public tests store the expected lines so they can check the result. A pers
 - A loop is used inside total.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Debug a Returned Sum](../30-debug-a-returned-sum/README.md) · Next: [Debug a Zero Count](../32-debug-a-zero-count/README.md)

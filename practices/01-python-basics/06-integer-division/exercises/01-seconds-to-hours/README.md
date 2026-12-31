@@ -1,7 +1,10 @@
 # 07 — Convert Seconds to Hours, Minutes and Seconds
 
+Integer Division and Remainder · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.l01.e07` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -85,12 +88,17 @@ seconds 3
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - First find how many whole hours fit into the seconds.
 - Use the leftover seconds to find the minutes.
 - The last leftover is the seconds that remain.
 - A worked diagram is in the study guide.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -111,3 +119,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/01-sec
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [14 — Predict 125 Seconds](../04-predict-125-seconds/README.md) · Next: [21 — Fix the Time Split](../08-debug-hours/README.md)

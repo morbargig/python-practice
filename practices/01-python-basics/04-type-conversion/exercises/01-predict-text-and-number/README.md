@@ -1,7 +1,10 @@
 # 12 — Predict Text and a Number
 
+Type Conversion · Predict the output · Easy
+
 | | |
 | --- | --- |
+| Subject | Type Conversion |
 | Exercise ID | `py.l01.p02` |
 | Activity | Predict the output |
 | Difficulty | Easy |
@@ -56,9 +59,14 @@ No sample output is given for this task. Compute the output by hand. The task sh
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - A string joined to a string stays text. int() makes an integer before the add.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -79,3 +87,7 @@ python -m pytest practices/01-python-basics/04-type-conversion/exercises/01-pred
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [03 — Add Two Numbers](../../../05-arithmetic/exercises/01-add-two-numbers/README.md) · Next: [Predict str and int](../05-predict-str-and-int/README.md)

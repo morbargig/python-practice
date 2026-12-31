@@ -1,5 +1,7 @@
 # Nested Loops
 
+Nested Loops · implemented
+
 Subject id: `py.m02.nested-loops`.
 
 Status: implemented.

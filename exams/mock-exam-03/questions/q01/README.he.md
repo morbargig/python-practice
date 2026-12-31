@@ -13,4 +13,9 @@
 
 English page: [README.md](README.md)
 
+---
+
+הקודם: אין · הבא: [שאלה 2. סכום ספרות זוגי](../q02/README.he.md)
+
 </div>
+

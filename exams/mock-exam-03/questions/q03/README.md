@@ -1,5 +1,7 @@
 # Question 3. Trace a ridge check
 
+Mock Exam 03 · Section A · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -151,3 +153,7 @@ Choose exactly one option.
 Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
 
 This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
+
+---
+
+Previous: [Question 2. Even digit sums](../q02/README.md) · Next: [Question 4. Library loan days](../q04/README.md)

@@ -79,6 +79,10 @@ python -m pytest exams/mock-exam-01/questions/q08
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: [שאלה 7. מעקב אחרי ציון חלון הפוך](../q07/README.he.md) · הבא: [שאלה 9. תערוכות במוזיאון](../q09/README.he.md)
+
 </div>
 
 ## Quiz
@@ -116,3 +120,4 @@ Choose `T` or `F`.
 Leave a value as `null` until you choose. Use option ids such as `"A"` or `"T"`. A multiple-select answer is a list, such as `["A", "B"]`.
 
 This is unofficial practice. The public tests store the expected choices so they can grade correctness. Those choices are not hidden.
+

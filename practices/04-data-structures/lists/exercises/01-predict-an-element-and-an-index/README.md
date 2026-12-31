@@ -1,7 +1,10 @@
 # Predict an Element and an Index
 
+Lists · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.p01` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -92,9 +95,14 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the first element first.
 - Then write the length.
 - Then write the element at index `2`.
+
+</details>
 
 ## Where you write
 
@@ -102,7 +110,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not change the file name.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -129,3 +137,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - The first element is taken from index `1`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: Start · Next: [Print the First Element](../02-print-the-first-element/README.md)

@@ -1,7 +1,10 @@
 # Count Up
 
+While Loops · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | While Loops |
 | Exercise ID | `py.m02.while.e01` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -82,11 +85,16 @@ Print no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start the counter at 1.
 - Add 1 after you print.
 - The condition needs the new value.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -107,3 +115,7 @@ python -m pytest practices/02-control-flow/04-while-loops/exercises/02-count-up
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict a While Loop](../01-predict-a-while-loop/README.md) · Next: [Countdown](../03-countdown/README.md)

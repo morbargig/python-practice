@@ -1,7 +1,10 @@
 # 05 — Calculate Rectangle Area
 
+Arithmetic Operators · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Arithmetic Operators |
 | Exercise ID | `py.l01.e05` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -79,9 +82,14 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Area means length times width.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -102,3 +110,7 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/02-rectangle
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [22 — Complete the Difference](../07-complete-difference/README.md) · Next: [06 — Convert Minutes to Seconds](../03-minutes-to-seconds/README.md)

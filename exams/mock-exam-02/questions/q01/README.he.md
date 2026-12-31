@@ -108,4 +108,9 @@ python -m pytest exams/mock-exam-02/questions/q01
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: אין · הבא: [שאלה 2. מספרים חיוביים וזוגות עולים](../q02/README.he.md)
+
 </div>
+

@@ -1,7 +1,10 @@
 # Multiplication Grid
 
+Nested Loops · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Nested Loops |
 | Exercise ID | `py.m02.nest.e05` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -83,11 +86,16 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The outer value is the row.
 - The inner value is the column.
 - Print their product.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -108,3 +116,7 @@ python -m pytest practices/02-control-flow/05-nested-loops/exercises/08-multipli
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Decreasing Triangle](../07-decreasing-triangle/README.md) · Next: [All Number Pairs](../09-all-number-pairs/README.md)

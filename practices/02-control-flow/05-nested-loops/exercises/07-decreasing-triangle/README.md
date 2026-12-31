@@ -1,7 +1,10 @@
 # Decreasing Triangle
 
+Nested Loops · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Nested Loops |
 | Exercise ID | `py.m02.nest.e04` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -83,10 +86,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The row length can be `N - row + 1`.
 - Stop the inner loop at that length.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -107,3 +115,7 @@ python -m pytest practices/02-control-flow/05-nested-loops/exercises/07-decreasi
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Increasing Triangle](../06-increasing-triangle/README.md) · Next: [Multiplication Grid](../08-multiplication-grid/README.md)

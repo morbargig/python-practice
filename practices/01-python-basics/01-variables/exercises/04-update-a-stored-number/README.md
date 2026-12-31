@@ -1,7 +1,10 @@
 # Update a Stored Number
 
+Variables · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Variables |
 | Exercise ID | `py.m01.var.e01` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -78,7 +81,7 @@ Output:
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -99,3 +102,7 @@ python -m pytest practices/01-python-basics/01-variables/exercises/04-update-a-s
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Calculate Age Next Year](../01-age-next-year/README.md) · Next: [Keep Two Values](../05-keep-two-values/README.md)

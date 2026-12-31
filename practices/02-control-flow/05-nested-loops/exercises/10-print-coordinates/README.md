@@ -1,7 +1,10 @@
 # Print Coordinates
 
+Nested Loops · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Nested Loops |
 | Exercise ID | `py.m02.nest.e07` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -88,10 +91,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The outer loop is the row.
 - The inner loop is the column.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -112,3 +120,7 @@ python -m pytest practices/02-control-flow/05-nested-loops/exercises/10-print-co
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [All Number Pairs](../09-all-number-pairs/README.md) · Next: [Explain Outer and Inner](../11-explain-outer-and-inner/README.md)

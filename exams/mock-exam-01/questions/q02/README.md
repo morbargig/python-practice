@@ -1,5 +1,7 @@
 # Question 2. Even numbers and adjacent pairs
 
+Mock Exam 01 · Section A · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -122,3 +124,7 @@ python -m pytest exams/mock-exam-01/questions/q02
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: [Question 1. Stable shelf labels](../q01/README.md) · Next: [Question 3. Trace a valley check](../q03/README.md)

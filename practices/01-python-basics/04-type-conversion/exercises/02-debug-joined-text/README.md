@@ -1,7 +1,10 @@
 # 19 — Fix a Joined Sum
 
+Type Conversion · Find and fix a bug · Easy
+
 | | |
 | --- | --- |
+| Subject | Type Conversion |
 | Exercise ID | `py.l01.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Easy |
@@ -87,7 +90,12 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - input() gives a string. The bug joins text.
+
+</details>
 
 ## Buggy program
 
@@ -110,3 +118,7 @@ python -m pytest practices/01-python-basics/04-type-conversion/exercises/02-debu
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [25 — Explain 83 and 11](../03-explain-text-and-number/README.md) · Next: [Read a Decimal](../04-read-a-decimal/README.md)

@@ -1,7 +1,10 @@
 # Word Report
 
+Strings · Combined challenge · Challenge
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.m01` |
 | Activity | Combined challenge |
 | Difficulty | Challenge |
@@ -112,15 +115,20 @@ noon
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Print the length first.
 - The last index is `len(word) - 1`.
 - Build the reversed word after you print the ends.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -147,3 +155,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - The original word is printed instead of the reversed word.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Reverse a Word](../11-reverse-a-word/README.md) · Next: End

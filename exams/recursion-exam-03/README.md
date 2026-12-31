@@ -1,5 +1,7 @@
 # Recursion Exam 03 — MAHAT-level
 
+Unofficial practice · Automated grading
+
 This is unofficial practice material. It is not an official Mahat examination.
 It is a topic-specific recursion exam. It is not a complete 97103 paper.
 

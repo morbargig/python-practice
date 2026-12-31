@@ -1,7 +1,10 @@
 # Count Even Numbers
 
+Basic Counters and Accumulators · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.e03` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -81,10 +84,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start the counter at 0.
 - Add 1 only when the remainder is 0.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -105,3 +113,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/06-count-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Sum from 1 to N](../05-sum-from-1-to-n/README.md) · Next: [Count Divisible Values](../07-count-divisible-values/README.md)

@@ -1,7 +1,10 @@
 # Count List Elements
 
+Recursion · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.e04` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -100,15 +103,20 @@ The returned value is `0`. `main` prints `0`.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The base case is `index == len(values)`.
 - The recursive case counts 1 plus the count from `index + 1`.
 - `main` prints the returned value.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `count_items` and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -137,3 +145,7 @@ A passing test checks the returned value and the printed line. It does not prove
 - `count_items` prints the count and returns nothing.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Factorial](../03-factorial/README.md) · Next: [Sum List Elements](../05-sum-list-elements/README.md)

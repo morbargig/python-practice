@@ -1,7 +1,10 @@
 # Keep Even Values
 
+Lists · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.e07` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -107,15 +110,20 @@ The returned list is empty. The program prints no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start the new list as `[]`.
 - An even value has remainder 0 when divided by 2.
 - Add a matching value with `append`.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `keep_even` and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -142,3 +150,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - Odd values are kept.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Explain Value and Index](../11-explain-value-and-index/README.md) · Next: [Return a Count](../13-return-a-count/README.md)

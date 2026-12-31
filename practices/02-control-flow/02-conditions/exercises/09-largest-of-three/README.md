@@ -1,7 +1,10 @@
 # Largest of Three
 
+Conditions · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e06` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -85,10 +88,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Keep one name for the largest so far.
 - Compare it with the next value.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/09-largest-of
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Number Inside a Range](../08-number-inside-a-range/README.md) · Next: [Grade Classification](../10-grade-classification/README.md)

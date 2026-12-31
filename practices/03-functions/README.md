@@ -1,5 +1,7 @@
 # Functions
 
+Functions · partial
+
 Module id: `py.m03`.
 
 Status: partial. Defining Functions, Parameters and Return, and Recursion are implemented. The other subjects stay planned.

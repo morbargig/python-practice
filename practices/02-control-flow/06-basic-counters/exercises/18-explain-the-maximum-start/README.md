@@ -1,7 +1,10 @@
 # Explain the Maximum Start
 
+Basic Counters and Accumulators · Explain the algorithm · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.w01` |
 | Activity | Explain the algorithm |
 | Difficulty | Intermediate |
@@ -126,3 +129,7 @@ A correct set of answers passes. A wrong answer fails. An unfinished answer fail
 This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Statistics Until Zero](../17-statistics-until-zero/README.md) · Next: End

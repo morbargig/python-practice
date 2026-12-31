@@ -1,7 +1,10 @@
 # Fix a Decimal Conversion
 
+Type Conversion · Find and fix a bug · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Type Conversion |
 | Exercise ID | `py.m01.tc.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Intermediate |
@@ -68,7 +71,7 @@ The broken program is in `buggy.py`. `int()` is for a whole number.
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -89,3 +92,7 @@ python -m pytest practices/01-python-basics/04-type-conversion/exercises/06-fix-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Read a Decimal](../04-read-a-decimal/README.md) · Next: [Complete Text from a Number](../07-complete-text-from-a-number/README.md)

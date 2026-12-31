@@ -67,4 +67,9 @@ python -m pytest exams/mock-exam-02/questions/q09
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: [שאלה 8. מטריצות במסגרת](../q08/README.he.md) · הבא: [שאלה 10. מספרי צעד ברקורסיה](../q10/README.he.md)
+
 </div>
+

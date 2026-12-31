@@ -1,7 +1,10 @@
 # Fix the Maximum Start
 
+Basic Counters and Accumulators · Find and fix a bug · Advanced
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Advanced |
@@ -87,10 +90,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start with the first value you read.
 - Then compare the rest.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -111,3 +119,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/14-fix-th
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace a Maximum](../13-trace-a-maximum/README.md) · Next: [Largest of N Values](../15-largest-of-n-values/README.md)

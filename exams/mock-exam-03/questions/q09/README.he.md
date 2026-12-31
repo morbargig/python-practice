@@ -12,4 +12,9 @@
 
 English page: [README.md](README.md)
 
+---
+
+הקודם: [שאלה 8. מטריצות שפה](../q08/README.he.md) · הבא: [שאלה 10. מספרי רמה ברקורסיה](../q10/README.he.md)
+
 </div>
+

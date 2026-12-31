@@ -1,7 +1,10 @@
 # Square of Numbers
 
+Nested Loops · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Nested Loops |
 | Exercise ID | `py.m02.nest.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -83,10 +86,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The inner loop builds one row.
 - Print the row after the inner loop.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -107,3 +115,7 @@ python -m pytest practices/02-control-flow/05-nested-loops/exercises/03-square-o
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Rectangle of Stars](../02-rectangle-of-stars/README.md) · Next: [Trace Outer and Inner](../04-trace-outer-and-inner/README.md)

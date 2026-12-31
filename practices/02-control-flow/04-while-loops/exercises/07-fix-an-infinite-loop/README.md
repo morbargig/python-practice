@@ -1,7 +1,10 @@
 # Fix an Infinite Loop
 
+While Loops · Find and fix a bug · Intermediate
+
 | | |
 | --- | --- |
+| Subject | While Loops |
 | Exercise ID | `py.m02.while.d01` |
 | Activity | Find and fix a bug |
 | Difficulty | Intermediate |
@@ -83,10 +86,15 @@ Print no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The condition uses `number`.
 - Subtract 1 on every pass.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -107,3 +115,7 @@ python -m pytest practices/02-control-flow/04-while-loops/exercises/07-fix-an-in
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Multiples Until a Limit](../06-multiples-until-a-limit/README.md) · Next: [Read Until Zero](../08-read-until-zero/README.md)

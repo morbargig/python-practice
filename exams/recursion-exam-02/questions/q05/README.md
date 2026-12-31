@@ -1,5 +1,7 @@
 # Question 5. Count values with odd digits
 
+Recursion Exam 02 · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 It is a topic-specific recursion exam. It is not a complete 97103 paper.
 
@@ -62,3 +64,7 @@ python -m pytest exams/recursion-exam-02/questions/q05
 A passing test checks the public cases named in the test file. It does not prove that every restriction was followed.
 
 The unfinished starter fails until you write the program.
+
+---
+
+Previous: [Question 4. Explain a digit count](../q04/README.md) · Next: End

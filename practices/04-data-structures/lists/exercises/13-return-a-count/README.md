@@ -1,7 +1,10 @@
 # Return a Count
 
+Lists · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.e08` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -102,14 +105,19 @@ The returned value is `0`. `main` prints `0`.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The parameter `numbers` already holds the list.
 - Return the counter after the loop.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write `count_target` and `main`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished functions raise `NotImplementedError`.
 
@@ -136,3 +144,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - The function ignores the list parameter.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Keep Even Values](../12-keep-even-values/README.md) · Next: [Sum of Even Values](../14-sum-of-even-values/README.md)

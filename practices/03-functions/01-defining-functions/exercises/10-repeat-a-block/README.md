@@ -1,7 +1,10 @@
 # Repeat a Block
 
+Defining Functions · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Defining Functions |
 | Exercise ID | `py.m03.def.e06` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -90,10 +93,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - A count of 3 needs three calls.
 - Do not put the three stars on one line.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -114,3 +122,7 @@ python -m pytest practices/03-functions/01-defining-functions/exercises/10-repea
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [One Function Calls Another](../09-one-function-calls-another/README.md) · Next: [Explain Define and Call](../11-explain-define-and-call/README.md)

@@ -1,7 +1,10 @@
 # Trace a Walk Through a List
 
+Lists · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Lists |
 | Exercise ID | `py.m04.list.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -81,14 +84,19 @@ The list `[8, 1]` would use indexes `0` and `1`. That is not this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start at index `0`.
 - The element is the value at that index.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the three print lines inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -115,3 +123,7 @@ A test failure names the check, the expected result, the actual result, a hint, 
 - The walk starts at index `1`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print the Length](../03-print-the-length/README.md) · Next: [Complete the Last Index](../05-complete-the-last-index/README.md)

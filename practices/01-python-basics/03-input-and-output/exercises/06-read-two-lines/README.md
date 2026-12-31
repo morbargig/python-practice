@@ -1,7 +1,10 @@
 # Read Two Lines
 
+Input and Output · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Input and Output |
 | Exercise ID | `py.m01.io.e02` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -65,7 +68,7 @@ Israel
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -86,3 +89,7 @@ python -m pytest practices/01-python-basics/03-input-and-output/exercises/06-rea
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict a Space](../05-predict-a-space/README.md) · Next: [Fix an Input Prompt](../07-fix-an-input-prompt/README.md)

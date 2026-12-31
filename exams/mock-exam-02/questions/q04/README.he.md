@@ -85,4 +85,9 @@ python -m pytest exams/mock-exam-02/questions/q04
 
 העמוד באנגלית: [README.md](README.md).
 
+---
+
+הקודם: [שאלה 3. מעקב אחרי בדיקת גל](../q03/README.he.md) · הבא: [שאלה 5. התאוששות ניקוד ביומן משחק](../q05/README.he.md)
+
 </div>
+

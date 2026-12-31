@@ -1,7 +1,10 @@
 # 23 — Complete One Item Cost
 
+Arithmetic Operators · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Arithmetic Operators |
 | Exercise ID | `py.l01.c02` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -78,9 +81,14 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Use * .
 
-## Starter
+</details>
+
+## How to submit
 
 `exercise.py` already reads the input. Replace `raise NotImplementedError` with the missing lines.
 
@@ -101,3 +109,7 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/08-complete-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../../study-guide.md).
+
+---
+
+Previous: [06 — Convert Minutes to Seconds](../03-minutes-to-seconds/README.md) · Next: [20 — Fix an Item Cost](../06-debug-item-cost/README.md)

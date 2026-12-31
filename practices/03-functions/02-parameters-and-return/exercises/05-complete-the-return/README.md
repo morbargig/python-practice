@@ -1,7 +1,10 @@
 # Complete the Return
 
+Parameters and Return · Complete the code · Easy
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.c01` |
 | Activity | Complete the code |
 | Difficulty | Easy |
@@ -77,14 +80,19 @@ Printed line:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `total` already holds the sum.
 - Replace `raise NotImplementedError` with the return line.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Change only the unfinished line in `add`. Leave `main` as it is.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -111,3 +119,7 @@ A test failure names the check, the expected value, the returned value, a hint, 
 - `main` is changed, and the printed line no longer matches.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace a Returned Sum](../04-trace-a-returned-sum/README.md) · Next: [Fix Print Instead of Return](../06-fix-print-instead-of-return/README.md)

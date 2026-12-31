@@ -1,7 +1,10 @@
 # 28 — Cost and Change
 
+Combined challenges · Combined challenge · Challenge
+
 | | |
 | --- | --- |
+| Subject | Combined challenge |
 | Exercise ID | `py.l01.m02` |
 | Activity | Combined challenge |
 | Difficulty | Challenge |
@@ -89,10 +92,15 @@ ones 0
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Find the cost before the change.
 - Then use the same coin steps as the coin exercise.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -113,3 +121,7 @@ python -m pytest challenges/28-combined-cost-and-change
 A test failure shows the input, the expected output, and the output your program printed.
 
 The study guide is [study-guide.md](../../practices/01-python-basics/study-guide.md).
+
+---
+
+Previous: [10 — Calculate Change Using Coins](../../practices/01-python-basics/06-integer-division/exercises/02-change-in-coins/README.md) · Next: End

@@ -1,7 +1,10 @@
 # Return a Doubled Number
 
+Parameters and Return · Write code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.e01` |
 | Activity | Write code |
 | Difficulty | Beginner |
@@ -88,8 +91,13 @@ Printed line:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The parameter already holds the argument.
 - `return` gives the value back. It does not print.
+
+</details>
 
 ## Where you write
 
@@ -101,7 +109,7 @@ Edit `exercise.py`.
 
 Do not change the file name. Do not rename `double`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -128,3 +136,7 @@ A test failure names the check, the expected value, the returned value, a hint, 
 - The function ignores `number` and always returns `8`.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Print and Return](../01-predict-print-and-return/README.md) · Next: [Add Two Values](../03-add-two-values/README.md)

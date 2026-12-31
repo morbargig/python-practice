@@ -1,7 +1,10 @@
 # Print with a Counter
 
+Basic Counters and Accumulators · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Basic Counters and Accumulators |
 | Exercise ID | `py.m02.cnt.e01` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -83,10 +86,15 @@ Print no lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start the counter at 1.
 - Add 1 after each print.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -107,3 +115,7 @@ python -m pytest practices/02-control-flow/06-basic-counters/exercises/02-print-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict a Running Total](../01-predict-a-running-total/README.md) · Next: [Trace a Sum](../03-trace-a-sum/README.md)

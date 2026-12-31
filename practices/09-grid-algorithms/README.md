@@ -1,5 +1,7 @@
 # Grid Algorithms
 
+Grid Algorithms · planned
+
 Module id: `py.m09`.
 
 Status: planned. No exercises are published in this module.

@@ -1,11 +1,16 @@
 # NN — TITLE
 
+SUBJECT · Explain the algorithm · LEVEL
+
 | | |
 | --- | --- |
 | Exercise ID | `ID` |
+| Subject | SUBJECT |
 | Activity | Explain the algorithm |
 | Difficulty | LEVEL |
 | Exam readiness | Not an official exam. Use: Practice or Lesson check. |
+| Learning objective | OBJECTIVE |
+| Prerequisites | EARLIER IDS |
 
 ## Task
 
@@ -13,9 +18,23 @@ Ask a why question. Turn each original written prompt into one or more quiz ques
 
 The student saves choices in `answers.json`. The questions are in `quiz.json`.
 
+Show quiz instructions only on a page that has a quiz.
+
+## Input
+
+The program reads no input, unless the page shows code that reads input.
+
 ## Output
 
 Quiz choices in `answers.json`. Pytest grades the choices.
+
+## Examples
+
+Do not print the assessed answers on this page.
+
+## Edge cases
+
+- Read every question before you choose.
 
 ## Steps
 
@@ -28,3 +47,19 @@ Quiz choices in `answers.json`. Pytest grades the choices.
 7. Test the result.
 8. Check the edge cases named in the task.
 9. Explain the solution.
+
+## How to submit
+
+Leave a value as `null` until you choose. Save the choices in `answers.json`.
+
+## Test
+
+From the repository root:
+
+```bash
+python -m pytest practices/MODULE/SUBJECT/exercises/FOLDER
+```
+
+---
+
+Previous: PREVIOUS TITLE · Next: NEXT TITLE

@@ -4,6 +4,19 @@ Copy a template when a new subject is approved. Replace the words in capitals. D
 
 The student pages use simple English and the words in [the glossary](../glossary.md).
 
+## README design
+
+Use GitHub Flavored Markdown only. Keep the file name `README.md`.
+
+- Put the title first, then one short subtitle.
+- Put subject, activity, difficulty, and exam readiness in a table.
+- Keep Python samples in fenced `python` blocks.
+- Put hints in a collapsible `details` block. A hint must not reveal the assessed answer.
+- Show quiz instructions only when the folder has `quiz.json`.
+- End an exercise page with Previous and Next links.
+- Do not add custom CSS, JavaScript, large banners, or external badge images.
+- Keep relative links valid after a folder move.
+
 ## Nine steps
 
 Every subject uses these steps:

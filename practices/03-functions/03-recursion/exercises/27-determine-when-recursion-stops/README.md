@@ -1,7 +1,10 @@
 # Determine When Recursion Stops
 
+Recursion · Predict the output · Easy
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p11` |
 | Activity | Predict the output |
 | Difficulty | Easy |
@@ -101,14 +104,19 @@ Compute the structured lines by hand. This page does not show those lines.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Read each base-case test.
 - Trace a negative input on each function.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the structured print lines inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -137,3 +145,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The two functions are treated as the same for every input.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Identify the Changing Argument](../26-identify-the-changing-argument/README.md) · Next: [Compare Two Recursive Functions](../28-compare-two-recursive-functions/README.md)

@@ -1,7 +1,10 @@
 # Complete the Base Case
 
+Recursion · Complete the code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.c01` |
 | Activity | Complete the code |
 | Difficulty | Beginner |
@@ -88,14 +91,19 @@ Printed line:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The recursive call uses `n - 2`.
 - The stop must match that step.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Replace `raise NotImplementedError` with the base case. Keep the recursive line.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -126,3 +134,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The recursive line is changed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Debug a Zero Count](../32-debug-a-zero-count/README.md) · Next: [Complete the Recursive Step](../34-complete-the-recursive-step/README.md)

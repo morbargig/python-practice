@@ -1,7 +1,10 @@
 # Trace Two Cooperating Functions
 
+Recursion · Trace table · Advanced
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.t04` |
 | Activity | Trace table |
 | Difficulty | Advanced |
@@ -102,9 +105,14 @@ Compute the lines by hand. This page does not show the output of the program in 
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - `take` adds `n` and then calls `skip`.
 - `skip` does not add `n`.
 - Write the returns in return order.
+
+</details>
 
 ## Where you write
 
@@ -112,7 +120,7 @@ Edit `exercise.py`. Write the labeled trace lines inside `main()`. Leave the las
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -143,3 +151,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The rows are written in call order.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace an Index Walk](../17-trace-an-index-walk/README.md) · Next: [Explain a Number Function](../19-explain-a-number-function/README.md)

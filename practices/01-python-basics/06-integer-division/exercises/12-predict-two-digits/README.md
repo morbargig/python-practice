@@ -1,7 +1,10 @@
 # Predict Two Digits
 
+Integer Division and Remainder · Predict the output · Easy
+
 | | |
 | --- | --- |
+| Subject | Integer Division and Remainder |
 | Exercise ID | `py.m01.id.p01` |
 | Activity | Predict the output |
 | Difficulty | Easy |
@@ -54,7 +57,7 @@ No sample output is given for this task. Compute the output by hand.
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -75,3 +78,7 @@ python -m pytest practices/01-python-basics/06-integer-division/exercises/12-pre
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print the Last Digit](../11-print-the-last-digit/README.md) · Next: [Split Tens and Ones](../13-split-tens-and-ones/README.md)

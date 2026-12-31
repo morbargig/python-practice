@@ -1,7 +1,10 @@
 # Print the First Character
 
+Strings · Write code · Beginner
+
 | | |
 | --- | --- |
+| Subject | Strings |
 | Exercise ID | `py.m04.str.e01` |
 | Activity | Write code |
 | Difficulty | Beginner |
@@ -81,14 +84,19 @@ a
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The first index is `0`.
 - `word[0]` is a character.
+
+</details>
 
 ## Where you write
 
 Edit `exercise.py`. Write the program inside `main()`. Leave the last lines that call `main()`.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -115,3 +123,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - The index `0` is printed instead of the character.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict a Character and an Index](../01-predict-a-character-and-an-index/README.md) · Next: [Print the Length](../03-print-the-length/README.md)

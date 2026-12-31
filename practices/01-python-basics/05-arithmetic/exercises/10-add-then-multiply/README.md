@@ -1,7 +1,10 @@
 # Add Then Multiply
 
+Arithmetic Operators · Write code · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Arithmetic Operators |
 | Exercise ID | `py.m01.ar.e01` |
 | Activity | Write code |
 | Difficulty | Intermediate |
@@ -81,7 +84,7 @@ Output:
 8. Check the edge cases.
 9. Explain the solution in your own words.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -102,3 +105,7 @@ python -m pytest practices/01-python-basics/05-arithmetic/exercises/10-add-then-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Precedence](../09-predict-precedence/README.md) · Next: [Trace a Two-Step Cost](../11-trace-a-two-step-cost/README.md)

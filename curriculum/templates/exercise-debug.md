@@ -1,8 +1,11 @@
 # NN — TITLE
 
+SUBJECT · Find and fix a bug · LEVEL
+
 | | |
 | --- | --- |
 | Exercise ID | `ID` |
+| Subject | SUBJECT |
 | Activity | Find and fix a bug |
 | Difficulty | LEVEL |
 | Exam readiness | Not an official exam. Use: Practice or Lesson check. |
@@ -22,3 +25,15 @@ The student reads `buggy.py`, then writes the fix in `exercise.py`. The unfinish
 ## Steps
 
 Include the nine steps. Step 4 names the bug. Step 6 writes the fix.
+
+## Test
+
+From the repository root:
+
+```bash
+python -m pytest practices/MODULE/SUBJECT/exercises/FOLDER
+```
+
+---
+
+Previous: PREVIOUS TITLE · Next: NEXT TITLE

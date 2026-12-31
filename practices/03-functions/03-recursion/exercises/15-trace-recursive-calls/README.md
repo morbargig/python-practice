@@ -1,7 +1,10 @@
 # Trace Recursive Calls
 
+Recursion · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -96,9 +99,14 @@ A call of `down(1)` would have one row. That is not this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Call 1 is the first call.
 - Write `yes` or `no` for the base case.
 - Write `none` when there is no next call.
+
+</details>
 
 ## Where you write
 
@@ -106,7 +114,7 @@ Edit `exercise.py`. Write the labeled trace lines inside `main()`. Leave the las
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -137,3 +145,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The base-case row is missing.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Two Function Calls](../14-predict-two-function-calls/README.md) · Next: [Trace Returned Values](../16-trace-returned-values/README.md)

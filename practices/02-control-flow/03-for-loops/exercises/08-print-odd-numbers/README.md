@@ -1,7 +1,10 @@
 # Print Odd Numbers
 
+For Loops · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | For Loops |
 | Exercise ID | `py.m02.for.e04` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -85,10 +88,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Start at 1.
 - Step by 2.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest practices/02-control-flow/03-for-loops/exercises/08-print-odd-n
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Print Even Numbers](../07-print-even-numbers/README.md) · Next: [Print Multiples](../09-print-multiples/README.md)

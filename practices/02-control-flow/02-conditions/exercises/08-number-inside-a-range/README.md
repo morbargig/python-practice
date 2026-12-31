@@ -1,7 +1,10 @@
 # Number Inside a Range
 
+Conditions · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e05` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -85,10 +88,15 @@ No
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Both comparisons must be True.
 - `and` is False when either comparison is False.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -109,3 +117,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/08-number-ins
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Trace a Boundary](../07-trace-a-boundary/README.md) · Next: [Largest of Three](../09-largest-of-three/README.md)

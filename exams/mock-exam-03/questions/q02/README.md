@@ -1,5 +1,7 @@
 # Question 2. Even digit sums
 
+Mock Exam 03 · Section A · Automated
+
 This is unofficial practice material. It is not an official Mahat examination.
 
 | | |
@@ -66,3 +68,7 @@ python -m pytest exams/mock-exam-03/questions/q02
 ```
 
 The Hebrew page is [README.he.md](README.he.md).
+
+---
+
+Previous: [Question 1. Open parcel codes](../q01/README.md) · Next: [Question 3. Trace a ridge check](../q03/README.md)

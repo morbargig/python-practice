@@ -1,7 +1,10 @@
 # Predict Print and Return
 
+Parameters and Return · Predict the output · Beginner
+
 | | |
 | --- | --- |
+| Subject | Parameters and Return |
 | Exercise ID | `py.m03.param.p01` |
 | Activity | Predict the output |
 | Difficulty | Beginner |
@@ -100,8 +103,13 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Write the line from `show` first.
 - Then write the line that prints the returned value.
+
+</details>
 
 ## Where you write
 
@@ -109,7 +117,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not change the file name.
 
-## Starter
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -136,3 +144,7 @@ A test failure names the check, the expected lines, the printed lines, a hint, a
 - `None` is printed because print and return were treated as the same step.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: Start · Next: [Return a Doubled Number](../02-return-a-doubled-number/README.md)

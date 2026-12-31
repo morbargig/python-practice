@@ -1,7 +1,10 @@
 # Explain Define and Call
 
+Defining Functions · Explain the algorithm · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Defining Functions |
 | Exercise ID | `py.m03.def.w01` |
 | Activity | Explain the algorithm |
 | Difficulty | Intermediate |
@@ -140,3 +143,7 @@ A correct set of answers passes. A wrong answer fails. An unfinished answer fail
 This is low-stakes practice. The public tests store the expected choices so they can grade correctness. A person who reads `test_exercise.py` can see those choices. They are not hidden.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Repeat a Block](../10-repeat-a-block/README.md) · Next: End

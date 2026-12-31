@@ -1,13 +1,19 @@
 # NN — TITLE
 
+Python Basics · Write code · LEVEL
+
 | | |
 | --- | --- |
 | Exercise ID | `ID` |
+| Subject | SUBJECT |
 | Activity | Write code |
 | Difficulty | LEVEL |
 | Exam readiness | Not an official exam. Use: Practice or Lesson check. |
 | Learning objective | OBJECTIVE |
 | Prerequisites | EARLIER IDS |
+
+> [!NOTE]
+> Print and return are different. A Python Basics program prints the result.
 
 ## Task
 
@@ -63,8 +69,25 @@ OUTPUT
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - HINT THAT DOES NOT GIVE THE FULL PROGRAM
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
+
+## Test
+
+From the repository root:
+
+```bash
+python -m pytest practices/MODULE/SUBJECT/exercises/FOLDER
+```
+
+---
+
+Previous: PREVIOUS TITLE · Next: NEXT TITLE

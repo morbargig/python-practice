@@ -1,5 +1,7 @@
 # Advanced Python
 
+Advanced Python · planned
+
 Module id: `py.m11`.
 
 Status: planned. No exercises are published in this module.

@@ -1,5 +1,7 @@
 # Data Types
 
+Data Types · implemented
+
 Subject id: `py.m01.data-types`.
 
 Status: implemented.

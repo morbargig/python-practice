@@ -1,7 +1,10 @@
 # Largest of Two
 
+Conditions · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e03` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -83,10 +86,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Compare the two names.
 - One branch prints the first. The other prints the second.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -107,3 +115,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/05-largest-of
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Complete the Else](../04-complete-the-else/README.md) · Next: [Smallest of Two](../06-smallest-of-two/README.md)

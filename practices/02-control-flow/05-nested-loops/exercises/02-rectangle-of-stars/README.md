@@ -1,7 +1,10 @@
 # Rectangle of Stars
 
+Nested Loops · Write code · Easy
+
 | | |
 | --- | --- |
+| Subject | Nested Loops |
 | Exercise ID | `py.m02.nest.e01` |
 | Activity | Write code |
 | Difficulty | Easy |
@@ -86,10 +89,15 @@ Output:
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The outer loop runs once per row.
 - The inner loop adds one star per column.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -110,3 +118,7 @@ python -m pytest practices/02-control-flow/05-nested-loops/exercises/02-rectangl
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Nested Output](../01-predict-nested-output/README.md) · Next: [Square of Numbers](../03-square-of-numbers/README.md)

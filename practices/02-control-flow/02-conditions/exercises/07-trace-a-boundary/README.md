@@ -1,7 +1,10 @@
 # Trace a Boundary
 
+Conditions · Trace table · Easy
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.t01` |
 | Activity | Trace table |
 | Difficulty | Easy |
@@ -95,10 +98,15 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Test `60 >= 60` first.
 - That test is True, so the first branch runs.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -119,3 +127,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/07-trace-a-bo
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Smallest of Two](../06-smallest-of-two/README.md) · Next: [Number Inside a Range](../08-number-inside-a-range/README.md)

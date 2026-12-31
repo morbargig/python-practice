@@ -1,7 +1,10 @@
 # Predict Conditional Recursion
 
+Recursion · Predict the output · Intermediate
+
 | | |
 | --- | --- |
+| Subject | Recursion |
 | Exercise ID | `py.m14.rec.p06` |
 | Activity | Predict the output |
 | Difficulty | Intermediate |
@@ -85,8 +88,13 @@ Compute the lines by hand. This page does not show the output of the program in 
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Check whether `n` is even or odd on each call.
 - Read the next call on each branch.
+
+</details>
 
 ## Where you write
 
@@ -94,7 +102,7 @@ Edit `exercise.py`. Write the predicted lines inside `main()`. Leave the last li
 
 Do not copy the shown program into `exercise.py`.
 
-## Starter
+## How to submit
 
 The unfinished function raises `NotImplementedError`.
 
@@ -125,3 +133,7 @@ These public tests store the expected lines so they can check the result. A pers
 - The base case still prints a line.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Predict Digit Printing](../11-predict-digit-printing/README.md) · Next: [Predict a List Walk Print](../13-predict-a-list-walk-print/README.md)

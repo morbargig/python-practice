@@ -1,5 +1,7 @@
 # Recursion
 
+Recursion · implemented
+
 Subject id: `py.m14.recursion`.
 
 Status: implemented.

@@ -1,7 +1,10 @@
 # Predict Nested Output
 
+Nested Loops · Predict the output · Easy
+
 | | |
 | --- | --- |
+| Subject | Nested Loops |
 | Exercise ID | `py.m02.nest.p01` |
 | Activity | Predict the output |
 | Difficulty | Easy |
@@ -95,11 +98,16 @@ That is not the output of this exercise.
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - Hold the row still.
 - Finish both columns.
 - Then change the row.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -120,3 +128,7 @@ python -m pytest practices/02-control-flow/05-nested-loops/exercises/01-predict-
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: Start · Next: [Rectangle of Stars](../02-rectangle-of-stars/README.md)

@@ -1,7 +1,10 @@
 # Leap Year
 
+Conditions · Write code · Advanced
+
 | | |
 | --- | --- |
+| Subject | Conditions |
 | Exercise ID | `py.m02.cond.e10` |
 | Activity | Write code |
 | Difficulty | Advanced |
@@ -88,10 +91,15 @@ No
 
 ## Hints
 
+<details>
+<summary>Show a hint</summary>
+
 - The first matching rule wins.
 - A century year is a leap year only when 400 divides it.
 
-## Starter
+</details>
+
+## How to submit
 
 Write the program in `exercise.py`. The unfinished function raises `NotImplementedError`.
 
@@ -112,3 +120,7 @@ python -m pytest practices/02-control-flow/02-conditions/exercises/15-leap-year
 A test failure shows the input, the expected output, and the output your program printed.
 
 The subject page is [README.md](../../README.md).
+
+---
+
+Previous: [Explain One Label](../14-explain-one-label/README.md) · Next: [Shopping Discount](../16-shopping-discount/README.md)
