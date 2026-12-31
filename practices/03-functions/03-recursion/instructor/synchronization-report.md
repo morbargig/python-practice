@@ -19,16 +19,16 @@ def mystery(n):
 
 | Lesson concept | GitHub source file | Gamma slide number | Podcast section | Verified expected result |
 | --- | --- | --- | --- | --- |
-| What is recursion? | [README.md](README.md), [study-guide.md](study-guide.md) | 1 | What is recursion? | A function calls itself. |
-| Base case and recursive case | [lesson-contract.md](lesson-contract.md), [study-guide.md](study-guide.md) | 2 | Base case and recursive case | `countdown` stops when `n <= 0`. |
-| Recursive countdown calls | [examples.py](examples.py), [exercises/01-recursive-countdown](exercises/01-recursive-countdown/README.md) | 3 | Recursive countdown calls | `countdown(3)` prints 3, 2, 1, Done. |
-| Recursive summation and returning values | [examples.py](examples.py), [exercises/02-recursive-sum-to-n](exercises/02-recursive-sum-to-n/README.md) | 4 | Recursive summation and returning values | `sum_to_n(3)` returns 6. |
-| Factorial trace table | [lesson-contract.md](lesson-contract.md), [exercises/03-factorial](exercises/03-factorial/README.md) | 5 | Factorial trace table | `factorial(4)` returns 24. |
-| Recursion with lists | [examples.py](examples.py), [exercises/05-sum-list-elements](exercises/05-sum-list-elements/README.md) | 6 | Recursion with lists | `sum_list([4, 7, 2])` returns 13. |
-| Common recursion mistakes | [study-guide.md](study-guide.md), [lesson-contract.md](lesson-contract.md) | 7 | Common recursion mistakes | Missing base case, same input, print instead of return, factorial base 0. |
-| Recursion versus loops and Big-O | [lesson-contract.md](lesson-contract.md), [study-guide.md](study-guide.md) | 8 | Recursion versus loops and Big-O | First functions: time O(n), auxiliary space O(n). |
-| Original MAHAT 97103-style quiz | [exam-style-practice.md](exam-style-practice.md), [lesson-contract.md](lesson-contract.md) | 9 | Original MAHAT 97103-style quiz | `mystery(246)` returns 12. Rising-pair quiz has no public answer key. |
-| Summary and GitHub homework | [README.md](README.md), [homework.md](homework.md) | 10 | Summary and GitHub homework | Six exercises, then the locked outputs 3, 2, 1, Done, 6, 24, 13, 12. |
+| What is recursion? | [README.md](../README.md), [study-guide.md](../materials/study-guide.md) | 1 | What is recursion? | A function calls itself. |
+| Base case and recursive case | [lesson-contract.md](lesson-contract.md), [study-guide.md](../materials/study-guide.md) | 2 | Base case and recursive case | `countdown` stops when `n <= 0`. |
+| Recursive countdown calls | [examples.py](../examples.py), [exercises/01-recursive-countdown](../exercises/01-recursive-countdown/README.md) | 3 | Recursive countdown calls | `countdown(3)` prints 3, 2, 1, Done. |
+| Recursive summation and returning values | [examples.py](../examples.py), [exercises/02-recursive-sum-to-n](../exercises/02-recursive-sum-to-n/README.md) | 4 | Recursive summation and returning values | `sum_to_n(3)` returns 6. |
+| Factorial trace table | [lesson-contract.md](lesson-contract.md), [exercises/03-factorial](../exercises/03-factorial/README.md) | 5 | Factorial trace table | `factorial(4)` returns 24. |
+| Recursion with lists | [examples.py](../examples.py), [exercises/05-sum-list-elements](../exercises/05-sum-list-elements/README.md) | 6 | Recursion with lists | `sum_list([4, 7, 2])` returns 13. |
+| Common recursion mistakes | [study-guide.md](../materials/study-guide.md), [lesson-contract.md](lesson-contract.md) | 7 | Common recursion mistakes | Missing base case, same input, print instead of return, factorial base 0. |
+| Recursion versus loops and Big-O | [lesson-contract.md](lesson-contract.md), [study-guide.md](../materials/study-guide.md) | 8 | Recursion versus loops and Big-O | First functions: time O(n), auxiliary space O(n). |
+| Original MAHAT 97103-style quiz | [exam-style-practice.md](../materials/exam-style-practice.md), [lesson-contract.md](lesson-contract.md) | 9 | Original MAHAT 97103-style quiz | `mystery(246)` returns 12. Rising-pair quiz has no public answer key. |
+| Summary and GitHub homework | [README.md](../README.md), [homework.md](../materials/homework.md) | 10 | Summary and GitHub homework | Six exercises, then the locked outputs 3, 2, 1, Done, 6, 24, 13, 12. |
 
 ## Function definitions
 

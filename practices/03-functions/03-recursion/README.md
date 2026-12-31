@@ -10,7 +10,7 @@ A teacher can use this subject for one classroom session, combine it with other 
 
 This subject lives in Functions. The subject id stays `py.m14.recursion`. Recursion still needs Lists. This subject is on the expert algorithms track. Expert is the track name. It is not a difficulty level. The first six exercises stay beginner and intermediate practice. The later exercises read, trace, and explain recursive code. They are not an official exam.
 
-The source of truth for the examples is [lesson-contract.md](lesson-contract.md).
+The source of truth for the examples is [lesson-contract.md](instructor/lesson-contract.md).
 
 ## What you will learn
 
@@ -190,7 +190,7 @@ Work through the parts in order. Each part stays in its own folders.
 | `py.m14.rec.c03` | complete-code | Intermediate | [Fix the Helper Count](exercises/35-fix-the-helper-count/README.md) |
 | `py.m14.rec.e07` | write-code | Challenge | [Write from a Trace](exercises/36-write-from-a-trace/README.md) |
 
-These exercises are unofficial practice. They are not verified past-examination questions. Extra optional tracing is on [exam-style practice](exam-style-practice.md). That page is unofficial.
+These exercises are unofficial practice. They are not verified past-examination questions. Extra optional tracing is on [exam-style practice](materials/exam-style-practice.md). That page is unofficial.
 
 Public tests store the expected printed lines or returned values. A person who reads a test file can see those values. They are not hidden. An explain exercise also has a quiz. Pytest checks the structured lines and the quiz choices.
 
@@ -238,19 +238,19 @@ A passing test checks the values named on the exercise page. It does not prove s
 
 | Material | File |
 | --- | --- |
-| Lesson contract | [lesson-contract.md](lesson-contract.md) |
-| Study guide | [study-guide.md](study-guide.md) |
+| Lesson contract | [lesson-contract.md](instructor/lesson-contract.md) |
+| Study guide | [study-guide.md](materials/study-guide.md) |
 | Worked examples | [examples.py](examples.py) |
-| Gamma handoff | [gamma-handoff.md](gamma-handoff.md) |
-| Gamma source | [presentation-outline.md](presentation-outline.md) |
-| NotebookLM source | [notebooklm-source.md](notebooklm-source.md) |
-| Classroom text | [classroom.md](classroom.md) |
-| Exam-style practice | [exam-style-practice.md](exam-style-practice.md) |
+| Gamma handoff | [gamma-handoff.md](instructor/gamma-handoff.md) |
+| Gamma source | [presentation-outline.md](instructor/presentation-outline.md) |
+| NotebookLM source | [notebooklm-source.md](instructor/notebooklm-source.md) |
+| Classroom text | [classroom.md](materials/classroom.md) |
+| Exam-style practice | [exam-style-practice.md](materials/exam-style-practice.md) |
 | Topic exams | [Recursion Exam 01](../../../exams/recursion-exam-01/README.md), [02](../../../exams/recursion-exam-02/README.md), [03](../../../exams/recursion-exam-03/README.md) |
-| Homework | [homework.md](homework.md) |
-| Assessment | [assessment.md](assessment.md) |
-| Instructor specification | [specification.md](specification.md) |
-| Synchronization report | [synchronization-report.md](synchronization-report.md) |
+| Homework | [homework.md](materials/homework.md) |
+| Assessment | [assessment.md](instructor/assessment.md) |
+| Instructor specification | [specification.md](instructor/specification.md) |
+| Synchronization report | [synchronization-report.md](instructor/synchronization-report.md) |
 
 ## How to work
 
